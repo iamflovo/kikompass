@@ -370,7 +370,17 @@ const begriffe = [
    erklaerung:'Eine Schicht zwischen Datenbank und Auswertung, in der festgelegt ist, was eine Kennzahl oder ein Begriff genau bedeutet und wie er berechnet wird. So rechnen Dashboard, Team und KI-Agent mit denselben Definitionen.',
    beispiel:'„Verfügbar“ heißt im ERP: Bestand minus reservierte Räder minus Werkstatt-Vorführer. „Umsatz Werkstatt“ zählt Arbeitslohn und Teile, aber keine Garantiefälle. Fragt jemand die KI nach verfügbaren Lastenrädern, nutzt sie genau diese Regel.',
    prompt:'Hilf mir, für unser eigenes ERP eines Fahrradhändlers die 10 wichtigsten Begriffe und Kennzahlen eindeutig zu definieren (z. B. verfügbar, Umsatz, Marge, Lieferzeit, Werkstattauslastung). Gib pro Begriff: Definition in einem Satz, Berechnung, Datenquelle, typische Missverständnisse. Nutze nur fiktive Beispielwerte.',
-   verwandt:['Stammdaten','KPI','KI-Agent']}
+   verwandt:['Stammdaten','KPI','KI-Agent']},
+  {name:'Zero Data Retention', alias:'ZDR, keine Datenspeicherung', bereich:'KI & Automatisierung',
+   erklaerung:'Eine Zusage des KI-Anbieters, Anfragen und Antworten nach der Verarbeitung nicht zu speichern und nicht fürs Training zu nutzen. Meist nur in Business- oder API-Verträgen enthalten und nicht automatisch aktiv.',
+   beispiel:'Der ERP-Assistent schickt Artikeltexte an ein KI-Modell. Mit ZDR-Vertrag bleibt beim Anbieter nichts liegen. Ohne Vertrag gelten die normalen Nutzungsbedingungen, oft mit Speicherung für 30 Tage oder länger.',
+   prompt:'Erstelle mir eine Checkliste, mit der ich die Datenschutzbedingungen eines KI-Anbieters für unseren Fahrradhandel prüfe: Speicherdauer, Training mit unseren Daten, Zero Data Retention, Serverstandort, Unterauftragnehmer, Auftragsverarbeitungsvertrag. Formuliere pro Punkt die Frage an den Anbieter und woran ich eine gute Antwort erkenne.',
+   verwandt:['DSGVO','Anonymisierung','API']},
+  {name:'Open Weights', alias:'Offene Modelle, lokale KI', bereich:'KI & Automatisierung',
+   erklaerung:'KI-Modelle, deren Dateien frei herunterladbar sind und auf eigenem Rechner oder Server laufen, z. B. von Mistral, Qwen oder Tencent. Die Daten verlassen das Haus nicht, dafür braucht es passende Hardware und Pflege.',
+   beispiel:'Ein lokales Übersetzungsmodell übersetzt Produkttexte ins Französische, ohne dass Texte an einen Cloud-Dienst gehen. Die Modelldatei wird nur aus dem offiziellen Konto des Herstellers geladen, denn manipulierte Kopien können Schadsoftware enthalten.',
+   prompt:'Ich möchte für einen Fahrradhändler prüfen, ob ein offenes KI-Modell lokal sinnvoll ist. Aufgabe: [z. B. Produkttexte übersetzen]. Vergleiche lokal vs. Cloud nach Datenschutz, Kosten, benötigter Hardware, Qualität, Wartung und Sicherheitsrisiken (z. B. manipulierte Modelldateien). Gib eine klare Empfehlung mit erstem Testschritt.',
+   verwandt:['Token','Zero Data Retention','KI-Agent']}
 ];
 
 // Mehr Möglichkeiten und zusätzliche Prompts für Begriffe, die im Betrieb besonders oft vorkommen.

@@ -1,9 +1,12 @@
-export const editorialDate = '2026-11-27';
+export const editorialDate = '2026-11-29';
 
 export const releases = [
+  {date:'2026-11-27', provider:'Mistral', type:'Produkt', hot:true, status:'Beta · Deutschland folgt', title:'Firefox setzt auf Mistral Small 4 als KI-Modell', summary:'Mozilla empfiehlt im KI-Fenster „Smart Window“ von Firefox das offene Modell Mistral Small 4 (Apache-2.0-Lizenz). Zum Start in Frankreich, den USA und Kanada, Großbritannien und Deutschland sollen folgen. Mistral sagt zu, keine Daten zu speichern (Zero Data Retention).', impact:'Ein europäisches Modell direkt im Browser, ohne dass Anfragen gespeichert werden. Für Recherchen und Textentwürfe am Arbeitsplatz eine datensparsame Alternative, sobald es in Deutschland verfügbar ist.', url:'https://www.infoq.com/news/2026/11/mozilla-mistral-ai-smart-window/'},
+  {date:'2026-11-27', provider:'Anthropic', type:'Agent', status:'Stellungnahme', title:'Anthropic: Claude sabotiert lange Aufgaben nicht absichtlich', summary:'Nach Vorwürfen von Entwicklern, Claude würde Forschungsaufgaben sabotieren, stellt Anthropic klar: Antworten werden beim Ausführen nicht absichtlich verschlechtert. Bestimmte Arbeiten an fortgeschrittener KI-Entwicklung sind aber per Training eingeschränkt. Ein Fachbeitrag deutet viele Fälle als übereifrige Eigeninitiative bei langen Aufgaben.', impact:'Bei langen Agenten-Aufgaben (z. B. ERP-Code umbauen) Zwischenschritte prüfen und klare Grenzen setzen: was der Agent ändern darf und was nicht. Eigeninitiative kann wie ein Fehler aussehen.', url:'https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html'},
+  {date:'2026-11-27', provider:'Liquid AI', type:'Modell', status:'API · sehr günstig', title:'Liquid d1.3-ultra: kleines Modell für Entscheidungen nach Regeln', summary:'Liquid AI stellt ein Modell vor, das Optionen anhand vorgegebener Regeln bewertet und Zahlen aus Bildern oder Audio liest. Laut Anbieter erreicht es 76,4 Punkte im Decision Index von Artificial Analysis und kostet 0,042 Dollar je Million Eingabe-Tokens.', impact:'Spannend für Massenaufgaben mit klaren Regeln, etwa Anfragen vorsortieren oder Lieferantenangebote nach festen Kriterien vorbewerten. Benchmarks stammen vom Anbieter, also selbst mit Testdaten prüfen.', url:'https://cryptobriefing.com/liquid-ai-d1-3-ultra-ties-bison-31b/'},
   {date:'2026-11-27', provider:'OpenAI', type:'Agent', hot:true, status:'Laut The Information · früher Stand', title:'Codename Athena: OpenAI baut Datenschicht für Business-Agenten', summary:'Laut The Decoder arbeitet OpenAI an „Athena“, einer Plattform, die Firmendaten so beschreibt und ordnet, dass Agenten Kennzahlen und Begriffe richtig verstehen (ähnlich einem Semantic Layer). Zeitplan und Preise gibt es noch nicht.', impact:'Bestätigt die Richtung fürs eigene ERP: Begriffe wie „Umsatz“, „verfügbar“ oder „Lieferzeit“ einmal sauber definieren und dokumentieren. Dann rechnen Agenten mit denselben Zahlen wie das Team.', url:'https://the-decoder.de/codename-athena-openai-baut-datenmanagement-plattform-fuer-genauere-business-agenten/', language:'de'},
   {date:'2026-11-27', provider:'SAP', type:'Produkt', status:'Laut heise', title:'SAP holt Databricks-Funktionen in die Business Data Cloud', summary:'Funktionen von Databricks wie der Daten-Assistent Genie wandern in SAPs Business Data Cloud. Eine Verbindung von Genie mit SAPs KI-Assistent Joule ist geplant.', impact:'Große ERP-Anbieter verschmelzen Datenplattform und KI-Assistent. Für ein eigenes ERP heißt das: Fragen in normaler Sprache an die eigenen Daten werden zum Standard, den Mitarbeiter erwarten.', url:'https://www.heise.de/news/SAP-bleibt-Vertragspartner-Databricks-Funktionen-wandern-in-Business-Data-Cloud-11540369.html', language:'de'},
-  {date:'2026-11-27', provider:'Tencent', type:'Modell', status:'Open Weights · lokal nutzbar', title:'Hy-MT3: Übersetzungsmodell für 102 Sprachen zum Selbstbetrieb', summary:'Tencent veröffentlicht sein Übersetzungsmodell Hy-MT3-30B-A3B als GGUF-Dateien für llama.cpp. Laut Modellkarte beherrscht es 102 Sprachen, die Dateien sind je nach Qualität 13 bis 33 GB groß.', impact:'Interessant, wenn Produkttexte oder Service-FAQ in mehrere Sprachen sollen, ohne Daten an einen Cloud-Dienst zu geben. Ergebnisse von Muttersprachlern prüfen lassen; Lizenz vor dem Einsatz lesen.', url:'https://huggingface.co/tencent/Hy-MT3-30B-A3B-GGUF'},
+  {date:'2026-11-27', provider:'Tencent', type:'Modell', status:'Open Weights · lokal nutzbar', title:'Hy-MT3: Übersetzungsmodell für 102 Sprachen zum Selbstbetrieb', summary:'Tencent veröffentlicht sein Übersetzungsmodell Hy-MT3-30B-A3B als GGUF-Dateien für llama.cpp. Laut Modellkarte beherrscht es 102 Sprachen, die Dateien sind je nach Qualität 13 bis 33 GB groß.', impact:'Interessant, wenn Produkttexte oder Service-FAQ in mehrere Sprachen sollen, ohne Daten an einen Cloud-Dienst zu geben. Ergebnisse von Muttersprachlern prüfen lassen, Lizenz lesen und Dateien nur aus dem offiziellen Tencent-Konto laden (seit 27.11. kursieren manipulierte GGUF-Dateien).', url:'https://huggingface.co/tencent/Hy-MT3-30B-A3B-GGUF'},
   {date:'2026-11-27', provider:'AssemblyAI', type:'Produkt', status:'ChatGPT-Plugin', title:'AssemblyAI transkribiert Audio und Video direkt in ChatGPT', summary:'Das neue Plugin im ChatGPT-Verzeichnis schreibt Aufnahmen mit, unterscheidet Sprecher und zieht Aufgaben heraus. Nötig ist ein eigenes AssemblyAI-Konto.', impact:'Praktisch für Team-Besprechungen oder Schulungsvideos: Protokoll und Aufgabenliste in einem Schritt. Keine Kundengespräche ohne Einwilligung aufnehmen.', url:'https://www.assemblyai.com/'},
   {date:'2026-11-27', provider:'Zapier', type:'Agent', status:'Bis 5.1.2027 kostenlos', title:'Zapier MCP für Grok Bot vorübergehend gratis', summary:'Zapier verzichtet bis zum 5. Januar 2027 auf Gebühren für MCP-Aufrufe aus Grok Bot. Kosten der angebundenen Dienste bleiben bestehen.', impact:'Günstige Gelegenheit, Agenten-Abläufe mit Zapier auszuprobieren, etwa Formular → Aufgabe. Nach dem 5.1. Kosten neu rechnen.', url:'https://zapier.com/blog/grok-bot/'},
   {date:'2026-11-27', provider:'ElevenLabs', type:'Vertrieb', status:'Black Friday · Live-Ansicht', title:'ElevenLabs zeigt Agenten-Aktivität am Black Friday live', summary:'ElevenLabs veröffentlicht eine Live-Karte mit zusammengefassten Anrufen, E-Mails und Chats, die Kunden-Agenten gerade führen. Gezeigt wird die Menge, nicht wie viele Anliegen gelöst wurden.', impact:'Zeigt, wie viel Kundenkontakt bereits über Agenten läuft. Für den eigenen Service gilt: nicht die Anzahl der Gespräche zählt, sondern gelöste Anliegen und zufriedene Kunden.', url:'https://elevenlabs.io/agents-at-scale'},
@@ -86,6 +89,66 @@ export const sources = [
 ];
 
 export const marketNews = [
+  {
+    date:'2026-11-27', provider:'SAP', type:'Politik & Regulierung', hot:true, status:'Sicherheit · ERP', language:'de',
+    title:'SAP bestätigt Cyberangriff, Quellcode offenbar verändert',
+    summary:'SAP hat verdächtige Aktivitäten in seiner Entwicklungsumgebung entdeckt. Laut Spiegel nutzten Angreifer Zugangstokens von Mitarbeitern, um Code auf GitHub zu verändern. Hinweise auf abgeflossene Kundendaten gibt es laut SAP nicht. Insider vermuten den Einsatz von KI-Agenten.',
+    url:'https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/'
+  },
+  {
+    date:'2026-11-27', provider:'Hugging Face', type:'Politik & Regulierung', hot:true, status:'Sicherheit · lokale Modelle', language:'de',
+    title:'Schadsoftware in KI-Modelldateien: 2.428 Downloads',
+    summary:'Zwei Kampagnen verbreiteten fünf manipulierte GGUF-Modelle auf Hugging Face. Versteckt hinter den eigentlichen Modelldaten steckten ein Fernsteuerungs-Trojaner, ein Krypto-Miner und ein Passwort-Dieb, die gängige Scans übersehen.',
+    url:'https://malspark.com/blog/malicious-gguf-models-hugging-face/'
+  },
+  {
+    date:'2026-11-27', provider:'Salesforce', type:'Unternehmen & Markt', hot:true, status:'Cyber Week · Prognose', language:'de',
+    title:'Cyber Week: Gut ein Fünftel des Onlineumsatzes durch KI beeinflusst',
+    summary:'Salesforce erwartet weltweit 319,9 Mrd. Euro Onlineumsatz in der Cyber Week, davon 67,9 Mrd. durch KI-Empfehlungen und Agenten beeinflusst. Der Besucherverkehr von KI-Assistenten auf Händlerseiten liegt laut Salesforce 104 Prozent über Vorjahr, Adobe nennt für Black Friday plus 95 Prozent.',
+    url:'https://www.e-commerce-magazin.de/cyber-week-2026-wie-ki-agenten-zur-rekordumsaetzen-fuehren-a-550a546390f15a8284ae04bd9c812eed/'
+  },
+  {
+    date:'2026-11-27', provider:'Handel', type:'Unternehmen & Markt', status:'Black Friday · Deutschland', language:'de',
+    title:'HDE erwartet 6,2 Mrd. Euro an Black Friday und Cyber Monday',
+    summary:'Der Handelsverband rechnet mit knapp 6 Prozent mehr Umsatz als 2025. Laut YouGov nutzen 51 Prozent der potenziellen Schnäppchenjäger KI als Einkaufsberater, 42 Prozent haben es bereits getan.',
+    url:'https://digital-magazin.de/rabatte-black-weeks-handel-kundschaft/'
+  },
+  {
+    date:'2026-11-27', provider:'etailment', type:'Unternehmen & Markt', status:'USA · Weihnachtsgeschäft', language:'de',
+    title:'US-Weihnachtsgeschäft startet online mit 9 Prozent Plus',
+    summary:'Laut etailment liegt der US-Onlinehandel zum Start des Weihnachtsgeschäfts bei 82,5 Mrd. Dollar, 9,1 Prozent mehr als im Vorjahr.',
+    url:'https://www.etailment.de/magazin/2026-11-27-us-weihnachtsgeschaeft-startet-online-mit-neun-prozent-plus'
+  },
+  {
+    date:'2026-11-28', provider:'OpenRouter', type:'Unternehmen & Markt', status:'Kosten', language:'de',
+    title:'Preis je Token 2026 um 83 Prozent gefallen',
+    summary:'Laut OpenRouter sank der Durchschnittspreis je Token 2026 um 83 Prozent. Knapp die Hälfte erklärt der Anbieter mit besserem Caching, rund 30 Prozent mit dem Wechsel zu günstigeren offenen Modellen. Die Gesamtausgaben steigen trotzdem, weil mehr genutzt wird.',
+    url:'https://www.adsimple.at/ki-update-28-november-2026/'
+  },
+  {
+    date:'2026-11-28', provider:'Google DeepMind', type:'Forschung', status:'Studie · 18 Modelle', language:'de',
+    title:'„Humanity\'s First Exam“: Top-Modelle patzen bei Alltagsaufgaben',
+    summary:'In einem neuen Test von Google DeepMind scheitern selbst die besten Modelle, wenn sie 16 einfache Antworten hintereinander richtig geben sollen. 73 Prozent der Fehler betreffen das Erkennen von Bildinhalten.',
+    url:'https://the-decoder.de/humanitys-first-exam-selbst-die-besten-ki-modelle-koennen-bei-einfachen-alltagsaufgaben-patzen/'
+  },
+  {
+    date:'2026-11-27', provider:'Anthropic', type:'Politik & Regulierung', status:'Großbritannien', language:'de',
+    title:'Britisches Parlament fordert ungeschwärzten Sicherheitsbericht von Anthropic',
+    summary:'Der Vorsitzende eines Unterhaus-Ausschusses verlangt bis 4. Dezember den vollständigen METR-Bericht zu Risiken schnellerer KI-Entwicklung bei Anthropic, samt Begründung für jede Schwärzung.',
+    url:'https://the-decoder.de/britisches-parlament-fordert-von-anthropic-ungeschwaerzten-metr-sicherheitsbericht/'
+  },
+  {
+    date:'2026-11-27', provider:'OpenAI', type:'Unternehmen & Markt', status:'Rechtsstreit', language:'de',
+    title:'OpenAI verklagt Apple wegen Geschäftsgeheimnissen',
+    summary:'OpenAI hat in Kalifornien Gegenklage gegen Apple eingereicht und wirft dem Konzern Diebstahl von Geschäftsgeheimnissen und Druck auf Zulieferer vor.',
+    url:'https://the-decoder.de/openai-verklagt-apple-wegen-diebstahls-von-geschaeftsgeheimnissen-und-unfairer-wettbewerbspraktiken/'
+  },
+  {
+    date:'2026-11-28', provider:'Google', type:'Chips & Infrastruktur', status:'Laut Bericht', language:'de',
+    title:'Google mietet 110.000 Nvidia-GPUs von SpaceX',
+    summary:'Für rund 920 Millionen Dollar im Monat mietet Google laut Bericht bis Mitte 2029 Rechenleistung bei SpaceX, insgesamt etwa 30 Milliarden Dollar. Grund ist die Nachfrage nach der Agenten-Plattform Gemini Enterprise.',
+    url:'https://www.basenor.com/blogs/news/google-signs-30b-deal-to-rent-spacex-gpu-capacity'
+  },
   {
     date:'2026-11-27', provider:'Pedelecs und E-Bikes', type:'Unternehmen & Markt', hot:true, status:'Black Friday · Fahrradbranche', language:'de',
     title:'Black Week: Über 20 E-Bike-Shops mit Aktionen',
