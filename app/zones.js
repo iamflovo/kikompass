@@ -25,6 +25,7 @@ const pages = {
   tools:     {zone:'tools', tag:'Werkzeugwand', stats:() => [[list('tools').length,'Werkzeuge'],[new Set(list('tools').map(t => t[2])).size,'Kategorien'],[list('selected').length + '/3','im Vergleich']]},
   models:    {zone:'tools', tag:'Motorenprüfstand', stats:() => [[list('modelData').length,'Modelle'],[new Set(list('modelData').map(m => m[0].split(/\s[·\/]\s/)[0])).size,'Anbieter'],['29.11.','Stand']]},
   compare:   {zone:'tools', tag:'Direktvergleich', stats:() => [[list('selected').length + '/3','gewählt'],[list('tools').length,'zur Auswahl']]},
+  produktcheck: {zone:'tools', tag:'Prüfstand', inst:'gauge', stats:() => { const st = window.kompassLabs?.state || {}; return [[st.pcScore == null ? '–' : st.pcScore,'Punkte'],[(st.pcHits || 0) + '/' + (st.pcTotal || 16),'Angaben'],['0','Daten nach außen']]; }},
   wahlhilfe: {zone:'tools', tag:'Schnellwahl', stats:() => [[document.querySelectorAll('#wahlhilfe tbody tr').length,'Aufgaben'],['1','Klick zum Start']]},
   bereiche:  {zone:'bereiche', tag:'Gang 1 von 5', stats:() => [[list('departmentData').length,'Felder'],[list('tools').length,'Werkzeuge']]},
   meinjob:   {zone:'bereiche', tag:'Gang 2 von 5', stats:() => [[document.querySelectorAll('#meinjob .box, #meinjob .card').length,'Bausteine'],['7','Rollenfelder']]},
@@ -33,6 +34,8 @@ const pages = {
   roboter:   {zone:'bereiche', tag:'Gang 5 von 5', stats:() => [['Eko','Arbeitsname'],['24/7','erreichbar']]},
   start:     {zone:'start', tag:'Dein Einstieg', stats:() => [[(window.kompassBegriffe?.list || []).length,'Begriffe'],['3','Schritte']]},
   begriffe:  {zone:'start', tag:'Sternkarte', stats:() => { const b = window.kompassBegriffe?.list || []; return [[b.length,'Begriffe'],[new Set(b.map(x => x.bereich)).size,'Sternbilder'],[b.reduce((n, x) => n + x.prompts.length, 0),'Prompts']]; }},
+  sicherheit:{zone:'start', tag:'Sicherheits-Ampel', inst:'ampel', stats:() => { const st = window.kompassLabs?.state || {}; return [[(st.saDone || 0) + '/' + (st.saTotal || 16),'erledigt'],['4','Bereiche'],['5','Notfallschritte']]; }},
+  datenschutz:{zone:'start', tag:'Datenschutz-Schild', inst:'shield', stats:() => [['5','Anbieter'],['10','Tarife'],['29.11.','geprüft']]},
   hermes:    {zone:'start', tag:'Agent im Eigenbau', stats:() => [['3','Bausteine'],['Teams','neu seit 20.11.']]},
 };
 
@@ -192,7 +195,8 @@ function refresh(id) {
   const h = heroes.get(id) || build(id);
   if (!h) return;
   h.stats.replaceChildren(...h.conf.stats().map(([v, l]) => { const s = el('div', null, 'zone-stat'); s.append(el('b', String(v)), el('span', l)); return s; }));
-  h.stage.replaceChildren(instruments[h.conf.zone](id));
+  const inst = h.conf.inst && window.kompassLabs?.[h.conf.inst];
+  h.stage.replaceChildren(inst ? inst() : instruments[h.conf.zone](id));
 }
 
 const themeColor = {radar:'#0b0710', tools:'#050a12', bereiche:'#0d0804', start:'#08061a'};
@@ -202,6 +206,8 @@ document.addEventListener('kompass:page', e => {
   document.querySelector('meta[name="theme-color"]')?.setAttribute('content', themeColor[e.detail.group] || '#150812');
   if (pages[current]) refresh(current);
 });
+// Labore melden neue Werte (Punktzahl, erledigte Punkte)
+document.addEventListener('kompass:labs', () => { if (pages[current]?.inst) refresh(current); });
 // Kennzahlen (z. B. Vergleich) nach Klicks aktuell halten
 document.addEventListener('click', e => {
   if (!pages[current] || !e.target.closest('[data-select], .tool-compare')) return;

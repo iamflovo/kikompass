@@ -144,7 +144,76 @@ function render() {
   if (view==='brief') renderCards('radar-news',refined([...releases].sort((a,b)=>b.date.localeCompare(a.date))),'Keine passenden Meldungen.');
   if (view==='saved') renderCards('radar-saved',[...saved.values()].filter(match),'Keine passenden Meldungen in deiner Merkliste.');
   if (view==='betrieb') renderBetrieb(match);
+  if (view==='woche') renderWoche();
   renderHero();
+}
+
+// ===== Wochenrückblick: Was ändert sich diese Woche für mich? =====
+function renderWoche() {
+  const root = select('radar-woche');
+  if (!root || root.dataset.built===editorialDate) return;
+  root.dataset.built = editorialDate;
+  const items = [...releases,...marketNews].filter(item=>{ const d = daysAgo(item.date); return d>=0 && d<=6; });
+  const byArea = new Map();
+  for (const item of items) { const area = praxisFor(item); if (!byArea.has(area.key)) byArea.set(area.key,{area,items:[]}); byArea.get(area.key).items.push(item); }
+  const rank = (a,b)=>(!!b.hot - !!a.hot) || b.date.localeCompare(a.date);
+  const groups = allPraxisAreas.map(area=>byArea.get(area.key)).filter(Boolean).map(g=>({...g,items:g.items.sort(rank)}))
+    .sort((a,b)=>b.items.filter(i=>i.hot).length - a.items.filter(i=>i.hot).length || b.items.length - a.items.length);
+  const from = new Date(new Date(editorialDate) - 6*864e5);
+  const span = `${formatDate(from)} – ${formatDate(editorialDate)}`;
+  const head = element('div',null,'woche-head');
+  const intro = element('div');
+  intro.append(element('span','Wochenrückblick · '+span,'woche-kicker'), element('h3','Was ändert sich diese Woche für dich?'),
+    element('p','Alle Meldungen der letzten sieben Tage, sortiert nach deinen Arbeitsfeldern. Oben die drei Aufgaben mit dem größten Hebel.'));
+  const stats = element('div',null,'woche-stats');
+  for (const [v,l] of [[items.length,'Meldungen'],[items.filter(i=>i.hot).length,'besonders wichtig'],[groups.length,'Arbeitsfelder']]) {
+    const s = element('div',null,'woche-stat'); s.append(element('b',String(v)), element('span',l)); stats.append(s);
+  }
+  head.append(intro, stats);
+  const todo = element('div',null,'woche-todo');
+  todo.append(element('h4','Deine drei Aufgaben für diese Woche'));
+  const ol = element('ol');
+  const tasks = groups.filter(g=>g.area.key!=='alltag').slice(0,3).map(g=>({area:g.area, item:g.items[0]}));
+  for (const t of tasks) {
+    const li = element('li',null,'tone-'+t.area.tone);
+    li.append(element('b',t.area.label), element('span',t.area.steps[0]+'.'), element('small','Anlass: '+t.item.title));
+    ol.append(li);
+  }
+  todo.append(ol);
+  const grid = element('div',null,'woche-grid');
+  for (const g of groups) {
+    const card = element('article',null,'woche-card tone-'+g.area.tone);
+    const h = element('div',null,'woche-card-head');
+    h.append(element('h4',g.area.label), element('span',`${g.items.length} ${g.items.length===1?'Meldung':'Meldungen'}`));
+    const list = element('ul');
+    for (const item of g.items.slice(0,4)) {
+      const li = element('li');
+      const url = safeUrl(item.url);
+      const title = url ? link(item.title,url) : element('span',item.title);
+      if (item.hot) li.classList.add('hot');
+      const meta = element('small',`${item.provider} · ${formatDate(item.date)}`);
+      const text = (item.impact || item.summary || '').split(/(?<=[.!?])\s/)[0];
+      li.append(title, meta, element('p',text));
+      list.append(li);
+    }
+    card.append(h,list);
+    if (g.items.length>4) card.append(element('p',`+ ${g.items.length-4} weitere im Briefing und Marktbriefing`,'woche-more'));
+    grid.append(card);
+  }
+  const share = element('div',null,'woche-share');
+  const text = [`KI-Wochenrückblick ${span}`,'',`Aufgaben:`,...tasks.map((t,i)=>`${i+1}. ${t.area.label}: ${t.area.steps[0]} (Anlass: ${t.item.title})`),'',
+    ...groups.flatMap(g=>[`${g.area.label}:`,...g.items.slice(0,3).map(i=>`- ${i.title}`),''])].join('\n');
+  const pre = element('pre',text);
+  pre.hidden = true;
+  const btn = element('button','Wochenbriefing für den Team-Chat kopieren','woche-copy'); btn.type='button';
+  btn.addEventListener('click',async()=>{
+    const label = btn.textContent;
+    try { await navigator.clipboard.writeText(text); btn.textContent='Kopiert ✓'; }
+    catch { pre.hidden=false; const r=document.createRange(); r.selectNodeContents(pre); const sel=getSelection(); sel.removeAllRanges(); sel.addRange(r); btn.textContent='Markiert – jetzt kopieren'; }
+    setTimeout(()=>{btn.textContent=label;},2200);
+  });
+  share.append(btn, pre);
+  root.replaceChildren(head, todo, grid, share);
 }
 
 let betriebArea = '';
