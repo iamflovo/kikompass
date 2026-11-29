@@ -93,6 +93,7 @@ function newsCard(item) {
   const area = praxisFor(item);
   node.classList.add('tone-'+area.tone);
   meta.append(element('span',area.label,'area-chip'));
+  if (window.kompassNeu?.has('news',keyOf(item))) { node.classList.add('is-new'); meta.prepend(element('span','Neu','badge new-badge')); }
   node.append(meta,element('h3',item.title));
   if (item.status) node.append(element('p',item.status,'radar-date'));
   if (item.summary) node.append(element('p',item.summary));
@@ -626,6 +627,24 @@ document.addEventListener('touchend',()=>{
   dialog.style.transform = '';
   if (dy > 110) dialog.close();
 });
+
+// Schnittstelle für Suche, Werkzeugkasten und „Neu seit deinem letzten Besuch“ (plus.js)
+window.kompassRadar = {
+  editorialDate, keyOf, areas:allPraxisAreas,
+  items:[...releases,...marketNews],
+  render,
+  focus(item) {
+    const market = marketNews.includes(item);
+    const hash = market ? '#markt' : '#radar';
+    if (location.hash!==hash) history.pushState(null,'',hash);
+    showPage('radar',true);
+    for (const id of ['radar-provider','radar-type','radar-market-type']) select(id).value = '';
+    select('radar-search').value = item.title;
+    setView(market ? 'market' : 'brief');
+    requestAnimationFrame(()=>select('radar-controls').scrollIntoView({block:'start',behavior:'smooth'}));
+  },
+};
+document.dispatchEvent(new CustomEvent('kompass:radar'));
 
 if ('serviceWorker' in navigator) {
   window.addEventListener('load',()=>{ navigator.serviceWorker.register('sw.js').catch(()=>{}); });

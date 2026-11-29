@@ -17,6 +17,7 @@ let radar = await readFile(app('radar.js'),'utf8');
 const begriffe = await readFile(app('begriffe.js'),'utf8');
 const zones = await readFile(app('zones.js'),'utf8');
 const labs = await readFile(app('labs.js'),'utf8');
+const plus = await readFile(app('plus.js'),'utf8');
 
 function replaceOnce(text, search, replacement) {
   if (!text.includes(search)) throw new Error('Nicht gefunden: '+search.slice(0,80));
@@ -44,6 +45,7 @@ headOut = replaceOnce(headOut,'<link rel="stylesheet" href="radar.css">','<style
 
 // Dunkle Farbwelt sofort setzen, bevor die Skripte laufen.
 let bodyOut = '<script>document.body.dataset.zone="radar"</script>' + replaceOnce(body,'src="icon-192.png"','src="'+icon+'"');
+bodyOut = replaceOnce(bodyOut,'<script src="plus.js"></script>','<script>\n'+plus+'\n</script>');
 bodyOut = replaceOnce(bodyOut,'<script src="begriffe.js"></script>','<script>\n'+begriffe+'\n</script>');
 bodyOut = replaceOnce(bodyOut,'<script src="zones.js"></script>','<script>\n'+zones+'\n</script>');
 bodyOut = replaceOnce(bodyOut,'<script src="labs.js"></script>','<script>\n'+labs+'\n</script>');

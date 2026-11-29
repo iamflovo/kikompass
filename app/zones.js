@@ -36,6 +36,8 @@ const pages = {
   begriffe:  {zone:'start', tag:'Sternkarte', stats:() => { const b = window.kompassBegriffe?.list || []; return [[b.length,'Begriffe'],[new Set(b.map(x => x.bereich)).size,'Sternbilder'],[b.reduce((n, x) => n + x.prompts.length, 0),'Prompts']]; }},
   sicherheit:{zone:'start', tag:'Sicherheits-Ampel', inst:'ampel', stats:() => { const st = window.kompassLabs?.state || {}; return [[(st.saDone || 0) + '/' + (st.saTotal || 16),'erledigt'],['4','Bereiche'],['5','Notfallschritte']]; }},
   datenschutz:{zone:'start', tag:'Datenschutz-Schild', inst:'shield', stats:() => [['5','Anbieter'],['10','Tarife'],['29.11.','geprüft']]},
+  kasten:    {zone:'tools', tag:'Werkzeugkasten', stats:() => window.kompassPlus?.stats.kasten() || []},
+  fahrplan:  {zone:'bereiche', tag:'Reifegrad-Netz', inst:'spider', stats:() => window.kompassPlus?.stats.fahrplan() || []},
   hermes:    {zone:'start', tag:'Agent im Eigenbau', stats:() => [['3','Bausteine'],['Teams','neu seit 20.11.']]},
 };
 
@@ -195,7 +197,7 @@ function refresh(id) {
   const h = heroes.get(id) || build(id);
   if (!h) return;
   h.stats.replaceChildren(...h.conf.stats().map(([v, l]) => { const s = el('div', null, 'zone-stat'); s.append(el('b', String(v)), el('span', l)); return s; }));
-  const inst = h.conf.inst && window.kompassLabs?.[h.conf.inst];
+  const inst = h.conf.inst && (window.kompassLabs?.[h.conf.inst] || window.kompassPlus?.[h.conf.inst]);
   h.stage.replaceChildren(inst ? inst() : instruments[h.conf.zone](id));
 }
 
@@ -207,7 +209,7 @@ document.addEventListener('kompass:page', e => {
   if (pages[current]) refresh(current);
 });
 // Labore melden neue Werte (Punktzahl, erledigte Punkte)
-document.addEventListener('kompass:labs', () => { if (pages[current]?.inst) refresh(current); });
+document.addEventListener('kompass:labs', () => { if (pages[current]?.inst || current === 'kasten') refresh(current); });
 // Kennzahlen (z. B. Vergleich) nach Klicks aktuell halten
 document.addEventListener('click', e => {
   if (!pages[current] || !e.target.closest('[data-select], .tool-compare')) return;

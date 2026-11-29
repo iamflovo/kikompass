@@ -565,6 +565,7 @@ function tile(b) {
   meta.append(el('span', b.prompts.length + (b.prompts.length === 1 ? ' Prompt' : ' Prompts')));
   if (b.ideen.length) meta.append(el('span', b.ideen.length + ' Ideen'));
   meta.append(el('span', 'Öffnen →', 'begriff-open'));
+  if (window.kompassNeu?.has('begriffe', b.name)) { node.classList.add('is-new'); top.append(el('span', 'Neu', 'begriff-neu')); }
   node.append(top, el('span', b.name, 'begriff-name'), el('span', b.alias, 'begriff-alias'), el('span', b.erklaerung, 'begriff-kurz'), meta);
   node.addEventListener('click', () => open(b));
   return node;
@@ -660,7 +661,7 @@ function render() {
   list.replaceChildren(...(items.length ? items.map(tile) : [el('div', 'Kein Begriff gefunden. Versuche ein anderes Stichwort.', 'empty')]));
 }
 
-window.kompassBegriffe = {list:begriffe, farben, open};
+window.kompassBegriffe = {list:begriffe, farben, open, render};
 search.addEventListener('input', render);
 // Suchleiste klebt direkt unter der Navigation: deren Höhe als CSS-Variable bereitstellen.
 const nav = document.querySelector('.tabs');
