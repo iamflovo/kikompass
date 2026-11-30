@@ -1059,6 +1059,8 @@ dialog.ks-search::backdrop { background:#05020acc; -webkit-backdrop-filter:blur(
 @media(max-width:900px) {
   .ks-fp { grid-template-columns:minmax(0,1fr); }
   .ks-side { position:static; order:-1; }
+  /* Das Netz steht schon im Seitenkopf: hier nur Stand und Fortschritt, damit die Fragen früher kommen */
+  .ks-side .ks-spider { display:none; }
   .ks-plan, .ks-blocks { grid-template-columns:minmax(0,1fr); }
 }
 @media(max-width:520px) { .ks-opts { grid-template-columns:repeat(2,minmax(0,1fr)); } }
@@ -1100,7 +1102,8 @@ button.ak-rule { font:inherit; color:inherit; text-align:left; cursor:pointer; }
 .ak-count { color:var(--ck-muted); font-size:.78rem; }
 .ak-row { border-radius:14px; background:#ffffff08; border:1px solid var(--ck-line); }
 .ak-row summary { display:grid; grid-template-columns:44px minmax(0,1fr) auto; gap:10px; align-items:center; padding:9px 12px; color:var(--ck-text); list-style:none; min-height:auto; }
-.ak-row summary::-webkit-details-marker { display:none; }
+.ak-row summary::-webkit-details-marker, .ak-row summary::before { display:none; }
+.ak-row summary:hover .ak-main strong { color:var(--z-hi,#ff8aa6); }
 .ak-row[open] { border-color:var(--z-a); }
 .ak-sc { width:40px; height:40px; border-radius:12px; display:grid; place-items:center; font:800 .95rem Manrope,sans-serif; font-variant-numeric:tabular-nums; background:#ffffff10; }
 .ak-row.good .ak-sc { color:#3ddc97; background:#3ddc9722; } .ak-row.mid .ak-sc { color:#ffc24a; background:#ffc24a22; } .ak-row.bad .ak-sc { color:#ff5d6c; background:#ff5d6c22; }
@@ -1130,6 +1133,7 @@ svg .ak-shell { fill:#0b0a1e; stroke:#ffffff30; stroke-width:2; }
   .ak-hebel-btn { grid-template-columns:30px minmax(0,1fr); }
   .ak-hebel-btn span { text-align:left; grid-column:2; }
 }
-.ak-out .lab-copy-head { flex-wrap:wrap; }
-.ak-out .lab-copy-head b { flex:1 1 180px; }
-.ak-out .lab-copy-head .lab-btn, .ak-out .lab-copy-head .ks-star { white-space:nowrap; flex:0 0 auto; }
+/* Kopfzeilen der Kopierblöcke dürfen in allen Laboren umbrechen, statt Knöpfe zu quetschen */
+.lab .lab-copy-head { flex-wrap:wrap; }
+.lab .lab-copy-head b { flex:1 1 180px; }
+.lab .lab-copy-head .lab-btn, .lab .lab-copy-head .ks-star { white-space:nowrap; flex:0 0 auto; }

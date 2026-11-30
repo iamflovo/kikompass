@@ -70,7 +70,7 @@ function mapColumns(header) {
   for (const pass of ['exact', 'prefix']) {
     for (const [field, , syn] of FIELDS) {
       if (map[field] != null) continue;
-      const idx = keys.findIndex((k, i) => !used.has(i) && k && (pass === 'exact' ? syn.includes(k) : syn.some(s => s.length > 2 && (k.startsWith(s) || s.startsWith(k) && k.length > 3))));
+      const idx = keys.findIndex((k, i) => !used.has(i) && k && (pass === 'exact' ? syn.includes(k) : syn.some(s => s.length > 2 && (k.startsWith(s) && k.length - s.length <= 6 || s.startsWith(k) && k.length > 3))));
       if (idx >= 0) { map[field] = idx; used.add(idx); }
     }
   }
@@ -334,6 +334,18 @@ ${acc || '- [kein Zubehör im Export]'}
 Pro Rad: ein Paket „Sicher starten“ (Pflicht-Zubehör) und ein Paket „Alltag komplett“, jeweils mit Begründung in einem Satz, Gesamtpreis ohne Rabatt und einem Satz für das Verkaufsgespräch. Weise auf fehlendes Zubehör hin, das wir für diese Räder ins Sortiment nehmen sollten.`;
 }
 
+const EXPORT_HEAD = 'ArtNr;Bezeichnung;Marke;EAN;VK;UVP;Bestand;Verfügbarkeit;Lieferzeit;Warengruppe;Beschreibung;Bild;URL;Rahmenhöhe;Farbe;Akku;Motor;Gewicht;zGG;Leasingfähig;Modelljahr';
+function exportPrompt() {
+  return `Ich entwickle das eigene ERP eines Fahrrad- und E-Bike-Händlers. Plane einen nächtlichen Artikelexport als CSV (Semikolon, UTF-8, Kopfzeile) mit genau diesen Spalten:
+${EXPORT_HEAD}
+
+Gib mir:
+1. Pro Spalte: Datenquelle im ERP (Tabelle/Feld als Platzhalter), Format mit Beispiel (fiktiv), Pflicht ja/nein.
+2. Regeln: Preise mit Komma und zwei Nachkommastellen, Gewicht immer in kg, Akku nur als Zahl in Wh, Leasingfähig als ja/nein, Bestand als Summe aller Filialen ohne reservierte Stück.
+3. Prüfungen vor dem Export: EAN-Prüfziffer, doppelte Artikelnummern und EAN, Preis über UVP, „auf Lager“ bei Bestand 0.
+4. Wie wir denselben Export für Google Merchant Center und KI-Einkaufsagenten weiterverwenden.
+Nur Platzhalter, keine echten Systemnamen oder Zugangsdaten.`;
+}
 const CSV = v => /[;"\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : String(v ?? '');
 function problemCSV(r) {
   const head = ['Zeile','Artikelnummer','Titel','Preis','Bestand','Lagerwert','Score','Probleme'];
@@ -394,7 +406,7 @@ function build() {
     // Viele ERP-Exporte sind Windows-1252: bei Ersatzzeichen noch einmal so lesen
     rd.onload = () => {
       const t = String(rd.result || '');
-      if (!/�/.test(t)) { input.value = t; run(); return; }
+      if (!/\uFFFD/.test(t)) { input.value = t; run(); return; }
       const r2 = new FileReader();
       r2.onload = () => { input.value = String(r2.result || ''); run(); };
       r2.readAsText(f, 'windows-1252');
@@ -407,8 +419,13 @@ function build() {
   const note = el('p', 'Die Daten bleiben auf deinem Gerät und werden nicht gespeichert. Nur Artikeldaten einfügen, keine Kunden- oder Lieferantenpreise, die nicht nach außen dürfen. Das Beispiel ist komplett erfunden.', 'notice');
   const tip = el('details', null, 'ak-tip');
   tip.append(el('summary', 'Welche Spalten werden erkannt?'), el('p', FIELDS.map(([, l, s]) => `${l} (z. B. ${s.slice(0, 3).join(', ')})`).join(' · ')));
+  const vorlage = el('details', null, 'ak-tip');
+  vorlage.append(el('summary', 'Exportvorlage fürs eigene ERP'),
+    el('p', 'Wenn euer ERP diese Spalten in dieser Reihenfolge exportiert (Semikolon, UTF-8), erkennt der Check alles ohne Nacharbeit. Die Vorlage taugt auch als Ticket für die Entwicklung.'),
+    copyBlock('Kopfzeile für den Export', EXPORT_HEAD, true, false).box,
+    copyBlock('Prompt: Export im ERP einrichten', exportPrompt(), false).box);
   const inBox = el('div', null, 'box lab-input');
-  inBox.append(el('h3', 'Artikelstamm einfügen'), input, bar, note, tip);
+  inBox.append(el('h3', 'Artikelstamm einfügen'), input, bar, note, tip, vorlage);
   const out = el('div', null, 'lab-out ak-out');
   root.append(inBox, out);
 
@@ -420,6 +437,7 @@ function build() {
     out.replaceChildren();
     if (!parsed.rows.length) {
       current = null;
+      if (summary()) { store.set('kompass-artikel', null); notify(); }
       out.append(el('p', 'Sobald ein Export drinsteht, siehst du hier: wie verkaufsbereit jeder Kanal ist, welche Artikel zuerst gepflegt werden sollten und wo Vertriebschancen liegen.', 'lab-empty'));
       return;
     }
