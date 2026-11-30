@@ -385,22 +385,22 @@ function build() {
       if (d.neuOffiziell.length) for (const x of d.neuOffiziell) body.append(linkRow('/' + x.n, x.r.label + ' · entdeckt ' + fmtDate(x.f), 'https://github.com/' + x.r.repo, '', 'Der neue Claude-Skill /' + x.n + ' und was er im Arbeitsalltag bringt'));
       else body.append(el('p', 'Seit dem letzten Abgleich keine neuen offiziellen Skills. Neue erscheinen hier automatisch.', 'lab-hint'));
       body.append(el('p', 'Neu & im Kommen aus der Community (letzte 60 Tage, nach Sternen)', 'sk-sub'));
-      for (const r of d.auf) body.append(linkRow(r.name, stern(r.stars) + ' · seit ' + fmtDate(r.created) + ' · ' + r.repo, 'https://github.com/' + r.repo, r.desc));
+      for (const r of d.auf) body.append(linkRow(r.name, stern(r.stars) + ' · seit ' + fmtDate(r.created) + ' · ' + r.repo, 'https://github.com/' + r.repo, r.desc_de || r.desc));
     } else if (trendTab === 'beliebt') {
       body.append(el('p', 'Die meistgenutzten Skill-Sammlungen auf GitHub, gemessen an Sternen', 'sk-sub'));
-      for (const r of d.beliebt) body.append(linkRow(r.name, stern(r.stars) + ' · ' + r.repo + ' · aktualisiert ' + fmtDate(r.pushed), 'https://github.com/' + r.repo, r.desc));
+      for (const r of d.beliebt) body.append(linkRow(r.name, stern(r.stars) + ' · ' + r.repo + ' · aktualisiert ' + fmtDate(r.pushed), 'https://github.com/' + r.repo, r.desc_de || r.desc));
     } else if (trendTab === 'gespraech') {
       if (d.radarNews.length) {
         body.append(el('p', 'Aus dem KI-Radar', 'sk-sub'));
         for (const i of d.radarNews) body.append(linkRow(i.title, (i.provider || i.source || '') + ' · ' + fmtDate(i.date), i.url, '', i.title));
       }
       body.append(el('p', 'Diskutiert auf Hacker News (letzte 90 Tage, nach Punkten)', 'sk-sub'));
-      for (const h of d.hn) body.append(linkRow(h.title, h.points + ' Punkte · ' + h.comments + ' Kommentare · ' + fmtDate(h.date), h.url, '', h.title));
+      for (const h of d.hn) body.append(linkRow(h.title_de || h.title, h.points + ' Punkte · ' + h.comments + ' Kommentare · ' + fmtDate(h.date), h.url, '', h.title_de || h.title));
     } else {
       body.append(el('p', 'Letzte Änderungen in den Sammlungen von Anthropic', 'sk-sub'));
-      for (const u of d.upd) body.append(linkRow(u.msg, u.label + ' · ' + fmtDate(u.date), u.url));
+      for (const u of d.upd) body.append(linkRow(u.msg_de || u.msg, u.label + ' · ' + fmtDate(u.date), u.url));
     }
-    const hinweis = el('p', 'Community-Skills sind nicht geprüft und Beschreibungen meist englisch. Vor dem Installieren die SKILL.md lesen.', 'lab-hint');
+    const hinweis = el('p', 'Beschreibungen automatisch ins Deutsche übersetzt. Community-Skills sind nicht geprüft: vor dem Installieren die SKILL.md lesen.', 'lab-hint');
     trend.replaceChildren(head, tb, body, hinweis);
   }
 

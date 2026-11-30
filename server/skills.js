@@ -1,5 +1,7 @@
 // Holt Kennzahlen der wichtigsten Claude-Skill-Sammlungen von GitHub (Sterne, letzte Änderung, Skill-Liste).
 // Läuft beim Bauen der Seite; ohne Netz entstehen leere Einträge, die App zeigt dann nur den Katalog.
+import {uebersetze} from './uebersetzen.js';
+
 export const skillRepos = [
   {id:'anthropic', repo:'anthropics/skills', path:'skills', label:'Anthropic · offizielle Skills'},
   {id:'sales', repo:'anthropics/knowledge-work-plugins', path:'sales/skills', label:'Anthropic · Vertrieb'},
@@ -82,5 +84,12 @@ export async function getSkillRepos(list = skillRepos) {
     hackerNews(),
     updates(),
   ]);
-  return {checkedAt:now, repos, firstSeen, beliebt:beliebt.slice(0, 12), aufsteiger:neu.slice(0, 12), gespraech:hn, updates:upd};
+  const out = {checkedAt:now, repos, firstSeen, beliebt:beliebt.slice(0, 12), aufsteiger:neu.slice(0, 12), gespraech:hn, updates:upd};
+  // Alle Beschreibungen auf Deutsch: Übersetzungen hängen als *_de an den Einträgen
+  const de = await uebersetze([...out.beliebt.map(r => r.desc), ...out.aufsteiger.map(r => r.desc), ...hn.map(h => h.title), ...upd.map(u => u.msg)], prev?.de || {});
+  for (const r of [...out.beliebt, ...out.aufsteiger]) if (de[r.desc]) r.desc_de = de[r.desc];
+  for (const h of hn) if (de[h.title]) h.title_de = de[h.title];
+  for (const u of upd) if (de[u.msg]) u.msg_de = de[u.msg];
+  out.de = de;
+  return out;
 }

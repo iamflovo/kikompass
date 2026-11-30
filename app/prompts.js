@@ -18,16 +18,16 @@ const tageAlt = s => (Date.now() - new Date(s)) / 864e5;
 // ---------------------------------------------------------------------
 // Format: bestimmt den ersten Satz („Erstelle mir … zum Thema: XY“) und die Formregeln
 const FORMATE = {
-  post:{label:'Text-Post', satz:'Erstelle mir einen LinkedIn-Post zum Thema:', regeln:['Kurze Absätze mit 1–3 Sätzen, viel Weißraum, gut auf dem Handy lesbar.']},
-  bild:{label:'Post mit Bild', satz:'Erstelle mir einen LinkedIn-Post mit Bild zum Thema:', regeln:['Dazu eine konkrete Bildidee (Motiv, Stil, Text im Bild max. 6 Wörter) und einen Alt-Text.']},
-  karussell:{label:'Karussell', satz:'Erstelle mir ein LinkedIn-Karussell zum Thema:', regeln:['8 Folien: Folie 1 Aufhänger, Folien 2–7 je ein Gedanke (Überschrift max. 6 Wörter, Text max. 25 Wörter), Folie 8 Fazit und Frage.', 'Dazu ein Begleittext für den Post (max. 600 Zeichen).']},
-  umfrage:{label:'Umfrage', satz:'Erstelle mir eine LinkedIn-Umfrage zum Thema:', regeln:['Eine Frage (max. 140 Zeichen) und 4 Antworten (je max. 30 Zeichen), die echte Unterschiede abbilden.', 'Begleittext max. 500 Zeichen mit meiner eigenen Tendenz.']},
-  dokument:{label:'PDF-Guide', satz:'Erstelle mir einen LinkedIn-Dokument-Post (PDF-Leitfaden) zum Thema:', regeln:['Gliederung für 6–10 Seiten mit Titel, Kernaussage und 3 Stichpunkten je Seite.', 'Dazu ein Begleittext, der neugierig auf den Leitfaden macht.']},
-  video:{label:'Video-Skript', satz:'Erstelle mir ein Skript für ein LinkedIn-Video (60 Sekunden) zum Thema:', regeln:['Gesprochene Sprache, Szenen mit Zeitangaben, die ersten 3 Sekunden müssen packen.', 'Dazu Untertitel-Kurzfassung und ein Begleittext.']},
-  artikel:{label:'Artikel', satz:'Erstelle mir einen LinkedIn-Artikel zum Thema:', regeln:['700–1.000 Wörter mit Titel, Einleitung, 3–5 Zwischenüberschriften und Fazit.', 'Dazu ein kurzer Post (max. 500 Zeichen), der den Artikel ankündigt.']},
-  hooks:{label:'10 Hooks', satz:'Erstelle mir 10 starke Einstiegszeilen für einen LinkedIn-Post zum Thema:', regeln:['Jede Zeile max. 140 Zeichen, 10 verschiedene Stile (Zahl, Frage, These, Geständnis, Szene, Vorher/Nachher …).', 'Markiere deine drei Favoriten und begründe kurz.']},
-  kommentare:{label:'Kommentare', satz:'Erstelle mir 5 kluge Kommentare für Beiträge anderer zum Thema:', regeln:['Je 2–4 Sätze, mit eigenem Gedanken, Erfahrung oder Gegenfrage, ohne Lob-Floskeln und ohne Eigenwerbung.']},
-  serie:{label:'Mini-Serie', satz:'Erstelle mir eine LinkedIn-Serie aus 3 Posts zum Thema:', regeln:['3 Posts, die aufeinander aufbauen, je mit eigenem Einstieg und einem Verweis auf den nächsten Teil.']},
+  post:{icon:'📝', label:'Text-Post', satz:'Erstelle mir einen LinkedIn-Post zum Thema:', regeln:['Kurze Absätze mit 1–3 Sätzen, viel Weißraum, gut auf dem Handy lesbar.']},
+  bild:{icon:'🖼️', label:'Post mit Bild', satz:'Erstelle mir einen LinkedIn-Post mit Bild zum Thema:', regeln:['Dazu eine konkrete Bildidee (Motiv, Stil, Text im Bild max. 6 Wörter) und einen Alt-Text.']},
+  karussell:{icon:'🎠', label:'Karussell', satz:'Erstelle mir ein LinkedIn-Karussell zum Thema:', regeln:['8 Folien: Folie 1 Aufhänger, Folien 2–7 je ein Gedanke (Überschrift max. 6 Wörter, Text max. 25 Wörter), Folie 8 Fazit und Frage.', 'Dazu ein Begleittext für den Post (max. 600 Zeichen).']},
+  umfrage:{icon:'📊', label:'Umfrage', satz:'Erstelle mir eine LinkedIn-Umfrage zum Thema:', regeln:['Eine Frage (max. 140 Zeichen) und 4 Antworten (je max. 30 Zeichen), die echte Unterschiede abbilden.', 'Begleittext max. 500 Zeichen mit meiner eigenen Tendenz.']},
+  dokument:{icon:'📄', label:'PDF-Guide', satz:'Erstelle mir einen LinkedIn-Dokument-Post (PDF-Leitfaden) zum Thema:', regeln:['Gliederung für 6–10 Seiten mit Titel, Kernaussage und 3 Stichpunkten je Seite.', 'Dazu ein Begleittext, der neugierig auf den Leitfaden macht.']},
+  video:{icon:'🎬', label:'Video-Skript', satz:'Erstelle mir ein Skript für ein LinkedIn-Video (60 Sekunden) zum Thema:', regeln:['Gesprochene Sprache, Szenen mit Zeitangaben, die ersten 3 Sekunden müssen packen.', 'Dazu Untertitel-Kurzfassung und ein Begleittext.']},
+  artikel:{icon:'📰', label:'Artikel', satz:'Erstelle mir einen LinkedIn-Artikel zum Thema:', regeln:['700–1.000 Wörter mit Titel, Einleitung, 3–5 Zwischenüberschriften und Fazit.', 'Dazu ein kurzer Post (max. 500 Zeichen), der den Artikel ankündigt.']},
+  hooks:{icon:'🪝', label:'10 Hooks', satz:'Erstelle mir 10 starke Einstiegszeilen für einen LinkedIn-Post zum Thema:', regeln:['Jede Zeile max. 140 Zeichen, 10 verschiedene Stile (Zahl, Frage, These, Geständnis, Szene, Vorher/Nachher …).', 'Markiere deine drei Favoriten und begründe kurz.']},
+  kommentare:{icon:'💬', label:'Kommentare', satz:'Erstelle mir 5 kluge Kommentare für Beiträge anderer zum Thema:', regeln:['Je 2–4 Sätze, mit eigenem Gedanken, Erfahrung oder Gegenfrage, ohne Lob-Floskeln und ohne Eigenwerbung.']},
+  serie:{icon:'🧵', label:'Mini-Serie', satz:'Erstelle mir eine LinkedIn-Serie aus 3 Posts zum Thema:', regeln:['3 Posts, die aufeinander aufbauen, je mit eigenem Einstieg und einem Verweis auf den nächsten Teil.']},
 };
 // Aufbau-Formeln: geben dem Post Struktur und Tiefe
 const FORMELN = {
@@ -67,13 +67,13 @@ const HOOKS = {auto:'den stärksten Einstieg selbst wählen', zahl:'mit einer Za
 const CTAS = {frage:'eine offene Frage an die Leser', meinung:'die Bitte um Widerspruch oder eine andere Sicht', erfahrung:'die Bitte, eigene Erfahrungen zu teilen', speichern:'den Hinweis, den Beitrag zu speichern', kontakt:'ein weicher Hinweis, mich bei Interesse anzuschreiben', keiner:'kein Aufruf, ein starker letzter Satz'};
 // Schnellrezepte setzen mehrere Bausteine auf einmal
 const REZEPTE = {
-  schnell:{label:'Schnell-Post', o:{format:'post', formel:'auto', ziel:'reichweite', laenge:'kurz', hook:'auto', cta:'frage'}},
-  expert:{label:'Thought Leadership', o:{format:'post', formel:'these', ziel:'expertise', laenge:'mittel', hook:'these', cta:'meinung'}},
-  story:{label:'Persönliche Story', o:{format:'post', formel:'erfahrung', ziel:'vertrauen', laenge:'mittel', hook:'szene', cta:'erfahrung'}},
-  news:{label:'News einordnen', o:{format:'post', formel:'einordnung', ziel:'expertise', laenge:'mittel', hook:'zahl', cta:'frage', quelle:true}},
-  diskussion:{label:'Diskussion starten', o:{format:'umfrage', formel:'frage', ziel:'diskussion', laenge:'kurz', hook:'frage', cta:'meinung'}},
-  guide:{label:'Karussell-Guide', o:{format:'karussell', formel:'anleitung', ziel:'expertise', laenge:'mittel', hook:'zahl', cta:'speichern'}},
-  leads:{label:'Kontakte gewinnen', o:{format:'post', formel:'kunde', ziel:'kontakte', laenge:'mittel', hook:'gestaendnis', cta:'kontakt'}},
+  schnell:{icon:'⚡', label:'Schnell-Post', o:{format:'post', formel:'auto', ziel:'reichweite', laenge:'kurz', hook:'auto', cta:'frage'}},
+  expert:{icon:'🧠', label:'Thought Leadership', o:{format:'post', formel:'these', ziel:'expertise', laenge:'mittel', hook:'these', cta:'meinung'}},
+  story:{icon:'❤️', label:'Persönliche Story', o:{format:'post', formel:'erfahrung', ziel:'vertrauen', laenge:'mittel', hook:'szene', cta:'erfahrung'}},
+  news:{icon:'📡', label:'News einordnen', o:{format:'post', formel:'einordnung', ziel:'expertise', laenge:'mittel', hook:'zahl', cta:'frage', quelle:true}},
+  diskussion:{icon:'🔥', label:'Diskussion starten', o:{format:'umfrage', formel:'frage', ziel:'diskussion', laenge:'kurz', hook:'frage', cta:'meinung'}},
+  guide:{icon:'📚', label:'Karussell-Guide', o:{format:'karussell', formel:'anleitung', ziel:'expertise', laenge:'mittel', hook:'zahl', cta:'speichern'}},
+  leads:{icon:'🤝', label:'Kontakte gewinnen', o:{format:'post', formel:'kunde', ziel:'kontakte', laenge:'mittel', hook:'gestaendnis', cta:'kontakt'}},
 };
 const OPT_DEFAULT = {format:'post', formel:'auto', ziel:'expertise', ton:'profil', laenge:'mittel', gruppe:'profil', hook:'auto', cta:'frage',
   profil:true, quelle:true, varianten:false, hooksAlt:true, kommentar:true, interview:false, kurzprompt:false, erlebnis:'', meinung:''};
@@ -86,6 +86,10 @@ const KATS = [
   ['karriere', 'Karriere & Team'], ['meinung', 'Meinung & Thesen'], ['anlass', 'Anlässe'], ['serie', 'Serien'], ['merk', 'Gemerkt'], ['alle', 'Alle'],
 ];
 const KAT_LABEL = Object.fromEntries(KATS);
+const KAT_STIL = {heute:['⚡', '#ffd24a'], news:['📡', '#7fe3ff'], vertrieb:['🤝', '#3ddc97'], claude:['✳️', '#ff9a5c'], tools:['🤖', '#b98cff'], regeln:['⚖️', '#b6c3cf'],
+  praxis:['💡', '#ffe066'], ecom:['🛒', '#5ee0ff'], erp:['🧩', '#8f9dff'], rad:['🚲', '#4fe0a0'], karriere:['🌱', '#9cf29a'], meinung:['🔥', '#ff6b8f'],
+  anlass:['📅', '#ffb15c'], serie:['🧵', '#c79bff'], merk:['★', '#ffd24a'], alle:['∑', '#e6dcea'], eigen:['✍️', '#ffffff']};
+const stil = k => KAT_STIL[k] || KAT_STIL.eigen;
 const WELT = {
   praxis:['Wie ich KI jeden Morgen für meine Planung nutze', 'Die 3 Prompts, die ich jede Woche benutze', 'Was ich gelernt habe, als mir KI einen Fehler eingebaut hat', 'KI-Notizen aus Meetings: Fluch oder Segen?', 'Wie ich mit KI E-Mails in der Hälfte der Zeit schreibe', 'KI als Sparringspartner vor wichtigen Entscheidungen', 'Warum ich KI-Ergebnisse immer gegenprüfe', 'Meine KI-Werkzeuge im Alltag: was bleibt, was fliegt', 'Wie man Kolleginnen und Kollegen die Angst vor KI nimmt', 'KI im Mittelstand: klein anfangen statt großes Projekt', 'Die eine Aufgabe, die ich nie wieder ohne KI mache', 'KI-Agenten im Alltag: wo sie heute schon helfen', 'Wie ich KI für Recherche nutze, ohne Quellen zu verlieren', 'KI und Excel: meine besten Abkürzungen', 'Was ein guter Prompt wirklich braucht', 'Ein Jahr KI im Job: meine ehrliche Bilanz'],
   vertrieb:['Wie KI die Vorbereitung auf Kundentermine verändert', 'Persönlicher Vertrieb im Zeitalter von KI-Einkaufsagenten', 'Warum gute Beratung im Laden wichtiger wird, nicht unwichtiger', 'Angebote schneller schreiben mit KI, ohne Qualität zu verlieren', 'Anfragen in Minuten statt Tagen beantworten', 'KI im CRM: was wirklich Zeit spart', 'Einwände im Verkaufsgespräch mit KI trainieren', 'Firmenkunden für Dienstrad-Leasing gewinnen', 'Nachfassen ohne zu nerven: wie KI dabei hilft', 'Was Kunden vor dem Kauf schon von ChatGPT wissen', 'Vertriebszahlen verstehen, ohne Excel-Profi zu sein', 'Der Verkäufer der Zukunft: Berater, Kurator, Vertrauensperson', 'Wie ich mich in 5 Minuten auf jedes Kundengespräch vorbereite', 'Warum Zuhören im Vertrieb nie automatisiert wird', 'Stammkunden mit KI besser verstehen', 'Preisdiskussionen gelassen führen'],
@@ -138,7 +142,7 @@ function skillThemen() {
       const f = live.firstSeen?.[r.id + '/' + n];
       if (f && f !== 'basis' && tageAlt(f) <= 30) out.push({id:'sn-' + hashId(r.id + n), kats:['claude', 'heute'], xy:'Neu bei Claude: der Skill /' + n + ' und was er im Arbeitsalltag bringt', kontext:'Neu in der Sammlung „' + r.label + '“.', quelle:{name:'GitHub · ' + r.repo, datum:f, url:'https://github.com/' + r.repo}, datum:f, art:'news'});
     }
-    for (const h of (live.gespraech || []).slice(0, 8)) out.push({id:'hn-' + hashId(h.url), kats:['claude'], xy:h.title, kontext:'Diskussion auf Hacker News (' + h.points + ' Punkte, ' + h.comments + ' Kommentare). Quelle ist englisch, schreib bitte auf Deutsch.', quelle:{name:'Hacker News', datum:h.date, url:h.url}, datum:h.date, art:'news'});
+    for (const h of (live.gespraech || []).slice(0, 8)) out.push({id:'hn-' + hashId(h.url), kats:['claude'], xy:h.title_de || h.title, kontext:'Diskussion auf Hacker News (' + h.points + ' Punkte, ' + h.comments + ' Kommentare). Die Quelle ist englisch, der Post wird auf Deutsch geschrieben.', quelle:{name:'Hacker News', datum:h.date, url:h.url}, datum:h.date, art:'news'});
   }
   return out;
 }
@@ -267,7 +271,7 @@ function build() {
   let suche = '', limit = 30, ai = null, themen = [], aktuell = null, gewaehlt = false;
 
   // Grundgerüst
-  const today = el('div', null, 'lp-banner');
+  const today = el('div', null, 'lp-top');
   const grid = el('div', null, 'lp-grid');
   const liste = el('section', null, 'box lp-list'); liste.setAttribute('aria-label', 'Themen');
   const bau = el('section', null, 'box lp-build'); bau.setAttribute('aria-label', 'Dein Prompt');
@@ -278,8 +282,7 @@ function build() {
   const lHead = el('div', null, 'lp-step'); lHead.append(el('b', '1'), el('span', 'Thema wählen'));
   const find = el('div', null, 'lp-find');
   const input = el('input'); input.type = 'search'; input.placeholder = 'Eigenes Thema eintippen oder suchen …'; input.setAttribute('aria-label', 'Eigenes Thema oder Suche');
-  const zufall = el('button', '🎲', 'lab-btn ghost lp-dice'); zufall.type = 'button'; zufall.title = 'Zufälliges Thema'; zufall.setAttribute('aria-label', 'Zufälliges Thema');
-  find.append(input, zufall);
+  find.append(input);
   const katRow = el('div', null, 'sk-tabs lp-kats');
   const info = el('p', '', 'lp-info');
   const rows = el('div', null, 'lp-rows');
@@ -288,7 +291,6 @@ function build() {
 
   input.addEventListener('input', () => { suche = input.value.trim(); limit = 30; renderKats(); renderRows(); });
   input.addEventListener('keydown', e => { if (e.key === 'Enter' && suche) { waehle({id:'c-' + hashId(suche), kats:['eigen'], xy:suche, kontext:'', art:'eigen'}, true); } });
-  zufall.addEventListener('click', () => { const pool = themen.filter(t => !st.used[t.id]); const t = pool[Math.floor(Math.random() * pool.length)]; if (t) waehle(t, true); });
   more.addEventListener('click', () => { limit += 30; renderRows(); });
 
   const imKat = (t, k) => k === 'alle' ? true : k === 'merk' ? st.merk.includes(t.id) : t.kats.includes(k);
@@ -302,7 +304,8 @@ function build() {
       const n = themen.filter(t => imKat(t, id)).length;
       if (!n && !['heute', 'merk'].includes(id)) return null;
       const b = el('button', null, 'sk-tab' + (st.kat === id && !suche ? ' on' : '')); b.type = 'button';
-      b.append(el('span', label), el('b', String(n)));
+      b.style.setProperty('--kc', stil(id)[1]);
+      b.append(el('i', stil(id)[0], 'lp-kic'), el('span', label), el('b', String(n)));
       b.addEventListener('click', () => { st.kat = id; suche = ''; input.value = ''; limit = 30; save(); renderKats(); renderRows(); });
       return b;
     }).filter(Boolean));
@@ -311,15 +314,16 @@ function build() {
     const r = el('div', null, 'lp-row' + (aktuell?.id === t.id ? ' on' : '') + (st.used[t.id] ? ' used' : ''));
     const k = t.kats.find(x => x !== 'heute' && x !== 'news') || t.kats[0];
     r.dataset.kat = k;
+    r.style.setProperty('--kc', stil(k)[1]);
     const main = el('button', null, 'lp-row-main'); main.type = 'button';
     const meta = el('span', null, 'lp-row-meta');
-    meta.append(el('i', KAT_LABEL[k] || 'Dein Thema'));
+    meta.append(el('i', stil(k)[0] + ' ' + (KAT_LABEL[k] || 'Dein Thema')));
     if (t.datum && tageAlt(t.datum) <= 2) meta.append(el('em', 'Neu', 'lp-badge neu'));
     if (t.hot) meta.append(el('em', 'Heiß', 'lp-badge hot'));
     if (t.quelle?.name) meta.append(document.createTextNode(t.quelle.name + (t.quelle.datum ? ' · ' + fmtDate(t.quelle.datum) : '')));
     if (st.used[t.id]) meta.append(el('em', '✓ verwendet', 'lp-usedmark'));
     main.append(meta, el('b', t.xy));
-    main.addEventListener('click', () => waehle(t, true));
+    main.addEventListener('click', () => { mix = ''; waehle(t, true); });
     const merk = el('button', st.merk.includes(t.id) ? '★' : '☆', 'lp-merk'); merk.type = 'button'; merk.setAttribute('aria-label', 'Merken');
     merk.addEventListener('click', () => { st.merk = st.merk.includes(t.id) ? st.merk.filter(x => x !== t.id) : [...st.merk, t.id]; save(); merk.textContent = st.merk.includes(t.id) ? '★' : '☆'; renderKats(); });
     r.append(main, merk);
@@ -357,11 +361,13 @@ function build() {
   bau.append(bHead, thema, el('span', 'Schnellrezepte', 'lp-lbl'), rezepte, el('span', 'Format', 'lp-lbl'), formate, el('span', 'Aufbau', 'lp-lbl'), formelBox, fein, pHead, vorschau, voll, ausgabe, profi, dock);
 
   fein.append(feinSum, felder, persoenlich, extras);
+  let mix = '';
   const setze = patch => { Object.assign(st.o, patch); save(); renderBau(); };
   function renderBau() {
     const o = st.o;
     // Thema
     thema.replaceChildren();
+    if (mix) thema.append(el('p', mix, 'lp-mix'));
     if (aktuell) {
       const m = el('small', (KAT_LABEL[aktuell.kats.find(x => x !== 'heute' && x !== 'news') || aktuell.kats[0]] || 'Dein Thema') + (aktuell.quelle?.name ? ' · ' + aktuell.quelle.name + (aktuell.quelle.datum ? ' · ' + fmtDate(aktuell.quelle.datum) : '') : ''));
       thema.append(m, el('b', aktuell.xy));
@@ -375,13 +381,14 @@ function build() {
     // Rezepte
     rezepte.replaceChildren(...Object.entries(REZEPTE).map(([id, r]) => {
       const aktiv = Object.entries(r.o).every(([k, v]) => o[k] === v);
-      const b = el('button', r.label, 'lp-chip' + (aktiv ? ' on' : '')); b.type = 'button';
-      b.addEventListener('click', () => setze(r.o));
+      const b = el('button', r.icon + ' ' + r.label, 'lp-chip' + (aktiv ? ' on' : '')); b.type = 'button';
+      b.addEventListener('click', () => { mix = ''; setze(r.o); });
       return b;
     }));
     // Formate
     formate.replaceChildren(...Object.entries(FORMATE).map(([id, f]) => {
-      const b = el('button', f.label, 'lp-chip' + (o.format === id ? ' on' : '')); b.type = 'button'; b.setAttribute('aria-pressed', String(o.format === id));
+      const b = el('button', null, 'lp-tile' + (o.format === id ? ' on' : '')); b.type = 'button'; b.setAttribute('aria-pressed', String(o.format === id));
+      b.append(el('i', f.icon), el('span', f.label));
       b.addEventListener('click', () => setze({format:id}));
       return b;
     }));
@@ -428,8 +435,17 @@ function build() {
     if (!aktuell) return;
     const text = promptText(aktuell, st.o);
     const [erste, ...rest] = text.split('\n');
+    const p = profil();
+    const card = el('div', null, 'lp-li');
+    const kopf = el('div', null, 'lp-li-kopf');
+    const ini = String(p.name || '').trim().split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0].toUpperCase()).join('') || 'DU';
+    const wer = el('div'); wer.append(el('b', (p.name || 'Du') + ' → Claude'), el('small', kuerzen(p.rolle || 'Dein Prompt', 70)));
+    kopf.append(el('span', ini, 'lp-li-ava'), wer);
     const h = el('p', null, 'lp-first'); h.append(el('span', erste.slice(0, erste.length - aktuell.xy.length)), el('b', aktuell.xy));
-    vorschau.append(h);
+    const fuss = el('div', null, 'lp-li-fuss');
+    for (const x of [FORMATE[st.o.format].icon + ' ' + FORMATE[st.o.format].label, (FORMELN[st.o.formel] || FORMELN.auto).label, text.length.toLocaleString('de-DE') + ' Zeichen']) fuss.append(el('span', x));
+    card.append(kopf, h, fuss);
+    vorschau.append(card);
     if (rest.join('').trim()) {
       const d = el('details', null, 'lp-full');
       d.append(el('summary', 'Ganzen Prompt ansehen · ' + text.length.toLocaleString('de-DE') + ' Zeichen'), el('pre', rest.join('\n').trim()));
@@ -511,8 +527,29 @@ function build() {
     if (!t) return;
     const b = el('button', null, 'lp-banner-btn'); b.type = 'button';
     b.append(el('span', 'Prompt des Tages', 'lp-today-tag'), el('b', t.xy), el('i', 'Übernehmen →'));
-    b.addEventListener('click', () => waehle(t, true));
-    today.append(b);
+    b.addEventListener('click', () => { mix = ''; waehle(t, true); });
+    const z = el('button', null, 'lp-surprise'); z.type = 'button';
+    const wuerfel = el('span', '🎲', 'lp-dice-ico');
+    const txt = el('span'); txt.append(el('b', 'Überrasch mich'), el('small', 'Zufälliges Thema, Format und Aufbau'));
+    z.append(wuerfel, txt);
+    z.addEventListener('click', () => { z.classList.remove('roll'); void z.offsetWidth; z.classList.add('roll'); ueberrasch(); });
+    today.append(z, b);
+  }
+  // Überrasch mich: Thema aus dem aktuellen Filter (sonst aus allen), dazu ein zufälliges Format und ein passender Aufbau
+  function ueberrasch() {
+    const ausFilter = auswahl().filter(t => !st.used[t.id] && t.id !== aktuell?.id);
+    const pool = ausFilter.length ? ausFilter : themen.filter(t => !st.used[t.id] && t.id !== aktuell?.id);
+    const t = pool[Math.floor(Math.random() * pool.length)];
+    if (!t) return;
+    const pick = arr => arr[Math.floor(Math.random() * arr.length)];
+    const formate = ['post', 'post', 'post', 'bild', 'karussell', 'umfrage', 'dokument', 'video', 'serie'];
+    const formeln = Object.keys(FORMELN).filter(f => f !== 'auto' && (t.art === 'news' || f !== 'einordnung'));
+    const o = {format:pick(formate), formel:pick(formeln), ziel:pick(Object.keys(ZIELE)), hook:pick(Object.keys(HOOKS)), cta:pick(Object.keys(CTAS).filter(c => c !== 'keiner'))};
+    if (o.format === 'umfrage') o.formel = 'frage';
+    Object.assign(st.o, o); save();
+    mix = '🎲 Gemischt: ' + FORMATE[o.format].label + ' · ' + FORMELN[o.formel].label + ' · ' + ZIELE[o.ziel][0];
+    waehle(t, true);
+    bau.scrollTop = 0;
   }
   function refresh() {
     themen = alleThemen();
@@ -534,7 +571,8 @@ function build() {
     thema(xy) {
       document.querySelector('.tabs [data-tab="vertrieb"]')?.click();
       setTimeout(() => {
-        const t = themen.find(x => x.xy === xy) || {id:'c-' + hashId(xy), kats:['eigen'], xy, kontext:'', art:'eigen'};
+        mix = '';
+      const t = themen.find(x => x.xy === xy) || {id:'c-' + hashId(xy), kats:['eigen'], xy, kontext:'', art:'eigen'};
         waehle(t, false);
         bau.scrollIntoView({behavior:'smooth', block:'start'});
       }, 80);
