@@ -4,6 +4,7 @@
 import {mkdir,readFile,writeFile} from 'node:fs/promises';
 import {sources, marketSources} from '../app/radar-data.js';
 import {getFeeds} from '../server/feeds.js';
+import {getSkillRepos} from '../server/skills.js';
 
 const app = name => new URL('../app/'+name,import.meta.url);
 const out = new URL('../dist/artifact/',import.meta.url);
@@ -21,6 +22,7 @@ const plus = await readFile(app('plus.js'),'utf8');
 const artikel = await readFile(app('artikel.js'),'utf8');
 const llms = await readFile(app('llms.js'),'utf8');
 const linkedin = await readFile(app('linkedin.js'),'utf8');
+const skillsJs = await readFile(app('skills.js'),'utf8');
 
 function replaceOnce(text, search, replacement) {
   if (!text.includes(search)) throw new Error('Nicht gefunden: '+search.slice(0,80));
@@ -48,11 +50,12 @@ headOut = replaceOnce(headOut,'<link rel="apple-touch-icon" href="icon-192.png">
 headOut = replaceOnce(headOut,'<link rel="stylesheet" href="radar.css">','<style>\n'+css+'\n</style>');
 
 // Dunkle Farbwelt sofort setzen, bevor die Skripte laufen.
-let bodyOut = '<script>document.body.dataset.zone="radar"</script>' + replaceOnce(body,'src="icon-192.png"','src="'+icon+'"');
+let bodyOut = '<script>document.body.dataset.zone="radar"</script>' + body.replaceAll('src="icon-192.png"','src="'+icon+'"');
 bodyOut = replaceOnce(bodyOut,'<script src="plus.js"></script>','<script>\n'+plus+'\n</script>');
 bodyOut = replaceOnce(bodyOut,'<script src="artikel.js"></script>','<script>\n'+artikel+'\n</script>');
 bodyOut = replaceOnce(bodyOut,'<script src="llms.js"></script>','<script>\n'+llms+'\n</script>');
 bodyOut = replaceOnce(bodyOut,'<script src="linkedin.js"></script>','<script>\n'+linkedin+'\n</script>');
+bodyOut = replaceOnce(bodyOut,'<script src="skills.js"></script>','<script>\n'+skillsJs+'\n</script>');
 bodyOut = replaceOnce(bodyOut,'<script src="begriffe.js"></script>','<script>\n'+begriffe+'\n</script>');
 bodyOut = replaceOnce(bodyOut,'<script src="zones.js"></script>','<script>\n'+zones+'\n</script>');
 bodyOut = replaceOnce(bodyOut,'<script src="labs.js"></script>','<script>\n'+labs+'\n</script>');
@@ -69,4 +72,7 @@ for (const [scope,list] of [['live',sources],['market',marketSources]]) {
   await writeFile(new URL('radar-'+scope+'.json',out),JSON.stringify(feed));
   console.log('radar-'+scope+'.json: '+feed.items.length+' Meldungen');
 }
+const skills = skipFeeds ? {checkedAt:new Date().toISOString(), repos:[]} : await getSkillRepos();
+await writeFile(new URL('skills-live.json',out),JSON.stringify(skills));
+console.log('skills-live.json: '+skills.repos.filter(r=>r.ok).length+' Sammlungen');
 console.log('Artifact-Seite liegt in dist/artifact/ki-kompass.html');

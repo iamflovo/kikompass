@@ -268,7 +268,7 @@ function buildIndex() {
   for (const tab of document.querySelectorAll('.tabs [data-tab], .tabs [data-radar-view]')) {
     const label = tab.textContent.trim();
     const group = tab.closest('[data-nav-section]')?.dataset.navSection;
-    const area = {radar:'Radar', tools:'Werkzeuge', bereiche:'Betrieb', start:'Wissen'}[group] || '';
+    const area = {radar:'Radar', tools:'Werkzeuge', vertrieb:'Vertrieb', bereiche:'Betrieb', start:'Wissen'}[group] || '';
     const sub = document.getElementById(tab.dataset.tab || '')?.querySelector('.sub')?.textContent || '';
     out.push({kind:'Seite', title:label, meta:area, text:sub, open:() => { if (tab.dataset.radarView) { go('radar'); setTimeout(() => tab.click(), 0); } else tab.click(); }});
   }
@@ -277,13 +277,14 @@ function buildIndex() {
     out.push({kind:'Begriff', title:b.name, meta:b.bereich, text:[b.alias, b.erklaerung].join(' '), isNew:neu.has('begriffe', b.name), open:() => { go('begriffe'); setTimeout(() => window.kompassBegriffe.open(b), 60); }});
   }
   for (const t of toolList()) out.push({kind:'Werkzeug', title:t[0], meta:t[2], text:[t[1], t[3], t[4]].filter(x => typeof x === 'string').join(' '), open:() => { go('tools'); setTimeout(() => window.openTool?.(t[0]), 60); }});
+  for (const k of window.kompassSkills?.SKILLS || []) out.push({kind:'Skill', title:'/' + k.id + ' · ' + k.titel, meta:'Claude-Skills', text:[k.was, k.nutzen].join(' '), open:() => { go('skills'); setTimeout(() => { const c = document.querySelector('#sk-app .sk-card[data-skill="' + k.id + '"]') || (document.querySelector('#sk-app .sk-tab:last-child')?.click(), document.querySelector('#sk-app .sk-card[data-skill="' + k.id + '"]')); if (c) { c.open = true; c.scrollIntoView({block:'center'}); } }, 80); }});
   for (const m of modelList()) out.push({kind:'Modell', title:m[0], meta:'Modelle', text:m.slice(1).filter(x => typeof x === 'string').join(' '), open:() => go('models')});
   for (const p of library()) out.push({kind:'Prompt', title:p.titel, meta:p.quelle, text:p.text, prompt:p});
   for (const p of kasten) out.push({kind:'Prompt', title:p.titel, meta:'Werkzeugkasten', text:p.text, prompt:p});
   for (const o of out) { o.nt = norm(o.title); o.nx = norm(o.meta + ' ' + o.text); }
   return out;
 }
-const kindRank = {Seite:0, Begriff:1, Werkzeug:2, News:3, Modell:4, Prompt:5};
+const kindRank = {Seite:0, Skill:1, Begriff:1, Werkzeug:2, News:3, Modell:4, Prompt:5};
 function search(q) {
   const terms = norm(q).split(/\s+/).filter(t => t.length > 1 || /\d/.test(t));
   if (!terms.length) return [];

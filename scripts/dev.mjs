@@ -11,4 +11,4 @@ createServer(async (req,res)=>{
   } catch {
     res.writeHead(500); res.end('Fehler beim Laden.');
   }
-}).listen(port,host,()=>console.log('KI-Kompass: http://'+host+':'+port));
+}).listen(port,host,()=>console.log('KIRA: http://'+host+':'+port));

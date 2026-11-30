@@ -4,13 +4,14 @@
 import {mkdir,readFile,writeFile,copyFile,rm} from 'node:fs/promises';
 import {sources, marketSources} from '../app/radar-data.js';
 import {getFeeds} from '../server/feeds.js';
+import {getSkillRepos} from '../server/skills.js';
 
 const out = new URL('../dist/site/',import.meta.url);
 const app = new URL('../app/',import.meta.url);
 await rm(out,{recursive:true,force:true});
 await mkdir(out,{recursive:true});
 
-for (const name of ['index.html','radar.js','radar-data.js','begriffe.js','zones.js','labs.js','plus.js','artikel.js','llms.js','linkedin.js','radar.css','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable-512.png']) {
+for (const name of ['index.html','radar.js','radar-data.js','begriffe.js','zones.js','labs.js','plus.js','artikel.js','llms.js','linkedin.js','skills.js','radar.css','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable-512.png']) {
   await copyFile(new URL(name,app),new URL(name,out));
 }
 const version = new Date().toISOString().replace(/\D/g,'').slice(0,14);
@@ -25,4 +26,7 @@ for (const [scope,list] of [['live',sources],['market',marketSources]]) {
   await writeFile(new URL('radar-'+scope+'.json',out),JSON.stringify(data));
   console.log('radar-'+scope+'.json: '+data.items.length+' Meldungen, '+data.statuses.filter(s=>s.ok).length+'/'+data.statuses.length+' Feeds erreichbar');
 }
+const skills = skipFeeds ? {checkedAt:new Date().toISOString(), repos:[]} : await getSkillRepos();
+await writeFile(new URL('skills-live.json',out),JSON.stringify(skills));
+console.log('skills-live.json: '+skills.repos.filter(r=>r.ok).length+'/'+skills.repos.length+' Sammlungen erreichbar');
 console.log('Statische Seite liegt in dist/site/');

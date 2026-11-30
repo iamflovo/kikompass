@@ -1,4 +1,4 @@
-# KI Kompass by Flovo
+# KIRA · KI-Radar by Flovo
 
 Installierbare Web-App für KI-News, Modellvergleiche und Vertriebspraxis im Fahrradhandel. Die bisherigen Werkzeuge, Beispiele und Projektideen stehen in `app/index.html`.
 
@@ -10,7 +10,7 @@ Installierbare Web-App für KI-News, Modellvergleiche und Vertriebspraxis im Fah
 
 ## Zusätzlich als Claude-Artifact
 
-Wie der GTA- und der Tape-to-Tape-Guide läuft der KI Kompass als privates Claude-Artifact: https://claude.ai/artifact/7TYrYNETpWLagpW83HytCB
+Wie der GTA- und der Tape-to-Tape-Guide läuft KIRA als privates Claude-Artifact: https://claude.ai/artifact/7TYrYNETpWLagpW83HytCB
 
 - `npm run build:artifact` bündelt die App zu `dist/artifact/ki-kompass.html` und ruft die Feeds als `radar-live.json` und `radar-market.json` ab.
 - Claude veröffentlicht diese Dateien unter derselben Adresse neu. Die Live-Meldungen sind deshalb der Stand der letzten Veröffentlichung.

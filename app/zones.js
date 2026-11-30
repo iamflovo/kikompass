@@ -39,6 +39,7 @@ const pages = {
   artikel:   {zone:'vertrieb', tag:'Ladestand je Kanal', inst:'akku', stats:() => window.kompassArtikel?.stats() || []},
   vertrieb:  {zone:'vertrieb', tag:'LinkedIn-Studio', live:true, stats:() => window.kompassLinkedIn?.stats() || []},
   llms:      {zone:'vertrieb', tag:'Wegweiser für KI', live:true, stats:() => window.kompassLlms?.stats() || []},
+  skills:    {zone:'tools', tag:'Skill-Tastatur', inst:'tasten', live:true, stats:() => window.kompassSkills?.stats() || []},
   kasten:    {zone:'tools', tag:'Werkzeugkasten', stats:() => window.kompassPlus?.stats.kasten() || []},
   fahrplan:  {zone:'bereiche', tag:'Reifegrad-Netz', inst:'spider', stats:() => window.kompassPlus?.stats.fahrplan() || []},
   hermes:    {zone:'start', tag:'Agent im Eigenbau', stats:() => [['3','Bausteine'],['Teams','neu seit 20.11.']]},
@@ -224,7 +225,7 @@ function refresh(id) {
   const h = heroes.get(id) || build(id);
   if (!h) return;
   h.stats.replaceChildren(...h.conf.stats().map(([v, l]) => { const s = el('div', null, 'zone-stat'); s.append(el('b', String(v)), el('span', l)); return s; }));
-  const inst = h.conf.inst && (window.kompassLabs?.[h.conf.inst] || window.kompassPlus?.[h.conf.inst] || window.kompassArtikel?.[h.conf.inst]);
+  const inst = h.conf.inst && (window.kompassLabs?.[h.conf.inst] || window.kompassPlus?.[h.conf.inst] || window.kompassArtikel?.[h.conf.inst] || window.kompassSkills?.[h.conf.inst]);
   h.stage.replaceChildren(inst ? inst() : instruments[h.conf.zone](id));
 }
 

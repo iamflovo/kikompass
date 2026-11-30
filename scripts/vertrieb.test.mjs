@@ -96,3 +96,32 @@ test('llms.txt-Prüfung erkennt typische Fehler', () => {
   const miss = new Set(v.checks.filter(c => !c.ok).map(c => c.label));
   for (const l of ['Titel als H1 (# Name)', 'Alle Links mit https://', 'Keine Tracking-Parameter']) assert.ok(miss.has(l), l);
 });
+
+// ---------- Claude-Skills ----------
+test('Skill-Katalog: eindeutige Namen, vollständige Einträge, Aufruf passt zum Namen', async () => {
+  const K = (await load('skills.js')).kompassSkills;
+  assert.ok(K.SKILLS.length >= 40);
+  const ids = new Set();
+  for (const s of K.SKILLS) {
+    assert.ok(!ids.has(s.id), 'doppelt: ' + s.id); ids.add(s.id);
+    assert.match(s.id, /^[a-z0-9-]+$/);
+    assert.ok(K.QUELLEN[s.q], 'Quelle fehlt: ' + s.id);
+    for (const f of ['titel', 'was', 'nutzen']) assert.ok(s[f].length > 10, f + ' fehlt: ' + s.id);
+    assert.ok(s.beispiel.startsWith('/' + s.id), 'Aufruf passt nicht: ' + s.id);
+    assert.ok(s.pop >= 1 && s.pop <= 5);
+  }
+  assert.equal(K.auswahl('top', '').length, 12);
+  assert.ok(K.auswahl('alle', 'excel').some(s => s.id === 'xlsx'));
+  assert.ok(K.auswahl('fuer', '').every(s => s.fuer));
+});
+
+test('Skill-Baukasten erzeugt gültige SKILL.md', async () => {
+  const K = (await load('skills.js')).kompassSkills;
+  for (const v of K.VORLAGEN) {
+    const r = K.skillMd(v, 'Mein Skill!', 'Immer auf Probefahrt hinweisen');
+    assert.equal(r.name, 'mein-skill');
+    assert.match(r.md, /^---\nname: mein-skill\ndescription: .{40,}\n---\n\n# /);
+    assert.match(r.md, /Probefahrt/);
+    assert.doesNotMatch(r.md, /undefined|\[object/);
+  }
+});
