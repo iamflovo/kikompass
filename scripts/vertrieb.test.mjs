@@ -12,35 +12,74 @@ async function load(file) {
 }
 const {kompassLinkedIn:L} = await load('linkedin.js');
 const {kompassLlms:T} = await load('llms.js');
-const opt = (extra = {}) => ({format:'text', laenge:'mittel', ton:'sachlich', anrede:'sie', absender:'firma', emojis:false, cta:'info', zg:'arbeitgeber', regionTag:'', notizen:'', werte:{}, ...extra});
+const opt = (extra = {}) => ({format:'text', laenge:'mittel', hookStil:'auto', werte:{}, erlebnis:'', meinung:'', winkel:null, ...extra});
+const fuelle = t => Object.fromEntries(t.fragen.map(([k]) => [k, 'Ein konkreter Fakt']));
 
-test('Jedes Thema ist vollständig und hat eine gültige Kategorie', () => {
-  const kats = new Set(L.KATEGORIEN.map(k => k[0]));
+test('Jedes Thema ist vollständig, in Ich-Form und hat gültige Säule und Winkel', () => {
+  const saeulen = new Set(L.SAEULEN.map(s => s[0]));
   const ids = new Set();
-  for (const t of L.THEMEN) {
-    assert.ok(kats.has(t.kat), t.id);
+  for (const t of [...L.THEMEN, ...L.ANLAESSE]) {
+    assert.ok(saeulen.has(t.s), t.id + ': Säule');
     assert.ok(!ids.has(t.id), 'doppelte id ' + t.id); ids.add(t.id);
-    for (const k of ['titel', 'idee', 'hook', 'bild', 'cta', 'ziel', 'zg']) assert.ok(t[k], `${t.id}: ${k}`);
-    assert.ok(t.felder.length && t.punkte.length && t.tags.length >= 3, t.id);
+    for (const w of [t.w, ...t.alt]) assert.ok(L.WINKEL[w], `${t.id}: Winkel ${w}`);
+    for (const k of ['titel', 'idee', 'hook', 'frage']) assert.ok(t[k], `${t.id}: ${k}`);
+    assert.ok(t.hook.length <= 140, `${t.id}: Hook zu lang (${t.hook.length})`);
+    assert.ok(t.frage.endsWith('?'), `${t.id}: Schlussfrage`);
+    assert.ok(t.fragen.length && t.punkte.length && t.tags.length >= 3, t.id);
+    const keys = new Set(t.fragen.map(f => f[0]));
+    for (const p of t.punkte) for (const m of p.match(/\{(\w+)\}/g) || []) assert.ok(keys.has(m.slice(1, -1)), `${t.id}: ${m} ohne Frage`);
+  }
+  assert.ok(L.THEMEN.length >= 60, 'mindestens 60 Themen');
+  for (let m = 1; m <= 12; m++) assert.ok(L.ANLAESSE.filter(a => a.m === m).length >= 2, 'Anlässe im Monat ' + m);
+});
+
+test('Sofort-Entwürfe bestehen den Post-Check, wenn alle Fragen beantwortet sind', () => {
+  for (const t of [...L.THEMEN, ...L.ANLAESSE]) for (const winkel of [t.w, ...t.alt]) {
+    const post = L.entwurf(t, opt({werte:fuelle(t), winkel}));
+    const fails = L.pruefen(post).filter(c => !c.ok).map(c => c.label);
+    assert.equal(fails.length, 0, `${t.id}/${winkel}: ${fails.join(', ')}`);
   }
 });
 
-test('Entwürfe bestehen den Post-Check, wenn alle Felder gefüllt sind', () => {
-  for (const t of L.THEMEN) {
-    const werte = Object.fromEntries(t.felder.map(([k]) => [k, 'Ein konkreter Fakt']));
-    const o = opt({cta:t.cta, werte});
-    const post = L.entwurf(t, o);
-    const fails = L.pruefen(post, o).filter(c => !c.ok).map(c => c.label);
-    assert.equal(fails.length, 0, `${t.id}: ${fails.join(', ')}`);
-  }
-});
-
-test('Mit Bild und Karussell entstehen Zusatztexte, ohne Bild nicht', () => {
+test('Ohne Antworten entsteht trotzdem ein Entwurf ohne Platzhalter, lang mit Platzhaltern', () => {
   const t = L.THEMEN[0];
-  assert.equal(L.bildTeil(t, opt({format:'text'})), '');
+  assert.doesNotMatch(L.entwurf(t, opt()), /\[/);
+  assert.match(L.entwurf(t, opt({laenge:'lang'})), /\[/);
+});
+
+test('Themen aus Radar-Meldungen sind vollständig und bestehen den Check', () => {
+  const lang = {title:'Ein sehr langer Titel einer Meldung über KI-Agenten im Handel, der deutlich mehr als hundert Zeichen hat und gekürzt werden muss', summary:'Erster Satz der Meldung. Zweiter Satz.', url:'https://example.org/a', date:'2026-11-30', type:'Vertrieb', provider:'Beispiel'};
+  const t = L.themaAusMeldung(lang);
+  assert.ok(t.hook.length <= 140, 'Hook ' + t.hook.length);
+  assert.equal(t.meldung.url, lang.url);
+  const fails = L.pruefen(L.entwurf(t, opt({werte:fuelle(t)}))).filter(c => !c.ok).map(c => c.label);
+  assert.equal(fails.length, 0, fails.join(', '));
+  assert.match(L.promptFuer(t, opt()), /Quelle für den ersten Kommentar: https:\/\/example\.org\/a/);
+});
+
+test('Prompt nutzt Profil, Stil und Format', () => {
+  const t = L.THEMEN[0];
+  const profil = {...L.PROFIL_DEFAULT, rolle:'Testrolle im Handel', beispiele:'Mein Beispielpost mit kurzen Sätzen.', tabu:'Hebel'};
+  const p = L.promptFuer(t, opt({format:'bild'}), profil, 'direkt');
+  for (const s of ['Testrolle im Handel', 'Ich-Form', 'Mein Beispielpost', 'Hebel', '---EXTRA---', 'Bild-Prompt']) assert.ok(p.includes(s), s);
+  assert.doesNotMatch(L.promptFuer(t, opt(), profil, 'direkt'), /---EXTRA---/);
+  assert.match(L.promptFuer(t, opt({format:'umfrage'}), profil, 'chat'), /Umfrage/);
+  assert.match(L.ideenPrompt(profil), /JSON-Array/);
+});
+
+test('Zusatztexte je Format: ohne Bild keiner', () => {
+  const t = L.THEMEN[0];
+  assert.equal(L.bildTeil(t, opt()), '');
   assert.match(L.bildTeil(t, opt({format:'bild'})), /Alt-Text/);
   assert.match(L.bildTeil(t, opt({format:'karussell'})), /Folie 1/);
-  assert.match(L.promptFuer(t, opt({format:'bild'})), /Bild-Prompt/);
+  assert.match(L.bildTeil(t, opt({format:'umfrage'})), /Umfrage-Frage/);
+});
+
+test('Post-Check erkennt Floskeln, fehlende Ich-Form und eigene Tabu-Wörter', () => {
+  const post = 'In der heutigen Zeit ist alles ein Gamechanger.\n\nDas Team hat viel erreicht.\n\n#a #b #c';
+  const miss = new Set(L.pruefen(post, {...L.PROFIL_DEFAULT, tabu:'erreicht'}).filter(c => !c.ok).map(c => c.label));
+  for (const l of ['Hook ohne Floskel', 'Keine Floskeln', 'Persönliche Ich-Perspektive', 'Endet mit Frage oder Einladung']) assert.ok(miss.has(l), l);
+  assert.equal(L.profilStaerke(L.PROFIL_DEFAULT) < 60, true);
 });
 
 test('llms.txt aus dem Beispiel ist gültig bis auf die Beispielwerte', () => {

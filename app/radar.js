@@ -253,6 +253,7 @@ async function refresh(scope,force) {
     if (!response.ok) throw new Error('Feed nicht verfügbar');
     const data = await response.json();
     liveFeeds[scope] = data;
+    document.dispatchEvent(new CustomEvent('kompass:feeds',{detail:{scope}}));
     const ok = data.statuses.filter(source=>source.ok).length;
     status.textContent = 'Letzter Abruf: '+new Date(data.checkedAt).toLocaleString('de-DE',{timeZone:'Europe/Berlin'})+' Uhr · '+ok+' von '+data.statuses.length+' Feeds erreichbar.';
   } catch {
@@ -632,6 +633,9 @@ document.addEventListener('touchend',()=>{
 window.kompassRadar = {
   editorialDate, keyOf, areas:allPraxisAreas,
   items:[...releases,...marketNews],
+  // Redaktionelle und Live-Meldungen der letzten drei Wochen, neueste zuerst (für das LinkedIn-Studio)
+  fresh:()=>betriebItems(),
+  loadFeeds() { for (const scope of ['live','market']) if (!liveFeeds[scope] && !select(feedPanels[scope].button).disabled) void refresh(scope,false); },
   render,
   focus(item) {
     const market = marketNews.includes(item);
