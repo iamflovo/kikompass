@@ -11,6 +11,8 @@ const contentTypes = {
   'labs.js':'text/javascript; charset=utf-8',
   'plus.js':'text/javascript; charset=utf-8',
   'artikel.js':'text/javascript; charset=utf-8',
+  'llms.js':'text/javascript; charset=utf-8',
+  'linkedin.js':'text/javascript; charset=utf-8',
   'radar.css':'text/css; charset=utf-8',
   'manifest.webmanifest':'application/manifest+json',
   'icon-192.png':'image/png',

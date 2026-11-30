@@ -363,6 +363,7 @@ function feedTSV(r) {
 // ---------------------------------------------------------------------
 // Instrument für den Seitenkopf: vier Akkus, einer je Vertriebskanal
 // ---------------------------------------------------------------------
+let lastResult = null;
 const summary = () => store.get('kompass-artikel', null);
 function akku() {
   const s = summary();
@@ -436,12 +437,14 @@ function build() {
     const parsed = parseCSV(input.value);
     out.replaceChildren();
     if (!parsed.rows.length) {
-      current = null;
+      current = lastResult = null;
+      document.dispatchEvent(new CustomEvent('kompass:artikel'));
       if (summary()) { store.set('kompass-artikel', null); notify(); }
       out.append(el('p', 'Sobald ein Export drinsteht, siehst du hier: wie verkaufsbereit jeder Kanal ist, welche Artikel zuerst gepflegt werden sollten und wo Vertriebschancen liegen.', 'lab-empty'));
       return;
     }
-    const r = current = analyse(parsed);
+    const r = current = lastResult = analyse(parsed);
+    document.dispatchEvent(new CustomEvent('kompass:artikel'));
     filter = 'all'; query = ''; openRow = null;
     store.set('kompass-artikel', {score:r.score, n:r.n, ready:r.items.filter(a => a.ready).length, channels:r.channels.map(c => ({key:c.key, kurz:c.kurz, pct:c.total ? c.pct : null})), at:Date.now()});
     notify();
@@ -616,6 +619,6 @@ function build() {
 }
 
 const stats = () => { const s = summary(); return s ? [[s.score, 'Punkte'], [s.n, 'Artikel'], [s.ready + '/' + s.n, 'verkaufsbereit']] : [['–', 'Punkte'], ['4', 'Kanäle'], ['0', 'Daten nach außen']]; };
-window.kompassArtikel = {akku, stats, analyse, parseCSV, gtinValid, parsePrice};
+window.kompassArtikel = {akku, stats, analyse, parseCSV, gtinValid, parsePrice, current:() => lastResult};
 build();
 })();

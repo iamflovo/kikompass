@@ -19,10 +19,13 @@ const zones = await readFile(app('zones.js'),'utf8');
 const labs = await readFile(app('labs.js'),'utf8');
 const plus = await readFile(app('plus.js'),'utf8');
 const artikel = await readFile(app('artikel.js'),'utf8');
+const llms = await readFile(app('llms.js'),'utf8');
+const linkedin = await readFile(app('linkedin.js'),'utf8');
 
 function replaceOnce(text, search, replacement) {
   if (!text.includes(search)) throw new Error('Nicht gefunden: '+search.slice(0,80));
-  return text.replace(search, replacement);
+  // Als Funktion übergeben, damit $-Muster im eingefügten Code nicht als Ersetzungsmuster gelten
+  return text.replace(search, () => replacement);
 }
 
 // radar.js: Import entfernen (Daten stehen davor), Service Worker gibt es in Artifacts nicht,
@@ -48,6 +51,8 @@ headOut = replaceOnce(headOut,'<link rel="stylesheet" href="radar.css">','<style
 let bodyOut = '<script>document.body.dataset.zone="radar"</script>' + replaceOnce(body,'src="icon-192.png"','src="'+icon+'"');
 bodyOut = replaceOnce(bodyOut,'<script src="plus.js"></script>','<script>\n'+plus+'\n</script>');
 bodyOut = replaceOnce(bodyOut,'<script src="artikel.js"></script>','<script>\n'+artikel+'\n</script>');
+bodyOut = replaceOnce(bodyOut,'<script src="llms.js"></script>','<script>\n'+llms+'\n</script>');
+bodyOut = replaceOnce(bodyOut,'<script src="linkedin.js"></script>','<script>\n'+linkedin+'\n</script>');
 bodyOut = replaceOnce(bodyOut,'<script src="begriffe.js"></script>','<script>\n'+begriffe+'\n</script>');
 bodyOut = replaceOnce(bodyOut,'<script src="zones.js"></script>','<script>\n'+zones+'\n</script>');
 bodyOut = replaceOnce(bodyOut,'<script src="labs.js"></script>','<script>\n'+labs+'\n</script>');

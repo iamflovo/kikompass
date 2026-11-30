@@ -25,7 +25,7 @@ const pages = {
   tools:     {zone:'tools', tag:'Werkzeugwand', stats:() => [[list('tools').length,'Werkzeuge'],[new Set(list('tools').map(t => t[2])).size,'Kategorien'],[list('selected').length + '/3','im Vergleich']]},
   models:    {zone:'tools', tag:'Motorenprüfstand', stats:() => [[list('modelData').length,'Modelle'],[new Set(list('modelData').map(m => m[0].split(/\s[·\/]\s/)[0])).size,'Anbieter'],['30.11.','Stand']]},
   compare:   {zone:'tools', tag:'Direktvergleich', stats:() => [[list('selected').length + '/3','gewählt'],[list('tools').length,'zur Auswahl']]},
-  produktcheck: {zone:'tools', tag:'Prüfstand', inst:'gauge', stats:() => { const st = window.kompassLabs?.state || {}; return [[st.pcScore == null ? '–' : st.pcScore,'Punkte'],[(st.pcHits || 0) + '/' + (st.pcTotal || 16),'Angaben'],['0','Daten nach außen']]; }},
+  produktcheck: {zone:'vertrieb', tag:'Prüfstand', inst:'gauge', stats:() => { const st = window.kompassLabs?.state || {}; return [[st.pcScore == null ? '–' : st.pcScore,'Punkte'],[(st.pcHits || 0) + '/' + (st.pcTotal || 16),'Angaben'],['0','Daten nach außen']]; }},
   wahlhilfe: {zone:'tools', tag:'Schnellwahl', stats:() => [[document.querySelectorAll('#wahlhilfe tbody tr').length,'Aufgaben'],['1','Klick zum Start']]},
   bereiche:  {zone:'bereiche', tag:'Gang 1 von 5', stats:() => [[list('departmentData').length,'Felder'],[list('tools').length,'Werkzeuge']]},
   meinjob:   {zone:'bereiche', tag:'Gang 2 von 5', stats:() => [[document.querySelectorAll('#meinjob .box, #meinjob .card').length,'Bausteine'],['7','Rollenfelder']]},
@@ -36,7 +36,9 @@ const pages = {
   begriffe:  {zone:'start', tag:'Sternkarte', stats:() => { const b = window.kompassBegriffe?.list || []; return [[b.length,'Begriffe'],[new Set(b.map(x => x.bereich)).size,'Sternbilder'],[b.reduce((n, x) => n + x.prompts.length, 0),'Prompts']]; }},
   sicherheit:{zone:'start', tag:'Sicherheits-Ampel', inst:'ampel', stats:() => { const st = window.kompassLabs?.state || {}; return [[(st.saDone || 0) + '/' + (st.saTotal || 16),'erledigt'],['4','Bereiche'],['5','Notfallschritte']]; }},
   datenschutz:{zone:'start', tag:'Datenschutz-Schild', inst:'shield', stats:() => [['5','Anbieter'],['10','Tarife'],['29.11.','geprüft']]},
-  artikel:   {zone:'tools', tag:'Ladestand je Kanal', inst:'akku', stats:() => window.kompassArtikel?.stats() || []},
+  artikel:   {zone:'vertrieb', tag:'Ladestand je Kanal', inst:'akku', stats:() => window.kompassArtikel?.stats() || []},
+  vertrieb:  {zone:'vertrieb', tag:'LinkedIn-Studio', live:true, stats:() => window.kompassLinkedIn?.stats() || []},
+  llms:      {zone:'vertrieb', tag:'Wegweiser für KI', live:true, stats:() => window.kompassLlms?.stats() || []},
   kasten:    {zone:'tools', tag:'Werkzeugkasten', stats:() => window.kompassPlus?.stats.kasten() || []},
   fahrplan:  {zone:'bereiche', tag:'Reifegrad-Netz', inst:'spider', stats:() => window.kompassPlus?.stats.fahrplan() || []},
   hermes:    {zone:'start', tag:'Agent im Eigenbau', stats:() => [['3','Bausteine'],['Teams','neu seit 20.11.']]},
@@ -157,7 +159,31 @@ const dayPick = arr => arr[Math.floor(Date.now() / 864e5) % arr.length];
 const glow = hex => ({'#b4234a':'#ff6b8f','#c25a12':'#ffa25a','#1f6f8b':'#4fd3ff','#4b5aa8':'#8f9dff','#7a3fa0':'#c79bff','#2e7d4f':'#4fe0a0'}[hex] || '#fff');
 function openBegriff(b) { go('begriffe'); setTimeout(() => window.kompassBegriffe?.open(b), 60); }
 
-const instruments = {tools:pegboard, bereiche:chainring, start:starmap};
+// Vertrieb: Trichter von Sichtbarkeit bis Anfrage, jede Stufe führt zum passenden Werkzeug
+function funnel(page) {
+  const steps = [['Sichtbar in KI und Suche', 'llms'], ['Saubere Produktdaten', 'artikel'], ['Starke Produktseiten', 'produktcheck'], ['Ansprache auf LinkedIn', 'vertrieb']];
+  const wrap = el('div', null, 'zi zi-funnel');
+  const box = svg('svg', {viewBox:'0 0 260 196', role:'img', 'aria-label':'Vertriebstrichter: von Sichtbarkeit bis Anfrage'});
+  steps.forEach(([label, id], i) => {
+    const top = 10 + i * 40, w0 = 240 - i * 44, w1 = 240 - (i + 1) * 44, x0 = (260 - w0) / 2, x1 = (260 - w1) / 2;
+    const g = svg('g', {class:'fn-step' + (id === page ? ' on' : ''), tabindex:'0', role:'button', style:`--d:${i * .12}s`});
+    const t = svg('title'); t.textContent = label;
+    g.append(t, svg('path', {d:`M${x0},${top} H${x0 + w0} L${x1 + w1},${top + 34} H${x1} Z`, class:'fn-band'}));
+    const tx = svg('text', {x:130, y:top + 21, 'text-anchor':'middle', class:'fn-txt'}); tx.textContent = label;
+    g.append(tx);
+    const open = () => go(id);
+    g.addEventListener('click', open);
+    g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+    box.append(g);
+  });
+  const drop = svg('circle', {cx:130, cy:182, r:9, class:'fn-lead'});
+  const dl = svg('text', {x:148, y:186, class:'fn-lead-txt'}); dl.textContent = 'Anfrage';
+  box.append(drop, dl);
+  wrap.append(box);
+  return wrap;
+}
+
+const instruments = {tools:pegboard, bereiche:chainring, start:starmap, vertrieb:funnel};
 
 // ---------- Köpfe bauen ----------
 function headNodes(section) {
@@ -202,7 +228,7 @@ function refresh(id) {
   h.stage.replaceChildren(inst ? inst() : instruments[h.conf.zone](id));
 }
 
-const themeColor = {radar:'#0b0710', tools:'#050a12', bereiche:'#0d0804', start:'#08061a'};
+const themeColor = {radar:'#0b0710', tools:'#050a12', vertrieb:'#03100b', bereiche:'#0d0804', start:'#08061a'};
 let current = null;
 document.addEventListener('kompass:page', e => {
   current = e.detail.page;
@@ -210,7 +236,7 @@ document.addEventListener('kompass:page', e => {
   if (pages[current]) refresh(current);
 });
 // Labore melden neue Werte (Punktzahl, erledigte Punkte)
-document.addEventListener('kompass:labs', () => { if (pages[current]?.inst || current === 'kasten') refresh(current); });
+document.addEventListener('kompass:labs', () => { if (pages[current]?.inst || pages[current]?.live || current === 'kasten') refresh(current); });
 // Kennzahlen (z. B. Vergleich) nach Klicks aktuell halten
 document.addEventListener('click', e => {
   if (!pages[current] || !e.target.closest('[data-select], .tool-compare')) return;

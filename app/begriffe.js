@@ -420,7 +420,17 @@ const begriffe = [
    erklaerung:'Nach der EU-KI-Verordnung müssen Menschen erkennen können, dass sie mit einer KI sprechen oder KI-erzeugte Inhalte sehen, etwa fotorealistische Bilder. Anbieter von KI-Systemen müssen Inhalte zusätzlich maschinenlesbar markieren.',
    beispiel:'Der Shop-Chat beantwortet Leasingfragen mit KI. Vor der ersten Antwort steht sichtbar: „Du chattest mit unserem KI-Assistenten, ein Mensch übernimmt auf Wunsch.“ Fotorealistische KI-Produktszenen im Newsletter bekommen einen Hinweis.',
    prompt:'Ich setze im Fahrradhandel KI für Shop-Chat, Produkttexte und Bilder ein. Erstelle eine Checkliste zur KI-Kennzeichnung nach EU-KI-Verordnung (Art. 50): wo ein sichtbarer Hinweis nötig ist, Formulierungsvorschläge, wann wir selbst als Anbieter gelten könnten und was ich rechtlich prüfen lassen sollte. Hinweis: keine Rechtsberatung, bitte Unsicherheiten benennen.',
-   verwandt:['Chatbot','DSGVO','Human in the Loop']}
+   verwandt:['Chatbot','DSGVO','Human in the Loop']},
+  {name:'llms.txt', alias:'Wegweiser für KI-Assistenten', bereich:'E-Commerce & Shop',
+   erklaerung:'Eine kleine Textdatei im Hauptverzeichnis der Website, die KI-Assistenten in Markdown zeigt, welche Seiten wichtig sind und was darauf steht. Ein freiwilliger Vorschlag (llmstxt.org), den nicht jeder Dienst liest, aber mit wenig Aufwand erstellt.',
+   beispiel:'Unter /llms.txt stehen Name, ein Satz zum Geschäft und Links zu E-Bikes, Lastenrädern, Probefahrt, Dienstrad-Leasing für Firmen und Kontakt. Fragt jemand eine KI nach Dienstrad-Beratung in der Region, findet sie die richtige Seite schneller.',
+   prompt:'Prüfe diese llms.txt für unseren Fahrrad- und E-Bike-Fachhandel: [einfügen]. Ist das Format korrekt (H1, Zitat-Zusammenfassung, Abschnitte mit Linklisten, Optional)? Welche Seiten fehlen für Kaufentscheidungen und Firmenanfragen? Schlage bessere Link-Notizen vor, ohne Preise oder Leistungen zu erfinden.',
+   verwandt:['GEO','Agentic Commerce','Landingpage']},
+  {name:'Hook', alias:'Erste Zeile eines Posts', bereich:'Kunde & Marketing',
+   erklaerung:'Die erste Zeile eines Social-Media-Beitrags. Auf LinkedIn sind auf dem Handy nur etwa 140 Zeichen sichtbar, bevor „… mehr anzeigen“ kommt. Der Hook entscheidet, ob jemand weiterliest.',
+   beispiel:'Schwach: „Heute möchten wir Ihnen unser Dienstrad-Angebot vorstellen.“ Stark: „Ein Benefit, den Mitarbeitende jeden Morgen nutzen: das Dienstrad.“',
+   prompt:'Schreibe zehn Hook-Varianten (höchstens 140 Zeichen) für einen LinkedIn-Post eines Fahrradfachhändlers zum Thema [Thema]. Zielgruppe: [Zielgruppe]. Je drei sachlich, neugierig und persönlich, eine mit Zahl. Kein Clickbait, keine erfundenen Fakten.',
+   verwandt:['Social Media','Storytelling','Call to Action']}
 ];
 
 // Mehr Möglichkeiten und zusätzliche Prompts für Begriffe, die im Betrieb besonders oft vorkommen.
