@@ -71,7 +71,7 @@ const SKILLS = [
   S('email-sequence', 'K', 'marketing', 'marketing', 3, true, 'E-Mail-Strecken', 'Plant und schreibt mehrteilige E-Mail-Folgen mit Betreff, Zeitpunkt und Ziel je Mail.', 'Nach dem Kauf: Einweisung, Inspektion nach 300 km, Zubehör-Tipps, Bewertungsbitte.', '/email-sequence 4 Mails nach dem E-Bike-Kauf bis zur ersten Inspektion'),
   S('campaign-plan', 'K', 'marketing', 'marketing', 3, true, 'Kampagnen planen', 'Baut einen Kampagnenplan mit Ziel, Zielgruppe, Kanälen, Zeitplan und Kennzahlen.', 'Saisonaktionen wie Frühjahrs-Check oder Dienstrad-Wochen sauber planen.', '/campaign-plan Frühjahrs-Inspektion: Ziel 200 Termine im März'),
   S('review-reputation', 'K', 'marketing', 'smb', 4, true, 'Bewertungen managen', 'Wertet Kundenbewertungen aus und formuliert passende Antworten, auch auf Kritik.', 'Google-Bewertungen schnell, freundlich und ohne Rechtfertigungston beantworten.', '/review-reputation Antworte auf diese 2-Sterne-Bewertung zur Wartezeit in der Werkstatt: …'),
-  S('social-content-engine', 'K', 'marketing', 'smb', 3, true, 'Social-Media-Plan', 'Erstellt einen Redaktionsplan mit fertigen Beiträgen für mehrere Kanäle.', 'Ergänzt das LinkedIn-Studio für Instagram und Facebook des Ladens.', '/social-content-engine 4 Wochen Beiträge rund um Saisonstart und Probefahrten'),
+  S('social-content-engine', 'K', 'marketing', 'smb', 3, true, 'Social-Media-Plan', 'Erstellt einen Redaktionsplan mit fertigen Beiträgen für mehrere Kanäle.', 'Ergänzt die LinkedIn-Prompts für Instagram und Facebook des Ladens.', '/social-content-engine 4 Wochen Beiträge rund um Saisonstart und Probefahrten'),
   S('speed-to-lead', 'K', 'marketing', 'smb', 3, true, 'Schnell auf Anfragen reagieren', 'Hilft, neue Anfragen sofort und passend zu beantworten, damit keine Interessenten verloren gehen.', 'Probefahrt- und Beratungsanfragen in Minuten statt Tagen beantworten.', '/speed-to-lead Anfrage: Probefahrt Lastenrad am Samstag, Familie mit zwei Kindern'),
   S('inventory-planner', 'K', 'marketing', 'smb', 3, true, 'Bestand planen', 'Schätzt Bedarf aus Verkaufszahlen und Saison und schlägt Nachbestellungen vor.', 'Vorbestellungen für die Saison und Ersatzteile im Werkstattlager besser planen.', '/inventory-planner Hier die Verkäufe je Modell der letzten 12 Monate: …'),
   // Daten & Service
@@ -339,6 +339,71 @@ function build() {
   }
   const skillRepos = r => ({anthropic:'skills', sales:'sales/skills', marketing:'marketing/skills', smb:'small-business/skills', data:'data/skills', support:'customer-support/skills', superpowers:'skills'})[r.id] || '';
 
+  // Jetzt aktuell: neu, viel genutzt, im Gespräch, Updates
+  const trend = el('div', null, 'box sk-trend');
+  let trendTab = 'neu';
+  const linkRow = (titel, meta, url, text, xy) => {
+    const row = el('div', null, 'sk-row');
+    const a = el('a', titel, 'sk-row-t'); if (/^https:\/\//.test(url || '')) { a.href = url; a.target = '_blank'; a.rel = 'noopener'; }
+    const info = el('div', null, 'sk-row-i'); info.append(a, el('small', meta)); if (text) info.append(el('span', text));
+    row.append(info);
+    if (xy && window.kompassPrompts) {
+      const b = el('button', 'Post-Prompt', 'sk-row-btn'); b.type = 'button'; b.title = 'LinkedIn-Prompt zu diesem Thema';
+      b.addEventListener('click', () => window.kompassPrompts.thema(xy));
+      row.append(b);
+    }
+    return row;
+  };
+  function trendDaten() {
+    const neuOffiziell = [];
+    for (const r of live?.repos || []) {
+      if (!r.ok || r.id === 'plugins') continue;
+      for (const n of r.skills) {
+        const f = live.firstSeen?.[r.id + '/' + n];
+        if (f && f !== 'basis' && (Date.now() - new Date(f)) / 864e5 <= 30) neuOffiziell.push({n, r, f});
+      }
+    }
+    const radarNews = (window.kompassRadar?.fresh?.() || []).filter(i => /skill|claude code|cowork|plugin|agent sdk|mcp/i.test(i.title + ' ' + (i.summary || ''))).slice(0, 6);
+    return {neuOffiziell, auf:live?.aufsteiger || [], beliebt:live?.beliebt || [], hn:live?.gespraech || [], radarNews, upd:live?.updates || []};
+  }
+  function renderTrend() {
+    const d = trendDaten();
+    const tabsDef = [['neu', 'Neu', d.neuOffiziell.length + d.auf.length], ['beliebt', 'Viel genutzt', d.beliebt.length], ['gespraech', 'Im Gespräch', d.hn.length + d.radarNews.length], ['updates', 'Updates', d.upd.length]];
+    const head = el('div', null, 'sk-kat-head'); head.append(el('h3', 'Jetzt aktuell bei Skills'), el('span', liveInfo.textContent, 'sk-live'));
+    const tb = el('div', null, 'sk-tabs');
+    for (const [id, label, n] of tabsDef) {
+      const b = el('button', null, 'sk-tab' + (trendTab === id ? ' on' : '')); b.type = 'button';
+      b.append(el('span', label), el('b', String(n)));
+      b.addEventListener('click', () => { trendTab = id; renderTrend(); });
+      tb.append(b);
+    }
+    const body = el('div', null, 'sk-rows');
+    const stern = n => '★ ' + fmtStars(n);
+    if (!live) body.append(el('p', 'Die aktuellen Daten werden beim nächsten Abgleich geladen.', 'lab-hint'));
+    else if (trendTab === 'neu') {
+      body.append(el('p', 'Neu in den offiziellen Sammlungen (letzte 30 Tage)', 'sk-sub'));
+      if (d.neuOffiziell.length) for (const x of d.neuOffiziell) body.append(linkRow('/' + x.n, x.r.label + ' · entdeckt ' + fmtDate(x.f), 'https://github.com/' + x.r.repo, '', 'Der neue Claude-Skill /' + x.n + ' und was er im Arbeitsalltag bringt'));
+      else body.append(el('p', 'Seit dem letzten Abgleich keine neuen offiziellen Skills. Neue erscheinen hier automatisch.', 'lab-hint'));
+      body.append(el('p', 'Neu & im Kommen aus der Community (letzte 60 Tage, nach Sternen)', 'sk-sub'));
+      for (const r of d.auf) body.append(linkRow(r.name, stern(r.stars) + ' · seit ' + fmtDate(r.created) + ' · ' + r.repo, 'https://github.com/' + r.repo, r.desc));
+    } else if (trendTab === 'beliebt') {
+      body.append(el('p', 'Die meistgenutzten Skill-Sammlungen auf GitHub, gemessen an Sternen', 'sk-sub'));
+      for (const r of d.beliebt) body.append(linkRow(r.name, stern(r.stars) + ' · ' + r.repo + ' · aktualisiert ' + fmtDate(r.pushed), 'https://github.com/' + r.repo, r.desc));
+    } else if (trendTab === 'gespraech') {
+      if (d.radarNews.length) {
+        body.append(el('p', 'Aus dem KI-Radar', 'sk-sub'));
+        for (const i of d.radarNews) body.append(linkRow(i.title, (i.provider || i.source || '') + ' · ' + fmtDate(i.date), i.url, '', i.title));
+      }
+      body.append(el('p', 'Diskutiert auf Hacker News (letzte 90 Tage, nach Punkten)', 'sk-sub'));
+      for (const h of d.hn) body.append(linkRow(h.title, h.points + ' Punkte · ' + h.comments + ' Kommentare · ' + fmtDate(h.date), h.url, '', h.title));
+    } else {
+      body.append(el('p', 'Letzte Änderungen in den Sammlungen von Anthropic', 'sk-sub'));
+      for (const u of d.upd) body.append(linkRow(u.msg, u.label + ' · ' + fmtDate(u.date), u.url));
+    }
+    const hinweis = el('p', 'Community-Skills sind nicht geprüft und Beschreibungen meist englisch. Vor dem Installieren die SKILL.md lesen.', 'lab-hint');
+    trend.replaceChildren(head, tb, body, hinweis);
+  }
+
   // 5. Vergleich
   const vgl = el('div', null, 'box');
   vgl.append(el('h3', 'Skill, Prompt, Projekt, Connector oder Plugin?'));
@@ -348,7 +413,7 @@ function build() {
 
   // 6. Baukasten
   const bau = el('div', null, 'box sk-bau');
-  bau.append(el('h3', 'Skill-Baukasten: dein eigener Skill'), el('p', 'Wähle eine Vorlage, passe sie an und kopiere die SKILL.md. Die LinkedIn-Vorlage übernimmt dein Profil aus dem LinkedIn-Studio.', 'sk-bau-sub'));
+  bau.append(el('h3', 'Skill-Baukasten: dein eigener Skill'), el('p', 'Wähle eine Vorlage, passe sie an und kopiere die SKILL.md. Die LinkedIn-Vorlage übernimmt dein Profil aus dem Profi-Studio bei den LinkedIn-Prompts.', 'sk-bau-sub'));
   const vWahl = el('div', null, 'sk-vorlagen');
   const nameIn = el('input'); nameIn.placeholder = 'Name des Skills (nur Kleinbuchstaben und Bindestriche)'; nameIn.setAttribute('aria-label', 'Name des Skills');
   const extraIn = el('textarea'); extraIn.rows = 3; extraIn.placeholder = 'Eigene Regeln ergänzen, z. B. „Immer auf Probefahrt hinweisen“ (optional)'; extraIn.setAttribute('aria-label', 'Eigene Regeln');
@@ -372,9 +437,10 @@ function build() {
   nameIn.addEventListener('input', () => { state.name = nameIn.value; save(); renderBau(); });
   extraIn.addEventListener('input', () => { state.extra = extraIn.value; save(); renderBau(); });
 
-  root.append(intro, kat, neu, wo, vgl, bau);
-  renderTabs(); renderList(); renderLive(); renderBau();
-  document.addEventListener('kompass:skills', () => { renderLive(); renderList(); });
+  root.append(intro, trend, kat, neu, wo, vgl, bau);
+  renderTabs(); renderList(); renderLive(); renderBau(); renderTrend();
+  document.addEventListener('kompass:skills', () => { renderLive(); renderList(); renderTrend(); });
+  document.addEventListener('kompass:feeds', () => { if (trendTab === 'gespraech') renderTrend(); });
   // Profil im LinkedIn-Studio geändert: Vorlage neu bauen
   window.addEventListener('storage', e => { if (e.key === 'kompass-linkedin-profil') renderBau(); });
   document.addEventListener('kompass:page', e => { if (e.detail.page === 'skills') renderBau(); });
@@ -407,7 +473,7 @@ document.addEventListener('click', e => {
 });
 
 const stats = () => [[SKILLS.length, 'Skills erklärt'], [SKILLS.filter(s => s.fuer).length, 'für dich'], [live ? neuEntdeckt().length : '–', 'weitere in Sammlungen']];
-window.kompassSkills = {SKILLS, VORLAGEN, KATS, QUELLEN, skillMd, auswahl, stats, tasten, list:SKILLS};
+window.kompassSkills = {live:() => live, SKILLS, VORLAGEN, KATS, QUELLEN, skillMd, auswahl, stats, tasten, list:SKILLS};
 build();
 loadLive();
 })();

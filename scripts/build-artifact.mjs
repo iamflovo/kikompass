@@ -23,6 +23,7 @@ const artikel = await readFile(app('artikel.js'),'utf8');
 const llms = await readFile(app('llms.js'),'utf8');
 const linkedin = await readFile(app('linkedin.js'),'utf8');
 const skillsJs = await readFile(app('skills.js'),'utf8');
+const promptsJs = await readFile(app('prompts.js'),'utf8');
 
 function replaceOnce(text, search, replacement) {
   if (!text.includes(search)) throw new Error('Nicht gefunden: '+search.slice(0,80));
@@ -56,6 +57,7 @@ bodyOut = replaceOnce(bodyOut,'<script src="artikel.js"></script>','<script>\n'+
 bodyOut = replaceOnce(bodyOut,'<script src="llms.js"></script>','<script>\n'+llms+'\n</script>');
 bodyOut = replaceOnce(bodyOut,'<script src="linkedin.js"></script>','<script>\n'+linkedin+'\n</script>');
 bodyOut = replaceOnce(bodyOut,'<script src="skills.js"></script>','<script>\n'+skillsJs+'\n</script>');
+bodyOut = replaceOnce(bodyOut,'<script src="prompts.js"></script>','<script>\n'+promptsJs+'\n</script>');
 bodyOut = replaceOnce(bodyOut,'<script src="begriffe.js"></script>','<script>\n'+begriffe+'\n</script>');
 bodyOut = replaceOnce(bodyOut,'<script src="zones.js"></script>','<script>\n'+zones+'\n</script>');
 bodyOut = replaceOnce(bodyOut,'<script src="labs.js"></script>','<script>\n'+labs+'\n</script>');

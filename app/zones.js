@@ -37,7 +37,7 @@ const pages = {
   sicherheit:{zone:'start', tag:'Sicherheits-Ampel', inst:'ampel', stats:() => { const st = window.kompassLabs?.state || {}; return [[(st.saDone || 0) + '/' + (st.saTotal || 16),'erledigt'],['4','Bereiche'],['5','Notfallschritte']]; }},
   datenschutz:{zone:'start', tag:'Datenschutz-Schild', inst:'shield', stats:() => [['5','Anbieter'],['10','Tarife'],['29.11.','geprüft']]},
   artikel:   {zone:'vertrieb', tag:'Ladestand je Kanal', inst:'akku', stats:() => window.kompassArtikel?.stats() || []},
-  vertrieb:  {zone:'vertrieb', tag:'LinkedIn-Studio', live:true, stats:() => window.kompassLinkedIn?.stats() || []},
+  vertrieb:  {zone:'vertrieb', tag:'LinkedIn-Prompts', live:true, stats:() => window.kompassPrompts?.stats() || []},
   llms:      {zone:'vertrieb', tag:'Wegweiser für KI', live:true, stats:() => window.kompassLlms?.stats() || []},
   skills:    {zone:'tools', tag:'Skill-Tastatur', inst:'tasten', live:true, stats:() => window.kompassSkills?.stats() || []},
   kasten:    {zone:'tools', tag:'Werkzeugkasten', stats:() => window.kompassPlus?.stats.kasten() || []},
@@ -162,7 +162,7 @@ function openBegriff(b) { go('begriffe'); setTimeout(() => window.kompassBegriff
 
 // Vertrieb: Trichter von Sichtbarkeit bis Anfrage, jede Stufe führt zum passenden Werkzeug
 function funnel(page) {
-  const steps = [['Sichtbar in KI und Suche', 'llms'], ['Saubere Produktdaten', 'artikel'], ['Starke Produktseiten', 'produktcheck'], ['Ansprache auf LinkedIn', 'vertrieb']];
+  const steps = [['Sichtbar in KI und Suche', 'llms'], ['Saubere Produktdaten', 'artikel'], ['Starke Produktseiten', 'produktcheck'], ['Posts auf LinkedIn', 'vertrieb']];
   const wrap = el('div', null, 'zi zi-funnel');
   const box = svg('svg', {viewBox:'0 0 260 196', role:'img', 'aria-label':'Vertriebstrichter: von Sichtbarkeit bis Anfrage'});
   steps.forEach(([label, id], i) => {

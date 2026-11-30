@@ -445,7 +445,7 @@ const FELDER = [
       ['Wie sauber ist euer Artikelstamm (Dubletten, Einheiten, Pflichtfelder)?', ['Viele Lücken', 'Teilweise gepflegt', 'Weitgehend einheitlich', 'Feste Regeln + Prüfungen']],
       ['Wie kommen KI-Werkzeuge an eure Daten?', ['Gar nicht', 'Per Export oder Kopieren', 'Über Automationen (Make, n8n)', 'Über Schnittstelle mit Rechten (API, MCP)']]],
     schritte:['Einen Export des Artikelstamms im Artikelstamm-Check auf Dubletten, EAN-Fehler und Lücken prüfen.', 'Pflichtfelder und Einheiten festlegen und einen ersten lesenden Export für KI-Auswertungen einrichten.', 'Eine lesende Schnittstelle (API oder MCP) für Artikel und Bestand planen – mit Benutzerrechten und Protokoll.', 'Datenqualität als Kennzahl im Dashboard führen und Schreibrechte für Agenten nur mit Freigabe vergeben.']},
-  {key:'vertrieb', name:'Vertrieb & Dienstrad', kurz:'Vertrieb', page:'vertrieb', pageLabel:'LinkedIn-Studio',
+  {key:'vertrieb', name:'Vertrieb & Dienstrad', kurz:'Vertrieb', page:'vertrieb', pageLabel:'LinkedIn-Prompts',
     fragen:[
       ['Nutzt ihr KI für Angebote, Nachfassen und Leasing-Anfragen?', ['Nein', 'Einzelne Personen', 'Mehrere, mit Vorlagen', 'Fester Ablauf mit Freigabe']],
       ['Werden Anfragen (Formular, Mail) vorsortiert?', ['Nein', 'Von Hand mit KI-Hilfe', 'Teilweise automatisch', 'Automatisch, ein Mensch prüft']]],
