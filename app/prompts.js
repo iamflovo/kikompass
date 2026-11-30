@@ -14,20 +14,69 @@ const fmtDate = s => { const d = new Date(s); return Number.isFinite(d.valueOf()
 const tageAlt = s => (Date.now() - new Date(s)) / 864e5;
 
 // ---------------------------------------------------------------------
-// Post-Arten: bestimmen den ersten Satz und die Regeln
+// Bausteine des Prompts
 // ---------------------------------------------------------------------
-const ARTEN = {
-  post:{label:'Post', satz:'Erstelle mir einen LinkedIn-Post zum Thema:', regeln:['900–1.500 Zeichen, kurze Absätze mit 1–3 Sätzen.', 'Gib mir danach zwei alternative erste Zeilen zur Auswahl.']},
-  kurz:{label:'Kurz', satz:'Erstelle mir einen kurzen LinkedIn-Post (höchstens 600 Zeichen) zum Thema:', regeln:['Höchstens 600 Zeichen, ein Gedanke, auf den Punkt.']},
-  story:{label:'Story', satz:'Erstelle mir einen LinkedIn-Post als persönliche Geschichte zum Thema:', regeln:['Aufbau: Situation, Wendepunkt, Erkenntnis, Frage.', 'Wo mein echtes Erlebnis fehlt, setze [Platzhalter] statt etwas zu erfinden.']},
-  meinung:{label:'Meinung', satz:'Erstelle mir einen meinungsstarken LinkedIn-Post mit klarer These zum Thema:', regeln:['Starte mit einer klaren, gern unbequemen These.', 'Begründe sie mit 2–3 Argumenten und nenne fair ein Gegenargument.']},
-  liste:{label:'Liste', satz:'Erstelle mir einen LinkedIn-Post als Liste mit 5 Punkten zum Thema:', regeln:['5 nummerierte Punkte, je höchstens 2 Zeilen.', 'Ein Satz Einleitung, ein Satz Fazit.']},
-  karussell:{label:'Karussell', satz:'Erstelle mir ein LinkedIn-Karussell mit 8 Folien zum Thema:', regeln:['Je Folie: Überschrift (max. 6 Wörter) und höchstens 25 Wörter Text.', 'Folie 1 ist der Aufhänger, Folie 8 die Frage an die Leser.', 'Dazu einen kurzen Begleittext für den Post (max. 600 Zeichen).']},
-  umfrage:{label:'Umfrage', satz:'Erstelle mir eine LinkedIn-Umfrage mit Begleittext zum Thema:', regeln:['Eine Frage (max. 140 Zeichen) und 4 Antwortmöglichkeiten (je max. 30 Zeichen).', 'Begleittext max. 500 Zeichen mit meiner eigenen Tendenz.']},
-  hooks:{label:'10 Hooks', satz:'Erstelle mir 10 starke Einstiegszeilen für einen LinkedIn-Post zum Thema:', regeln:['Jede Zeile max. 140 Zeichen, unterschiedliche Stile: Zahl, Frage, These, Geständnis, Vorher/Nachher.', 'Markiere deine zwei Favoriten.']},
-  kommentar:{label:'Kommentare', satz:'Erstelle mir 3 kluge Kommentare, mit denen ich unter Beiträgen anderer sichtbar werde, zum Thema:', regeln:['Je 2–4 Sätze, mit eigenem Gedanken oder Erfahrung statt Lob.', 'Keine Eigenwerbung.']},
+// Format: bestimmt den ersten Satz („Erstelle mir … zum Thema: XY“) und die Formregeln
+const FORMATE = {
+  post:{label:'Text-Post', satz:'Erstelle mir einen LinkedIn-Post zum Thema:', regeln:['Kurze Absätze mit 1–3 Sätzen, viel Weißraum, gut auf dem Handy lesbar.']},
+  bild:{label:'Post mit Bild', satz:'Erstelle mir einen LinkedIn-Post mit Bild zum Thema:', regeln:['Dazu eine konkrete Bildidee (Motiv, Stil, Text im Bild max. 6 Wörter) und einen Alt-Text.']},
+  karussell:{label:'Karussell', satz:'Erstelle mir ein LinkedIn-Karussell zum Thema:', regeln:['8 Folien: Folie 1 Aufhänger, Folien 2–7 je ein Gedanke (Überschrift max. 6 Wörter, Text max. 25 Wörter), Folie 8 Fazit und Frage.', 'Dazu ein Begleittext für den Post (max. 600 Zeichen).']},
+  umfrage:{label:'Umfrage', satz:'Erstelle mir eine LinkedIn-Umfrage zum Thema:', regeln:['Eine Frage (max. 140 Zeichen) und 4 Antworten (je max. 30 Zeichen), die echte Unterschiede abbilden.', 'Begleittext max. 500 Zeichen mit meiner eigenen Tendenz.']},
+  dokument:{label:'PDF-Guide', satz:'Erstelle mir einen LinkedIn-Dokument-Post (PDF-Leitfaden) zum Thema:', regeln:['Gliederung für 6–10 Seiten mit Titel, Kernaussage und 3 Stichpunkten je Seite.', 'Dazu ein Begleittext, der neugierig auf den Leitfaden macht.']},
+  video:{label:'Video-Skript', satz:'Erstelle mir ein Skript für ein LinkedIn-Video (60 Sekunden) zum Thema:', regeln:['Gesprochene Sprache, Szenen mit Zeitangaben, die ersten 3 Sekunden müssen packen.', 'Dazu Untertitel-Kurzfassung und ein Begleittext.']},
+  artikel:{label:'Artikel', satz:'Erstelle mir einen LinkedIn-Artikel zum Thema:', regeln:['700–1.000 Wörter mit Titel, Einleitung, 3–5 Zwischenüberschriften und Fazit.', 'Dazu ein kurzer Post (max. 500 Zeichen), der den Artikel ankündigt.']},
+  hooks:{label:'10 Hooks', satz:'Erstelle mir 10 starke Einstiegszeilen für einen LinkedIn-Post zum Thema:', regeln:['Jede Zeile max. 140 Zeichen, 10 verschiedene Stile (Zahl, Frage, These, Geständnis, Szene, Vorher/Nachher …).', 'Markiere deine drei Favoriten und begründe kurz.']},
+  kommentare:{label:'Kommentare', satz:'Erstelle mir 5 kluge Kommentare für Beiträge anderer zum Thema:', regeln:['Je 2–4 Sätze, mit eigenem Gedanken, Erfahrung oder Gegenfrage, ohne Lob-Floskeln und ohne Eigenwerbung.']},
+  serie:{label:'Mini-Serie', satz:'Erstelle mir eine LinkedIn-Serie aus 3 Posts zum Thema:', regeln:['3 Posts, die aufeinander aufbauen, je mit eigenem Einstieg und einem Verweis auf den nächsten Teil.']},
 };
-
+// Aufbau-Formeln: geben dem Post Struktur und Tiefe
+const FORMELN = {
+  auto:{label:'Claude wählt den besten Aufbau', text:'Wähle selbst den Aufbau, der für dieses Thema am stärksten wirkt, und nenne ihn am Ende in einem Satz.'},
+  erfahrung:{label:'Persönliche Erfahrung', text:'Situation → Wendepunkt → was ich gelernt habe → was die Leser daraus mitnehmen.'},
+  these:{label:'Klare These', text:'Starte mit einer klaren, gern unbequemen These. Begründe sie mit 2–3 Argumenten, nenne fair ein Gegenargument und bleib trotzdem bei deiner Haltung.'},
+  einordnung:{label:'Meldung einordnen', text:'Was ist passiert (1–2 Sätze) → warum es wichtig ist → was es für Handel und Vertrieb konkret heißt → was ich jetzt tue.'},
+  fehler:{label:'3 Fehler, die ich gemacht habe', text:'Drei ehrliche Fehler zum Thema, je mit Folge und Lehre. Selbstironisch, nicht belehrend.'},
+  vorher:{label:'Vorher / Nachher', text:'Wie es vorher lief → was sich geändert hat → wie es heute läuft → was den Unterschied gemacht hat.'},
+  mythos:{label:'Mythos und Wirklichkeit', text:'2–3 verbreitete Annahmen zum Thema, jeweils mit „Mythos:“ und „Wirklichkeit:“.'},
+  anleitung:{label:'Schritt für Schritt', text:'Eine praktische Anleitung mit 4–6 nummerierten Schritten, die man morgen umsetzen kann.'},
+  kulissen:{label:'Hinter den Kulissen', text:'Zeig einen ehrlichen Blick hinter die Kulissen: was man von außen nicht sieht, was schwierig ist, was gut läuft.'},
+  zahl:{label:'Eine starke Zahl', text:'Eine belegte Zahl aus Kontext oder Quelle als Aufhänger, dann Einordnung. Keine Zahlen erfinden: fehlt eine, nutze [Zahl].'},
+  kunde:{label:'Lektion aus dem Kundengespräch', text:'Ein typischer Moment aus einem Kundengespräch (ohne Namen) → was er über Kunden heute verrät → was ich daraus ableite.'},
+  test:{label:'Selbst getestet', text:'Was ich getestet habe → wofür → was gut war → was nicht → mein ehrliches Fazit mit Empfehlung.'},
+  prognose:{label:'Prognose', text:'Was in 12 Monaten anders sein wird, mit 3 konkreten Vorhersagen und der Bitte, mich in einem Jahr daran zu messen.'},
+  vergleich:{label:'Vergleich A gegen B', text:'Zwei Wege, Werkzeuge oder Haltungen im direkten Vergleich, mit klarer Empfehlung, wann was passt.'},
+  checkliste:{label:'Checkliste', text:'Eine Checkliste mit 5–7 Punkten zum Abhaken, jeder Punkt in einer Zeile.'},
+  frage:{label:'Frage an die Community', text:'Teile kurz deine Beobachtung und stelle dann eine offene, konkrete Frage, auf die jeder antworten kann.'},
+  brief:{label:'Brief an mein jüngeres Ich', text:'Ein kurzer Brief an mich vor fünf Jahren zum Thema: was ich heute anders machen würde.'},
+  dialog:{label:'Story mit Dialog', text:'Eine kurze Szene mit wörtlicher Rede, die das Thema greifbar macht, dann die Pointe und die Lehre.'},
+  gegen:{label:'Gegen den Strom', text:'Widersprich einer gängigen Meinung zum Thema sachlich und mit Beispiel aus der Praxis.'},
+  rueckblick:{label:'Rückblick', text:'Rückblick auf die letzten Wochen zum Thema: 3 Dinge, die passiert sind, 1 Sache, die mich überrascht hat, 1 Vorsatz.'},
+};
+const ZIELE = {
+  reichweite:['Reichweite', 'Möglichst viele erreichen: starker Einstieg, leicht teilbar, ein klarer Gedanke.'],
+  expertise:['Expertise zeigen', 'Fachwissen zeigen: konkrete Details, Praxisbeispiele, Begriffe kurz erklärt.'],
+  diskussion:['Diskussion anstoßen', 'Kommentare auslösen: eine Position beziehen und eine Frage stellen, die zum Widerspruch einlädt.'],
+  vertrauen:['Vertrauen & Persönlichkeit', 'Nahbar wirken: persönlicher Blick, ehrliche Zweifel, kein Verkaufston.'],
+  kontakte:['Kontakte & Anfragen', 'Interesse wecken, ohne zu verkaufen: am Ende ein weicher Hinweis, dass man mich dazu anschreiben kann.'],
+  team:['Team & Arbeitgeber', 'Das Team und die Arbeitskultur zeigen, ohne Werbung, mit echtem Moment aus dem Alltag.'],
+};
+const TONE = {profil:'wie in meinem Profil', nahbar:'nahbar und locker', professionell:'professionell und klar', mutig:'meinungsstark und direkt', humor:'mit Humor und Selbstironie', inspirierend:'inspirierend und zuversichtlich', analytisch:'sachlich und analytisch'};
+const LAENGEN = {kurz:['Kurz', 'höchstens 600 Zeichen'], mittel:['Mittel', '900–1.500 Zeichen'], lang:['Lang', '1.800–2.600 Zeichen']};
+const GRUPPEN = {profil:'wie in meinem Profil', handel:'Menschen aus Handel und Vertrieb', gf:'Geschäftsführung und Entscheider im Mittelstand', ecom:'E-Commerce- und Marketing-Profis', it:'IT, ERP und Digitalisierung', rad:'die Fahrrad- und E-Bike-Branche', einsteiger:'Einsteiger, die KI gerade erst ausprobieren'};
+const HOOKS = {auto:'den stärksten Einstieg selbst wählen', zahl:'mit einer Zahl', frage:'mit einer Frage', gestaendnis:'mit einem ehrlichen Geständnis', these:'mit einer steilen These', szene:'mit einer Szene mitten im Geschehen', kontrast:'mit einem Kontrast (früher/heute)'};
+const CTAS = {frage:'eine offene Frage an die Leser', meinung:'die Bitte um Widerspruch oder eine andere Sicht', erfahrung:'die Bitte, eigene Erfahrungen zu teilen', speichern:'den Hinweis, den Beitrag zu speichern', kontakt:'ein weicher Hinweis, mich bei Interesse anzuschreiben', keiner:'kein Aufruf, ein starker letzter Satz'};
+// Schnellrezepte setzen mehrere Bausteine auf einmal
+const REZEPTE = {
+  schnell:{label:'Schnell-Post', o:{format:'post', formel:'auto', ziel:'reichweite', laenge:'kurz', hook:'auto', cta:'frage'}},
+  expert:{label:'Thought Leadership', o:{format:'post', formel:'these', ziel:'expertise', laenge:'mittel', hook:'these', cta:'meinung'}},
+  story:{label:'Persönliche Story', o:{format:'post', formel:'erfahrung', ziel:'vertrauen', laenge:'mittel', hook:'szene', cta:'erfahrung'}},
+  news:{label:'News einordnen', o:{format:'post', formel:'einordnung', ziel:'expertise', laenge:'mittel', hook:'zahl', cta:'frage', quelle:true}},
+  diskussion:{label:'Diskussion starten', o:{format:'umfrage', formel:'frage', ziel:'diskussion', laenge:'kurz', hook:'frage', cta:'meinung'}},
+  guide:{label:'Karussell-Guide', o:{format:'karussell', formel:'anleitung', ziel:'expertise', laenge:'mittel', hook:'zahl', cta:'speichern'}},
+  leads:{label:'Kontakte gewinnen', o:{format:'post', formel:'kunde', ziel:'kontakte', laenge:'mittel', hook:'gestaendnis', cta:'kontakt'}},
+};
+const OPT_DEFAULT = {format:'post', formel:'auto', ziel:'expertise', ton:'profil', laenge:'mittel', gruppe:'profil', hook:'auto', cta:'frage',
+  profil:true, quelle:true, varianten:false, hooksAlt:true, kommentar:true, interview:false, kurzprompt:false, erlebnis:'', meinung:''};
 // ---------------------------------------------------------------------
 // Kategorien und Themenwelt
 // ---------------------------------------------------------------------
@@ -115,226 +164,385 @@ function alleThemen() {
   return out;
 }
 
+
 // ---------------------------------------------------------------------
 // Prompt bauen
 // ---------------------------------------------------------------------
-function promptText(t, artId = 'post', mitStil = true, p = profil()) {
-  const art = ARTEN[artId] || ARTEN.post;
-  const zeilen = [art.satz + ' ' + t.xy];
-  if (!mitStil) return zeilen[0];
-  zeilen.push('');
-  if (t.kontext) zeilen.push('Worum es geht: ' + t.kontext);
-  if (t.quelle?.name) zeilen.push('Quelle: ' + [t.quelle.name, fmtDate(t.quelle.datum), t.quelle.url].filter(Boolean).join(', ') + '. Die Quelle kommt in den ersten Kommentar, nicht in den Post.');
-  if (t.kontext || t.quelle?.name) zeilen.push('');
-  zeilen.push('So soll es sein:');
-  zeilen.push('- Für mein persönliches LinkedIn-Profil, in Ich-Form. Ich arbeite in ' + (p.rolle || 'Vertrieb und E-Commerce') + '.');
-  if (p.ueber) zeilen.push('- Über mich: ' + kuerzen(p.ueber, 300));
-  if (p.haltung) zeilen.push('- Meine Haltung: ' + kuerzen(p.haltung, 200));
-  zeilen.push('- Zielgruppe: ' + (p.zielgruppe || 'Menschen aus Handel, Vertrieb und Mittelstand') + '.');
-  zeilen.push('- Ton: ' + (p.ton || 'nahbar') + ', Leser ' + (p.anrede === 'sie' ? 'siezen' : 'duzen') + ', Emojis: ' + (p.emojis || 'wenig') + '.');
-  if (!['hooks', 'kommentar', 'umfrage'].includes(artId)) {
-    zeilen.push('- Erste Zeile höchstens 140 Zeichen, sie muss neugierig machen. Keine Floskeln wie „Gamechanger“ oder „In der heutigen Zeit“.');
-    zeilen.push('- Am Ende eine echte Frage an die Leser und 3–5 passende Hashtags. Kein Link im Text.');
+const opt = o => ({...OPT_DEFAULT, ...(o || {})});
+function ersteZeile(t, o) { return (FORMATE[o.format] || FORMATE.post).satz + ' ' + t.xy; }
+function promptText(t, o = {}, p = profil()) {
+  o = opt(o);
+  const f = FORMATE[o.format] || FORMATE.post;
+  const kopf = ersteZeile(t, o);
+  if (o.kurzprompt) return kopf;
+  const z = [kopf, ''];
+  const ctx = [];
+  if (t.kontext) ctx.push('Worum es geht: ' + t.kontext);
+  if (o.quelle && t.quelle?.name) ctx.push('Quelle: ' + [t.quelle.name, fmtDate(t.quelle.datum), t.quelle.url].filter(Boolean).join(', ') + '.');
+  if (String(o.erlebnis).trim()) ctx.push('Mein eigenes Erlebnis dazu: ' + String(o.erlebnis).trim());
+  if (String(o.meinung).trim()) ctx.push('Meine Meinung dazu: ' + String(o.meinung).trim());
+  if (ctx.length) z.push(...ctx, '');
+  const textFormat = !['hooks', 'kommentare'].includes(o.format);
+  z.push('So soll er aufgebaut sein:');
+  if (textFormat) z.push('- Aufbau: ' + (FORMELN[o.formel] || FORMELN.auto).label + '. ' + (FORMELN[o.formel] || FORMELN.auto).text);
+  for (const r of f.regeln) z.push('- ' + r);
+  z.push('- Ziel: ' + ZIELE[o.ziel][1]);
+  z.push('- Zielgruppe: ' + (o.gruppe === 'profil' ? (p.zielgruppe || GRUPPEN.handel) : GRUPPEN[o.gruppe]) + '.');
+  z.push('- Ton: ' + (o.ton === 'profil' ? (p.ton || 'nahbar') : TONE[o.ton]) + ', Leser ' + (p.anrede === 'sie' ? 'siezen' : 'duzen') + ', Emojis: ' + (p.emojis || 'wenig') + '.');
+  if (textFormat && ['post', 'bild', 'serie'].includes(o.format)) z.push('- Länge: ' + LAENGEN[o.laenge][1] + (o.format === 'serie' ? ' je Post' : '') + '.');
+  if (textFormat) {
+    z.push('- Einstieg: ' + HOOKS[o.hook] + '. Die erste Zeile hat höchstens 140 Zeichen und macht neugierig, ohne Clickbait.');
+    z.push('- Schluss: ' + CTAS[o.cta] + '.');
   }
-  for (const r of art.regeln) zeilen.push('- ' + r);
-  const phrasen = String(p.phrasen || '').trim(), tabu = String(p.tabu || '').trim();
-  if (phrasen) zeilen.push('- Typische Formulierungen von mir: ' + kuerzen(phrasen, 200));
-  if (tabu) zeilen.push('- Diese Wörter nie verwenden: ' + kuerzen(tabu, 200));
-  zeilen.push('- Erfinde keine Zahlen, Kunden oder Erlebnisse. Wo mein eigenes Beispiel fehlt, setze [Platzhalter].');
-  if (p.beispiele && String(p.beispiele).trim()) zeilen.push('', 'So klinge ich (Beispiel-Posts von mir):', kuerzen(String(p.beispiele).trim(), 1500));
-  return zeilen.join('\n');
+  if (o.profil) {
+    z.push('', 'Über mich (damit es nach mir klingt):');
+    z.push('- Ich arbeite in ' + (p.rolle || 'Vertrieb und E-Commerce') + '.');
+    if (p.ueber) z.push('- ' + kuerzen(p.ueber, 300));
+    if (p.haltung) z.push('- Meine Haltung: ' + kuerzen(p.haltung, 200));
+    const phrasen = String(p.phrasen || '').trim(), tabu = String(p.tabu || '').trim();
+    if (phrasen) z.push('- Typische Formulierungen von mir: ' + kuerzen(phrasen, 200));
+    if (tabu) z.push('- Diese Wörter nie verwenden: ' + kuerzen(tabu, 200));
+    if (p.beispiele && String(p.beispiele).trim()) z.push('- So klinge ich (Beispiel-Posts):', kuerzen(String(p.beispiele).trim(), 1500));
+  }
+  z.push('', 'Regeln:');
+  z.push('- Ich-Form, für mein persönliches Profil, kein Unternehmenston.');
+  z.push('- Keine Floskeln wie „Gamechanger“, „In der heutigen Zeit“ oder „spannende Reise“.');
+  if (textFormat) z.push('- Kein Link im Text. 3–5 passende Hashtags am Ende.');
+  z.push('- Erfinde keine Zahlen, Kunden oder Erlebnisse. Wo etwas Eigenes fehlt, setze [Platzhalter].');
+  const liefern = [];
+  if (o.varianten && textFormat) liefern.push('drei unterschiedliche Varianten (z. B. sachlich, persönlich, mutig), damit ich wählen kann');
+  if (o.hooksAlt && textFormat) liefern.push('5 alternative erste Zeilen');
+  if (o.kommentar && textFormat) liefern.push('einen ersten Kommentar' + (t.quelle?.url ? ' mit der Quelle' : '') + ', den ich direkt nach dem Posten setze');
+  if (liefern.length) z.push('', 'Liefere zusätzlich: ' + liefern.join('; ') + '.');
+  if (o.interview) z.push('', 'Wichtig: Schreib noch nicht sofort. Stell mir zuerst 3 kurze Fragen, die den Beitrag persönlicher und konkreter machen, und warte auf meine Antworten.');
+  return z.join('\n');
+}
+// Profi-Kette: fünf Schritte in einem Chat
+function kette(t, o = {}, p = profil()) {
+  o = opt(o);
+  return [
+    ['Winkel finden', 'Ich möchte auf LinkedIn über dieses Thema schreiben: ' + t.xy + (t.kontext ? '\nHintergrund: ' + t.kontext : '') + '\nSchlag mir 5 unterschiedliche Blickwinkel vor, aus denen ich als ' + (p.rolle || 'Praktiker aus Vertrieb und E-Commerce') + ' darüber schreiben könnte. Je Winkel: eine Zeile Idee und eine mögliche erste Zeile. Sag mir, welchen du nehmen würdest.'],
+    ['Entwurf schreiben', promptText(t, {...o, interview:false})],
+    ['Kritik wie ein LinkedIn-Coach', 'Prüfe den Entwurf wie ein strenger LinkedIn-Coach: Hält die erste Zeile? Ist ein klarer Gedanke drin? Klingt es nach mir oder nach KI? Wo ist es zu lang? Gib 5 konkrete Verbesserungen und dann die überarbeitete Fassung.'],
+    ['Hooks testen', 'Schreib 10 alternative erste Zeilen für den überarbeiteten Post, jede max. 140 Zeichen, in unterschiedlichen Stilen. Bewerte jede mit 1–10 für Neugier und Glaubwürdigkeit und empfiehl die beste.'],
+    ['Kommentare vorbereiten', 'Schreib einen ersten Kommentar' + (t.quelle?.url ? ' mit der Quelle ' + t.quelle.url : '') + ' und bereite Antworten auf die 5 wahrscheinlichsten Kommentare vor, inklusive eines kritischen. Kurz, freundlich, auf Augenhöhe.'],
+  ];
+}
+function wochenplan(liste, o = {}, p = profil()) {
+  const top = liste.slice(0, 5);
+  return 'Erstelle mir einen LinkedIn-Wochenplan mit ' + top.length + ' Posts zu diesen Themen:\n' + top.map((t, i) => (i + 1) + '. ' + t.xy).join('\n') +
+    '\n\nFür jeden Post: bester Wochentag und Uhrzeit, Format, Aufbau, erste Zeile und den fertigen Text (' + LAENGEN[opt(o).laenge][1] + ').' +
+    '\nAbwechslung bei Format und Aufbau, damit es nicht eintönig wird. Ich-Form, ich arbeite in ' + (p.rolle || 'Vertrieb und E-Commerce') + ', Ton ' + (p.ton || 'nahbar') + '.' +
+    '\nKeine Floskeln, keine erfundenen Zahlen oder Erlebnisse ([Platzhalter] verwenden), kein Link im Text, 3–5 Hashtags je Post.';
 }
 
 // ---------------------------------------------------------------------
-// Oberfläche
+// Oberfläche: links Themen, rechts der Prompt-Baukasten
 // ---------------------------------------------------------------------
 let api = null;
+const select = (label, werte, aktuell, onChange) => {
+  const w = el('label', null, 'lp-field');
+  w.append(el('span', label));
+  const s = el('select');
+  for (const [v, l] of werte) { const o = el('option', l); o.value = v; if (v === aktuell) o.selected = true; s.append(o); }
+  s.addEventListener('change', () => onChange(s.value));
+  w.append(s);
+  return w;
+};
+const haken = (label, wert, onChange, tipp) => {
+  const w = el('label', null, 'lp-check'); if (tipp) w.title = tipp;
+  const c = el('input'); c.type = 'checkbox'; c.checked = !!wert;
+  c.addEventListener('change', () => onChange(c.checked));
+  w.append(c, el('span', label));
+  return w;
+};
+
 function build() {
   const root = document.getElementById('lp-app');
   if (!root) return;
-  const st = {kat:'heute', art:'post', mitStil:true, merk:[], used:{}, ...store.get(KEY, {})};
+  const gespeichert = store.get(KEY, {});
+  const st = {kat:'heute', merk:[], used:{}, wahl:null, ...gespeichert, o:opt(gespeichert.o)};
   if (!KAT_LABEL[st.kat]) st.kat = 'heute';
-  if (!ARTEN[st.art]) st.art = 'post';
-  const save = () => store.set(KEY, {kat:st.kat, art:st.art, mitStil:st.mitStil, merk:st.merk.slice(-300), used:st.used});
-  let suche = '', limit = 24, ai = null, themen = [];
+  const save = () => store.set(KEY, {kat:st.kat, merk:st.merk.slice(-300), used:st.used, o:{...st.o, erlebnis:'', meinung:''}, wahl:st.wahl});
+  let suche = '', limit = 30, ai = null, themen = [], aktuell = null, gewaehlt = false;
 
-  const tod = el('div', null, 'lp-today');
-  const ctrl = el('div', null, 'box lp-ctrl');
-  const feedBox = el('div', null, 'lp-feed');
-  const more = el('button', 'Mehr Prompts laden', 'lab-btn lp-more'); more.type = 'button';
-  root.append(tod, ctrl, feedBox, more);
+  // Grundgerüst
+  const today = el('div', null, 'lp-banner');
+  const grid = el('div', null, 'lp-grid');
+  const liste = el('section', null, 'box lp-list'); liste.setAttribute('aria-label', 'Themen');
+  const bau = el('section', null, 'box lp-build'); bau.setAttribute('aria-label', 'Dein Prompt');
+  grid.append(liste, bau);
+  root.append(today, grid);
 
-  // Steuerung
+  // ----- Themenliste -----
+  const lHead = el('div', null, 'lp-step'); lHead.append(el('b', '1'), el('span', 'Thema wählen'));
   const find = el('div', null, 'lp-find');
   const input = el('input'); input.type = 'search'; input.placeholder = 'Eigenes Thema eintippen oder suchen …'; input.setAttribute('aria-label', 'Eigenes Thema oder Suche');
-  const zufall = el('button', '🎲 Überrasch mich', 'lab-btn ghost'); zufall.type = 'button';
+  const zufall = el('button', '🎲', 'lab-btn ghost lp-dice'); zufall.type = 'button'; zufall.title = 'Zufälliges Thema'; zufall.setAttribute('aria-label', 'Zufälliges Thema');
   find.append(input, zufall);
-  const artRow = el('div', null, 'lp-arten'); artRow.setAttribute('role', 'group'); artRow.setAttribute('aria-label', 'Art des Beitrags');
-  const optRow = el('div', null, 'lp-opt');
-  const stilLbl = el('label', null, 'lp-switch');
-  const stilCb = el('input'); stilCb.type = 'checkbox'; stilCb.checked = st.mitStil;
-  stilLbl.append(stilCb, el('span', 'Passend zu mir (Stil, Rolle, Regeln anhängen)'));
-  const profBtn = el('button', 'Profil bearbeiten', 'lp-link'); profBtn.type = 'button';
-  optRow.append(stilLbl, profBtn);
   const katRow = el('div', null, 'sk-tabs lp-kats');
-  ctrl.append(find, artRow, optRow, katRow);
+  const info = el('p', '', 'lp-info');
+  const rows = el('div', null, 'lp-rows');
+  const more = el('button', 'Mehr Themen', 'lab-btn ghost lp-more'); more.type = 'button';
+  liste.append(lHead, find, katRow, info, rows, more);
 
-  stilCb.addEventListener('change', () => { st.mitStil = stilCb.checked; save(); renderFeed(); renderToday(); });
-  profBtn.addEventListener('click', () => {
-    const d = document.getElementById('li-profi'); if (d) d.open = true;
-    setTimeout(() => { const p = document.querySelector('#li-app .li-prof'); p?.querySelector('details')?.setAttribute('open', ''); p?.scrollIntoView({behavior:'smooth', block:'start'}); }, 50);
-  });
-  input.addEventListener('input', () => { suche = input.value.trim(); limit = 24; renderFeed(); renderKats(); });
-  zufall.addEventListener('click', () => {
-    const pool = themen.filter(t => !st.used[t.id]);
-    const t = (pool.length ? pool : themen)[Math.floor(Math.random() * (pool.length || themen.length))];
-    if (t) { suche = ''; input.value = ''; showSingle(t); }
-  });
-  more.addEventListener('click', () => { limit += 24; renderFeed(); });
+  input.addEventListener('input', () => { suche = input.value.trim(); limit = 30; renderKats(); renderRows(); });
+  input.addEventListener('keydown', e => { if (e.key === 'Enter' && suche) { waehle({id:'c-' + hashId(suche), kats:['eigen'], xy:suche, kontext:'', art:'eigen'}, true); } });
+  zufall.addEventListener('click', () => { const pool = themen.filter(t => !st.used[t.id]); const t = pool[Math.floor(Math.random() * pool.length)]; if (t) waehle(t, true); });
+  more.addEventListener('click', () => { limit += 30; renderRows(); });
 
-  function renderArten() {
-    artRow.replaceChildren(...Object.entries(ARTEN).map(([id, a]) => {
-      const b = el('button', a.label, 'lp-art' + (st.art === id ? ' on' : '')); b.type = 'button'; b.setAttribute('aria-pressed', String(st.art === id));
-      b.addEventListener('click', () => { st.art = id; save(); renderArten(); renderFeed(); renderToday(); });
-      return b;
-    }));
-  }
   const imKat = (t, k) => k === 'alle' ? true : k === 'merk' ? st.merk.includes(t.id) : t.kats.includes(k);
+  const sortiert = list => [...list].sort((a, b) => (b.datum ? 1 : 0) - (a.datum ? 1 : 0) || String(b.datum || '').localeCompare(String(a.datum || '')) || (b.hot === true) - (a.hot === true));
+  function auswahl() {
+    if (suche) { const q = suche.toLowerCase(); return sortiert(themen.filter(t => (t.xy + ' ' + t.kontext).toLowerCase().includes(q))); }
+    return sortiert(themen.filter(t => imKat(t, st.kat)));
+  }
   function renderKats() {
     katRow.replaceChildren(...KATS.map(([id, label]) => {
       const n = themen.filter(t => imKat(t, id)).length;
       if (!n && !['heute', 'merk'].includes(id)) return null;
       const b = el('button', null, 'sk-tab' + (st.kat === id && !suche ? ' on' : '')); b.type = 'button';
       b.append(el('span', label), el('b', String(n)));
-      b.addEventListener('click', () => { st.kat = id; suche = ''; input.value = ''; limit = 24; save(); renderKats(); renderFeed(); });
+      b.addEventListener('click', () => { st.kat = id; suche = ''; input.value = ''; limit = 30; save(); renderKats(); renderRows(); });
       return b;
     }).filter(Boolean));
   }
-  function sortiert(list) {
-    return [...list].sort((a, b) => (b.datum ? 1 : 0) - (a.datum ? 1 : 0) || String(b.datum || '').localeCompare(String(a.datum || '')) || (b.hot === true) - (a.hot === true));
-  }
-  function auswahl() {
-    if (suche) {
-      const q = suche.toLowerCase();
-      const treffer = themen.filter(t => (t.xy + ' ' + t.kontext).toLowerCase().includes(q));
-      return [{id:'c-' + hashId(suche), kats:['eigen'], xy:suche, kontext:'', art:'eigen'}, ...sortiert(treffer)];
-    }
-    return sortiert(themen.filter(t => imKat(t, st.kat)));
-  }
-
-  async function kopieren(text, btn) {
-    const label = btn.textContent;
-    try { await navigator.clipboard.writeText(text); btn.textContent = 'Kopiert ✓'; return true; }
-    catch { btn.textContent = 'Kopieren nicht möglich – Text markieren'; return false; }
-    finally { setTimeout(() => { btn.textContent = label; }, 2000); }
-  }
-  function markUsed(t, card) { st.used[t.id] = new Date().toISOString().slice(0, 10); save(); card.classList.add('used'); }
-
-  function card(t, gross = false) {
-    const c = el('article', null, 'lp-card' + (gross ? ' big' : '') + (st.used[t.id] ? ' used' : ''));
-    const meta = el('div', null, 'lp-meta');
-    const k = t.art === 'eigen' ? 'Dein Thema' : KAT_LABEL[t.kats.find(x => x !== 'heute' && x !== 'news') || t.kats[0]] || '';
-    meta.append(el('span', k, 'lp-kat'));
-    if (t.datum && tageAlt(t.datum) <= 2) meta.append(el('span', 'Neu', 'lp-badge neu'));
-    if (t.hot) meta.append(el('span', 'Heiß', 'lp-badge hot'));
-    if (t.quelle?.name) meta.append(el('small', t.quelle.name + (t.quelle.datum ? ' · ' + fmtDate(t.quelle.datum) : '')));
-    if (st.used[t.id]) meta.append(el('small', '✓ verwendet ' + fmtDate(st.used[t.id]), 'lp-used'));
+  function row(t) {
+    const r = el('div', null, 'lp-row' + (aktuell?.id === t.id ? ' on' : '') + (st.used[t.id] ? ' used' : ''));
+    const k = t.kats.find(x => x !== 'heute' && x !== 'news') || t.kats[0];
+    r.dataset.kat = k;
+    const main = el('button', null, 'lp-row-main'); main.type = 'button';
+    const meta = el('span', null, 'lp-row-meta');
+    meta.append(el('i', KAT_LABEL[k] || 'Dein Thema'));
+    if (t.datum && tageAlt(t.datum) <= 2) meta.append(el('em', 'Neu', 'lp-badge neu'));
+    if (t.hot) meta.append(el('em', 'Heiß', 'lp-badge hot'));
+    if (t.quelle?.name) meta.append(document.createTextNode(t.quelle.name + (t.quelle.datum ? ' · ' + fmtDate(t.quelle.datum) : '')));
+    if (st.used[t.id]) meta.append(el('em', '✓ verwendet', 'lp-usedmark'));
+    main.append(meta, el('b', t.xy));
+    main.addEventListener('click', () => waehle(t, true));
     const merk = el('button', st.merk.includes(t.id) ? '★' : '☆', 'lp-merk'); merk.type = 'button'; merk.setAttribute('aria-label', 'Merken');
     merk.addEventListener('click', () => { st.merk = st.merk.includes(t.id) ? st.merk.filter(x => x !== t.id) : [...st.merk, t.id]; save(); merk.textContent = st.merk.includes(t.id) ? '★' : '☆'; renderKats(); });
-    meta.append(merk);
-    const art = ARTEN[st.art];
-    const q = el('p', null, 'lp-prompt');
-    q.append(el('span', art.satz + ' ', 'lp-satz'), el('b', t.xy));
-    c.append(meta, q);
-    if (t.kontext && gross) c.append(el('p', kuerzen(t.kontext, 260), 'lp-kontext'));
-    const voll = el('pre', null, 'lp-voll'); voll.hidden = true;
-    const out = el('div', null, 'lp-out'); out.hidden = true;
-    const btns = el('div', null, 'lp-btns');
-    const kop = el('button', 'Prompt kopieren', 'lab-btn'); kop.type = 'button';
-    kop.addEventListener('click', async () => { if (await kopieren(promptText(t, st.art, st.mitStil), kop)) markUsed(t, c); else { voll.textContent = promptText(t, st.art, st.mitStil); voll.hidden = false; } });
-    btns.append(kop);
-    if (ai) {
-      const go = el('button', '✨ Jetzt schreiben', 'lab-btn lp-ai'); go.type = 'button';
-      go.addEventListener('click', () => schreiben(t, out, go, c));
-      btns.append(go);
-    } else {
-      for (const [name, url] of [['Claude', 'https://claude.ai/new'], ['ChatGPT', 'https://chatgpt.com/']]) {
-        const a = el('a', 'Kopieren & ' + name + ' ↗', 'lab-btn ghost'); a.href = url; a.target = '_blank'; a.rel = 'noopener';
-        a.addEventListener('click', () => { navigator.clipboard?.writeText(promptText(t, st.art, st.mitStil)).then(() => markUsed(t, c)).catch(() => {}); });
-        btns.append(a);
-      }
-    }
-    const zeig = el('button', 'Ganzen Prompt zeigen', 'lp-link'); zeig.type = 'button';
-    zeig.addEventListener('click', () => { voll.hidden = !voll.hidden; voll.textContent = promptText(t, st.art, st.mitStil); zeig.textContent = voll.hidden ? 'Ganzen Prompt zeigen' : 'Prompt ausblenden'; });
-    btns.append(zeig);
-    c.append(btns, voll, out);
-    return c;
+    r.append(main, merk);
+    return r;
+  }
+  function renderRows() {
+    const list = auswahl();
+    const eigen = suche ? [{id:'c-' + hashId(suche), kats:['eigen'], xy:suche, kontext:'', art:'eigen'}] : [];
+    info.textContent = suche ? (list.length + ' passende Themen. Oder dein eigenes Thema verwenden:') : list.length + ' Themen · tippe eins an, rechts entsteht dein Prompt';
+    rows.replaceChildren(...[...eigen, ...list.slice(0, limit)].map(row));
+    if (!list.length && !suche) rows.append(el('p', st.kat === 'merk' ? 'Noch nichts gemerkt. Tippe auf ☆ neben einem Thema.' : 'Heute noch keine neuen Meldungen. Schau in „KI-News“ oder „Alle“.', 'lab-hint'));
+    more.hidden = list.length <= limit;
   }
 
-  async function schreiben(t, out, btn, c) {
-    out.hidden = false;
-    const pre = el('div', 'Claude schreibt …', 'lp-text');
+  // ----- Baukasten -----
+  const bHead = el('div', null, 'lp-step'); bHead.append(el('b', '2'), el('span', 'Prompt bauen'));
+  const thema = el('div', null, 'lp-thema');
+  const rezepte = el('div', null, 'lp-rezepte');
+  const formate = el('div', null, 'lp-formate'); formate.setAttribute('role', 'group'); formate.setAttribute('aria-label', 'Format');
+  const formelBox = el('div', null, 'lp-formel');
+  const fein = el('details', null, 'lp-fein');
+  fein.open = !matchMedia('(max-width: 979px)').matches;
+  const feinSum = el('summary');
+  const felder = el('div', null, 'lp-felder');
+  const persoenlich = el('details', null, 'lp-pers');
+  const extras = el('div', null, 'lp-extras');
+  const pHead = el('div', null, 'lp-step'); pHead.append(el('b', '3'), el('span', 'Kopieren oder schreiben lassen'));
+  const vorschau = el('div', null, 'lp-preview');
+  const voll = el('div', null, 'lp-preview');
+  const dock = el('div', null, 'lp-dock');
+  const aktionen = el('div', null, 'lp-btns');
+  const ausgabe = el('div', null, 'lp-out'); ausgabe.hidden = true;
+  const profi = el('details', null, 'lp-profi');
+  dock.append(aktionen);
+  bau.append(bHead, thema, el('span', 'Schnellrezepte', 'lp-lbl'), rezepte, el('span', 'Format', 'lp-lbl'), formate, el('span', 'Aufbau', 'lp-lbl'), formelBox, fein, pHead, vorschau, voll, ausgabe, profi, dock);
+
+  fein.append(feinSum, felder, persoenlich, extras);
+  const setze = patch => { Object.assign(st.o, patch); save(); renderBau(); };
+  function renderBau() {
+    const o = st.o;
+    // Thema
+    thema.replaceChildren();
+    if (aktuell) {
+      const m = el('small', (KAT_LABEL[aktuell.kats.find(x => x !== 'heute' && x !== 'news') || aktuell.kats[0]] || 'Dein Thema') + (aktuell.quelle?.name ? ' · ' + aktuell.quelle.name + (aktuell.quelle.datum ? ' · ' + fmtDate(aktuell.quelle.datum) : '') : ''));
+      thema.append(m, el('b', aktuell.xy));
+      if (aktuell.kontext) thema.append(el('p', kuerzen(aktuell.kontext, 220)));
+      const links = el('div', null, 'lp-thema-links');
+      if (aktuell.quelle?.url) { const a = el('a', 'Quelle öffnen ↗'); a.href = aktuell.quelle.url; a.target = '_blank'; a.rel = 'noopener'; links.append(a); }
+      const wechsel = el('button', 'Anderes Thema wählen ↓', 'lp-link'); wechsel.type = 'button';
+      wechsel.addEventListener('click', () => liste.scrollIntoView({behavior:'smooth', block:'start'}));
+      links.append(wechsel); thema.append(links);
+    } else thema.append(el('p', 'Wähle links ein Thema oder tippe ein eigenes ein.', 'lab-hint'));
+    // Rezepte
+    rezepte.replaceChildren(...Object.entries(REZEPTE).map(([id, r]) => {
+      const aktiv = Object.entries(r.o).every(([k, v]) => o[k] === v);
+      const b = el('button', r.label, 'lp-chip' + (aktiv ? ' on' : '')); b.type = 'button';
+      b.addEventListener('click', () => setze(r.o));
+      return b;
+    }));
+    // Formate
+    formate.replaceChildren(...Object.entries(FORMATE).map(([id, f]) => {
+      const b = el('button', f.label, 'lp-chip' + (o.format === id ? ' on' : '')); b.type = 'button'; b.setAttribute('aria-pressed', String(o.format === id));
+      b.addEventListener('click', () => setze({format:id}));
+      return b;
+    }));
+    // Formel
+    const fs = select('Aufbau', Object.entries(FORMELN).map(([k, v]) => [k, v.label]), o.formel, v => setze({formel:v}));
+    fs.querySelector('span').remove();
+    formelBox.replaceChildren(fs, el('small', FORMELN[o.formel].text));
+    // Feinschliff
+    felder.replaceChildren(
+      select('Ziel', Object.entries(ZIELE).map(([k, v]) => [k, v[0]]), o.ziel, v => setze({ziel:v})),
+      select('Ton', Object.entries(TONE).map(([k, v]) => [k, v[0].toUpperCase() + v.slice(1)]), o.ton, v => setze({ton:v})),
+      select('Länge', Object.entries(LAENGEN).map(([k, v]) => [k, v[0] + ' · ' + v[1]]), o.laenge, v => setze({laenge:v})),
+      select('Zielgruppe', Object.entries(GRUPPEN).map(([k, v]) => [k, v[0].toUpperCase() + v.slice(1)]), o.gruppe, v => setze({gruppe:v})),
+      select('Einstieg', Object.entries(HOOKS).map(([k, v]) => [k, v[0].toUpperCase() + v.slice(1)]), o.hook, v => setze({hook:v})),
+      select('Schluss', Object.entries(CTAS).map(([k, v]) => [k, v[0].toUpperCase() + v.slice(1)]), o.cta, v => setze({cta:v})),
+    );
+    feinSum.textContent = 'Feinschliff · ' + [ZIELE[o.ziel][0], LAENGEN[o.laenge][0], o.ton === 'profil' ? 'Ton aus Profil' : TONE[o.ton].split(' ')[0]].join(' · ');
+    // Persönlich machen
+    if (!persoenlich.dataset.built) {
+      persoenlich.dataset.built = '1';
+      const sum = el('summary', 'Persönlich machen: dein Erlebnis und deine Meinung (optional)');
+      const e = el('textarea'); e.rows = 2; e.placeholder = 'Dein Erlebnis oder Beispiel, z. B. „Letzte Woche hat ein Kunde …“'; e.setAttribute('aria-label', 'Dein Erlebnis');
+      const m = el('textarea'); m.rows = 2; m.placeholder = 'Deine Meinung in einem Satz'; m.setAttribute('aria-label', 'Deine Meinung');
+      e.addEventListener('input', () => { st.o.erlebnis = e.value; renderVorschau(); });
+      m.addEventListener('input', () => { st.o.meinung = m.value; renderVorschau(); });
+      persoenlich.append(sum, e, m);
+    }
+    // Extras
+    extras.replaceChildren(
+      haken('Passend zu mir', o.profil, v => setze({profil:v}), 'Rolle, Haltung, Formulierungen und Beispiel-Posts aus deinem Profil anhängen'),
+      haken('Quelle mitgeben', o.quelle, v => setze({quelle:v})),
+      haken('3 Varianten', o.varianten, v => setze({varianten:v})),
+      haken('5 Hook-Alternativen', o.hooksAlt, v => setze({hooksAlt:v})),
+      haken('Ersten Kommentar', o.kommentar, v => setze({kommentar:v})),
+      haken('Erst 3 Fragen an mich', o.interview, v => setze({interview:v}), 'Claude fragt zuerst nach, damit der Post persönlicher wird'),
+      haken('Nur die eine Zeile', o.kurzprompt, v => setze({kurzprompt:v}), 'Nur „Erstelle mir … zum Thema: …“ ohne Zusätze'),
+    );
+    renderVorschau();
+    renderAktionen();
+    renderProfi();
+  }
+  function renderVorschau() {
+    vorschau.replaceChildren(); voll.replaceChildren();
+    if (!aktuell) return;
+    const text = promptText(aktuell, st.o);
+    const [erste, ...rest] = text.split('\n');
+    const h = el('p', null, 'lp-first'); h.append(el('span', erste.slice(0, erste.length - aktuell.xy.length)), el('b', aktuell.xy));
+    vorschau.append(h);
+    if (rest.join('').trim()) {
+      const d = el('details', null, 'lp-full');
+      d.append(el('summary', 'Ganzen Prompt ansehen · ' + text.length.toLocaleString('de-DE') + ' Zeichen'), el('pre', rest.join('\n').trim()));
+      voll.append(d);
+    }
+  }
+  async function kopieren(text, btn) {
+    const label = btn.textContent;
+    try { await navigator.clipboard.writeText(text); btn.textContent = 'Kopiert ✓'; markUsed(); return true; }
+    catch { btn.textContent = 'Bitte im Prompt markieren und kopieren'; voll.querySelector('details')?.setAttribute('open', ''); return false; }
+    finally { setTimeout(() => { btn.textContent = label; }, 2000); }
+  }
+  function markUsed() { if (!aktuell) return; st.used[aktuell.id] = new Date().toISOString().slice(0, 10); save(); renderRows(); }
+  function renderAktionen() {
+    aktionen.replaceChildren();
+    if (!aktuell) return;
+    const kop = el('button', 'Prompt kopieren', 'lab-btn lp-primary'); kop.type = 'button';
+    kop.addEventListener('click', () => kopieren(promptText(aktuell, st.o), kop));
+    aktionen.append(kop);
+    if (ai) {
+      const go = el('button', '✨ Claude schreibt ihn jetzt', 'lab-btn lp-ai'); go.type = 'button';
+      go.addEventListener('click', () => schreiben(go));
+      aktionen.append(go);
+    }
+    for (const [name, url] of [['Claude', 'https://claude.ai/new'], ['ChatGPT', 'https://chatgpt.com/']]) {
+      const a = el('a', name + ' ↗', 'lab-btn ghost'); a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.title = 'Kopiert den Prompt und öffnet ' + name;
+      a.addEventListener('click', () => { navigator.clipboard?.writeText(promptText(aktuell, st.o)).then(markUsed).catch(() => {}); });
+      aktionen.append(a);
+    }
+  }
+  function renderProfi() {
+    profi.replaceChildren();
+    if (!aktuell) return;
+    profi.append(el('summary', 'Profi-Kette: in 5 Schritten zum perfekten Post'));
+    profi.append(el('p', 'Alle Schritte nacheinander im selben Chat einfügen. So entsteht der Post wie mit einem Coach: Winkel, Entwurf, Kritik, Hooks, Kommentare.', 'lp-sub'));
+    kette(aktuell, st.o).forEach(([titel, text], i) => {
+      const s = el('div', null, 'lp-kette');
+      const b = el('button', 'Kopieren', 'lab-btn ghost'); b.type = 'button';
+      b.addEventListener('click', () => kopieren(text, b));
+      const k = el('div'); k.append(el('b', (i + 1) + '. ' + titel), el('small', kuerzen(text.split('\n')[0], 110)));
+      s.append(k, b);
+      profi.append(s);
+    });
+    const plan = el('button', 'Wochenplan-Prompt: 5 Posts aus „' + (suche ? 'deiner Suche' : KAT_LABEL[st.kat]) + '“ kopieren', 'lab-btn ghost lp-plan'); plan.type = 'button';
+    plan.addEventListener('click', () => { const l = auswahl(); if (l.length) kopieren(wochenplan(l, st.o), plan); });
+    profi.append(plan);
+  }
+  async function schreiben(btn) {
+    ausgabe.hidden = false;
+    const box = el('div', 'Claude schreibt …', 'lp-text');
     const row = el('div', null, 'lp-btns');
-    out.replaceChildren(pre, row);
+    ausgabe.replaceChildren(box, row);
     btn.disabled = true;
     try {
-      const prompt = promptText(t, st.art, true) + '\n\nAntworte nur mit dem fertigen Text, ohne Vorbemerkung.';
-      const r = await ai(prompt, {cache:false, onText:({text}) => { pre.textContent = text; }});
-      pre.textContent = r.text;
-      markUsed(t, c);
-      const k = el('button', 'Text kopieren', 'lab-btn'); k.type = 'button'; k.addEventListener('click', () => kopieren(pre.textContent, k));
-      const n = el('button', 'Neue Variante', 'lab-btn ghost'); n.type = 'button'; n.addEventListener('click', () => schreiben(t, out, btn, c));
+      const r = await ai(promptText(aktuell, {...st.o, interview:false}) + '\n\nAntworte direkt mit dem Ergebnis, ohne Vorbemerkung.', {cache:false, onText:({text}) => { box.textContent = text; }});
+      box.textContent = r.text;
+      markUsed();
+      const k = el('button', 'Text kopieren', 'lab-btn'); k.type = 'button'; k.addEventListener('click', () => kopieren(box.textContent, k));
+      const n = el('button', 'Neue Variante', 'lab-btn ghost'); n.type = 'button'; n.addEventListener('click', () => schreiben(btn));
       row.append(k, n);
     } catch (e) {
-      pre.textContent = e?.code === 'rate_limited' ? 'Gerade zu viele Anfragen. Bitte gleich nochmal versuchen.' : e?.code === 'not_granted' ? 'Claude darf hier nicht schreiben. Prompt kopieren und im Chat einfügen.' : 'Das hat nicht geklappt. Prompt kopieren und im Chat einfügen.';
+      box.textContent = e?.code === 'rate_limited' ? 'Gerade zu viele Anfragen. Bitte gleich nochmal versuchen.' : 'Das hat nicht geklappt. Kopiere den Prompt und füge ihn im Chat ein.';
     } finally { btn.disabled = false; }
   }
 
-  function showSingle(t) {
-    feedBox.replaceChildren(card(t, true));
-    more.hidden = true;
-    feedBox.scrollIntoView({behavior:'smooth', block:'start'});
-  }
-  function renderFeed() {
-    const list = auswahl();
-    feedBox.replaceChildren(...list.slice(0, limit).map((t, i) => card(t, suche && i === 0)));
-    if (!list.length) feedBox.append(el('p', st.kat === 'merk' ? 'Noch nichts gemerkt. Tippe auf ☆ bei einem Prompt.' : st.kat === 'heute' ? 'Heute noch keine neuen Meldungen. Schau in „KI-News“ oder „Alle“.' : 'Keine Prompts gefunden.', 'lab-hint'));
-    more.hidden = list.length <= limit;
+  function waehle(t, scroll) {
+    aktuell = t; st.wahl = t.id; gewaehlt = true; save();
+    renderRows(); renderBau();
+    ausgabe.hidden = true;
+    if (scroll && matchMedia('(max-width: 979px)').matches) bau.scrollIntoView({behavior:'smooth', block:'start'});
   }
   function tagesThema() {
     const frisch = themen.filter(t => t.art === 'news' && t.datum && tageAlt(t.datum) <= 2 && !st.used[t.id]);
-    const heiss = frisch.find(t => t.hot) || frisch[0];
-    if (heiss) return heiss;
-    const ever = themen.filter(t => t.art === 'thema');
-    return ever[Math.floor(Date.now() / 864e5) % (ever.length || 1)];
+    return frisch.find(t => t.hot) || frisch[0] || themen.filter(t => t.art === 'thema')[Math.floor(Date.now() / 864e5) % Math.max(1, themen.filter(t => t.art === 'thema').length)];
   }
   function renderToday() {
     const t = tagesThema();
-    tod.replaceChildren();
+    today.replaceChildren();
     if (!t) return;
-    tod.append(el('span', 'Prompt des Tages', 'lp-today-tag'), card(t, true));
+    const b = el('button', null, 'lp-banner-btn'); b.type = 'button';
+    b.append(el('span', 'Prompt des Tages', 'lp-today-tag'), el('b', t.xy), el('i', 'Übernehmen →'));
+    b.addEventListener('click', () => waehle(t, true));
+    today.append(b);
   }
-  function refresh() { themen = alleThemen(); renderKats(); renderFeed(); renderToday(); document.dispatchEvent(new CustomEvent('kompass:labs')); }
+  function refresh() {
+    themen = alleThemen();
+    if (!gewaehlt) aktuell = themen.find(t => t.id === st.wahl) || tagesThema() || null;
+    renderKats(); renderRows(); renderToday(); renderBau();
+    document.dispatchEvent(new CustomEvent('kompass:labs'));
+  }
 
-  renderArten(); refresh();
+  refresh();
   document.addEventListener('kompass:radar', refresh);
   document.addEventListener('kompass:feeds', refresh);
   document.addEventListener('kompass:skills', refresh);
-  document.addEventListener('kompass:page', e => { if (e.detail?.page === 'vertrieb') { window.kompassRadar?.loadFeeds?.(); refresh(); } });
+  document.addEventListener('kompass:page', e => { if (e.detail?.page === 'vertrieb') window.kompassRadar?.loadFeeds?.(); });
   if (location.hash === '#vertrieb') setTimeout(() => window.kompassRadar?.loadFeeds?.(), 800);
-  window.addEventListener('storage', e => { if (e.key === 'kompass-linkedin-profil') renderFeed(); });
-  if (window.claude?.use) Promise.resolve(window.claude.use('sample')).then(fn => { if (typeof fn === 'function') { ai = fn; renderFeed(); renderToday(); } }).catch(() => {});
+  window.addEventListener('storage', e => { if (e.key === 'kompass-linkedin-profil') renderVorschau(); });
+  if (window.claude?.use) Promise.resolve(window.claude.use('sample')).then(fn => { if (typeof fn === 'function') { ai = fn; renderAktionen(); } }).catch(() => {});
 
   api = {
     thema(xy) {
       document.querySelector('.tabs [data-tab="vertrieb"]')?.click();
-      setTimeout(() => { input.value = xy; suche = xy; limit = 24; renderKats(); renderFeed(); feedBox.scrollIntoView({behavior:'smooth', block:'start'}); }, 80);
+      setTimeout(() => {
+        const t = themen.find(x => x.xy === xy) || {id:'c-' + hashId(xy), kats:['eigen'], xy, kontext:'', art:'eigen'};
+        waehle(t, false);
+        bau.scrollIntoView({behavior:'smooth', block:'start'});
+      }, 80);
     },
-    count:() => themen.length,
   };
 }
 
-const stats = () => { const st = store.get(KEY, {}); const t = alleThemen(); return [[t.length, 'Prompts'], [t.filter(x => x.kats.includes('heute')).length, 'heute neu'], [Object.keys(st.used || {}).length, 'verwendet']]; };
-window.kompassPrompts = {ARTEN, KATS, WELT, SERIEN, promptText, alleThemen, bibliothek, stats, thema:xy => api?.thema(xy)};
+const stats = () => { const st = store.get(KEY, {}); const t = alleThemen(); return [[t.length, 'Themen'], [Object.keys(FORMELN).length * Object.keys(FORMATE).length, 'Prompt-Kombis'], [Object.keys(st.used || {}).length, 'verwendet']]; };
+window.kompassPrompts = {FORMATE, FORMELN, ZIELE, TONE, LAENGEN, GRUPPEN, HOOKS, CTAS, REZEPTE, OPT_DEFAULT, KATS, WELT, SERIEN, promptText, kette, wochenplan, alleThemen, bibliothek, stats, thema:xy => api?.thema(xy)};
 build();
 })();

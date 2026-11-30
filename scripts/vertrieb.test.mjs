@@ -127,9 +127,9 @@ test('Skill-Baukasten erzeugt gültige SKILL.md', async () => {
 });
 
 // ---------- LinkedIn-Prompts ----------
-test('LinkedIn-Prompts: Muster „Erstelle mir einen LinkedIn-Post zum Thema …“ und viele Themen', async () => {
+test('LinkedIn-Prompts: Muster „Erstelle mir … zum Thema …“, viele Themen, alle Bausteine', async () => {
   const w = await load('linkedin.js');
-  const sandbox = {window:w, document:{getElementById:() => null, dispatchEvent() {}, addEventListener() {}, querySelector:() => null}, localStorage:{getItem:() => null, setItem() {}}, CustomEvent:class {}, location:{hash:''}, addEventListener() {}};
+  const sandbox = {window:w, document:{getElementById:() => null, dispatchEvent() {}, addEventListener() {}, querySelector:() => null}, localStorage:{getItem:() => null, setItem() {}}, CustomEvent:class {}, location:{hash:''}, addEventListener() {}, matchMedia:() => ({matches:false})};
   vm.createContext(sandbox);
   vm.runInContext(await readFile(new URL('../app/prompts.js', import.meta.url), 'utf8'), sandbox);
   const P = w.kompassPrompts;
@@ -137,11 +137,19 @@ test('LinkedIn-Prompts: Muster „Erstelle mir einen LinkedIn-Post zum Thema …
   assert.ok(themen.length >= 200, 'nur ' + themen.length + ' Themen');
   assert.equal(new Set(themen.map(t => t.id)).size, themen.length, 'doppelte Themen');
   const t = {id:'x', kats:['news'], xy:'KI-Agenten kaufen jetzt ein', kontext:'Kurzinfo.', quelle:{name:'Quelle', datum:'2026-11-30', url:'https://example.org/a'}};
-  assert.equal(P.promptText(t, 'post', false), 'Erstelle mir einen LinkedIn-Post zum Thema: KI-Agenten kaufen jetzt ein');
-  const voll = P.promptText(t, 'post', true, {rolle:'Vertrieb', ton:'nahbar', anrede:'du'});
+  assert.equal(P.promptText(t, {kurzprompt:true}), 'Erstelle mir einen LinkedIn-Post zum Thema: KI-Agenten kaufen jetzt ein');
+  const voll = P.promptText(t, {}, {rolle:'Vertrieb', ton:'nahbar', anrede:'du'});
   assert.match(voll, /^Erstelle mir einen LinkedIn-Post zum Thema: KI-Agenten/);
-  assert.match(voll, /ersten Kommentar/);
   assert.match(voll, /Ich-Form/);
-  for (const art of Object.keys(P.ARTEN)) assert.match(P.promptText(t, art, true, {}), /zum Thema/);
-  assert.doesNotMatch(voll, /undefined/);
+  assert.match(voll, /ersten Kommentar mit der Quelle/);
+  // Jede Kombination aus Format und Aufbau ergibt einen sauberen Prompt
+  for (const f of Object.keys(P.FORMATE)) for (const a of Object.keys(P.FORMELN)) {
+    const x = P.promptText(t, {format:f, formel:a, varianten:true, interview:true, erlebnis:'Kunde fragte', meinung:'Wichtig'}, {});
+    assert.match(x, /zum Thema: KI-Agenten/);
+    assert.doesNotMatch(x, /undefined|\[object/);
+  }
+  for (const r of Object.values(P.REZEPTE)) for (const [k, v] of Object.entries(r.o)) assert.ok(k in P.OPT_DEFAULT, 'unbekannter Baustein ' + k);
+  const k = P.kette(t, {}, {});
+  assert.equal(k.length, 5);
+  assert.match(P.wochenplan([t, t], {}, {}), /^Erstelle mir einen LinkedIn-Wochenplan mit 2 Posts/);
 });
