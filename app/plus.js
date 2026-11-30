@@ -128,7 +128,7 @@ const starTargets = [
     const card = btn.closest('.card');
     return {titel:card?.querySelector('h3')?.textContent || 'Radar-Meldung', quelle:'Radar', text:btn.parentElement.querySelector('.praxis-prompt')?.textContent};
   }},
-  {sel:'.lab-copy-head .lab-btn', entry:btn => {
+  {sel:'.lab-copy:not(.no-star) .lab-copy-head .lab-btn:not(.ghost)', entry:btn => {
     const box = btn.closest('.lab-copy'), sec = btn.closest('.section');
     return {titel:box.querySelector('.lab-copy-head b')?.textContent || 'Labor', quelle:sec?.querySelector('.zone-tag, .kicker')?.textContent || 'Labor', text:box.querySelector('pre')?.textContent};
   }},
@@ -439,11 +439,11 @@ const FELDER = [
       ['Wie vollständig sind eure Produktdaten für KI-Assistenten (Größe, Akku, Motor, Preis, Lieferzeit)?', ['Lückenhaft', 'Bei Top-Produkten', 'Bei den meisten', 'Vollständig + strukturierte Daten']],
       ['Prüft ihr, wie euer Shop in ChatGPT, Gemini & Co. erscheint?', ['Nie', 'Einmal probiert', 'Ab und zu', 'Monatlich mit festen Fragen']]],
     schritte:['Drei Top-Seller im Produktseiten-Check prüfen und die größten Lücken schließen.', 'Die 20 wichtigsten Produktseiten auf 80+ Punkte bringen und strukturierte Daten mit der Shop-Entwicklung einplanen.', 'Feste Testfragen („Welches E-Bike für 1,85 m und 60 km Pendelweg?“) monatlich in drei Assistenten stellen und Ergebnisse festhalten.', 'Neue Produkte nur mit vollständigen Angaben anlegen und den Check als festen Schritt im Ablauf verankern.']},
-  {key:'erp', name:'ERP & Daten', kurz:'ERP', page:'workflows', pageLabel:'KI-Teams & ERP',
+  {key:'erp', name:'ERP & Daten', kurz:'ERP', page:'artikel', pageLabel:'Artikelstamm-Check',
     fragen:[
       ['Wie sauber ist euer Artikelstamm (Dubletten, Einheiten, Pflichtfelder)?', ['Viele Lücken', 'Teilweise gepflegt', 'Weitgehend einheitlich', 'Feste Regeln + Prüfungen']],
       ['Wie kommen KI-Werkzeuge an eure Daten?', ['Gar nicht', 'Per Export oder Kopieren', 'Über Automationen (Make, n8n)', 'Über Schnittstelle mit Rechten (API, MCP)']]],
-    schritte:['Einen anonymisierten Auszug des Artikelstamms von einer KI auf Dubletten und Lücken prüfen lassen.', 'Pflichtfelder und Einheiten festlegen und einen ersten lesenden Export für KI-Auswertungen einrichten.', 'Eine lesende Schnittstelle (API oder MCP) für Artikel und Bestand planen – mit Benutzerrechten und Protokoll.', 'Datenqualität als Kennzahl im Dashboard führen und Schreibrechte für Agenten nur mit Freigabe vergeben.']},
+    schritte:['Einen Export des Artikelstamms im Artikelstamm-Check auf Dubletten, EAN-Fehler und Lücken prüfen.', 'Pflichtfelder und Einheiten festlegen und einen ersten lesenden Export für KI-Auswertungen einrichten.', 'Eine lesende Schnittstelle (API oder MCP) für Artikel und Bestand planen – mit Benutzerrechten und Protokoll.', 'Datenqualität als Kennzahl im Dashboard führen und Schreibrechte für Agenten nur mit Freigabe vergeben.']},
   {key:'vertrieb', name:'Vertrieb & Dienstrad', kurz:'Vertrieb', page:'meinjob', pageLabel:'Mein Job',
     fragen:[
       ['Nutzt ihr KI für Angebote, Nachfassen und Leasing-Anfragen?', ['Nein', 'Einzelne Personen', 'Mehrere, mit Vorlagen', 'Fester Ablauf mit Freigabe']],

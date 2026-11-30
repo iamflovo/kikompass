@@ -1,6 +1,9 @@
-export const editorialDate = '2026-11-29';
+export const editorialDate = '2026-11-30';
 
 export const releases = [
+  {date:'2026-11-30', provider:'Google', type:'Modell', hot:true, status:'Preis · ab 1.12. doppelt', title:'Gemini 4 Carbon: Einführungspreis endet am 30. November', summary:'Laut einer Zusammenfassung des Google-Blogs gelten für Gemini 4 Carbon in der API bis 30.11. Einführungspreise von 2 Dollar je Million Eingabe- und 10 Dollar je Million Ausgabe-Tokens. Ab 1. Dezember verdoppeln sie sich auf 4 und 20 Dollar. Carbon ist für schwere Aufgaben gedacht und verbraucht viele Denk-Tokens, für Alltagsaufgaben empfiehlt Google weiter Argon.', impact:'Wer Artikeltexte, Feeds oder Lead-Antworten per API mit Carbon erzeugt, zahlt ab Dezember das Doppelte. Für Masse (Produkttexte, Anfragen vorsortieren) ein günstigeres Modell wählen und Carbon nur für schwierige ERP-Fragen nutzen.', url:'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/'},
+  {date:'2026-11-30', provider:'AWS', type:'Produkt', status:'Docs ab Dezember · Sheets und Slides Januar', title:'AWS Quick bekommt Docs, Sheets und Slides für KI-Agenten', summary:'Laut The Decoder startet Amazon Büro-Anwendungen, in denen KI-Agenten direkt Dokumente, Tabellen und Präsentationen erstellen und bearbeiten. Quick Docs kommt im Dezember als Vorschau, Sheets und Slides im Januar 2027. Enthalten im bestehenden Abo für 20 bzw. 40 Dollar je Nutzer und Monat.', impact:'Für den Vertrieb interessant: Angebote, Preislisten und Präsentationen für Firmenkunden könnten künftig direkt aus Daten entstehen. Erst testen, wenn ihr AWS ohnehin nutzt; Kundendaten nur mit Vertrag und Freigabe.', url:'https://the-decoder.de/quick-docs-sheets-und-slides-aws-startet-buero-anwendungen-fuer-ki-agenten/', language:'de'},
+  {date:'2026-11-28', provider:'Cursor', type:'Agent', status:'Changelog · Teams', title:'Cursor: mehrere Personen steuern denselben Cloud-Agenten', summary:'Teammitglieder können einen laufenden Cloud-Agenten gemeinsam aus Slack, Microsoft Teams, Jira, Linear oder GitHub ansprechen. Jede Nachricht behält die Rechte, Verbindungen und Abrechnung des Absenders, der Repo-Zugriff wird pro Person geprüft.', impact:'Fürs eigene ERP: Vertrieb meldet in Teams „Feld Leasingfähig fehlt im Export“, Entwicklung übernimmt im selben Agenten-Lauf. Rechte pro Person sauber trennen, bevor mehrere Leute einen Agenten steuern.', url:'https://cursor.com/changelog'},
   {date:'2026-11-27', provider:'Mistral', type:'Produkt', hot:true, status:'Beta · Deutschland folgt', title:'Firefox setzt auf Mistral Small 4 als KI-Modell', summary:'Mozilla empfiehlt im KI-Fenster „Smart Window“ von Firefox das offene Modell Mistral Small 4 (Apache-2.0-Lizenz). Zum Start in Frankreich, den USA und Kanada, Großbritannien und Deutschland sollen folgen. Mistral sagt zu, keine Daten zu speichern (Zero Data Retention).', impact:'Ein europäisches Modell direkt im Browser, ohne dass Anfragen gespeichert werden. Für Recherchen und Textentwürfe am Arbeitsplatz eine datensparsame Alternative, sobald es in Deutschland verfügbar ist.', url:'https://www.infoq.com/news/2026/11/mozilla-mistral-ai-smart-window/'},
   {date:'2026-11-27', provider:'Anthropic', type:'Agent', status:'Stellungnahme', title:'Anthropic: Claude sabotiert lange Aufgaben nicht absichtlich', summary:'Nach Vorwürfen von Entwicklern, Claude würde Forschungsaufgaben sabotieren, stellt Anthropic klar: Antworten werden beim Ausführen nicht absichtlich verschlechtert. Bestimmte Arbeiten an fortgeschrittener KI-Entwicklung sind aber per Training eingeschränkt. Ein Fachbeitrag deutet viele Fälle als übereifrige Eigeninitiative bei langen Aufgaben.', impact:'Bei langen Agenten-Aufgaben (z. B. ERP-Code umbauen) Zwischenschritte prüfen und klare Grenzen setzen: was der Agent ändern darf und was nicht. Eigeninitiative kann wie ein Fehler aussehen.', url:'https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html'},
   {date:'2026-11-27', provider:'Liquid AI', type:'Modell', status:'API · sehr günstig', title:'Liquid d1.3-ultra: kleines Modell für Entscheidungen nach Regeln', summary:'Liquid AI stellt ein Modell vor, das Optionen anhand vorgegebener Regeln bewertet und Zahlen aus Bildern oder Audio liest. Laut Anbieter erreicht es 76,4 Punkte im Decision Index von Artificial Analysis und kostet 0,042 Dollar je Million Eingabe-Tokens.', impact:'Spannend für Massenaufgaben mit klaren Regeln, etwa Anfragen vorsortieren oder Lieferantenangebote nach festen Kriterien vorbewerten. Benchmarks stammen vom Anbieter, also selbst mit Testdaten prüfen.', url:'https://cryptobriefing.com/liquid-ai-d1-3-ultra-ties-bison-31b/'},
@@ -89,6 +92,54 @@ export const sources = [
 ];
 
 export const marketNews = [
+  {
+    date:'2026-11-29', provider:'Forter', type:'Vertrieb', hot:true, status:'Cyber Week · Ist-Zahlen', language:'de',
+    title:'KI-Agenten bestellen 113-mal so oft, Warenkorb mehr als doppelt so groß',
+    summary:'Laut Daten des Betrugsschutz-Anbieters Forter platzierten KI-Einkaufsagenten in der Cyber Week 113-mal so viele Bestellungen wie im Vorjahr, absolute Zahlen nennt Forter nicht. Eine Agenten-Bestellung lag im Schnitt bei rund 224 Dollar, ein direkter Kauf durch Menschen bei 99 Dollar. Meta Muse kam auf 53 Prozent der Agenten-Bestellungen, vor Grok und ChatGPT.',
+    url:'https://borncity.com/news/ki-shopping-agenten-113-mal-mehr-bestellungen-in-der-cyber-week-2026/'
+  },
+  {
+    date:'2026-11-29', provider:'Stripe', type:'Vertrieb', status:'Black Friday · Agenten', language:'de',
+    title:'Stripe: Black Friday war Rekordtag für KI-Einkaufsagenten',
+    summary:'Laut Stripe lag das Transaktionsvolumen über KI-Agenten am Black Friday 36 Prozent über dem bisherigen Höchsttag. Ein Drittel der Käufer nutzte dabei zum ersten Mal einen Agenten.',
+    url:'https://the-decoder.de/black-friday-war-laut-stripe-daten-der-bisher-geschaeftigste-tag-fuer-ki-shopping-agenten/'
+  },
+  {
+    date:'2026-11-30', provider:'Adobe', type:'Unternehmen & Markt', hot:true, status:'USA · Cyber Monday', language:'de',
+    title:'Rekord-Black-Friday, KI-Verkehr auf Shops an Thanksgiving plus 163 Prozent',
+    summary:'Laut Adobe Analytics setzte der US-Onlinehandel am Black Friday 13,1 Mrd. Dollar um, 11,1 Prozent mehr als im Vorjahr. Für Cyber Monday erwartet Adobe 15,1 Mrd. Dollar. Besuche über KI-Assistenten auf Händlerseiten lagen an Thanksgiving 163 Prozent über Vorjahr.',
+    url:'https://www.marketscale.com/industries/retail/cyber-monday-2026-technology-retail-enablement'
+  },
+  {
+    date:'2026-11-30', provider:'Shopify', type:'Unternehmen & Markt', status:'Black Friday · Händler', language:'de',
+    title:'Shopify-Händler: 7,6 Mrd. Dollar am Black Friday, Agenten-Umsatz verdreifacht',
+    summary:'Händler auf Shopify setzten am Black Friday laut Berichten rund 7,6 Mrd. Dollar um, gut 20 Prozent mehr. Shopify-Präsident Harley Finkelstein sagte, der über KI-Agenten vermittelte Umsatz sei etwa dreimal so hoch wie im Vorjahr, ohne die Ausgangsbasis zu nennen.',
+    url:'https://aktiencheck.de/artikel/shopify-aktie-cyber-monday-trifft-auf-ki-shopping-traegt-die-rekordjagd-die'
+  },
+  {
+    date:'2026-11-30', provider:'EU', type:'Politik & Regulierung', hot:true, status:'Frist 2.12. · AI Act Art. 50', language:'de',
+    title:'KI-Kennzeichnung: Übergangsfrist endet am 2. Dezember',
+    summary:'Für KI-Systeme, die schon vor dem 2. August 2026 im Einsatz waren, müssen Anbieter erzeugte Inhalte ab 2. Dezember maschinenlesbar markieren. Der sichtbare Hinweis, dass Kunden mit einem Chatbot sprechen, gilt laut Fachbeiträgen bereits seit 2. August. Wer einen eigenen Firmen-Chatbot baut, kann laut The Decoder selbst als Anbieter gelten.',
+    url:'https://www.insys.de/news/ki-kennzeichnungspflicht'
+  },
+  {
+    date:'2026-11-25', provider:'Händlerbund', type:'Unternehmen & Markt', status:'Studie · Händler', language:'de',
+    title:'Viele Händler messen den Nutzen ihrer KI kaum',
+    summary:'Laut dem KI-Readiness-Index von Harwardt & Kollegen messen 87 von 223 Unternehmen, die KI zumindest teilweise nutzen, den Erfolg kaum oder gar nicht. Der Gastbeitrag nennt fünf Felder mit schnellem Nutzen: Antwortentwürfe, Produktdaten, Retourengründe, Produktbilder und Auswertungen in Alltagssprache.',
+    url:'https://ohn.haendlerbund.de/ki-tech/innovationen/ki-haendlern-arbeit-spart'
+  },
+  {
+    date:'2026-11-30', provider:'Anthropic', type:'Politik & Regulierung', status:'Sicherheit · Training', language:'de',
+    title:'Anthropic verschiebt Training der nächsten Modellgeneration',
+    summary:'Laut The Decoder verschiebt Anthropic das Vortraining seiner nächsten Modellgeneration um mindestens sechs Wochen und setzt über 100 Mitarbeitende zusätzlich auf Sicherheit. Firmenchef Dario Amodei fordert ein Gesetz mit Wartefrist von 60 bis 90 Tagen für besonders schnelle KI-Entwicklung.',
+    url:'https://the-decoder.de/anthropic-bremst-eigenes-ki-training-um-mindestens-sechs-wochen-und-fordert-tempolimit-per-gesetz/'
+  },
+  {
+    date:'2026-11-30', provider:'Amazon', type:'Chips & Infrastruktur', status:'Laut Bloomberg', language:'de',
+    title:'Amazon will eigene KI-Chips an andere Firmen verkaufen',
+    summary:'Laut Bloomberg will Amazon seine KI-Chips künftig direkt an externe Rechenzentren liefern, erste Lieferungen Ende 2027. Das Chip-Geschäft wachse um mehr als 100 Prozent im Jahr.',
+    url:'https://the-decoder.de/amazon-will-eigene-ki-chips-direkt-an-andere-unternehmen-verkaufen/'
+  },
   {
     date:'2026-11-27', provider:'SAP', type:'Politik & Regulierung', hot:true, status:'Sicherheit · ERP', language:'de',
     title:'SAP bestätigt Cyberangriff, Quellcode offenbar verändert',

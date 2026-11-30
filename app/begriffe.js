@@ -400,7 +400,27 @@ const begriffe = [
    erklaerung:'Eine Schnittstelle, über die KI-Agenten direkt mit einem Shop sprechen: Produkte abfragen, Verfügbarkeit prüfen und im Auftrag eines Kunden bestellen, ohne die Website wie ein Mensch zu bedienen. Große Händler wie Walmart bieten das bereits an.',
    beispiel:'Ein Kunde lässt seinen Assistenten „ein Kinderrad 20 Zoll, abholbereit am Samstag“ suchen. Über ein Gateway fragt der Agent Bestand und Filiale direkt ab und reserviert, statt Seiten durchzuklicken.',
    prompt:'Ich arbeite im E-Commerce eines Fahrradhändlers mit eigenem ERP. Erkläre, was ein Agenten-Gateway (Schnittstelle für KI-Einkaufsagenten) für uns bedeuten würde: welche Daten wir bereitstellen müssten (Produkte, Bestand je Filiale, Preise, Reservierung), welche Risiken es gibt und welche drei Vorbereitungen wir heute schon im ERP treffen können. Keine Annahmen über bestehende Schnittstellen.',
-   verwandt:['Agentic Commerce','API','Click & Collect']}
+   verwandt:['Agentic Commerce','API','Click & Collect']},
+  {name:'Produktfeed', alias:'Feed, Merchant-Feed, Datenfeed', bereich:'E-Commerce & Shop',
+   erklaerung:'Eine Datei oder Schnittstelle, die alle Artikel mit festen Feldern (ID, Titel, Preis, Verfügbarkeit, EAN, Bild, Link) an Google Shopping, Marktplätze oder KI-Assistenten liefert. Fehlt ein Pflichtfeld oder passt der Preis nicht zur Produktseite, wird der Artikel nicht gezeigt.',
+   beispiel:'Das ERP exportiert jede Nacht 1.200 Räder und Zubehörteile. Bei 140 fehlt die EAN, bei 30 ist der Preis im Feed älter als im Shop. Genau diese Artikel tauchen in Google Shopping und bei Einkaufsagenten nicht auf.',
+   prompt:'Ich pflege den Produktfeed eines Fahrrad- und E-Bike-Händlers mit eigenem ERP. Erstelle eine Tabelle der Felder, die Google Merchant Center und KI-Einkaufsassistenten erwarten: Feldname, Pflicht oder empfohlen, Beispielwert für ein fiktives E-Bike, typische Fehler. Ergänze fahrradspezifische Zusatzfelder (Rahmenhöhe, Akku in Wh, Motor, zulässiges Gesamtgewicht, Leasingfähigkeit).',
+   verwandt:['Produktdaten / PIM','SKU / EAN','Agentic Commerce']},
+  {name:'Datenqualitäts-Score', alias:'Vollständigkeit, Content-Score', bereich:'Daten & ERP',
+   erklaerung:'Eine Kennzahl von 0 bis 100, die zeigt, wie vollständig und korrekt ein Artikel gepflegt ist: Pflichtfelder, gültige EAN, Bild, Beschreibung, einheitliche Einheiten. Hilft, die Pflege nach Umsatzwirkung statt nach Bauchgefühl zu ordnen.',
+   beispiel:'Ein Lastenrad für 5.900 Euro mit 4 Stück Bestand hat Score 42: kein zulässiges Gesamtgewicht, keine Akkuangabe, Text unter 100 Zeichen. Es steht ganz oben auf der Pflegeliste, weil hier am meisten Lagerwert an schlechten Daten hängt.',
+   prompt:'Entwirf für unser eigenes ERP (Fahrradhandel) einen Datenqualitäts-Score für Artikel von 0 bis 100. Nenne die Prüfregeln mit Gewichtung (Pflichtfelder, EAN-Prüfziffer, Bild, Textlänge, E-Bike-Pflichtangaben, Einheiten), wie wir den Score nach Lagerwert priorisieren und wie er im Dashboard aussehen könnte. Nur fiktive Beispielwerte.',
+   verwandt:['Stammdaten','KPI','Produktfeed']},
+  {name:'Speed to Lead', alias:'Reaktionszeit auf Anfragen', bereich:'Vertrieb',
+   erklaerung:'Die Zeit zwischen dem Eingang einer Anfrage und der ersten echten Antwort. Je schneller, desto höher die Abschlusschance, weil Interessenten oft parallel bei mehreren Händlern anfragen.',
+   beispiel:'Eine Firma fragt freitags um 16 Uhr nach Dienstrad-Leasing für 12 Mitarbeitende. Ein KI-Entwurf mit passenden Modellen und Terminvorschlag liegt nach 5 Minuten zur Freigabe bereit, statt erst am Montag beantwortet zu werden.',
+   prompt:'Ich bin im Vertrieb eines Fahrrad- und E-Bike-Händlers (Privat- und Firmenkunden, Dienstrad-Leasing). Entwirf einen Ablauf, mit dem wir Anfragen aus Shop, Mail und Telefon in unter 15 Minuten beantworten: Vorsortierung, Antwortbausteine, wann ein Mensch übernimmt, und welche Kennzahl wir wöchentlich messen. Ohne echte Kundendaten.',
+   verwandt:['Lead','Follow-up','Lead Scoring']},
+  {name:'KI-Kennzeichnung', alias:'Transparenzpflicht, AI Act Art. 50', bereich:'KI & Automatisierung',
+   erklaerung:'Nach der EU-KI-Verordnung müssen Menschen erkennen können, dass sie mit einer KI sprechen oder KI-erzeugte Inhalte sehen, etwa fotorealistische Bilder. Anbieter von KI-Systemen müssen Inhalte zusätzlich maschinenlesbar markieren.',
+   beispiel:'Der Shop-Chat beantwortet Leasingfragen mit KI. Vor der ersten Antwort steht sichtbar: „Du chattest mit unserem KI-Assistenten, ein Mensch übernimmt auf Wunsch.“ Fotorealistische KI-Produktszenen im Newsletter bekommen einen Hinweis.',
+   prompt:'Ich setze im Fahrradhandel KI für Shop-Chat, Produkttexte und Bilder ein. Erstelle eine Checkliste zur KI-Kennzeichnung nach EU-KI-Verordnung (Art. 50): wo ein sichtbarer Hinweis nötig ist, Formulierungsvorschläge, wann wir selbst als Anbieter gelten könnten und was ich rechtlich prüfen lassen sollte. Hinweis: keine Rechtsberatung, bitte Unsicherheiten benennen.',
+   verwandt:['Chatbot','DSGVO','Human in the Loop']}
 ];
 
 // Mehr Möglichkeiten und zusätzliche Prompts für Begriffe, die im Betrieb besonders oft vorkommen.
