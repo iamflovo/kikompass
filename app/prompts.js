@@ -50,6 +50,9 @@ const FORMELN = {
   brief:{label:'Brief an mein jüngeres Ich', text:'Ein kurzer Brief an mich vor fünf Jahren zum Thema: was ich heute anders machen würde.'},
   dialog:{label:'Story mit Dialog', text:'Eine kurze Szene mit wörtlicher Rede, die das Thema greifbar macht, dann die Pointe und die Lehre.'},
   gegen:{label:'Gegen den Strom', text:'Widersprich einer gängigen Meinung zum Thema sachlich und mit Beispiel aus der Praxis.'},
+  kritisch:{label:'Kritisch hinterfragt', text:'Was wird behauptet oder angekündigt → was dabei fehlt oder offen bleibt (wer profitiert, was ist nicht belegt, welche Risiken werden verschwiegen) → was das wirklich für Handel und Vertrieb heißt → meine begründete Haltung → eine offene Frage an die Leser.'},
+  heikel:{label:'Heikle News fair einordnen', text:'Kurz und neutral, was passiert ist (mit Quelle) → die zwei Seiten der Debatte fair dargestellt → wo ich stehe und warum → was Unternehmen im Handel jetzt konkret beachten sollten. Ruhig, sachlich, ohne Empörung.'},
+  advocatus:{label:'Advocatus Diaboli', text:'Nimm bewusst die Gegenposition zur verbreiteten Meinung ein, prüfe sie ernsthaft mit Argumenten aus der Praxis und löse am Ende auf, was davon stimmt und was nicht.'},
   rueckblick:{label:'Rückblick', text:'Rückblick auf die letzten Wochen zum Thema: 3 Dinge, die passiert sind, 1 Sache, die mich überrascht hat, 1 Vorsatz.'},
 };
 const ZIELE = {
@@ -58,12 +61,13 @@ const ZIELE = {
   diskussion:['Diskussion anstoßen', 'Kommentare auslösen: eine Position beziehen und eine Frage stellen, die zum Widerspruch einlädt.'],
   vertrauen:['Vertrauen & Persönlichkeit', 'Nahbar wirken: persönlicher Blick, ehrliche Zweifel, kein Verkaufston.'],
   kontakte:['Kontakte & Anfragen', 'Interesse wecken, ohne zu verkaufen: am Ende ein weicher Hinweis, dass man mich dazu anschreiben kann.'],
+  haltung:['Haltung zeigen', 'Eine klare, begründete Position beziehen, auch wenn sie unbequem ist: Dinge offen hinterfragen, respektvoll und faktenbasiert.'],
   team:['Team & Arbeitgeber', 'Das Team und die Arbeitskultur zeigen, ohne Werbung, mit echtem Moment aus dem Alltag.'],
 };
-const TONE = {profil:'wie in meinem Profil', nahbar:'nahbar und locker', professionell:'professionell und klar', mutig:'meinungsstark und direkt', humor:'mit Humor und Selbstironie', inspirierend:'inspirierend und zuversichtlich', analytisch:'sachlich und analytisch'};
+const TONE = {profil:'wie in meinem Profil', nahbar:'nahbar und locker', professionell:'professionell und klar', mutig:'meinungsstark und direkt', humor:'mit Humor und Selbstironie', inspirierend:'inspirierend und zuversichtlich', analytisch:'sachlich und analytisch', kritisch:'kritisch-konstruktiv und hinterfragend'};
 const LAENGEN = {kurz:['Kurz', 'höchstens 600 Zeichen'], mittel:['Mittel', '900–1.500 Zeichen'], lang:['Lang', '1.800–2.600 Zeichen']};
 const GRUPPEN = {profil:'wie in meinem Profil', handel:'Menschen aus Handel und Vertrieb', gf:'Geschäftsführung und Entscheider im Mittelstand', ecom:'E-Commerce- und Marketing-Profis', it:'IT, ERP und Digitalisierung', rad:'die Fahrrad- und E-Bike-Branche', einsteiger:'Einsteiger, die KI gerade erst ausprobieren'};
-const HOOKS = {auto:'den stärksten Einstieg selbst wählen', zahl:'mit einer Zahl', frage:'mit einer Frage', gestaendnis:'mit einem ehrlichen Geständnis', these:'mit einer steilen These', szene:'mit einer Szene mitten im Geschehen', kontrast:'mit einem Kontrast (früher/heute)'};
+const HOOKS = {auto:'den stärksten Einstieg selbst wählen', zahl:'mit einer Zahl', frage:'mit einer Frage', gestaendnis:'mit einem ehrlichen Geständnis', these:'mit einer steilen These', szene:'mit einer Szene mitten im Geschehen', kontrast:'mit einem Kontrast (früher/heute)', zweifel:'mit einer kritischen Frage, die die gängige Darstellung hinterfragt'};
 const CTAS = {frage:'eine offene Frage an die Leser', meinung:'die Bitte um Widerspruch oder eine andere Sicht', erfahrung:'die Bitte, eigene Erfahrungen zu teilen', speichern:'den Hinweis, den Beitrag zu speichern', kontakt:'ein weicher Hinweis, mich bei Interesse anzuschreiben', keiner:'kein Aufruf, ein starker letzter Satz'};
 // Schnellrezepte setzen mehrere Bausteine auf einmal
 const REZEPTE = {
@@ -73,6 +77,8 @@ const REZEPTE = {
   news:{icon:'📡', label:'News einordnen', o:{format:'post', formel:'einordnung', ziel:'expertise', laenge:'mittel', hook:'zahl', cta:'frage', quelle:true}},
   diskussion:{icon:'🔥', label:'Diskussion starten', o:{format:'umfrage', formel:'frage', ziel:'diskussion', laenge:'kurz', hook:'frage', cta:'meinung'}},
   guide:{icon:'📚', label:'Karussell-Guide', o:{format:'karussell', formel:'anleitung', ziel:'expertise', laenge:'mittel', hook:'zahl', cta:'speichern'}},
+  kritisch:{icon:'🧐', label:'Kritisch hinterfragen', o:{format:'post', formel:'kritisch', ziel:'haltung', laenge:'mittel', hook:'zweifel', cta:'meinung'}},
+  heikel:{icon:'⚠️', label:'Heikle News einordnen', o:{format:'post', formel:'heikel', ziel:'haltung', laenge:'mittel', hook:'frage', cta:'meinung', quelle:true}},
   leads:{icon:'🤝', label:'Kontakte gewinnen', o:{format:'post', formel:'kunde', ziel:'kontakte', laenge:'mittel', hook:'gestaendnis', cta:'kontakt'}},
 };
 const OPT_DEFAULT = {format:'post', formel:'auto', ziel:'expertise', ton:'profil', laenge:'mittel', gruppe:'profil', hook:'auto', cta:'frage',
@@ -195,6 +201,46 @@ const EMPFEHLUNGEN = [
     'Optimistische These für den stationären Handel – gut für Reichweite, weil viele aus der Branche zustimmen wollen.',
     'Je mehr Information online und per KI verfügbar ist, desto wichtiger werden Erlebnis, Probefahrt, Ergonomie und Vertrauen vor Ort.',
     o5('post', 'these', 'reichweite', 'these', 'meinung'), [3, 4, 5, 6]),
+  E('ki-termin', 'vertrieb', 'Wie ich mich mit KI in 5 Minuten auf jedes Kundengespräch vorbereite',
+    'KI + Vertrieb in einem: konkret, nachmachbar und genau dein Alltag. Wird gespeichert und weitergeschickt.',
+    'Vor einem Termin: Kundenhistorie und Anfrage zusammenfassen lassen, mögliche Fragen und Einwände vorbereiten, passende Produkte und Argumente sortieren. Mit ehrlicher Grenze: Zuhören ersetzt das nicht.',
+    o5('karussell', 'anleitung', 'expertise', 'zahl', 'speichern')),
+  E('ki-show', 'vertrieb', 'KI im Vertrieb: was bei uns wirklich Zeit spart – und was nur Show ist',
+    'Ehrliche Einordnung statt Hype. Genau solche Posts werden im Vertrieb kommentiert und geteilt.',
+    'Viele KI-Versprechen im Vertrieb klingen gut. Im Alltag zählt, was Zeit spart: Anfragen vorsortieren, Angebote vorbereiten, Nachfassen. Weniger hilfreich ist, was Beziehung und Vertrauen ersetzen soll.',
+    o5('post', 'mythos', 'diskussion', 'these', 'meinung')),
+  E('ki-verkaeufer', 'vertrieb', 'Verkäufer mit KI ersetzen Verkäufer ohne KI – stimmt das wirklich?',
+    'Steile These aus deinem Feld. Löst Widerspruch aus – und Kommentare sind das stärkste Signal.',
+    'Die These wird oft wiederholt. Was davon stimmt im Fachhandel, wo Beratung, Probefahrt und Vertrauen entscheiden? Wo hilft KI wirklich, wo nicht?',
+    o5('post', 'these', 'diskussion', 'these', 'meinung')),
+  E('anfragen', 'vertrieb', 'Anfragen beantworten in Minuten statt Tagen: mein KI-Workflow',
+    'Vorher/Nachher aus dem echten Alltag zeigt Wirkung. Perfekt für Entscheider, die nach Praxis suchen.',
+    'Kundenanfragen per Mail, Formular oder Chat: wie KI beim Sortieren, Antworten-Vorbereiten und Nachfassen hilft – und wo ein Mensch draufschauen muss.',
+    o5('post', 'vorher', 'expertise', 'kontrast', 'erfahrung')),
+  E('morgen-prompt', 'praxis', 'Der eine Prompt, den ich jeden Morgen nutze',
+    'Kurz, persönlich, sofort nachmachbar. Solche Posts holen Reichweite und neue Follower.',
+    'Ein fester Prompt am Morgen: Termine, Mails und offene Aufgaben ordnen lassen, Prioritäten setzen, den Tag vorbereiten. Mit dem genauen Prompt zum Kopieren.',
+    o5('post', 'anleitung', 'reichweite', 'gestaendnis', 'speichern')),
+  E('tool-vergleich', 'praxis', 'ChatGPT, Claude oder Gemini: was ich im Job wofür nutze',
+    'Die meistgestellte KI-Frage. Als Karussell gut zu speichern und zu vergleichen.',
+    'Unterschiedliche KI-Werkzeuge haben unterschiedliche Stärken: lange Dokumente, schnelle Recherche, Arbeit im eigenen Büroalltag. Ein ehrlicher Vergleich aus dem Arbeitsalltag in Handel und Vertrieb.',
+    o5('karussell', 'vergleich', 'expertise', 'frage', 'speichern')),
+  E('skills-statt-prompts', 'claude', 'Warum ich Claude Aufgaben einmal beibringe, statt jedes Mal neu zu prompten',
+    'Claude-Skills sind gerade neu und viel diskutiert – du kannst als Praktiker zeigen, was sie im Alltag bringen.',
+    'Mit Claude-Skills lassen sich wiederkehrende Aufgaben (z. B. Produkttexte prüfen, Angebote im Hausstil) einmal beschreiben und immer wieder gleich gut ausführen.',
+    o5('post', 'test', 'expertise', 'kontrast', 'frage')),
+  E('agent-kontrolle', 'vertrieb', 'KI-Einkaufsagenten: Wer entscheidet eigentlich, welches Produkt empfohlen wird?',
+    'Kritische Frage mitten aus KI und Vertrieb. Hinterfragt den Hype, ohne ihn abzulehnen – genau das schafft Glaubwürdigkeit.',
+    'Wenn KI-Agenten für Kunden vergleichen und kaufen, entscheiden Datenqualität, Partnerschaften und Algorithmen mit, wer sichtbar ist. Offen ist, wie neutral solche Empfehlungen sind und was das für kleinere Händler und Fachberatung heißt.',
+    o5('post', 'kritisch', 'haltung', 'zweifel', 'meinung')),
+  E('ki-haftung', 'regeln', 'Wenn die KI falsch berät: Wer haftet eigentlich im Handel?',
+    'Heikles, aber wichtiges Thema. Wer es sachlich hinterfragt, wird als nachdenkliche Stimme wahrgenommen.',
+    'Chatbots und KI-Assistenten geben Kaufberatung, Reichweiten- oder Kompatibilitätsangaben. Was passiert, wenn sie falsch liegen? Welche Verantwortung bleibt beim Händler, und wie geht man damit sauber um? Keine Rechtsberatung, sondern Fragen aus der Praxis.',
+    o5('post', 'heikel', 'haltung', 'frage', 'meinung')),
+  E('hype-check', 'meinung', 'KI-Hype im Handel: Diese 3 Versprechen glaube ich nicht mehr',
+    'Hinterfragt gängige KI-Versprechen aus eigener Erfahrung. Polarisiert fair und bringt viele Kommentare.',
+    'Typische Versprechen wie „KI ersetzt die Beratung“, „Agenten übernehmen den Einkauf sofort“ oder „ein Tool löst die Datenprobleme“ im Abgleich mit dem Alltag im Handel.',
+    o5('post', 'advocatus', 'haltung', 'zweifel', 'meinung')),
   E('ki-kompetenz', 'regeln', 'KI-Kompetenz im Team: was wir im Handel ganz praktisch tun',
     'Seit dem EU AI Act Pflicht für Unternehmen, die KI einsetzen – viele suchen nach praktischen Beispielen.',
     'Unternehmen müssen sicherstellen, dass Mitarbeitende, die KI nutzen, ausreichende KI-Kompetenz haben. Wie das im Alltag aussehen kann: kurze Schulungen, klare Regeln, gute Beispiele.',
@@ -207,17 +253,44 @@ const EINSICHTEN = [
   ['🔗', 'Kein Link im Post', 'Quellen in den ersten Kommentar – Links im Text kosten Reichweite.'],
   ['🧭', 'Einordnen statt wiederholen', 'Nicht die News nacherzählen, sondern: Was heißt das für uns im Handel?'],
 ];
-// Woran wir erkennen, ob eine Meldung zu dir passt
-const FIT = [
-  [/fahrrad|e-?bike|pedelec|radl|bike|zweirad|lastenrad|dienstrad/i, 'Fahrradbranche', 4],
-  [/e-?commerce|online-?(shop|handel)|shop|marktpl|retail|einzelhandel|händler|handel/i, 'E-Commerce & Handel', 3],
-  [/erp|stammdaten|artikeldaten|produktdaten|schnittstell|warenwirtschaft|lager/i, 'ERP & Daten', 3],
-  [/vertrieb|sales|kunde|crm|beratung/i, 'Vertrieb', 2],
-  [/agent|einkauf|checkout|shopping/i, 'KI-Agenten im Handel', 2],
-  [/mittelstand|kmu|unternehmen/i, 'Mittelstand', 1],
-];
+// Deine Schwerpunkte: danach werden News, Updates und Empfehlungen sortiert
+const FOKUS = {
+  ki:['🤖', 'KI & Tools', /\bKI\b|\bAI\b|künstliche intelligenz|claude|anthropic|chatgpt|openai|gemini|copilot|llm|sprachmodell|modell|agent|prompt|automatisier/i],
+  vertrieb:['🤝', 'Vertrieb', /vertrieb|sales|verkauf|kunde|crm|beratung|angebot|\blead|b2b|kaufentscheid|kaufberatung|einkauf|shopping|checkout/i],
+  ecom:['🛒', 'E-Commerce & Handel', /e-?commerce|online-?(shop|handel)|\bshops?\b|marktpl|retail|einzelhandel|händler|handel|black friday|cyber (week|monday)|onlineumsatz/i],
+  erp:['🧩', 'ERP & Daten', /\berp\b|stammdaten|artikeldaten|produktdaten|schnittstell|warenwirtschaft|\blager|datenqualität|prozess/i],
+  rad:['🚲', 'Fahrrad & E-Bike', /fahrrad|e-?bike|pedelec|\bbike|zweirad|lastenrad|dienstrad|velo/i],
+  claude:['✳️', 'Claude & Skills', /claude|anthropic|\bskills?\b|\bmcp\b|cowork/i],
+};
+const FOKUS_DEFAULT = ['ki', 'vertrieb', 'ecom', 'rad'];
+const KAT_FOKUS = {ecom:'ecom', rad:'rad', erp:'erp', vertrieb:'vertrieb', praxis:'ki', claude:'claude', tools:'ki', meinung:'ki', karriere:'ki', regeln:'ki', news:'ki'};
+// Wie gut passt ein Text zu deinen Schwerpunkten? Mehrere Treffer zählen mehr (z. B. KI + Vertrieb).
+function passung(text, fokus = FOKUS_DEFAULT) {
+  const treffer = Object.entries(FOKUS).filter(([id, [, , re]]) => re.test(text));
+  const meine = treffer.filter(([id]) => fokus.includes(id));
+  return {score:meine.length * 3 + (meine.length >= 2 ? 2 : 0) + (treffer.length - meine.length) * 0.5, labels:meine.map(([id, [i, l]]) => i + ' ' + l), ids:meine.map(([id]) => id)};
+}
+const tagIso = d => { const x = new Date(d); return Number.isFinite(x.valueOf()) ? x.toLocaleDateString('sv') : String(d).slice(0, 10); };
+const tageZurueck = d => Math.round((new Date(new Date().toLocaleDateString('sv')) - new Date(tagIso(d))) / 864e5);
+const wannLabel = d => { const n = tageZurueck(d); return n <= 0 ? 'Heute' : n === 1 ? 'Gestern' : 'vor ' + n + ' Tagen'; };
+// Daily: was heute (sonst in den letzten Tagen) neu ist, sortiert nach deinen Schwerpunkten
+function daily(themen, fokus = FOKUS_DEFAULT) {
+  const wertung = t => ({t, p:passung(t.xy + ' ' + t.kontext, fokus)});
+  const sortier = (a, b) => tageZurueck(a.t.datum) - tageZurueck(b.t.datum) || b.p.score - a.p.score || (b.t.hot === true) - (a.t.hot === true);
+  let tage = 1, news = [];
+  for (; tage <= 5 && news.length < 4; tage++) news = themen.filter(t => t.art === 'news' && !t.update && t.datum && tageZurueck(t.datum) <= tage).map(wertung).filter(x => x.p.ids.length);
+  news.sort((a, b) => b.p.score + (tageZurueck(b.t.datum) <= 0 ? 2 : 0) - a.p.score - (tageZurueck(a.t.datum) <= 0 ? 2 : 0) || sortier(a, b));
+  const updates = themen.filter(t => t.update && t.datum && tageZurueck(t.datum) <= 3).map(wertung).filter(x => x.p.ids.length).sort(sortier);
+  return {news:news.slice(0, 6), updates:updates.slice(0, 6)};
+}
+function dailyPrompt(d, p = profil()) {
+  const zeile = (x, i) => (i + 1) + '. ' + x.t.xy + (x.t.quelle?.name ? ' (' + x.t.quelle.name + (x.t.quelle.url ? ', ' + x.t.quelle.url : '') + ')' : '');
+  return 'Hier sind die neuesten Meldungen für mich (' + new Date().toLocaleDateString('de-DE', {weekday:'long', day:'numeric', month:'long'}) + '):\n\nNews:\n' + d.news.map(zeile).join('\n') +
+    (d.updates.length ? '\n\nUpdates der KI-Anbieter:\n' + d.updates.map(zeile).join('\n') : '') +
+    '\n\nIch arbeite in ' + (p.rolle || 'Vertrieb und E-Commerce') + '. Bitte:\n1. Fasse jede Meldung in einem Satz auf Deutsch zusammen.\n2. Sag mir, welche 2 für meine Arbeit heute am wichtigsten sind und warum.\n3. Schlag mir zu der stärksten einen LinkedIn-Post vor: Blickwinkel, erste Zeile (max. 140 Zeichen) und Aufbau.\n4. Nenne eine Sache, die ich heute direkt ausprobieren kann.\nErfinde nichts dazu; wenn eine Meldung unklar ist, sag es.';
+}
 const MONAT = ['', 'Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'];
-function empfehlungen(themen, used = {}, limit = 12) {
+function empfehlungen(themen, used = {}, limit = 12, fokus = FOKUS_DEFAULT) {
   const monat = new Date().getMonth() + 1;
   const out = [];
   for (const t of themen) {
@@ -225,24 +298,26 @@ function empfehlungen(themen, used = {}, limit = 12) {
     if (t.empf) {
       const e = t.empf;
       if (e.monate.length && !e.monate.includes(monat)) continue;
-      score = 6 + (e.monate.length ? 3 : 0);
+      const f = KAT_FOKUS[e.kat];
+      const p = passung(e.xy + ' ' + e.kontext, fokus);
+      score = 4 + (e.monate.length ? 3 : 0) + (fokus.includes(f) ? 4 : -4) + Math.min(p.score, 6);
       if (e.monate.length) gruende.push('Passt jetzt im ' + MONAT[monat]);
-      gruende.push(KAT_LABEL[e.kat] || 'Dein Kernthema');
+      for (const l of p.labels.slice(0, 2)) gruende.push(l);
+      if (!gruende.length) gruende.push(KAT_LABEL[e.kat] || 'Dein Kernthema');
       out.push({t, o:e.o, warum:e.warum, gruende, score:score - (used[t.id] ? 20 : 0) + (hashId(t.id + new Date().toISOString().slice(0, 10)).charCodeAt(0) % 3)});
       continue;
     }
-    if (t.art !== 'news' || !t.datum) continue;
+    if (t.art !== 'news' || !t.datum || t.update) continue;
     const alter = tageAlt(t.datum);
     if (alter > 7) continue;
-    const text = t.xy + ' ' + t.kontext;
-    const treffer = FIT.filter(([re]) => re.test(text));
-    const fit = treffer.reduce((s, [, , w]) => s + w, 0);
-    if (fit < 2) continue;
-    score = fit + (alter <= 2 ? 4 : 1) + (t.hot ? 2 : 0);
+    const p = passung(t.xy + ' ' + t.kontext, fokus);
+    if (p.ids.length < 2) continue;
+    score = p.score + (alter <= 2 ? 4 : 1) + (t.hot ? 2 : 0);
     gruende.push(alter <= 2 ? 'Ganz frisch' : 'Diese Woche');
-    for (const [, g] of treffer.slice(0, 2)) gruende.push(g);
+    for (const l of p.labels.slice(0, 2)) gruende.push(l);
     if (t.hot) gruende.push('Wird viel diskutiert');
-    out.push({t, o:o5('post', 'einordnung', 'expertise', 'zahl', 'frage'), warum:'Trifft ' + treffer.slice(0, 2).map(([, g]) => g).join(' und ') + (alter <= 2 ? ', gerade erst erschienen' : '') + '. Wer früh einordnet, wird als Experte wahrgenommen: nicht nacherzählen, sondern sagen, was es für den Handel heißt.', gruende, score:score - (used[t.id] ? 20 : 0)});
+    if (t.heikel) { gruende.unshift('⚠️ Heikel'); score += 2; }
+    out.push({t, o:t.heikel ? o5('post', 'kritisch', 'haltung', 'zweifel', 'meinung') : o5('post', 'einordnung', 'expertise', 'zahl', 'frage'), warum:(t.heikel ? 'Heikle Meldung: Hier lohnt es sich, Dinge zu hinterfragen statt nachzuerzählen. ' : '') +'Trifft deine Schwerpunkte ' + p.labels.slice(0, 2).map(l => l.replace(/^\S+ /, '')).join(' und ') + (alter <= 2 ? ', gerade erst erschienen' : '') + '. Wer früh einordnet, wird als Experte wahrgenommen: nicht nacherzählen, sondern sagen, was es für den Handel heißt.', gruende, score:score - (used[t.id] ? 20 : 0)});
   }
   out.sort((a, b) => b.score - a.score);
   // Abwechslung: höchstens 2 pro Kategorie und höchstens 3 News
@@ -264,12 +339,18 @@ function profil() {
   const def = window.kompassLinkedIn?.PROFIL_DEFAULT || {};
   return {...def, ...store.get('kompass-linkedin-profil', {})};
 }
+const UPDATE_QUELLE = /changelog|newsroom|release|produktnews|ki-blog|blog|copilot/i;
 function newsThemen() {
   const list = window.kompassRadar?.fresh?.() || [];
-  return list.filter(i => i && i.title).map(i => ({
-    id:'n' + hashId(i.url || i.title), kats:newsKats(i), xy:String(i.title).replace(/\.$/, ''), kontext:i.summary ? kuerzen(i.summary, 400) : '',
-    quelle:{name:i.provider || i.source || '', datum:i.date || '', url:/^https:\/\//.test(i.url || '') ? i.url : ''}, datum:i.date, hot:!!i.hot, art:'news',
-  }));
+  return list.filter(i => i && i.title).map(i => {
+    const update = UPDATE_QUELLE.test(i.source || '');
+    let xy = String(i.title_de || i.title).replace(/\.$/, '');
+    if (/^v?\d+(\.\d+)+\b/.test(xy)) xy = 'Neues Update ' + String(i.source || i.provider || '').replace(/ ?(Changelog|Release Notes?)/i, '') + ' ' + xy;
+    const kontext = [i.summary ? kuerzen(i.summary, 400) : '', i.title_de ? 'Originaltitel: ' + i.title : ''].filter(Boolean).join(' ');
+    const heikel = HEIKEL.test(xy + ' ' + i.title);
+    return {id:'n' + hashId(i.url || i.title), kats:newsKats(i), xy, kontext, update, heikel,
+      quelle:{name:i.provider || i.source || '', datum:i.date || '', url:/^https:\/\//.test(i.url || '') ? i.url : ''}, datum:i.date, hot:!!i.hot, art:'news'};
+  });
 }
 function skillThemen() {
   const S = window.kompassSkills;
@@ -279,7 +360,7 @@ function skillThemen() {
   if (live) {
     for (const r of live.repos || []) for (const n of r.skills || []) {
       const f = live.firstSeen?.[r.id + '/' + n];
-      if (f && f !== 'basis' && tageAlt(f) <= 30) out.push({id:'sn-' + hashId(r.id + n), kats:['claude', 'heute'], xy:'Neu bei Claude: der Skill /' + n + ' und was er im Arbeitsalltag bringt', kontext:'Neu in der Sammlung „' + r.label + '“.', quelle:{name:'GitHub · ' + r.repo, datum:f, url:'https://github.com/' + r.repo}, datum:f, art:'news'});
+      if (f && f !== 'basis' && tageAlt(f) <= 30) out.push({id:'sn-' + hashId(r.id + n), update:true, kats:['claude', 'heute'], xy:'Neu bei Claude: der Skill /' + n + ' und was er im Arbeitsalltag bringt', kontext:'Neu in der Sammlung „' + r.label + '“.', quelle:{name:'GitHub · ' + r.repo, datum:f, url:'https://github.com/' + r.repo}, datum:f, art:'news'});
     }
     for (const h of (live.gespraech || []).slice(0, 8)) out.push({id:'hn-' + hashId(h.url), kats:['claude'], xy:h.title_de || h.title, kontext:'Diskussion auf Hacker News (' + h.points + ' Punkte, ' + h.comments + ' Kommentare). Die Quelle ist englisch, der Post wird auf Deutsch geschrieben.', quelle:{name:'Hacker News', datum:h.date, url:h.url}, datum:h.date, art:'news'});
   }
@@ -313,6 +394,9 @@ function alleThemen() {
 // ---------------------------------------------------------------------
 const opt = o => ({...OPT_DEFAULT, ...(o || {})});
 function ersteZeile(t, o) { return (FORMATE[o.format] || FORMATE.post).satz + ' ' + t.xy; }
+// Heikle Meldungen: Kritik, Risiken, Konflikte, Pannen, Recht. Hier lohnt sich ein kritischer Blick.
+const HEIKEL = /klage|verklagt|kritik|kritisier|warn|risik|datenschutz|leak|panne|ausfall|offline|entlass|stellenabbau|jobs? (fallen|weg)|verbot|verbiet|strafe|bußgeld|manipul|fake|deepfake|betrug|sicherheitslücke|gehackt|hack|urheber|kontrovers|streit|rückruf|rolle rückwärts|überwach|bias|diskrimin|halluzin|abmahn|kartell|monopol|lawsuit|\bban\b|fine[ds]?\b|breach|layoff|controvers|concern|backlash|investigat|ermittl|probe\b|scam|ki-training|training (mit|on) (nutzer|user)|umstritten|kontroll(verlust|e verlieren)|out of control/i;
+const kritischerModus = (t, o) => ['kritisch', 'heikel', 'advocatus', 'gegen', 'mythos'].includes(o.formel) || o.ziel === 'haltung' || o.ton === 'kritisch' || o.hook === 'zweifel' || !!t.heikel;
 function promptText(t, o = {}, p = profil()) {
   o = opt(o);
   const f = FORMATE[o.format] || FORMATE.post;
@@ -352,6 +436,11 @@ function promptText(t, o = {}, p = profil()) {
   z.push('- Keine Floskeln wie „Gamechanger“, „In der heutigen Zeit“ oder „spannende Reise“.');
   if (textFormat) z.push('- Kein Link im Text. 3–5 passende Hashtags am Ende.');
   z.push('- Erfinde keine Zahlen, Kunden oder Erlebnisse. Wo etwas Eigenes fehlt, setze [Platzhalter].');
+  if (kritischerModus(t, o)) {
+    z.push('- Kritisch hinterfragen ist ausdrücklich erwünscht: Sag klar, was dich skeptisch macht, und begründe es.');
+    z.push('- Trenne Fakten (mit Quelle) sauber von deiner Meinung. Kritik an der Sache, nie an Personen. Keine Unterstellungen; was nicht belegt ist, als Frage formulieren.');
+    z.push('- Kein Empörungston und kein Clickbait. Nenne fair auch die andere Seite.');
+  }
   const liefern = [];
   if (o.varianten && textFormat) liefern.push('drei unterschiedliche Varianten (z. B. sachlich, persönlich, mutig), damit ich wählen kann');
   if (o.hooksAlt && textFormat) liefern.push('5 alternative erste Zeilen');
@@ -364,9 +453,9 @@ function promptText(t, o = {}, p = profil()) {
 function kette(t, o = {}, p = profil()) {
   o = opt(o);
   return [
-    ['Winkel finden', 'Ich möchte auf LinkedIn über dieses Thema schreiben: ' + t.xy + (t.kontext ? '\nHintergrund: ' + t.kontext : '') + '\nSchlag mir 5 unterschiedliche Blickwinkel vor, aus denen ich als ' + (p.rolle || 'Praktiker aus Vertrieb und E-Commerce') + ' darüber schreiben könnte. Je Winkel: eine Zeile Idee und eine mögliche erste Zeile. Sag mir, welchen du nehmen würdest.'],
+    ['Winkel finden', 'Ich möchte auf LinkedIn über dieses Thema schreiben: ' + t.xy + (t.kontext ? '\nHintergrund: ' + t.kontext : '') + '\nSchlag mir 5 unterschiedliche Blickwinkel vor, aus denen ich als ' + (p.rolle || 'Praktiker aus Vertrieb und E-Commerce') + ' darüber schreiben könnte. Mindestens einer davon soll das Thema kritisch hinterfragen (was fehlt, wer profitiert, welche Risiken), einer die Gegenposition einnehmen. Je Winkel: eine Zeile Idee und eine mögliche erste Zeile. Sag mir, welchen du nehmen würdest.'],
     ['Entwurf schreiben', promptText(t, {...o, interview:false})],
-    ['Kritik wie ein LinkedIn-Coach', 'Prüfe den Entwurf wie ein strenger LinkedIn-Coach: Hält die erste Zeile? Ist ein klarer Gedanke drin? Klingt es nach mir oder nach KI? Wo ist es zu lang? Gib 5 konkrete Verbesserungen und dann die überarbeitete Fassung.'],
+    ['Kritik wie ein LinkedIn-Coach', 'Prüfe den Entwurf wie ein strenger LinkedIn-Coach: Hält die erste Zeile? Ist ein klarer Gedanke drin? Klingt es nach mir oder nach KI? Wo ist es zu lang? Traut sich der Post, etwas zu hinterfragen, oder plappert er nur nach? Ist Kritik fair und belegt? Gib 5 konkrete Verbesserungen und dann die überarbeitete Fassung.'],
     ['Hooks testen', 'Schreib 10 alternative erste Zeilen für den überarbeiteten Post, jede max. 140 Zeichen, in unterschiedlichen Stilen. Bewerte jede mit 1–10 für Neugier und Glaubwürdigkeit und empfiehl die beste.'],
     ['Kommentare vorbereiten', 'Schreib einen ersten Kommentar' + (t.quelle?.url ? ' mit der Quelle ' + t.quelle.url : '') + ' und bereite Antworten auf die 5 wahrscheinlichsten Kommentare vor, inklusive eines kritischen. Kurz, freundlich, auf Augenhöhe.'],
   ];
@@ -404,19 +493,21 @@ function build() {
   const root = document.getElementById('lp-app');
   if (!root) return;
   const gespeichert = store.get(KEY, {});
-  const st = {kat:'heute', merk:[], used:{}, wahl:null, ...gespeichert, o:opt(gespeichert.o)};
+  const st = {kat:'heute', merk:[], used:{}, wahl:null, fokus:FOKUS_DEFAULT, ...gespeichert, o:opt(gespeichert.o)};
+  if (!Array.isArray(st.fokus) || !st.fokus.length) st.fokus = FOKUS_DEFAULT;
   if (!KAT_LABEL[st.kat]) st.kat = 'heute';
-  const save = () => store.set(KEY, {kat:st.kat, merk:st.merk.slice(-300), used:st.used, o:{...st.o, erlebnis:'', meinung:''}, wahl:st.wahl});
+  const save = () => store.set(KEY, {kat:st.kat, fokus:st.fokus, merk:st.merk.slice(-300), used:st.used, o:{...st.o, erlebnis:'', meinung:''}, wahl:st.wahl});
   let suche = '', limit = 30, ai = null, themen = [], aktuell = null, gewaehlt = false;
 
   // Grundgerüst
   const today = el('div', null, 'lp-top');
+  const dailyBox = el('section', null, 'lp-daily'); dailyBox.setAttribute('aria-label', 'Dein Daily');
   const tippBox = el('section', null, 'lp-tipps'); tippBox.setAttribute('aria-label', 'Empfohlen für dich');
   const grid = el('div', null, 'lp-grid');
   const liste = el('section', null, 'box lp-list'); liste.setAttribute('aria-label', 'Themen');
   const bau = el('section', null, 'box lp-build'); bau.setAttribute('aria-label', 'Dein Prompt');
   grid.append(liste, bau);
-  root.append(today, tippBox, grid);
+  root.append(dailyBox, today, tippBox, grid);
 
   // ----- Themenliste -----
   const lHead = el('div', null, 'lp-step'); lHead.append(el('b', '1'), el('span', 'Thema wählen'));
@@ -435,7 +526,9 @@ function build() {
 
   let tipps = [];
   const imKat = (t, k) => k === 'tipp' ? tipps.some(r => r.t.id === t.id) : k === 'alle' ? true : k === 'merk' ? st.merk.includes(t.id) : t.kats.includes(k);
-  const sortiert = list => [...list].sort((a, b) => (b.datum ? 1 : 0) - (a.datum ? 1 : 0) || String(b.datum || '').localeCompare(String(a.datum || '')) || (b.hot === true) - (a.hot === true));
+  const fit = new Map();
+  const fitVon = t => { if (!fit.has(t.id)) fit.set(t.id, passung(t.xy + ' ' + t.kontext, st.fokus).score); return fit.get(t.id); };
+  const sortiert = list => [...list].sort((a, b) => (b.datum ? 1 : 0) - (a.datum ? 1 : 0) || tagIso(b.datum || 0).localeCompare(tagIso(a.datum || 0)) || fitVon(b) - fitVon(a) || (b.hot === true) - (a.hot === true));
   function auswahl() {
     if (suche) { const q = suche.toLowerCase(); return sortiert(themen.filter(t => (t.xy + ' ' + t.kontext).toLowerCase().includes(q))); }
     if (st.kat === 'tipp') return tipps.map(r => r.t);
@@ -464,6 +557,7 @@ function build() {
     if (tipps.some(x => x.t.id === t.id)) meta.append(el('em', '⭐ Empfohlen', 'lp-badge tipp'));
     if (t.datum && tageAlt(t.datum) <= 2) meta.append(el('em', 'Neu', 'lp-badge neu'));
     if (t.hot) meta.append(el('em', 'Heiß', 'lp-badge hot'));
+    if (t.heikel) meta.append(el('em', '⚠️ Heikel', 'lp-badge heikel'));
     if (t.quelle?.name) meta.append(document.createTextNode(t.quelle.name + (t.quelle.datum ? ' · ' + fmtDate(t.quelle.datum) : '')));
     if (st.used[t.id]) meta.append(el('em', '✓ verwendet', 'lp-usedmark'));
     main.append(meta, el('b', t.xy));
@@ -602,7 +696,7 @@ function build() {
     catch { btn.textContent = 'Bitte im Prompt markieren und kopieren'; voll.querySelector('details')?.setAttribute('open', ''); return false; }
     finally { setTimeout(() => { btn.textContent = label; }, 2000); }
   }
-  function markUsed() { if (!aktuell) return; st.used[aktuell.id] = new Date().toISOString().slice(0, 10); save(); renderRows(); renderTipps(); }
+  function markUsed() { if (!aktuell) return; st.used[aktuell.id] = new Date().toISOString().slice(0, 10); save(); renderRows(); renderTipps(); renderDaily(); }
   function renderAktionen() {
     aktionen.replaceChildren();
     if (!aktuell) return;
@@ -662,6 +756,8 @@ function build() {
     if (scroll && matchMedia('(max-width: 979px)').matches) bau.scrollIntoView({behavior:'smooth', block:'start'});
   }
   function tagesThema() {
+    const d = heute?.news?.find(x => !st.used[x.t.id]);
+    if (d) return d.t;
     const frisch = themen.filter(t => t.art === 'news' && t.datum && tageAlt(t.datum) <= 2 && !st.used[t.id]);
     return frisch.find(t => t.hot) || frisch[0] || themen.filter(t => t.art === 'thema')[Math.floor(Date.now() / 864e5) % Math.max(1, themen.filter(t => t.art === 'thema').length)];
   }
@@ -687,18 +783,78 @@ function build() {
     if (!t) return;
     const pick = arr => arr[Math.floor(Math.random() * arr.length)];
     const formate = ['post', 'post', 'post', 'bild', 'karussell', 'umfrage', 'dokument', 'video', 'serie'];
-    const formeln = Object.keys(FORMELN).filter(f => f !== 'auto' && (t.art === 'news' || f !== 'einordnung'));
+    const formeln = Object.keys(FORMELN).filter(f => f !== 'auto' && (t.art === 'news' || !['einordnung', 'heikel'].includes(f)));
     const o = {format:pick(formate), formel:pick(formeln), ziel:pick(Object.keys(ZIELE)), hook:pick(Object.keys(HOOKS)), cta:pick(Object.keys(CTAS).filter(c => c !== 'keiner'))};
+    if (t.heikel && Math.random() < 0.6) Object.assign(o, {formel:pick(['kritisch', 'heikel', 'advocatus']), ziel:'haltung', hook:'zweifel'});
     if (o.format === 'umfrage') o.formel = 'frage';
     Object.assign(st.o, o); save();
     mix = '🎲 Gemischt: ' + FORMATE[o.format].label + ' · ' + FORMELN[o.formel].label + ' · ' + ZIELE[o.ziel][0];
     waehle(t, true);
     bau.scrollTop = 0;
   }
-  let tippStart = 0;
-  function nimm(r) {
+  let tippStart = 0, heute = null;
+  const vorlage = t => t.heikel ? o5('post', 'kritisch', 'haltung', 'zweifel', 'meinung') : o5('post', 'einordnung', 'expertise', 'zahl', 'frage');
+  function dailyItem(x) {
+    const t = x.t;
+    const li = el('li', null, 'lp-d-item' + (st.used[t.id] ? ' used' : '') + (t.heikel ? ' heikel' : ''));
+    const meta = el('div', null, 'lp-d-meta');
+    meta.append(el('span', wannLabel(t.datum), 'lp-d-wann'));
+    if (t.quelle?.name) meta.append(el('span', t.quelle.name));
+    if (t.heikel) meta.append(el('em', '⚠️ Heikel', 'lp-badge heikel'));
+    if (st.used[t.id]) meta.append(el('em', '✓', 'lp-usedmark'));
+    const tags = el('div', null, 'lp-d-tags');
+    for (const l of x.p.labels.slice(0, 3)) tags.append(el('span', l));
+    const btns = el('div', null, 'lp-d-btns');
+    const go = el('button', 'Post-Prompt →', 'lab-btn lp-d-go'); go.type = 'button';
+    go.addEventListener('click', () => nimm({t, o:vorlage(t)}, '📰 Daily'));
+    btns.append(go);
+    const krit = el('button', '🧐 Kritisch hinterfragen', 'lab-btn ghost'); krit.type = 'button';
+    krit.addEventListener('click', () => nimm({t, o:o5('post', t.heikel ? 'heikel' : 'kritisch', 'haltung', 'zweifel', 'meinung')}, '🧐 Kritisch'));
+    btns.append(krit);
+    if (t.quelle?.url) { const a = el('a', 'Quelle ↗', 'lp-link'); a.href = t.quelle.url; a.target = '_blank'; a.rel = 'noopener'; btns.append(a); }
+    li.append(meta, el('b', t.xy), tags, btns);
+    return li;
+  }
+  function renderDaily() {
+    dailyBox.replaceChildren();
+    const d = heute || {news:[], updates:[]};
+    const head = el('div', null, 'lp-daily-head');
+    const titel = el('div');
+    titel.append(el('small', new Date().toLocaleDateString('de-DE', {weekday:'long', day:'numeric', month:'long'}), 'lp-daily-datum'), el('h3', '☀️ Dein Daily'),
+      el('p', 'Was gerade neu ist, sortiert nach deinen Schwerpunkten. Ein Klick macht daraus einen Post-Prompt – auch kritisch hinterfragt.'));
+    const kop = el('button', 'Daily-Briefing kopieren', 'lab-btn lp-daily-copy'); kop.type = 'button'; kop.title = 'Prompt: Zusammenfassung, Wichtigstes für dich, Post-Idee';
+    kop.addEventListener('click', () => kopieren(dailyPrompt(d), kop));
+    head.append(titel, kop);
+    const fok = el('div', null, 'lp-fokus');
+    fok.append(el('span', 'Deine Schwerpunkte:', 'lp-fokus-lbl'));
+    for (const [id, [icon, label]] of Object.entries(FOKUS)) {
+      const b = el('button', icon + ' ' + label, 'lp-fokus-chip' + (st.fokus.includes(id) ? ' on' : '')); b.type = 'button'; b.setAttribute('aria-pressed', String(st.fokus.includes(id)));
+      b.addEventListener('click', () => {
+        st.fokus = st.fokus.includes(id) ? st.fokus.filter(x => x !== id) : [...st.fokus, id];
+        if (!st.fokus.length) st.fokus = [id];
+        save(); refresh();
+      });
+      fok.append(b);
+    }
+    const spalten = el('div', null, 'lp-daily-cols');
+    const spalte = (icon, name, liste, leer) => {
+      const c = el('div', null, 'lp-daily-col');
+      c.append(el('h4', icon + ' ' + name + ' · ' + liste.length));
+      const ul = el('ul', null, 'lp-d-list');
+      if (liste.length) ul.append(...liste.map(dailyItem)); else ul.append(el('li', leer, 'lab-hint'));
+      c.append(ul);
+      if (liste.length > 3) { const m = el('button', 'Alle ' + liste.length + ' anzeigen', 'lab-btn ghost lp-d-mehr'); m.type = 'button'; m.addEventListener('click', () => { c.classList.add('alle'); m.remove(); }); c.append(m); }
+      return c;
+    };
+    spalten.append(
+      spalte('📡', 'News für dich', d.news, 'Gerade keine passenden News. Tipp: weitere Schwerpunkte einschalten.'),
+      spalte('🔄', 'Updates der KI-Anbieter', d.updates, 'Keine neuen Updates in den letzten Tagen.'),
+    );
+    dailyBox.append(head, fok, spalten);
+  }
+  function nimm(r, wer = '⭐ Empfehlung') {
     Object.assign(st.o, r.o); save();
-    mix = '⭐ Empfehlung: ' + FORMATE[r.o.format].label + ' · ' + FORMELN[r.o.formel].label + ' · ' + ZIELE[r.o.ziel][0];
+    mix = wer + ': ' + FORMATE[r.o.format].label + ' · ' + FORMELN[r.o.formel].label + ' · ' + ZIELE[r.o.ziel][0];
     waehle(r.t, true);
     bau.scrollTop = 0;
   }
@@ -738,9 +894,11 @@ function build() {
   }
   function refresh() {
     themen = alleThemen();
-    tipps = empfehlungen(themen, st.used);
+    fit.clear();
+    tipps = empfehlungen(themen, st.used, 12, st.fokus);
+    heute = daily(themen, st.fokus);
     if (!gewaehlt) aktuell = themen.find(t => t.id === st.wahl) || tagesThema() || null;
-    renderKats(); renderRows(); renderToday(); renderTipps(); renderBau();
+    renderKats(); renderRows(); renderDaily(); renderToday(); renderTipps(); renderBau();
     document.dispatchEvent(new CustomEvent('kompass:labs'));
   }
 
@@ -767,6 +925,6 @@ function build() {
 }
 
 const stats = () => { const st = store.get(KEY, {}); const t = alleThemen(); return [[t.length, 'Themen'], [Object.keys(FORMELN).length * Object.keys(FORMATE).length, 'Prompt-Kombis'], [Object.keys(st.used || {}).length, 'verwendet']]; };
-window.kompassPrompts = {EMPFEHLUNGEN, EINSICHTEN, empfehlungen, FORMATE, FORMELN, ZIELE, TONE, LAENGEN, GRUPPEN, HOOKS, CTAS, REZEPTE, OPT_DEFAULT, KATS, WELT, SERIEN, promptText, kette, wochenplan, alleThemen, bibliothek, stats, thema:xy => api?.thema(xy)};
+window.kompassPrompts = {FOKUS, FOKUS_DEFAULT, passung, daily, dailyPrompt, EMPFEHLUNGEN, EINSICHTEN, empfehlungen, FORMATE, FORMELN, ZIELE, TONE, LAENGEN, GRUPPEN, HOOKS, CTAS, REZEPTE, OPT_DEFAULT, KATS, WELT, SERIEN, promptText, kette, wochenplan, alleThemen, bibliothek, stats, thema:xy => api?.thema(xy)};
 build();
 })();

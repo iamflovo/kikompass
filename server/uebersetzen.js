@@ -62,3 +62,15 @@ export async function uebersetze(texte, vorher = {}) {
   }
   return ergebnis;
 }
+
+// Feed-Titel der letzten Tage auf Deutsch (für das Daily). Vorige Übersetzungen kommen von der veröffentlichten Seite.
+export async function deutscheTitel(feed, scope) {
+  let vorher = {};
+  try { const res = await fetch('https://iamflovo.github.io/kikompass/radar-' + scope + '.json', {signal:AbortSignal.timeout(8000)}); if (res.ok) vorher = (await res.json()).de || {}; } catch {}
+  const grenze = Date.now() - 4 * 864e5;
+  const neu = (feed.items || []).filter(i => i.title && new Date(i.date) >= grenze && i.language !== 'de' && !istDeutsch(i.title));
+  const de = await uebersetze(neu.map(i => i.title), vorher);
+  for (const i of neu) if (de[i.title]) i.title_de = de[i.title];
+  feed.de = Object.fromEntries(Object.entries(de).filter(([k]) => neu.some(i => i.title === k)));
+  return feed;
+}

@@ -175,3 +175,36 @@ test('LinkedIn-Empfehlungen: vollständig, gültige Bausteine, Abwechslung', asy
   assert.ok(Object.values(proKat).every(n => n <= 3));
   assert.match(P.promptText(r[0].t, r[0].o, {}), /zum Thema: /);
 });
+
+test('LinkedIn: Schwerpunkte, Daily und kritischer Modus', async () => {
+  const w = await load('linkedin.js');
+  const sandbox = {window:w, document:{getElementById:() => null, dispatchEvent() {}, addEventListener() {}, querySelector:() => null}, localStorage:{getItem:() => null, setItem() {}}, CustomEvent:class {}, location:{hash:''}, addEventListener() {}, matchMedia:() => ({matches:false})};
+  vm.createContext(sandbox);
+  vm.runInContext(await readFile(new URL('../app/prompts.js', import.meta.url), 'utf8'), sandbox);
+  const P = w.kompassPrompts;
+  // KI + Vertrieb zusammen zählt mehr als nur KI
+  const beide = P.passung('KI-Agent übernimmt Kundenberatung im Vertrieb'), nurKi = P.passung('Neues KI-Modell vorgestellt');
+  assert.ok(beide.score > nurKi.score);
+  assert.ok(beide.ids.includes('ki') && beide.ids.includes('vertrieb'));
+  assert.equal(P.passung('Neues KI-Modell vorgestellt', ['vertrieb']).ids.length, 0);
+  // Daily aus News und Updates
+  const heute = new Date().toISOString().slice(0, 10);
+  const themen = [
+    {id:'a', art:'news', datum:heute, xy:'KI-Assistent im Vertrieb: Händler testen Agenten', kontext:'', kats:['news']},
+    {id:'b', art:'news', datum:heute, xy:'Wetter morgen', kontext:'', kats:['news']},
+    {id:'c', art:'news', datum:heute, update:true, xy:'Neues Claude-Update', kontext:'', kats:['news']},
+  ];
+  const d = P.daily(themen);
+  assert.deepEqual(d.news.map(x => x.t.id), ['a']);
+  assert.deepEqual(d.updates.map(x => x.t.id), ['c']);
+  assert.match(P.dailyPrompt(d, {rolle:'Vertrieb'}), /wichtigsten[\s\S]*LinkedIn-Post/);
+  // Kritisch hinterfragen: eigene Aufbauten, Rezepte und Fairness-Regeln
+  for (const f of ['kritisch', 'heikel', 'advocatus']) assert.ok(P.FORMELN[f]);
+  assert.ok(P.REZEPTE.kritisch && P.REZEPTE.heikel);
+  const t = {xy:'OpenAI verklagt Apple', kontext:'', heikel:true};
+  const x = P.promptText(t, P.REZEPTE.kritisch.o, {});
+  assert.match(x, /Kritisch hinterfragen ist ausdrücklich erwünscht/);
+  assert.match(x, /Kritik an der Sache, nie an Personen/);
+  assert.doesNotMatch(P.promptText({xy:'Mein Morgen-Prompt', kontext:''}, {}, {}), /ausdrücklich erwünscht/);
+  assert.match(P.kette(t, {}, {})[0][1], /kritisch hinterfragen/);
+});
