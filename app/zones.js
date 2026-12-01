@@ -48,14 +48,15 @@ const pages = {
 // ---------- Instrumente ----------
 function pegboard(page) {
   const tools = list('tools');
-  const wrap = el('div', null, 'zi zi-peg');
+  const wahl = page === 'compare' ? new Set(list('selected')) : null;
+  const wrap = el('div', null, 'zi zi-peg' + (wahl ? ' zi-wahl' : ''));
   const cols = 7, gap = 26, r = 7;
   const rows = Math.ceil(tools.length / cols);
   const box = svg('svg', {viewBox:`0 0 ${cols * gap + 10} ${rows * gap + 10}`, role:'img', 'aria-label':'Werkzeugwand: jedes Licht ist ein Werkzeug'});
   tools.forEach((t, i) => {
     const x = 5 + gap / 2 + (i % cols) * gap, y = 5 + gap / 2 + Math.floor(i / cols) * gap;
     const c = catColor[t[2]] || '#fff';
-    const peg = svg('g', {class:'peg', tabindex:'0', role:'button', style:`--c:${c};--d:${(i * 0.17) % 3}s`});
+    const peg = svg('g', {class:'peg' + (wahl ? (wahl.has(t[0]) ? ' gewaehlt' : ' aus') : ''), tabindex:'0', role:'button', style:`--c:${c};--d:${(i * 0.17) % 3}s`});
     const title = svg('title'); title.textContent = `${t[0]} · ${t[2]}`;
     peg.append(title, svg('circle', {cx:x, cy:y, r:r + 4, class:'peg-hole'}), svg('circle', {cx:x, cy:y, r, class:'peg-dot'}));
     const open = () => { go('tools'); setTimeout(() => window.openTool?.(t[0]), 60); };
@@ -75,7 +76,13 @@ function pegboard(page) {
     b.addEventListener('click', () => { go('tools'); setTimeout(() => document.querySelector(`#filters [data-filter="${CSS.escape(cat)}"]`)?.click(), 30); });
     legend.append(b);
   }
-  wrap.append(box, legend);
+  if (page === 'tools') wrap.append(box, legend);
+  else if (wahl) {
+    const info = el('div', null, 'peg-legend');
+    if (wahl.size) for (const n of wahl) { const t = tools.find(x => x[0] === n); const b = el('button', null, 'peg-cat'); b.type = 'button'; b.style.setProperty('--c', catColor[t?.[2]] || '#fff'); b.append(el('i'), el('span', n)); b.addEventListener('click', () => window.openTool?.(n)); info.append(b); }
+    else info.append(el('span', 'Noch nichts gewählt – tippe ein Licht an', 'peg-hint'));
+    wrap.append(box, info);
+  } else wrap.append(box);
   return wrap;
 }
 
