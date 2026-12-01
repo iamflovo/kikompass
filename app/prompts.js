@@ -81,12 +81,12 @@ const OPT_DEFAULT = {format:'post', formel:'auto', ziel:'expertise', ton:'profil
 // Kategorien und Themenwelt
 // ---------------------------------------------------------------------
 const KATS = [
-  ['heute', 'Heute & neu'], ['news', 'KI-News'], ['vertrieb', 'Vertrieb & Handel'], ['claude', 'Claude & Skills'], ['tools', 'Agenten & Tools'],
+  ['tipp', 'Empfohlen'], ['heute', 'Heute & neu'], ['news', 'KI-News'], ['vertrieb', 'Vertrieb & Handel'], ['claude', 'Claude & Skills'], ['tools', 'Agenten & Tools'],
   ['regeln', 'Regeln & Recht'], ['praxis', 'KI in der Praxis'], ['ecom', 'E-Commerce'], ['erp', 'ERP & Prozesse'], ['rad', 'Fahrrad & E-Bike'],
   ['karriere', 'Karriere & Team'], ['meinung', 'Meinung & Thesen'], ['anlass', 'Anlässe'], ['serie', 'Serien'], ['merk', 'Gemerkt'], ['alle', 'Alle'],
 ];
 const KAT_LABEL = Object.fromEntries(KATS);
-const KAT_STIL = {heute:['⚡', '#ffd24a'], news:['📡', '#7fe3ff'], vertrieb:['🤝', '#3ddc97'], claude:['✳️', '#ff9a5c'], tools:['🤖', '#b98cff'], regeln:['⚖️', '#b6c3cf'],
+const KAT_STIL = {tipp:['⭐', '#ffb347'], heute:['⚡', '#ffd24a'], news:['📡', '#7fe3ff'], vertrieb:['🤝', '#3ddc97'], claude:['✳️', '#ff9a5c'], tools:['🤖', '#b98cff'], regeln:['⚖️', '#b6c3cf'],
   praxis:['💡', '#ffe066'], ecom:['🛒', '#5ee0ff'], erp:['🧩', '#8f9dff'], rad:['🚲', '#4fe0a0'], karriere:['🌱', '#9cf29a'], meinung:['🔥', '#ff6b8f'],
   anlass:['📅', '#ffb15c'], serie:['🧵', '#c79bff'], merk:['★', '#ffd24a'], alle:['∑', '#e6dcea'], eigen:['✍️', '#ffffff']};
 const stil = k => KAT_STIL[k] || KAT_STIL.eigen;
@@ -119,6 +119,145 @@ const newsKats = i => {
 };
 
 // ---------------------------------------------------------------------
+// Empfehlungen: Post-Ideen, die wirklich zu deinem Profil passen
+// Grundlage: was 2026 auf LinkedIn wirkt (Expertise in festen Kernthemen, Verweildauer,
+// Kommentare statt Likes, kein Link im Post) und was die Fahrradbranche gerade bewegt.
+// ---------------------------------------------------------------------
+const ZIV = {name:'ZIV Jahresbericht 2025 / IFH Köln', datum:'2026-04-01', url:'https://www.ziv-zweirad.de/wp-content/uploads/2026/04/ZIV-Jahresbericht-2025-komprimiert.pdf'};
+const E = (id, kat, xy, warum, kontext, o, monate = [], quelle = null) => ({id, kat, xy, warum, kontext, o, monate, quelle});
+const o5 = (format, formel, ziel, hook, cta) => ({format, formel, ziel, hook, cta});
+const EMPFEHLUNGEN = [
+  E('ki-daten', 'ecom', 'Warum ChatGPT unsere E-Bikes (noch) nicht empfiehlt – und was ich an den Produktdaten ändere',
+    'Verbindet KI, E-Commerce und Artikeldaten – dein Kern. Im Fahrradhandel schreibt kaum jemand darüber.',
+    'KI-Assistenten beantworten Kaufberatungsfragen zunehmend selbst und greifen dafür auf vollständige, strukturierte Produktdaten zurück (Motor, Akku, Rahmengröße, Gewicht, zulässiges Gesamtgewicht, Verfügbarkeit). Fehlen Angaben, wird ein Produkt schlicht nicht genannt.',
+    o5('karussell', 'anleitung', 'expertise', 'kontrast', 'speichern')),
+  E('markt-normal', 'rad', 'Der Fahrradmarkt nach dem Boom: Warum „normal“ eine gute Nachricht ist',
+    'Branchenthema mit belegten Zahlen. Zeigt Überblick und Haltung – stark für Entscheider in deinem Netzwerk.',
+    'Laut IFH Köln sank das Marktvolumen 2025 um 5,1 % auf 9,4 Mrd. Euro, im Fachhandel brachen die Erlöse durch Rabatte und volle Lager um rund 10 % ein. Laut ZIV stieg der Absatz im ersten Halbjahr 2026 wieder um knapp 10 %. Händler sprechen von einem gesunden „New Normal“.',
+    o5('post', 'einordnung', 'expertise', 'zahl', 'meinung'), [], ZIV),
+  E('werkstatt', 'rad', 'Die Werkstatt ist das neue Verkaufsargument – und sie gehört digitalisiert',
+    'Service wird 2026 zum Ertragsmodell im Fachhandel. Du verbindest das mit Digital Sales: Termin, Status, Abholung online.',
+    'Laut ZIV erwarten 78 % der VSF-Fachhändler auch 2026 eine positive Entwicklung bei Werkstattleistungen. Engpass sind oft Terminvergabe, Rückfragen und Statusinfos – genau dort helfen Online-Buchung und Automatisierung.',
+    o5('post', 'these', 'diskussion', 'these', 'meinung'), [], ZIV),
+  E('erp-serie', 'erp', 'Wir bauen unser ERP selbst – was ich dabei Woche für Woche lerne',
+    'Seltene Insider-Geschichte: Eigenentwicklung statt Standard-Software. Eine Serie bringt Leser, die wiederkommen.',
+    'Statt ein fertiges ERP einzukaufen, entsteht das System im eigenen Haus. Themen: Anforderungen sammeln, Stammdaten aufräumen, Schnittstellen zu Shop und Kasse, was schiefging. Keine Firmennamen und keine internen Details nennen.',
+    o5('serie', 'kulissen', 'vertrauen', 'gestaendnis', 'erfahrung')),
+  E('stammdaten', 'erp', 'Saubere Stammdaten: der langweiligste und wichtigste Job im Handel',
+    'PDF-Guides halten Leser am längsten (Verweildauer). Und das Thema ist dein Alltag – niemand kann es glaubwürdiger.',
+    'Unvollständige oder doppelte Artikeldaten kosten an jeder Stelle: Shop, Marktplätze, Lager, KI-Sichtbarkeit, Retouren. Eine Checkliste, woran man gute Stammdaten erkennt und wie man sie im Alltag sauber hält.',
+    o5('dokument', 'checkliste', 'expertise', 'these', 'speichern')),
+  E('agent-kauf', 'ecom', 'Was passiert, wenn Kunden ihren KI-Agenten zum Fahrradkauf schicken?',
+    'Agentic Commerce ist eines der großen KI-Themen – du kannst es als einer der Ersten auf den Fachhandel übertragen.',
+    'KI-Agenten vergleichen, reservieren und kaufen zunehmend im Auftrag ihrer Nutzer. Was heißt das für Beratung, Probefahrt, Preise und Produktdaten im Fahrradhandel?',
+    o5('post', 'prognose', 'diskussion', 'szene', 'meinung')),
+  E('chatgpt-kunde', 'vertrieb', 'Was Kunden vor dem Kauf schon von ChatGPT wissen – Notizen aus dem Verkaufsgespräch',
+    'Echte Kundenmomente schlagen jede News-Wiederholung. Persönlich, nahbar, löst Kommentare aus.',
+    'Immer mehr Kundinnen und Kunden kommen mit KI-Antworten in den Laden: Modellvergleiche, Akkureichweiten, Preisargumente. Manches stimmt, manches nicht. Was das für die Beratung bedeutet.',
+    o5('post', 'kunde', 'vertrauen', 'szene', 'erfahrung')),
+  E('ki-abkuerzungen', 'praxis', 'Meine 3 KI-Abkürzungen im Alltag zwischen Shop, Lager und ERP',
+    'Praktisch, sofort nutzbar und gut zum Speichern – Saves zählen für LinkedIn mehr als Likes.',
+    'Drei konkrete Aufgaben, die mit KI heute schneller gehen (z. B. Produkttexte prüfen, Datenlücken finden, Kundenanfragen vorsortieren), jeweils mit Prompt-Idee und ehrlicher Grenze.',
+    o5('karussell', 'anleitung', 'reichweite', 'zahl', 'speichern')),
+  E('gebraucht', 'rad', 'Gebraucht und refurbished: der Fahrradmarkt, über den zu wenig gesprochen wird',
+    'Wachstumsthema mit Nachhaltigkeit und Daten-Bezug (Zustand, Akku, Historie). Wenig besetzt auf LinkedIn.',
+    'Refurbishment wird zum Millionenmarkt, der Gebrauchtmarkt wächst schnell – auch durch zurückkommende Leasingräder. Offene Fragen: Akkuzustand, Garantie, Bewertung, Online-Verkauf.',
+    o5('post', 'mythos', 'expertise', 'kontrast', 'frage')),
+  E('winter-saison', 'rad', 'Die E-Bike-Saison beginnt jetzt – im Winter, hinter den Kulissen',
+    'Saisonal genau passend. Blick hinter die Kulissen wirkt nahbar und zeigt, was Digital Sales im Winter vorbereitet.',
+    'Während draußen kaum gefahren wird, entstehen Sortiment, Produktdaten, Preise, Shop-Inhalte und Kampagnen für das Frühjahr.',
+    o5('post', 'kulissen', 'vertrauen', 'kontrast', 'erfahrung'), [11, 12, 1, 2]),
+  E('rabatt', 'rad', 'Black Friday im Fahrradhandel: Warum Rabatte nicht die Lösung sind',
+    'Genau jetzt aktuell. Eine klare Haltung gegen den Strom löst Diskussionen aus – Kommentare sind das stärkste Signal.',
+    'Nach Jahren mit Rabattschlachten und vollen Lagern fragen sich viele Händler, wie sie ohne Preiskampf verkaufen: Beratung, Service, Verfügbarkeit, Vertrauen.',
+    o5('post', 'gegen', 'diskussion', 'these', 'meinung'), [11, 12]),
+  E('prognose-2027', 'meinung', 'Meine 3 Prognosen für KI im Handel 2027 – messt mich daran',
+    'Jahreswechsel ist Prognose-Zeit. Mutige, überprüfbare Aussagen bringen Kommentare und Wiederkehrer.',
+    'Drei konkrete Vorhersagen, wie KI Einkauf, Beratung und Prozesse im Handel 2027 verändert – mit der Bitte, in einem Jahr nachzuhalten.',
+    o5('post', 'prognose', 'diskussion', 'these', 'meinung'), [12, 1]),
+  E('jahr-ki', 'karriere', 'Mein Jahr mit KI im Handel: was blieb, was flog',
+    'Jahresrückblick wird im Dezember besonders gern gelesen. Ehrlich und persönlich – das baut Vertrauen auf.',
+    'Welche KI-Werkzeuge und Gewohnheiten sich im Arbeitsalltag gehalten haben, welche wieder verschwunden sind, und was überrascht hat.',
+    o5('karussell', 'rueckblick', 'vertrauen', 'gestaendnis', 'erfahrung'), [12]),
+  E('dienstrad', 'vertrieb', 'Dienstrad-Leasing: die 7 Fragen, die Firmen wirklich stellen',
+    'Bringt Kontakte: Entscheider aus Firmen lesen mit. Als PDF-Guide gut zu speichern und weiterzuleiten.',
+    'Arbeitgeber fragen nach Kosten, Steuer, Versicherung, Abwicklung, Rückgabe und Service. Eine klare Übersicht hilft beim Einstieg.',
+    o5('dokument', 'checkliste', 'kontakte', 'frage', 'kontakt'), [1, 2, 3, 9, 10]),
+  E('eigene-app', 'claude', 'Ich habe mir eine KI-App für meinen Job gebaut – ohne Entwickler zu sein',
+    'Deine eigene, echte Geschichte. Zeigt Machertum und macht Mut – genau das teilen Leute weiter.',
+    'Mit Claude ist eine kleine App entstanden, die KI-News, Prompts und Werkzeuge für den Arbeitsalltag bündelt. Was ging leicht, was war schwer, was würde ich anderen raten. Keine Firmennamen.',
+    o5('post', 'erfahrung', 'vertrauen', 'gestaendnis', 'erfahrung')),
+  E('llms-txt', 'ecom', 'llms.txt und Produktfeeds: So wird ein Shop für KI-Assistenten lesbar',
+    'Neues Fachthema, bei dem du Vorsprung hast. Schritt-für-Schritt wird gespeichert und geteilt.',
+    'llms.txt ist eine einfache Textdatei, die KI-Systemen zeigt, welche Inhalte eines Shops wichtig sind. Zusammen mit sauberen Produktfeeds und strukturierten Daten wird ein Shop für KI-Suchen sichtbar.',
+    o5('karussell', 'anleitung', 'expertise', 'frage', 'speichern')),
+  E('probefahrt', 'rad', 'Probefahrt schlägt Datenblatt: Warum der Laden im KI-Zeitalter stärker wird',
+    'Optimistische These für den stationären Handel – gut für Reichweite, weil viele aus der Branche zustimmen wollen.',
+    'Je mehr Information online und per KI verfügbar ist, desto wichtiger werden Erlebnis, Probefahrt, Ergonomie und Vertrauen vor Ort.',
+    o5('post', 'these', 'reichweite', 'these', 'meinung'), [3, 4, 5, 6]),
+  E('ki-kompetenz', 'regeln', 'KI-Kompetenz im Team: was wir im Handel ganz praktisch tun',
+    'Seit dem EU AI Act Pflicht für Unternehmen, die KI einsetzen – viele suchen nach praktischen Beispielen.',
+    'Unternehmen müssen sicherstellen, dass Mitarbeitende, die KI nutzen, ausreichende KI-Kompetenz haben. Wie das im Alltag aussehen kann: kurze Schulungen, klare Regeln, gute Beispiele.',
+    o5('post', 'anleitung', 'expertise', 'frage', 'erfahrung')),
+];
+const EINSICHTEN = [
+  ['🎯', 'Bleib bei 3–4 Kernthemen', 'LinkedIn ordnet dich so als Experte ein und zeigt deine Posts gezielt Leuten, die sich dafür interessieren.'],
+  ['⏱️', 'Lesezeit zählt', 'Karussells und PDF-Guides halten Leser am längsten im Beitrag – das wertet der Feed hoch.'],
+  ['💬', 'Kommentare vor Likes', 'Echte Frage am Ende und in der ersten Stunde selbst antworten. Speichern und Teilen zählen ebenfalls mehr als Likes.'],
+  ['🔗', 'Kein Link im Post', 'Quellen in den ersten Kommentar – Links im Text kosten Reichweite.'],
+  ['🧭', 'Einordnen statt wiederholen', 'Nicht die News nacherzählen, sondern: Was heißt das für uns im Handel?'],
+];
+// Woran wir erkennen, ob eine Meldung zu dir passt
+const FIT = [
+  [/fahrrad|e-?bike|pedelec|radl|bike|zweirad|lastenrad|dienstrad/i, 'Fahrradbranche', 4],
+  [/e-?commerce|online-?(shop|handel)|shop|marktpl|retail|einzelhandel|händler|handel/i, 'E-Commerce & Handel', 3],
+  [/erp|stammdaten|artikeldaten|produktdaten|schnittstell|warenwirtschaft|lager/i, 'ERP & Daten', 3],
+  [/vertrieb|sales|kunde|crm|beratung/i, 'Vertrieb', 2],
+  [/agent|einkauf|checkout|shopping/i, 'KI-Agenten im Handel', 2],
+  [/mittelstand|kmu|unternehmen/i, 'Mittelstand', 1],
+];
+const MONAT = ['', 'Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'];
+function empfehlungen(themen, used = {}, limit = 12) {
+  const monat = new Date().getMonth() + 1;
+  const out = [];
+  for (const t of themen) {
+    let score = 0; const gruende = [];
+    if (t.empf) {
+      const e = t.empf;
+      if (e.monate.length && !e.monate.includes(monat)) continue;
+      score = 6 + (e.monate.length ? 3 : 0);
+      if (e.monate.length) gruende.push('Passt jetzt im ' + MONAT[monat]);
+      gruende.push(KAT_LABEL[e.kat] || 'Dein Kernthema');
+      out.push({t, o:e.o, warum:e.warum, gruende, score:score - (used[t.id] ? 20 : 0) + (hashId(t.id + new Date().toISOString().slice(0, 10)).charCodeAt(0) % 3)});
+      continue;
+    }
+    if (t.art !== 'news' || !t.datum) continue;
+    const alter = tageAlt(t.datum);
+    if (alter > 7) continue;
+    const text = t.xy + ' ' + t.kontext;
+    const treffer = FIT.filter(([re]) => re.test(text));
+    const fit = treffer.reduce((s, [, , w]) => s + w, 0);
+    if (fit < 2) continue;
+    score = fit + (alter <= 2 ? 4 : 1) + (t.hot ? 2 : 0);
+    gruende.push(alter <= 2 ? 'Ganz frisch' : 'Diese Woche');
+    for (const [, g] of treffer.slice(0, 2)) gruende.push(g);
+    if (t.hot) gruende.push('Wird viel diskutiert');
+    out.push({t, o:o5('post', 'einordnung', 'expertise', 'zahl', 'frage'), warum:'Trifft ' + treffer.slice(0, 2).map(([, g]) => g).join(' und ') + (alter <= 2 ? ', gerade erst erschienen' : '') + '. Wer früh einordnet, wird als Experte wahrgenommen: nicht nacherzählen, sondern sagen, was es für den Handel heißt.', gruende, score:score - (used[t.id] ? 20 : 0)});
+  }
+  out.sort((a, b) => b.score - a.score);
+  // Abwechslung: höchstens 2 pro Kategorie und höchstens 3 News
+  const proKat = {}, auswahl = []; let news = 0;
+  for (const r of out) {
+    const k = r.t.empf?.kat || 'news';
+    if ((proKat[k] || 0) >= 2 || (k === 'news' && news >= 3)) continue;
+    proKat[k] = (proKat[k] || 0) + 1; if (k === 'news') news++;
+    auswahl.push(r);
+    if (auswahl.length >= limit) break;
+  }
+  return auswahl;
+}
+
+// ---------------------------------------------------------------------
 // Themen sammeln
 // ---------------------------------------------------------------------
 function profil() {
@@ -149,7 +288,7 @@ function skillThemen() {
 const rangTop = S => S.auswahl ? S.auswahl('top', '') : [];
 function bibliothek() {
   const L = window.kompassLinkedIn;
-  const out = [];
+  const out = EMPFEHLUNGEN.map(e => ({id:'e-' + e.id, kats:[e.kat], xy:e.xy, kontext:e.kontext, art:'thema', empf:e, ...(e.quelle ? {quelle:e.quelle} : {})}));
   for (const t of L?.THEMEN || []) out.push({id:'t-' + t.id, kats:[SAEULE_KAT[t.s] || 'praxis'], xy:t.titel, kontext:t.idee, art:'thema'});
   for (const [kat, list] of Object.entries(WELT)) for (const xy of list) out.push({id:'w-' + hashId(xy), kats:[kat], xy, kontext:'', art:'thema'});
   for (const a of L?.anlaesseFuer?.() || []) out.push({id:'a-' + a.id, kats:['anlass'], xy:a.titel, kontext:a.idee, art:'anlass'});
@@ -272,11 +411,12 @@ function build() {
 
   // Grundgerüst
   const today = el('div', null, 'lp-top');
+  const tippBox = el('section', null, 'lp-tipps'); tippBox.setAttribute('aria-label', 'Empfohlen für dich');
   const grid = el('div', null, 'lp-grid');
   const liste = el('section', null, 'box lp-list'); liste.setAttribute('aria-label', 'Themen');
   const bau = el('section', null, 'box lp-build'); bau.setAttribute('aria-label', 'Dein Prompt');
   grid.append(liste, bau);
-  root.append(today, grid);
+  root.append(today, tippBox, grid);
 
   // ----- Themenliste -----
   const lHead = el('div', null, 'lp-step'); lHead.append(el('b', '1'), el('span', 'Thema wählen'));
@@ -293,16 +433,18 @@ function build() {
   input.addEventListener('keydown', e => { if (e.key === 'Enter' && suche) { waehle({id:'c-' + hashId(suche), kats:['eigen'], xy:suche, kontext:'', art:'eigen'}, true); } });
   more.addEventListener('click', () => { limit += 30; renderRows(); });
 
-  const imKat = (t, k) => k === 'alle' ? true : k === 'merk' ? st.merk.includes(t.id) : t.kats.includes(k);
+  let tipps = [];
+  const imKat = (t, k) => k === 'tipp' ? tipps.some(r => r.t.id === t.id) : k === 'alle' ? true : k === 'merk' ? st.merk.includes(t.id) : t.kats.includes(k);
   const sortiert = list => [...list].sort((a, b) => (b.datum ? 1 : 0) - (a.datum ? 1 : 0) || String(b.datum || '').localeCompare(String(a.datum || '')) || (b.hot === true) - (a.hot === true));
   function auswahl() {
     if (suche) { const q = suche.toLowerCase(); return sortiert(themen.filter(t => (t.xy + ' ' + t.kontext).toLowerCase().includes(q))); }
+    if (st.kat === 'tipp') return tipps.map(r => r.t);
     return sortiert(themen.filter(t => imKat(t, st.kat)));
   }
   function renderKats() {
     katRow.replaceChildren(...KATS.map(([id, label]) => {
       const n = themen.filter(t => imKat(t, id)).length;
-      if (!n && !['heute', 'merk'].includes(id)) return null;
+      if (!n && !['heute', 'merk', 'tipp'].includes(id)) return null;
       const b = el('button', null, 'sk-tab' + (st.kat === id && !suche ? ' on' : '')); b.type = 'button';
       b.style.setProperty('--kc', stil(id)[1]);
       b.append(el('i', stil(id)[0], 'lp-kic'), el('span', label), el('b', String(n)));
@@ -314,16 +456,18 @@ function build() {
     const r = el('div', null, 'lp-row' + (aktuell?.id === t.id ? ' on' : '') + (st.used[t.id] ? ' used' : ''));
     const k = t.kats.find(x => x !== 'heute' && x !== 'news') || t.kats[0];
     r.dataset.kat = k;
+    if (tipps.some(x => x.t.id === t.id)) r.classList.add('tipp');
     r.style.setProperty('--kc', stil(k)[1]);
     const main = el('button', null, 'lp-row-main'); main.type = 'button';
     const meta = el('span', null, 'lp-row-meta');
     meta.append(el('i', stil(k)[0] + ' ' + (KAT_LABEL[k] || 'Dein Thema')));
+    if (tipps.some(x => x.t.id === t.id)) meta.append(el('em', '⭐ Empfohlen', 'lp-badge tipp'));
     if (t.datum && tageAlt(t.datum) <= 2) meta.append(el('em', 'Neu', 'lp-badge neu'));
     if (t.hot) meta.append(el('em', 'Heiß', 'lp-badge hot'));
     if (t.quelle?.name) meta.append(document.createTextNode(t.quelle.name + (t.quelle.datum ? ' · ' + fmtDate(t.quelle.datum) : '')));
     if (st.used[t.id]) meta.append(el('em', '✓ verwendet', 'lp-usedmark'));
     main.append(meta, el('b', t.xy));
-    main.addEventListener('click', () => { mix = ''; waehle(t, true); });
+    main.addEventListener('click', () => { const r = tipps.find(x => x.t.id === t.id); if (r) return nimm(r); mix = ''; waehle(t, true); });
     const merk = el('button', st.merk.includes(t.id) ? '★' : '☆', 'lp-merk'); merk.type = 'button'; merk.setAttribute('aria-label', 'Merken');
     merk.addEventListener('click', () => { st.merk = st.merk.includes(t.id) ? st.merk.filter(x => x !== t.id) : [...st.merk, t.id]; save(); merk.textContent = st.merk.includes(t.id) ? '★' : '☆'; renderKats(); });
     r.append(main, merk);
@@ -458,7 +602,7 @@ function build() {
     catch { btn.textContent = 'Bitte im Prompt markieren und kopieren'; voll.querySelector('details')?.setAttribute('open', ''); return false; }
     finally { setTimeout(() => { btn.textContent = label; }, 2000); }
   }
-  function markUsed() { if (!aktuell) return; st.used[aktuell.id] = new Date().toISOString().slice(0, 10); save(); renderRows(); }
+  function markUsed() { if (!aktuell) return; st.used[aktuell.id] = new Date().toISOString().slice(0, 10); save(); renderRows(); renderTipps(); }
   function renderAktionen() {
     aktionen.replaceChildren();
     if (!aktuell) return;
@@ -551,10 +695,52 @@ function build() {
     waehle(t, true);
     bau.scrollTop = 0;
   }
+  let tippStart = 0;
+  function nimm(r) {
+    Object.assign(st.o, r.o); save();
+    mix = '⭐ Empfehlung: ' + FORMATE[r.o.format].label + ' · ' + FORMELN[r.o.formel].label + ' · ' + ZIELE[r.o.ziel][0];
+    waehle(r.t, true);
+    bau.scrollTop = 0;
+  }
+  function renderTipps() {
+    tippBox.replaceChildren();
+    if (!tipps.length) return;
+    const head = el('div', null, 'lp-tipps-head');
+    const titel = el('div'); titel.append(el('h3', '⭐ Empfohlen für dich'), el('p', 'Ausgewählt nach deinem Profil, der Jahreszeit, aktuellen Meldungen und dem, was auf LinkedIn gerade wirkt. Format und Aufbau sind schon passend eingestellt.'));
+    const mehr = el('button', '↻ Andere Empfehlungen', 'lab-btn ghost'); mehr.type = 'button';
+    mehr.addEventListener('click', () => { tippStart = (tippStart + 3) % Math.max(3, tipps.length); renderTipps(); });
+    head.append(titel, mehr);
+    const karten = el('div', null, 'lp-tipp-grid');
+    const reihe = [...tipps.slice(tippStart), ...tipps.slice(0, tippStart)].slice(0, 6);
+    for (const r of reihe) {
+      const k = r.t.empf?.kat || r.t.kats.find(x => x !== 'heute' && x !== 'news') || 'news';
+      const c = el('article', null, 'lp-tipp' + (st.used[r.t.id] ? ' used' : ''));
+      c.style.setProperty('--kc', stil(k)[1]);
+      const meta = el('div', null, 'lp-tipp-meta');
+      meta.append(el('span', stil(k)[0] + ' ' + (r.t.art === 'news' ? 'Aktuelle Meldung' : KAT_LABEL[k] || '')));
+      if (st.used[r.t.id]) meta.append(el('em', '✓ verwendet', 'lp-usedmark'));
+      const gr = el('div', null, 'lp-tipp-gruende');
+      for (const g of r.gruende.slice(0, 3)) gr.append(el('span', g));
+      const fmt = el('div', null, 'lp-tipp-fmt'); fmt.append(el('span', FORMATE[r.o.format].icon + ' ' + FORMATE[r.o.format].label), el('span', FORMELN[r.o.formel].label));
+      const go = el('button', 'Diesen Post bauen →', 'lab-btn lp-tipp-go'); go.type = 'button';
+      go.addEventListener('click', () => nimm(r));
+      c.append(meta, el('b', r.t.xy, 'lp-tipp-titel'), el('p', r.warum, 'lp-tipp-warum'), gr, fmt, go);
+      karten.append(c);
+    }
+    const tipp = el('details', null, 'lp-einsicht');
+    tipp.append(el('summary', 'Was 2026 auf LinkedIn wirklich wirkt'));
+    const ul = el('div', null, 'lp-einsicht-grid');
+    for (const [i, t, x] of EINSICHTEN) { const d = el('div'); d.append(el('i', i), el('b', t), el('small', x)); ul.append(d); }
+    const plan = el('button', 'Wochenplan aus 5 Empfehlungen kopieren', 'lab-btn ghost'); plan.type = 'button';
+    plan.addEventListener('click', () => kopieren(wochenplan(tipps.map(r => r.t), st.o), plan));
+    tipp.append(ul, plan);
+    tippBox.append(head, karten, tipp);
+  }
   function refresh() {
     themen = alleThemen();
+    tipps = empfehlungen(themen, st.used);
     if (!gewaehlt) aktuell = themen.find(t => t.id === st.wahl) || tagesThema() || null;
-    renderKats(); renderRows(); renderToday(); renderBau();
+    renderKats(); renderRows(); renderToday(); renderTipps(); renderBau();
     document.dispatchEvent(new CustomEvent('kompass:labs'));
   }
 
@@ -581,6 +767,6 @@ function build() {
 }
 
 const stats = () => { const st = store.get(KEY, {}); const t = alleThemen(); return [[t.length, 'Themen'], [Object.keys(FORMELN).length * Object.keys(FORMATE).length, 'Prompt-Kombis'], [Object.keys(st.used || {}).length, 'verwendet']]; };
-window.kompassPrompts = {FORMATE, FORMELN, ZIELE, TONE, LAENGEN, GRUPPEN, HOOKS, CTAS, REZEPTE, OPT_DEFAULT, KATS, WELT, SERIEN, promptText, kette, wochenplan, alleThemen, bibliothek, stats, thema:xy => api?.thema(xy)};
+window.kompassPrompts = {EMPFEHLUNGEN, EINSICHTEN, empfehlungen, FORMATE, FORMELN, ZIELE, TONE, LAENGEN, GRUPPEN, HOOKS, CTAS, REZEPTE, OPT_DEFAULT, KATS, WELT, SERIEN, promptText, kette, wochenplan, alleThemen, bibliothek, stats, thema:xy => api?.thema(xy)};
 build();
 })();

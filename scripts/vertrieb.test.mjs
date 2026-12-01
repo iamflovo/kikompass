@@ -153,3 +153,25 @@ test('LinkedIn-Prompts: Muster „Erstelle mir … zum Thema …“, viele Theme
   assert.equal(k.length, 5);
   assert.match(P.wochenplan([t, t], {}, {}), /^Erstelle mir einen LinkedIn-Wochenplan mit 2 Posts/);
 });
+
+test('LinkedIn-Empfehlungen: vollständig, gültige Bausteine, Abwechslung', async () => {
+  const w = await load('linkedin.js');
+  const sandbox = {window:w, document:{getElementById:() => null, dispatchEvent() {}, addEventListener() {}, querySelector:() => null}, localStorage:{getItem:() => null, setItem() {}}, CustomEvent:class {}, location:{hash:''}, addEventListener() {}, matchMedia:() => ({matches:false})};
+  vm.createContext(sandbox);
+  vm.runInContext(await readFile(new URL('../app/prompts.js', import.meta.url), 'utf8'), sandbox);
+  const P = w.kompassPrompts;
+  const ids = new Set();
+  for (const e of P.EMPFEHLUNGEN) {
+    assert.ok(!ids.has(e.id), 'doppelt ' + e.id); ids.add(e.id);
+    assert.ok(e.xy && e.warum.length > 40 && e.kontext.length > 60, 'unvollständig ' + e.id);
+    assert.ok(P.KATS.some(([k]) => k === e.kat), 'Kategorie ' + e.kat);
+    assert.ok(e.o.format in P.FORMATE && e.o.formel in P.FORMELN && e.o.ziel in P.ZIELE && e.o.hook in P.HOOKS && e.o.cta in P.CTAS, 'Bausteine ' + e.id);
+    assert.ok(e.monate.every(m => m >= 1 && m <= 12));
+  }
+  const r = P.empfehlungen(P.alleThemen());
+  assert.ok(r.length >= 6, 'zu wenige Empfehlungen');
+  const proKat = {};
+  for (const x of r) { const k = x.t.empf?.kat || 'news'; proKat[k] = (proKat[k] || 0) + 1; assert.ok(x.gruende.length); }
+  assert.ok(Object.values(proKat).every(n => n <= 3));
+  assert.match(P.promptText(r[0].t, r[0].o, {}), /zum Thema: /);
+});
