@@ -343,7 +343,7 @@ const UPDATE_QUELLE = /changelog|newsroom|release|produktnews|ki-blog|blog|copil
 function newsThemen() {
   const list = window.kompassRadar?.fresh?.() || [];
   return list.filter(i => i && i.title).map(i => {
-    const update = UPDATE_QUELLE.test(i.source || '');
+    const update = UPDATE_QUELLE.test(i.source || '') && !/^Google News/i.test(i.source || '');
     let xy = String(i.title_de || i.title).replace(/\.$/, '');
     if (/^v?\d+(\.\d+)+\b/.test(xy)) xy = 'Neues Update ' + String(i.source || i.provider || '').replace(/ ?(Changelog|Release Notes?)/i, '') + ' ' + xy;
     const kontext = [i.summary ? kuerzen(i.summary, 400) : '', i.title_de ? 'Originaltitel: ' + i.title : ''].filter(Boolean).join(' ');

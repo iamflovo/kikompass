@@ -146,6 +146,7 @@ function render() {
   if (view==='saved') renderCards('radar-saved',[...saved.values()].filter(match),'Keine passenden Meldungen in deiner Merkliste.');
   if (view==='betrieb') renderBetrieb(match);
   if (view==='woche') renderWoche();
+  if (view==='modelle') renderModelle();
   renderHero();
 }
 
@@ -240,6 +241,154 @@ function renderBetrieb(match) {
   renderCards('radar-betrieb',items.filter(item=>!betriebArea || praxisFor(item).key===betriebArea).slice(0,60),'Keine passenden Meldungen.');
 }
 
+// ===== Modelle: News und Updates pro KI-Modell =====
+const MODELLE = [
+  {id:'claude', name:'Claude', firma:'Anthropic', zeichen:'✳️', provider:['Anthropic'], re:/\bclaude\b|anthropic/i},
+  {id:'chatgpt', name:'ChatGPT', firma:'OpenAI', zeichen:'🟢', provider:['OpenAI'], re:/chatgpt|openai|\bgpt-?\d|\bsora\b|\bcodex\b/i},
+  {id:'gemini', name:'Gemini', firma:'Google', zeichen:'🔷', provider:['Google','Google DeepMind'], re:/gemini|deepmind|notebooklm|\bgemma\b|google ai\b/i},
+  {id:'grok', name:'Grok', firma:'xAI', zeichen:'✖️', provider:['xAI'], re:/\bgrok\b|\bxai\b|x\.ai\b/i},
+  {id:'copilot', name:'Copilot', firma:'Microsoft & GitHub', zeichen:'🪟', provider:['Microsoft','GitHub'], re:/copilot/i},
+  {id:'meta', name:'Meta AI & Llama', firma:'Meta', zeichen:'♾️', provider:['Meta'], re:/\bllama\b|meta ai\b|\bmeta\b(?!-?daten)/i},
+  {id:'mistral', name:'Mistral', firma:'Mistral AI', zeichen:'🌬️', provider:['Mistral'], re:/mistral|le chat\b/i},
+  {id:'deepseek', name:'DeepSeek', firma:'DeepSeek', zeichen:'🐋', provider:['DeepSeek'], re:/deepseek/i},
+  {id:'china', name:'Qwen, Kimi & Co.', firma:'Alibaba, Moonshot, Z.ai', zeichen:'🀄', provider:['Alibaba','Tencent','Z.ai','Z.ai und Moonshot','Meituan'], re:/\bqwen|alibaba|\bkimi\b|moonshot|\bz\.ai\b|\bglm-?\d|minimax|hunyuan|tencent/i},
+  {id:'perplexity', name:'Perplexity', firma:'Perplexity AI', zeichen:'🔎', provider:['Perplexity'], re:/perplexity/i},
+  {id:'apple', name:'Apple Intelligence', firma:'Apple', zeichen:'🍏', provider:['Apple'], re:/apple intelligence|\bsiri\b|apple\b.{0,40}\b(ki|ai|modell|foundation|intelligence)\b/i},
+  {id:'offen', name:'Offene Modelle', firma:'Hugging Face & Co.', zeichen:'🤗', provider:['Hugging Face','Nous Research','Liquid AI'], re:/hugging ?face|open[- ]weights?|open-source-modell|\bgguf\b/i},
+];
+const MODELL_KEY = 'kira-modell';
+let modellWahl = (()=>{ try { const v = localStorage.getItem(MODELL_KEY); return MODELLE.some(m=>m.id===v) ? v : 'claude'; } catch { return 'claude'; } })();
+let modellMehr = false;
+const heuteIso = () => new Date().toLocaleDateString('sv',{timeZone:'Europe/Berlin'});
+const tageSeit = date => Math.round((new Date(heuteIso()) - new Date(String(date).slice(0,10))) / 864e5);
+const wannText = date => { const n = tageSeit(date); return n <= 0 ? 'Heute' : n === 1 ? 'Gestern' : formatDate(date); };
+const releaseSet = new Set(releases);
+function istOffiziell(item, m) {
+  if (!m.provider.includes(item.provider)) return false;
+  if (releaseSet.has(item)) return true;
+  return sources.some(source=>source.label===item.source && source.feed && !/^Google News/.test(source.label));
+}
+function modellItems(id, tage = 30) {
+  const m = MODELLE.find(x=>x.id===id);
+  if (!m) return [];
+  const seen = new Set();
+  return [...releases,...marketNews,...(liveFeeds.live?.items||[]),...(liveFeeds.market?.items||[])]
+    .filter(item=>{
+      const n = tageSeit(item.date);
+      if (n > tage || n < -1) return false;
+      // Eigene Quellen des Anbieters zählen immer. Presse (Google News, Pressefeeds) nur, wenn das Modell im Titel steht;
+      // bei redaktionellen Meldungen zählt auch die Zusammenfassung.
+      const redaktion = releaseSet.has(item) || marketNews.includes(item);
+      const eigen = m.provider.includes(item.provider) && !/^Google News/.test(item.source || '');
+      const text = [item.title,item.title_de,redaktion ? item.summary : ''].filter(Boolean).join(' ');
+      if (!eigen && !m.re.test(text)) return false;
+      const key = (item.url && !/release-notes|changelog/.test(item.url) ? item.url.split('?')[0] : '') || (item.provider+'|'+item.title).toLowerCase();
+      if (seen.has(key)) return false;
+      seen.add(key); return true;
+    })
+    .map(item=>({item, art:istOffiziell(item,m) ? 'update' : 'news'}))
+    .sort((a,b)=>String(b.item.date).localeCompare(String(a.item.date)));
+}
+// Google-News-Titel enden auf „ - Medium“: Medium als Quelle zeigen, Titel kürzen. Reine Versionsnummern bekommen einen Namen.
+function anzeigeTitel(item) {
+  let titel = item.title_de || item.title, medium = '';
+  const teile = titel.split(/\s[-–]\s/);
+  const gn = /^Google News/.test(item.source || '') && teile.length > 1 && teile.at(-1).length <= 60;
+  if (gn) { medium = teile.pop(); titel = teile.join(' – '); }
+  if (/^v?\d+(\.\d+)+\b/.test(titel)) titel = 'Neue Version: '+(item.source || item.provider).replace(/ ?(Changelog|Versionshinweise|Release Notes?)/i,'')+' '+titel;
+  return {titel, medium, gn};
+}
+function modellZeile(x) {
+  const {item, art} = x;
+  const li = element('li',null,'mo-zeile'+(tageSeit(item.date) <= 0 ? ' heute' : ''));
+  const meta = element('div',null,'mo-meta');
+  meta.append(element('span',wannText(item.date),'mo-wann'),element('span',art==='update' ? 'Update' : 'News','mo-art '+art));
+  const {titel, medium, gn} = anzeigeTitel(item);
+  meta.append(element('span',medium || item.source || item.provider,'mo-quelle'));
+  li.append(meta);
+  if (safeUrl(item.url)) { const a = link(titel,item.url); a.className = 'mo-titel'; li.append(a); }
+  else li.append(element('b',titel,'mo-titel'));
+  if (item.title_de && item.title_de !== item.title && !gn) li.append(element('small','Original: '+item.title,'mo-orig'));
+  if (item.summary) li.append(element('p',item.summary,'mo-text'));
+  if (safeUrl(item.url) && item.language !== 'de') li.append(sourceActions(item.url,item.url,false));
+  return li;
+}
+function modellPrompt(m, liste) {
+  const zeilen = liste.slice(0,25).map((x,i)=>(i+1)+'. ['+(x.art==='update' ? 'Update' : 'News')+', '+formatDate(x.item.date)+'] '+(x.item.title_de || x.item.title)+(x.item.source ? ' ('+x.item.source+(safeUrl(x.item.url) ? ', '+x.item.url : '')+')' : ''));
+  return 'Was ist neu bei '+m.name+' ('+m.firma+')? Hier die Meldungen der letzten Tage:\n\n'+zeilen.join('\n')+
+    '\n\nBitte auf Deutsch:\n1. Was hat sich konkret geändert (Modelle, Funktionen, Preise, Limits, Verfügbarkeit in Europa)? Trenne offizielle Updates von Presseberichten.\n2. Was davon ist für Vertrieb, E-Commerce und den Fahrradhandel relevant – und was eher Hype?\n3. Eine Sache, die ich heute direkt ausprobieren kann, mit Schritt-für-Schritt-Anleitung.\n4. Worauf muss ich achten (Datenschutz, Kosten, Risiken)?\nErfinde nichts dazu; wenn eine Meldung unklar ist, sag es.';
+}
+function renderModelle() {
+  const root = select('radar-modelle');
+  if (!root) return;
+  const chips = element('div',null,'mo-chips');
+  chips.setAttribute('role','group'); chips.setAttribute('aria-label','KI-Modell wählen');
+  for (const m of MODELLE) {
+    const liste = modellItems(m.id,7);
+    const heute = liste.filter(x=>tageSeit(x.item.date) <= 0).length;
+    const b = element('button',null,'mo-chip'+(m.id===modellWahl ? ' on' : '')+(heute ? ' frisch' : ''));
+    b.type = 'button'; b.setAttribute('aria-pressed',String(m.id===modellWahl));
+    b.title = heute ? heute+' neu heute' : liste.length+' Meldungen in 7 Tagen';
+    b.append(element('span',m.zeichen,'mo-ico'),element('span',m.name),element('b',String(liste.length)));
+    b.addEventListener('click',()=>{ waehleModell(m.id); });
+    chips.append(b);
+  }
+  const m = MODELLE.find(x=>x.id===modellWahl);
+  const liste = modellItems(m.id);
+  const updates = liste.filter(x=>x.art==='update'), news = liste.filter(x=>x.art==='news');
+  const heute = liste.filter(x=>tageSeit(x.item.date) <= 0);
+  const head = element('div',null,'box mo-head');
+  const titel = element('div',null,'mo-head-t');
+  titel.append(element('span',m.zeichen,'mo-gross'));
+  const t2 = element('div');
+  t2.append(element('small',m.firma,'mo-firma'),element('h3','Was ist neu bei '+m.name+'?'));
+  const stand = [liveFeeds.live?.checkedAt, liveFeeds.market?.checkedAt].filter(Boolean).sort().pop();
+  t2.append(element('p',(heute.length ? heute.length+' neu heute · ' : 'Heute noch nichts Neues · ')+liste.filter(x=>tageSeit(x.item.date) <= 7).length+' in 7 Tagen · '+updates.length+' Updates, '+news.length+' News in 30 Tagen'+(stand ? ' · Abruf '+new Date(stand).toLocaleString('de-DE',{timeZone:'Europe/Berlin',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})+' Uhr' : ''),'sub'));
+  titel.append(t2);
+  const aktionen = element('div',null,'mo-aktionen');
+  const kop = element('button','Zusammenfassen-Prompt kopieren','button');
+  kop.type = 'button'; kop.disabled = !liste.length;
+  kop.addEventListener('click',()=>copyText(modellPrompt(m,liste),kop));
+  aktionen.append(kop);
+  const offiziell = sources.filter(source=>m.provider.includes(source.provider) && !/^Google News/.test(source.label));
+  if (offiziell.length) {
+    const quellen = element('div',null,'mo-offiziell');
+    quellen.append(element('span','Offizielle Quellen:'));
+    for (const source of offiziell) quellen.append(link(source.label+' ↗',source.url));
+    aktionen.append(quellen);
+  }
+  head.append(titel,aktionen);
+  const teile = [chips,head];
+  if (!liveFeeds.live || !liveFeeds.market) teile.push(element('p','Die Live-Feeds werden geladen …','notice'));
+  const spalte = (h, sub, items, leer) => {
+    const box = element('div',null,'mo-spalte');
+    box.append(element('h4',h+' ('+items.length+')'),element('p',sub,'mo-sub'));
+    if (!items.length) { box.append(element('p',leer,'notice')); return box; }
+    const ul = element('ul',null,'mo-liste');
+    ul.append(...items.slice(0,modellMehr ? 60 : 10).map(modellZeile));
+    box.append(ul);
+    return box;
+  };
+  const cols = element('div',null,'mo-cols');
+  cols.append(
+    spalte('⚡ Updates & Releases','Direkt vom Anbieter: Changelogs, Versionshinweise, Produktnews.',updates,'Keine offiziellen Updates in den letzten 30 Tagen.'),
+    spalte('📰 News & Berichte','Presse und Branchenmedien über '+m.name+'.',news,'Keine Presseberichte in den letzten 30 Tagen.'));
+  teile.push(cols);
+  if (!modellMehr && (updates.length > 10 || news.length > 10)) {
+    const mehr = element('button','Alle Meldungen der letzten 30 Tage anzeigen','button mo-mehr'); mehr.type = 'button';
+    mehr.addEventListener('click',()=>{ modellMehr = true; renderModelle(); });
+    teile.push(mehr);
+  }
+  root.replaceChildren(...teile);
+}
+function waehleModell(id) {
+  if (!MODELLE.some(m=>m.id===id)) return;
+  modellWahl = id; modellMehr = false;
+  try { localStorage.setItem(MODELL_KEY,id); } catch {}
+  if (view==='modelle') renderModelle();
+  document.dispatchEvent(new CustomEvent('kompass:modell',{detail:{id}}));
+}
+
 async function refresh(scope,force) {
   const panel = feedPanels[scope];
   const status = select(panel.status);
@@ -319,7 +468,7 @@ function setView(next) {
   render();
   const panel = feedPanels[view];
   if (panel && !liveFeeds[view] && !select(panel.button).disabled) void refresh(view,false);
-  if (view==='betrieb') for (const scope of ['live','market']) if (!liveFeeds[scope] && !select(feedPanels[scope].button).disabled) void refresh(scope,false);
+  if (view==='betrieb' || view==='modelle') for (const scope of ['live','market']) if (!liveFeeds[scope] && !select(feedPanels[scope].button).disabled) void refresh(scope,false);
 }
 
 select('radar-editorial-date').textContent = 'Redaktioneller Stand: '+formatDate(editorialDate);
@@ -331,8 +480,9 @@ for (const [scope,panel] of Object.entries(feedPanels)) {
 for (const id of ['radar-search','radar-provider','radar-type','radar-market-type']) select(id).addEventListener('input',render);
 document.querySelectorAll('[data-radar-view]').forEach(button=>button.addEventListener('click',()=>{
   const next = button.dataset.radarView;
-  if (next==='market' && location.hash!=='#markt') history.pushState(null,'','#markt');
-  else if (next!=='market' && location.hash==='#markt') history.replaceState(null,'','#radar');
+  const ziel = next==='market' ? '#markt' : next==='modelle' ? '#modelle' : '';
+  if (ziel && location.hash!==ziel) history.pushState(null,'',ziel);
+  else if (!ziel && ['#markt','#modelle'].includes(location.hash)) history.replaceState(null,'','#radar');
   setView(next);
 }));
 
@@ -380,9 +530,9 @@ function navigate(page) {
 
 function restorePage() {
   const page = location.hash.slice(1);
-  if (page==='markt') {
+  if (page==='markt' || page==='modelle') {
     showPage('radar');
-    setView('market');
+    setView(page==='markt' ? 'market' : 'modelle');
     return;
   }
   if (subpages.some(tab=>tab.dataset.tab===page)) showPage(page);
@@ -543,7 +693,7 @@ renderPulse();
 renderHotDeck();
 
 // ===== Eigene Bühne für jeden Radar-Tab =====
-const toneOf = {betrieb:'amber', market:'cyan', live:'green', sales:'emerald', grok:'ice', saved:'gold'};
+const toneOf = {betrieb:'amber', modelle:'violet', market:'cyan', live:'green', sales:'emerald', grok:'ice', saved:'gold'};
 function heroStat(value,label) {
   const box = element('div',null,'hero-stat');
   box.append(element('b',String(value)),element('span',label));
@@ -564,6 +714,8 @@ function renderHero() {
       stats:[[betriebItems().length,'Meldungen'],[new Set(betriebItems().map(item=>praxisFor(item).key)).size,'Bereiche'],[[...releases,...marketNews].filter(item=>item.hot).length,'heiß']]},
     market:{kicker:'Marktticker', title:'KI-Markt & News', text:'Was Presse und Branche bewegt: von heise und t3n bis The Verge, dazu Handel, Marketing und Fahrradbranche.',
       stats:[[marketNews.length,'eingeordnet'],[press.length || '…','aus der Presse'],[feedState('market'),'Quellen online']], ticker:(press.length ? press : marketNews).slice(0,14)},
+    modelle:{kicker:'Pro Modell', title:'Modelle & Updates', text:'Wähle Claude, ChatGPT, Gemini oder ein anderes Modell – dann siehst du nur dessen offizielle Updates und die Presse dazu, das Neueste oben.',
+      stats:[[MODELLE.length,'Modelle'],[[...live,...press].filter(item=>tageSeit(item.date)<=0).length || '–','neu heute'],[feedState('live'),'Herstellerfeeds']]},
     live:{kicker:'Direkt von den Herstellern', title:'Live-Quellen', text:'Changelogs und Blogs von OpenAI, Anthropic, Google, GitHub, Hugging Face und mehr – ungefiltert und im Original.',
       stats:[[live.length || '…','Meldungen'],[feedState('live'),'Feeds online'],[live.filter(item=>daysAgo(item.date)<=1).length,'seit gestern']], lights:liveFeeds.live?.statuses},
     sales:{kicker:'Vertrieb', title:'KI im Vertrieb', text:'Was Vertriebsteams heute schon mit KI machen – und was du davon im Fahrradhandel direkt testen kannst.',
@@ -637,6 +789,17 @@ window.kompassRadar = {
   fresh:()=>betriebItems(),
   loadFeeds() { for (const scope of ['live','market']) if (!liveFeeds[scope] && !select(feedPanels[scope].button).disabled) void refresh(scope,false); },
   render,
+  modelle:MODELLE.map(({id,name,firma,zeichen})=>({id,name,firma,zeichen})),
+  modellItems,
+  anzeigeTitel,
+  get modell() { return modellWahl; },
+  waehleModell,
+  zeigeModell(id) {
+    if (id) waehleModell(id);
+    if (location.hash!=='#modelle') history.pushState(null,'','#modelle');
+    showPage('radar',true);
+    setView('modelle');
+  },
   focus(item) {
     const market = marketNews.includes(item);
     const hash = market ? '#markt' : '#radar';

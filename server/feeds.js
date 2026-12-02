@@ -31,7 +31,7 @@ export function parseFeed(body, source) {
       if (!title) continue;
       const day = date.toISOString().slice(0, 10);
       results.push({title:title.slice(0,220),url:source.url,date:day,provider:source.provider,source:source.label,language:source.language});
-      if (results.length >= 8) break;
+      if (results.length >= (source.limit || 8)) break;
     }
     return results;
   }
@@ -43,7 +43,7 @@ export function parseFeed(body, source) {
     const searchText = [title,field(item,'description'),field(item,'summary'),field(item,'category')].join(' ');
     if (source.match && !source.match.test(searchText)) continue;
     results.push({title:title.slice(0,220),url,date:date.toISOString().slice(0,10),provider:source.provider,source:source.label,language:source.language});
-    if (results.length >= 8) break;
+    if (results.length >= (source.limit || 8)) break;
   }
   return results;
 }

@@ -17,7 +17,7 @@ details summary{cursor:pointer;color:#a9243f;min-height:32px}details[open] summa
       <button class="nav-group" type="button" data-nav-target="start"><svg class="nav-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5c3-1.2 6-1.2 9 .8 3-2 6-2 9-.8v13c-3-1.2-6-1.2-9 .8-3-2-6-2-9-.8z"/><path d="M12 6.3v13"/></svg><span>Wissen</span></button>
     </div>
     <div class="nav-secondary" aria-label="Seiten im Bereich">
-      <div class="nav-section" data-nav-section="radar"><button class="tab on" type="button" data-radar-view="brief">Briefing</button>
+      <div class="nav-section" data-nav-section="radar"><button class="tab on" type="button" data-radar-view="brief">Briefing</button><button class="tab" type="button" data-radar-view="modelle">Modelle &amp; Updates</button>
     <button class="tab" type="button" data-radar-view="woche">Wochenrückblick</button>
     <button class="tab" type="button" data-radar-view="betrieb">Für den Betrieb</button>
     <button class="tab" type="button" data-radar-view="market">KI-Markt &amp; News</button>
@@ -105,6 +105,7 @@ details summary{cursor:pointer;color:#a9243f;min-height:32px}details[open] summa
     <div id="radar-market-live" class="grid"></div>
     <div class="box"><h3>Pressequellen und Abrufstatus</h3><ul id="radar-market-sources"></ul></div>
   </div>
+  <div data-radar-panel="modelle" hidden><div id="radar-modelle" class="mo"></div></div>
   <div data-radar-panel="live" hidden>
     <div class="box radar-live-head"><div><h3>Herstellerfeeds</h3><p class="sub">Die Titel stammen von den Anbietern. Über „Auf Deutsch lesen“ kannst du die Meldungen auf Deutsch öffnen. Die Praxis-Einordnung findest du im Briefing.</p></div><button id="radar-refresh" class="button" type="button">Quellen aktualisieren</button></div>
     <p class="notice" id="radar-live-status" role="status">Die Feeds werden beim Öffnen dieser Ansicht geladen.</p>

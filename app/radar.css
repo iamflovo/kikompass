@@ -1827,3 +1827,61 @@ body[data-zone] .begriff-bereich, body[data-zone] .begriff-open { color:color-mi
   .kompass-header .flovo-bot-lbl { display:none; }
   .flovo-bot-panel { left:12px; right:12px; width:auto; max-height:calc(100dvh - var(--fb-top,70px) - 92px - env(safe-area-inset-bottom,0px)); }
 }
+
+/* ---------- Modelle & Updates ---------- */
+.mo { display:grid; gap:14px; }
+.mo-chips { display:flex; flex-wrap:wrap; gap:8px; }
+.mo-chip { display:inline-flex; align-items:center; gap:7px; min-height:42px; padding:6px 12px 6px 9px; border-radius:999px; border:1px solid #ffffff26; background:#ffffff0d;
+  color:#f4eef6; font:inherit; font-size:.86rem; font-weight:650; cursor:pointer; transition:background .15s, border-color .15s; }
+.mo-chip:hover { background:#ffffff1a; border-color:#ffffff4d; }
+.mo-chip:focus-visible { outline:2px solid #fff; outline-offset:2px; }
+.mo-chip b { min-width:22px; padding:1px 6px; border-radius:999px; background:#ffffff1f; font-size:.72rem; text-align:center; }
+.mo-chip.frisch b { background:#ff9b3d; color:#2a0b18; }
+.mo-chip.on { background:#b07cff; border-color:#d2b6ff; color:#170a24; }
+.mo-chip.on b { background:#170a2433; color:#170a24; }
+.mo-ico { font-size:1rem; line-height:1; }
+.mo-head { display:flex; flex-wrap:wrap; align-items:flex-start; justify-content:space-between; gap:14px; }
+.mo-head-t { display:flex; gap:12px; align-items:flex-start; min-width:0; flex:1 1 320px; }
+.mo-head-t > div { min-width:0; }
+.mo-gross { font-size:2rem; line-height:1; }
+.mo-firma { color:#c9b5d9; font-size:.74rem; letter-spacing:.08em; text-transform:uppercase; font-weight:700; }
+.mo-head h3 { margin:2px 0 4px; }
+.mo-head .sub { margin:0; }
+.mo-aktionen { display:grid; gap:8px; justify-items:start; flex:0 1 auto; }
+.mo-offiziell { display:flex; flex-wrap:wrap; gap:4px 10px; font-size:.8rem; color:#c9b5d9; }
+.mo-offiziell a { color:#d9c2ff; }
+.mo-cols { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr)); gap:14px; align-items:start; }
+.mo-spalte { min-width:0; padding:14px; border-radius:18px; background:#ffffff08; border:1px solid #ffffff1a; }
+.mo-spalte h4 { margin:0; font-size:1rem; color:#fff; }
+.mo-sub { margin:2px 0 10px; font-size:.8rem; color:#b9a5c6; }
+.mo-liste { list-style:none; margin:0; padding:0; display:grid; gap:8px; }
+.mo-zeile { min-width:0; padding:10px 12px; border-radius:14px; background:#ffffff0b; border-left:3px solid #ffffff22; color:#f4eef6; }
+.mo-zeile.heute { border-left-color:#ff9b3d; background:#ff9b3d12; }
+.mo-meta { display:flex; flex-wrap:wrap; align-items:center; gap:4px 8px; font-size:.72rem; color:#b9a5c6; margin-bottom:4px; }
+.mo-wann { font-weight:800; color:#fff; }
+.mo-zeile.heute .mo-wann { color:#ffb36b; }
+.mo-art { padding:1px 7px; border-radius:999px; font-weight:800; letter-spacing:.03em; }
+.mo-art.update { background:#b07cff33; color:#e3d0ff; }
+.mo-art.news { background:#5bc0ff26; color:#bfe6ff; }
+.mo-quelle { overflow-wrap:anywhere; }
+.mo-titel { display:block; color:#fff; font-weight:700; font-size:.93rem; line-height:1.35; text-decoration:none; overflow-wrap:anywhere; }
+a.mo-titel:hover { text-decoration:underline; }
+.mo-orig { display:block; margin-top:2px; color:#a996b5; font-size:.74rem; overflow-wrap:anywhere; }
+.mo-text { margin:4px 0 0; font-size:.82rem; color:#d6c6e0; line-height:1.45; }
+.mo-zeile .radar-source-actions { margin-top:6px; font-size:.78rem; }
+.mo-mehr { justify-self:center; }
+@media (max-width:640px) {
+  .mo-chips { flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; margin:0 -16px; padding:2px 16px 4px; }
+  .mo-chips::-webkit-scrollbar { display:none; }
+  .mo-chip { flex:none; }
+  .mo-spalte { padding:12px 10px; }
+}
+/* Flovo-Bot: Modellauswahl */
+.flovo-bot-panel .fb-modelle { display:flex; gap:6px; overflow-x:auto; scrollbar-width:none; padding:10px 14px 2px; }
+.flovo-bot-panel .fb-modelle::-webkit-scrollbar { display:none; }
+.flovo-bot-panel .fb-modelle button { flex:none; min-height:34px; padding:4px 11px; border-radius:999px; border:1px solid #ffffff2a; background:#ffffff0d; color:#f4eef6; font:inherit; font-size:.78rem; font-weight:700; cursor:pointer; }
+.flovo-bot-panel .fb-modelle button.on { background:#b07cff; border-color:#d2b6ff; color:#170a24; }
+.flovo-bot-panel .fb-alle { display:inline-block; margin:8px 0 2px; color:#d9c2ff; font-size:.82rem; font-weight:700; }
+.flovo-bot-panel .fb-head, .flovo-bot-panel .fb-modelle, .flovo-bot-panel .fb-fuss { flex:none; }
+.flovo-bot-panel .fb-modelle { padding-bottom:6px; }
+.flovo-bot-panel .fb-sec li > a, .flovo-bot-panel .fb-sec li > span { display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:3; overflow:hidden; }

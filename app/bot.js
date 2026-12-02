@@ -4,6 +4,7 @@
 'use strict';
 const SEEN = 'kira-bot-gesehen';
 const KIRA_NEU = [
+  ['2026-12-02', '🧭', 'Modelle & Updates', 'Claude, ChatGPT, Gemini & Co. einzeln: offizielle Updates und Presse pro Modell.', 'modelle'],
   ['2026-12-02', '🤖', 'Flovo-Bot', 'Neu im Kopfbereich: News, Updates und KIRA-Neuheiten auf einen Blick.'],
   ['2026-12-01', '☀️', 'Daily im LinkedIn-Studio', 'Was heute neu ist, sortiert nach deinen Schwerpunkten – mit Post-Prompt.', 'vertrieb'],
   ['2026-12-01', '🧐', 'Kritisch hinterfragen', 'Bei heiklen Meldungen schlägt KIRA einen fairen, kritischen Blickwinkel vor.', 'vertrieb'],
@@ -32,9 +33,18 @@ function init() {
 
   let eintraege = [];
   const gesehen = () => new Set(store.get(SEEN, []));
+  let modell = store.get('kira-bot-modell', '');
+  const R = () => window.kompassRadar;
+  const modellInfo = () => R()?.modelle?.find(m => m.id === modell);
   function daten() {
     const P = window.kompassPrompts;
     let d = {news:[], updates:[]};
+    if (modell && modellInfo()) {
+      const t = x => { const a = R().anzeigeTitel(x.item); return {t:{id:'m-' + R().keyOf(x.item), xy:a.titel, datum:x.item.date,
+        quelle:{name:a.medium || x.item.source || x.item.provider, url:/^https:\/\//.test(x.item.url || '') ? x.item.url : ''}}}; };
+      const liste = R().modellItems(modell, 7);
+      return {news:liste.filter(x => x.art === 'news').slice(0, 5).map(t), updates:liste.filter(x => x.art === 'update').slice(0, 5).map(t)};
+    }
     try {
       const fokus = store.get('kompass-prompts', {}).fokus;
       if (P) d = P.daily(P.alleThemen(), Array.isArray(fokus) && fokus.length ? fokus : P.FOKUS_DEFAULT);
@@ -45,7 +55,8 @@ function init() {
 
   function badgeSetzen() {
     const d = daten();
-    eintraege = [...d.news, ...d.updates].map(x => x.t.id).concat(KIRA_NEU.map(k => 'kira-' + k[0] + k[2]));
+    const basis = modell ? (() => { const m = modell; modell = ''; const x = daten(); modell = m; return x; })() : d;
+    eintraege = [...basis.news, ...basis.updates].map(x => x.t.id).concat(KIRA_NEU.map(k => 'kira-' + k[0] + k[2]));
     const s = gesehen();
     const neu = eintraege.filter(id => !s.has(id)).length;
     badge.hidden = !neu; badge.textContent = neu > 9 ? '9+' : String(neu);
@@ -77,14 +88,24 @@ function init() {
     const head = el('div', null, 'fb-head');
     const av = el('img'); av.src = 'flovo-bot.png'; av.alt = ''; av.width = 44; av.height = 44;
     const txt = el('div');
-    txt.append(el('b', 'Moin! Das ist neu für dich'), el('small', new Date().toLocaleDateString('de-DE', {weekday:'long', day:'numeric', month:'long'}) + ' · nach deinen Schwerpunkten'));
+    const mi = modellInfo();
+    txt.append(el('b', mi ? 'Neu bei ' + mi.name : 'Moin! Das ist neu für dich'), el('small', new Date().toLocaleDateString('de-DE', {weekday:'long', day:'numeric', month:'long'}) + (mi ? ' · ' + mi.firma + ', letzte 7 Tage' : ' · nach deinen Schwerpunkten')));
     const zu = el('button', '✕', 'fb-zu'); zu.type = 'button'; zu.setAttribute('aria-label', 'Schließen');
     zu.addEventListener('click', () => schliessen(true));
     head.append(av, txt, zu);
+    const wahl = el('div', null, 'fb-modelle'); wahl.setAttribute('role', 'group'); wahl.setAttribute('aria-label', 'Modell wählen');
+    for (const m of [{id:'', name:'Alle', zeichen:'✨'}, ...(R()?.modelle || [])]) {
+      const b = el('button', m.zeichen + ' ' + m.name, m.id === modell ? 'on' : ''); b.type = 'button'; b.setAttribute('aria-pressed', String(m.id === modell));
+      b.addEventListener('click', () => { modell = m.id; store.set('kira-bot-modell', modell); render(); wahl.scrollLeft = 0; panel.querySelector('.fb-modelle .on')?.scrollIntoView({inline:'nearest', block:'nearest'}); });
+      wahl.append(b);
+    }
     const body = el('div', null, 'fb-body');
     body.append(
-      liste('📰 News', d.news, 'Heute noch keine passenden Meldungen – schau später wieder rein.'),
-      liste('⚡ Updates der KI-Anbieter', d.updates, 'Keine neuen Anbieter-Updates in den letzten drei Tagen.'));
+      liste(mi ? '⚡ Updates von ' + mi.firma : '⚡ Updates der KI-Anbieter', d.updates, mi ? 'Keine offiziellen Updates in den letzten 7 Tagen.' : 'Keine neuen Anbieter-Updates in den letzten drei Tagen.'),
+      liste(mi ? '📰 News zu ' + mi.name : '📰 News', d.news, mi ? 'Keine Presseberichte in den letzten 7 Tagen.' : 'Heute noch keine passenden Meldungen – schau später wieder rein.'));
+    const alle = el('a', mi ? 'Alles zu ' + mi.name + ' (30 Tage) →' : 'Alle Modelle im Überblick →', 'fb-alle'); alle.href = '#modelle';
+    alle.addEventListener('click', e => { e.preventDefault(); schliessen(false); R()?.zeigeModell(modell || undefined); });
+    body.append(alle);
     const kira = el('div', null, 'fb-sec fb-kira');
     kira.append(el('h4', '✨ Neu in KIRA'));
     const ul = el('ul'); const s = gesehen();
@@ -92,7 +113,8 @@ function init() {
       const li = el('li', null, s.has('kira-' + datum + titel) ? '' : 'neu');
       li.append(el('small', wann(datum)));
       const b = el(ziel ? 'a' : 'span', icon + ' ' + titel, 'fb-kira-t');
-      if (ziel) { b.href = '#' + ziel; b.dataset.go = ziel; b.addEventListener('click', () => schliessen(false)); }
+      if (ziel === 'modelle') { b.href = '#modelle'; b.addEventListener('click', e => { e.preventDefault(); schliessen(false); R()?.zeigeModell(); }); }
+      else if (ziel) { b.href = '#' + ziel; b.dataset.go = ziel; b.addEventListener('click', () => schliessen(false)); }
       li.append(b, el('p', text));
       ul.append(li);
     }
@@ -104,10 +126,11 @@ function init() {
     const markt = el('a', 'Alle News ↗', 'fb-link'); markt.href = '#markt';
     markt.addEventListener('click', e => { e.preventDefault(); schliessen(false); document.querySelector('.hero [data-market-shortcut]')?.click(); });
     fuss.append(daily, markt);
-    panel.append(head, body, fuss);
+    panel.append(head, wahl, body, fuss);
   }
 
   function oeffnen() {
+    R()?.loadFeeds?.();
     render(); panel.hidden = false; btn.setAttribute('aria-expanded', 'true');
     const r = btn.getBoundingClientRect();
     panel.style.setProperty('--fb-top', Math.round(r.bottom + 10) + 'px');
@@ -125,7 +148,7 @@ function init() {
   }
   btn.addEventListener('click', () => panel.hidden ? oeffnen() : schliessen(true));
   document.addEventListener('keydown', e => { if (e.key === 'Escape') schliessen(true); });
-  document.addEventListener('click', e => { if (!panel.hidden && !panel.contains(e.target) && !btn.contains(e.target)) schliessen(false); });
+  document.addEventListener('click', e => { if (!panel.hidden && e.target.isConnected && !panel.contains(e.target) && !btn.contains(e.target)) schliessen(false); });
   window.addEventListener('resize', () => schliessen(false));
   document.addEventListener('kompass:radar', badgeSetzen);
   document.addEventListener('kompass:feeds', badgeSetzen);
