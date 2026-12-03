@@ -4,6 +4,7 @@
 'use strict';
 const SEEN = 'kira-bot-gesehen';
 const KIRA_NEU = [
+  ['2026-12-03', '📦', 'Amazon als Modell', 'Amazon Nova, Alexa+ und das offene Modell Ergo jetzt eigene Auswahl in „Modelle & Updates“; doppelte Meldungen werden zusammengefasst.', 'modelle'],
   ['2026-12-02', '🧭', 'Modelle & Updates', 'Claude, ChatGPT, Gemini & Co. einzeln: offizielle Updates und Presse pro Modell.', 'modelle'],
   ['2026-12-02', '🤖', 'Flovo-Bot', 'Neu im Kopfbereich: News, Updates und KIRA-Neuheiten auf einen Blick.'],
   ['2026-12-01', '☀️', 'Daily im LinkedIn-Studio', 'Was heute neu ist, sortiert nach deinen Schwerpunkten – mit Post-Prompt.', 'vertrieb'],

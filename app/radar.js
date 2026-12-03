@@ -247,11 +247,12 @@ const MODELLE = [
   {id:'chatgpt', name:'ChatGPT', firma:'OpenAI', zeichen:'🟢', provider:['OpenAI'], re:/chatgpt|openai|\bgpt-?\d|\bsora\b|\bcodex\b/i},
   {id:'gemini', name:'Gemini', firma:'Google', zeichen:'🔷', provider:['Google','Google DeepMind'], re:/gemini|deepmind|notebooklm|\bgemma\b|google ai\b/i},
   {id:'grok', name:'Grok', firma:'xAI', zeichen:'✖️', provider:['xAI'], re:/\bgrok\b|\bxai\b|x\.ai\b/i},
-  {id:'copilot', name:'Copilot', firma:'Microsoft & GitHub', zeichen:'🪟', provider:['Microsoft','GitHub'], re:/copilot/i},
+  {id:'copilot', name:'Copilot', firma:'Microsoft & GitHub', zeichen:'🪟', provider:['Microsoft','GitHub'], re:/copilot/i, nurEigen:{GitHub:/copilot|\bai\b|agent|\bmodel|token/i}},
   {id:'meta', name:'Meta AI & Llama', firma:'Meta', zeichen:'♾️', provider:['Meta'], re:/\bllama\b|meta ai\b|\bmeta\b(?!-?daten)/i},
   {id:'mistral', name:'Mistral', firma:'Mistral AI', zeichen:'🌬️', provider:['Mistral'], re:/mistral|le chat\b/i},
   {id:'deepseek', name:'DeepSeek', firma:'DeepSeek', zeichen:'🐋', provider:['DeepSeek'], re:/deepseek/i},
-  {id:'china', name:'Qwen, Kimi & Co.', firma:'Alibaba, Moonshot, Z.ai', zeichen:'🀄', provider:['Alibaba','Tencent','Z.ai','Z.ai und Moonshot','Meituan'], re:/\bqwen|alibaba|\bkimi\b|moonshot|\bz\.ai\b|\bglm-?\d|minimax|hunyuan|tencent/i},
+  {id:'china', name:'Qwen, Kimi & Co.', firma:'Alibaba, Moonshot, Z.ai', zeichen:'🀄', provider:['Alibaba','Tencent','Z.ai','Z.ai und Moonshot','Meituan'], re:/\bqwen|alibaba|\bkimi\b|moonshot|\bz\.ai\b|\bglm-?\d|minimax|hunyuan|\btencent\b|stepfun/i},
+  {id:'amazon', name:'Amazon Nova & Alexa+', firma:'Amazon', zeichen:'📦', provider:['Amazon','AWS'], re:/amazon nova|\bnova (pro|premier|lite|micro|act|sonic)\b|\balexa\+|amazon\b.{0,40}\b(ki-modell|modell|ergo|nova|trainium|bedrock)|\bergo\b.{0,30}\bamazon|\bbedrock\b/i},
   {id:'perplexity', name:'Perplexity', firma:'Perplexity AI', zeichen:'🔎', provider:['Perplexity'], re:/perplexity/i},
   {id:'apple', name:'Apple Intelligence', firma:'Apple', zeichen:'🍏', provider:['Apple'], re:/apple intelligence|\bsiri\b|apple\b.{0,40}\b(ki|ai|modell|foundation|intelligence)\b/i},
   {id:'offen', name:'Offene Modelle', firma:'Hugging Face & Co.', zeichen:'🤗', provider:['Hugging Face','Nous Research','Liquid AI'], re:/hugging ?face|open[- ]weights?|open-source-modell|\bgguf\b/i},
@@ -279,12 +280,14 @@ function modellItems(id, tage = 30) {
       // Eigene Quellen des Anbieters zählen immer. Presse (Google News, Pressefeeds) nur, wenn das Modell im Titel steht;
       // bei redaktionellen Meldungen zählt auch die Zusammenfassung.
       const redaktion = releaseSet.has(item) || marketNews.includes(item);
-      const eigen = m.provider.includes(item.provider) && !/^Google News/.test(item.source || '');
+      const eigen = m.provider.includes(item.provider) && !/^Google News/.test(item.source || '') && (m.nurEigen?.[item.provider]?.test(item.title) ?? true);
       const text = [item.title,item.title_de,redaktion ? item.summary : ''].filter(Boolean).join(' ');
       if (!eigen && !m.re.test(text)) return false;
       const key = (item.url && !/release-notes|changelog/.test(item.url) ? item.url.split('?')[0] : '') || (item.provider+'|'+item.title).toLowerCase();
-      if (seen.has(key)) return false;
-      seen.add(key); return true;
+      // Dieselbe Meldung aus mehreren Quellen (z. B. Google News und Fachmedium) nur einmal zeigen.
+      const tkey = anzeigeTitel(item).titel.toLowerCase().replace(/[^a-z0-9äöüß]+/g,' ').trim().slice(0,70);
+      if (seen.has(key) || seen.has(tkey)) return false;
+      seen.add(key); seen.add(tkey); return true;
     })
     .map(item=>({item, art:istOffiziell(item,m) ? 'update' : 'news'}))
     .sort((a,b)=>String(b.item.date).localeCompare(String(a.item.date)));
