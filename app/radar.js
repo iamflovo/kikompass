@@ -1,4 +1,5 @@
 import {editorialDate, releases, sources, marketNews, marketSources, germanSource, praxisFor, allPraxisAreas} from './radar-data.js';
+window.KIRA_RELEASES = releases;
 
 const select = id => document.getElementById(id);
 const element = (tag,text,cls) => {
@@ -115,6 +116,11 @@ function newsCard(item) {
     }
   });
   footer.append(button);
+  const post = element('button','✍️ LinkedIn-Post','button rb-post');
+  post.type = 'button';
+  post.title = 'Aus dieser Meldung einen LinkedIn-Post bauen';
+  post.addEventListener('click',()=>window.kiraPostAus?.(item));
+  footer.append(post);
   node.append(footer);
   return node;
 }
@@ -532,6 +538,8 @@ function navigate(page) {
 }
 
 function restorePage() {
+  const alias = {models:'kiguide', wahlhilfe:'kiguide', start:'kiguide', grok:'kiguide'};
+  if (alias[location.hash.slice(1)]) history.replaceState(null,'','#'+alias[location.hash.slice(1)]);
   const page = location.hash.slice(1);
   if (page==='markt' || page==='modelle') {
     showPage('radar');

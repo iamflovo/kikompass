@@ -4,6 +4,11 @@
 'use strict';
 const SEEN = 'kira-bot-gesehen';
 const KIRA_NEU = [
+  ['2026-12-04', '📅', 'LinkedIn-Kalender', 'Posts planen, verschieben, mit Claude einen 4-Wochen-Plan machen und Erinnerungen in den iPhone-Kalender schicken.', 'vertrieb'],
+  ['2026-12-04', '💬', 'Flovo-Bot beantwortet Fragen', 'Unten rechts: Er kennt alles in KIRA, merkt fehlende Themen vor und zeigt dir hier, was neu ist.'],
+  ['2026-12-04', '🧭', 'KI-Guide', 'Alle KIs und Modelle erklärt: Finder, Steckbriefe, Duell, Quiz und 25 Fragen.', 'kiguide'],
+  ['2026-12-04', '✍️', 'LinkedIn in Schritten', 'Ideen finden, Post bauen, prüfen, im Kalender planen – plus Profil & Stimme. Jede News hat jetzt einen Post-Knopf.', 'vertrieb'],
+  ['2026-12-04', '🧠', 'Wochen-Quiz', 'Im Wochenrückblick: 5 Fragen zu den News der Woche.'],
   ['2026-12-03', '📦', 'Amazon als Modell', 'Amazon Nova, Alexa+ und das offene Modell Ergo jetzt eigene Auswahl in „Modelle & Updates“; doppelte Meldungen werden zusammengefasst.', 'modelle'],
   ['2026-12-02', '🧭', 'Modelle & Updates', 'Claude, ChatGPT, Gemini & Co. einzeln: offizielle Updates und Presse pro Modell.', 'modelle'],
   ['2026-12-02', '🤖', 'Flovo-Bot', 'Neu im Kopfbereich: News, Updates und KIRA-Neuheiten auf einen Blick.'],
@@ -30,7 +35,7 @@ function init() {
 
   const panel = el('section', null, 'flovo-bot-panel'); panel.id = 'flovo-bot-panel';
   panel.setAttribute('role', 'dialog'); panel.setAttribute('aria-label', 'Flovo-Bot: Neu heute'); panel.hidden = true;
-  document.body.append(panel);
+  (document.getElementById('fb-neuview') || document.body).append(panel);
 
   let eintraege = [];
   const gesehen = () => new Set(store.get(SEEN, []));
@@ -136,7 +141,6 @@ function init() {
     const r = btn.getBoundingClientRect();
     panel.style.setProperty('--fb-top', Math.round(r.bottom + 10) + 'px');
     panel.style.setProperty('--fb-left', Math.round(r.left) + 'px');
-    panel.querySelector('.fb-zu').focus({preventScroll:true});
     // Beim Öffnen gilt alles als gesehen; die Markierung bleibt bis zum Schließen sichtbar.
     store.set(SEEN, [...new Set([...store.get(SEEN, []), ...eintraege])].slice(-400));
     badge.hidden = true; btn.classList.remove('hat-neues');
@@ -147,10 +151,10 @@ function init() {
     if (fokus) btn.focus({preventScroll:true});
     badgeSetzen();
   }
-  btn.addEventListener('click', () => panel.hidden ? oeffnen() : schliessen(true));
+  btn.addEventListener('click', () => window.flovoBotOpen ? window.flovoBotOpen('', 'neu') : (panel.hidden ? oeffnen() : schliessen(true)));
+  window.kiraNeu = {open: oeffnen, close: () => schliessen(false)};
   document.addEventListener('keydown', e => { if (e.key === 'Escape') schliessen(true); });
-  document.addEventListener('click', e => { if (!panel.hidden && e.target.isConnected && !panel.contains(e.target) && !btn.contains(e.target)) schliessen(false); });
-  window.addEventListener('resize', () => schliessen(false));
+  document.addEventListener('click', e => { if (!panel.hidden && e.target.isConnected && !panel.contains(e.target) && !btn.contains(e.target) && !e.target.closest('#fb-panel')) schliessen(false); });
   document.addEventListener('kompass:radar', badgeSetzen);
   document.addEventListener('kompass:feeds', badgeSetzen);
   badgeSetzen();
