@@ -879,6 +879,88 @@ function search(q,n=8){
     s*=hit/ts.length;if(e.text.length>900)s*=.85;return{e,s}}).filter(x=>x.s>.4).sort((a,b)=>b.s-a.s).slice(0,n).map(x=>x.e);
 }
 
+// ---- Schlauer Suchmodus: fertige Antworten aus KIRA, ganz ohne KI ----
+let CARDS=null;
+const plain=s=>String(s||'').replace(/<[^>]+>/g,' ').replace(/&amp;/g,'&').replace(/\s+/g,' ').trim();
+function buildCards(){
+  const c=[];const G=window.KIRA_GUIDE;
+  const add=(keys,titel,text,tab,label)=>{keys=keys.filter(Boolean).map(k=>String(k).toLowerCase());if(text)c.push({keys,titel,text,tab,label})};
+  if(G){
+    G.FAQ.forEach(f=>add([f[1]],f[1],plain(f[2]),'kiguide','KI-Guide · Fragen'));
+    G.TASKS.forEach(t=>add([t[1],...t[1].split(/[&,/()]| und /),...t[1].split(/[^A-Za-zÄÖÜäöüß-]+/).filter(w=>w.length>4&&!/^(meine?n?|einen?|einer|deine?|f[üu]r)$/i.test(w))],'Welche KI für: '+t[1]+'?',t[2].map(p=>p[0]+' **'+p[1]+'**: '+p[2]).join('\n')+'\n💡 '+t[3],'kiguide','KI-Finder'));
+    G.KIS.forEach(k=>{
+      add([k.name,k.id,k.name.split(' ')[0]],k.name+' ('+k.maker+')','„'+k.motto+'“\n**Am besten für:** '+k.best+'\n**Modelle:** '+k.models.map(m=>m[1]).join(', ')+'\n**Preise:** '+k.price.map(p=>p[0]+' '+p[1]).join(' · ')+'\n**Datenschutz:** '+k.data,'kiguide','Steckbrief im KI-Guide');
+      k.models.forEach(m=>add([m[1],m[1].replace(/^(GPT-[\d.]+|Gemini 4|Grok)\s+/,'')],m[1]+' ('+k.name+')',m[2],'kiguide','Modell-Übersetzer'));
+    });
+    G.OTHERS.forEach(o=>add([o[0]],o[0]+' ('+o[1]+')',o[2],'kiguide','KI-Guide'));
+  }
+  try{if(typeof begriffe!=='undefined')begriffe.forEach(b=>add([b.name,...String(b.alias||'').split(/[,/]/)],b.name+(b.alias?' ('+b.alias+')':''),b.erklaerung+(b.beispiel?'\n**Beispiel:** '+b.beispiel:''),'begriffe','Begriffe'))}catch(e){}
+  try{if(typeof tools!=='undefined')tools.forEach(t=>add([t[0]],t[0]+' ('+t[1]+')',t[3]+(t[5]?'\n**Probier:** „'+t[5]+'“':'')+(t[4]?'\n**Grenzen:** '+t[4]:''),'tools','KI-Werkzeuge'))}catch(e){}
+  return c;
+}
+const wordIn=(key,q)=>{if(key.length<2)return false;const k=key.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');return new RegExp('(^|[^a-zäöüß0-9])'+k+'($|[^a-zäöüß0-9])','i').test(q)};
+function smartAnswer(q){
+  const ql=q.toLowerCase();const today=new Date();const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+  // Neuigkeiten
+  if(/(neues|neuigkeit|neueste|news|was ist neu|aktuell|letzte release)/i.test(ql)){
+    let R=[...(window.KIRA_RELEASES||[])].sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+    const p=['openai','chatgpt','anthropic','claude','google','gemini','grok','xai','microsoft','copilot','meta','mistral','deepseek','perplexity','amazon','alibaba'].find(x=>ql.includes(x));
+    if(p){const map={chatgpt:'openai',claude:'anthropic',gemini:'google',grok:'xai',copilot:'microsoft'};const pp=map[p]||p;R=R.filter(r=>String(r.provider).toLowerCase().includes(pp))}
+    R=R.slice(0,5);
+    if(R.length)return{found:true,text:'**Das Neueste'+(p?' zu '+({openai:'OpenAI',chatgpt:'ChatGPT',xai:'xAI',deepseek:'DeepSeek'}[p]||p.charAt(0).toUpperCase()+p.slice(1)):'')+' aus dem Radar:**\n'+R.map(r=>'- **'+r.title+'** ('+new Date(r.date).toLocaleDateString('de-DE')+', '+r.provider+')'+(r.impact?' – '+String(r.impact).split('. ')[0]+'.':'')).join('\n'),links:[{tab:'radar:live',label:'Radar öffnen'}]};
+  }
+  // LinkedIn-Kalender
+  if(/(kalender|geplant|plan|poste|posten|post).*(heute|morgen|woche|nächst|an)|was steht an|linkedin.*(plan|kalender)/i.test(ql)){
+    const E=(window.kiraKalender?.entries?.()||[]).filter(e=>e.datum>=iso(today)&&e.status<3).sort((a,b)=>(a.datum+a.zeit).localeCompare(b.datum+b.zeit)).slice(0,5);
+    return{found:true,text:E.length?'**Als Nächstes auf LinkedIn:**\n'+E.map(e=>'- '+new Date(e.datum).toLocaleDateString('de-DE',{weekday:'short',day:'numeric',month:'short'})+' '+(e.zeit||'')+': **'+e.titel+'** ('+['Idee','Entwurf','Geplant'][e.status|0]+')').join('\n'):'In deinem LinkedIn-Kalender ist gerade nichts geplant. Lass dir unter „4 · Kalender“ von Claude einen Plan machen oder plane selbst einen Post.',links:[{tab:'vertrieb',label:'Zum Kalender'}],kalender:true};
+  }
+  if(!CARDS)CARDS=buildCards();
+  const ts=terms(q);
+  let best=null,bs=0;
+  for(const c of CARDS){
+    let s=0;
+    for(const k of c.keys){if(k.length>2&&wordIn(k,ql))s=Math.max(s,10+Math.min(k.length,20)/4)}
+    const T=c.titel.toLowerCase(),X=c.text.toLowerCase();let hit=0;
+    for(const t of ts){if(T.includes(t)){s+=(c.label.startsWith('KI-Guide · Fragen')&&t.length>2?6:3);hit++}else if(X.includes(t)){s+=.8;hit++}}
+    if(ts.length)s*=.6+.4*hit/ts.length;
+    if(/^(was ist|was sind|was bedeutet|erklär)/i.test(ql)&&c.label==='Begriffe')s*=1.15;
+    if(s>bs){bs=s;best=c}
+  }
+  if(best&&bs>=6)return{found:true,text:'**'+best.titel+'**\n'+best.text,links:[{tab:best.tab,label:best.label+' öffnen'}]};
+  return{found:false};
+}
+
+// ---- Optional: eigener API-Schlüssel (nur auf diesem Gerät gespeichert) ----
+function apiRunner(key){
+  return async(prompt,opts)=>{
+    const tools=(opts.tools||[]).map(t=>({name:t.name,description:t.description,input_schema:t.inputSchema||{type:'object',properties:{}}}));
+    const messages=[{role:'user',content:prompt}];
+    for(let i=0;i<6;i++){
+      const r=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',signal:opts.signal,headers:{'content-type':'application/json','x-api-key':key,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},body:JSON.stringify({model:store.get('flovobot-apimodel','claude-sonnet-5-5'),max_tokens:1200,tools,messages})});
+      if(!r.ok){const e=new Error('api');e.code=r.status===401?'bad_key':r.status===429?'rate_limited':'api_error';throw e}
+      const j=await r.json();messages.push({role:'assistant',content:j.content});
+      const uses=(j.content||[]).filter(b=>b.type==='tool_use');
+      if(j.stop_reason!=='tool_use'||!uses.length){const text=(j.content||[]).filter(b=>b.type==='text').map(b=>b.text).join('\n').trim();opts.onText&&opts.onText({text});return{text}}
+      const results=[];
+      for(const u of uses){const t=(opts.tools||[]).find(x=>x.name===u.name);let out;try{out=t?await t.execute(u.input||{}):'unbekanntes Werkzeug'}catch(e){out='Fehler: '+e.message}results.push({type:'tool_result',tool_use_id:u.id,content:typeof out==='string'?out:JSON.stringify(out).slice(0,12000)})}
+      messages.push({role:'user',content:results});
+    }
+    return{text:'Das war mir zu verschachtelt. Frag gern etwas genauer.'};
+  };
+}
+function renderKeyBox(view){
+  const box=document.createElement('div');box.style.cssText='margin-top:22px;padding-top:16px;border-top:1px solid #ffffff1c';
+  const k=store.get('flovobot-apikey','');
+  box.innerHTML=`<h4>🔑 KI-Antworten in der Handy-App (optional)</h4><p>Ohne Schlüssel antworte ich hier mit fertigen Antworten aus KIRA. Mit einem eigenen Anthropic-API-Schlüssel formuliere ich echte Antworten wie in der Claude-Version. Kosten nach Verbrauch, grob 1–3 Cent pro Frage, abgerechnet über dein Anthropic-Konto. Der Schlüssel bleibt nur auf diesem Gerät.</p>
+  <input type="password" id="fb-key" placeholder="sk-ant-…" value="${k?'••••••••':''}" style="width:100%;min-height:44px;padding:10px 12px;border-radius:12px;border:1px solid #ffffff26;background:#ffffff0d;color:#fff;font:16px 'DM Sans',sans-serif;margin-bottom:8px">
+  <div style="display:flex;gap:8px;flex-wrap:wrap"><select id="fb-model" style="min-height:42px;border-radius:12px;background:#ffffff0d;color:#fff;border:1px solid #ffffff26;padding:0 10px"><option value="claude-sonnet-5-5">Sonnet 5.5 (empfohlen)</option><option value="claude-haiku-5-5">Haiku 5.5 (günstiger)</option></select><button type="button" class="fb-btn" id="fb-keysave">Speichern</button>${k?'<button type="button" class="fb-btn ghost" id="fb-keydel">Schlüssel löschen</button>':''}</div>
+  <p style="font-size:.8rem;margin-top:8px">Schlüssel anlegen: console.anthropic.com → API Keys. Dort am besten ein Monatslimit setzen.</p>`;
+  view.appendChild(box);
+  const sel=box.querySelector('#fb-model');sel.value=store.get('flovobot-apimodel','claude-sonnet-5-5');sel.onchange=()=>store.set('flovobot-apimodel',sel.value);
+  box.querySelector('#fb-keysave').onclick=e=>{const v=box.querySelector('#fb-key').value.trim();if(/^sk-ant-/.test(v)){store.set('flovobot-apikey',v);e.target.textContent='Gespeichert ✓'}else if(v!=='••••••••')e.target.textContent='Schlüssel beginnt mit sk-ant-'};
+  const d=box.querySelector('#fb-keydel');if(d)d.onclick=()=>{store.set('flovobot-apikey','');box.remove();renderKeyBox(view)};
+}
+
 // ---- Merkliste für fehlende Themen ----
 let wish=store.get('flovobot-wish',[]);
 const updWish=()=>{$('fb-wishcount').textContent=wish.length||''};updWish();
@@ -889,6 +971,7 @@ function renderWish(){
   const c=$('fb-copywish');if(c)c.onclick=async()=>{const t='Bitte ergänze in meinem KI-Radar KIRA diese Themen, die Flovo-Bot dort nicht gefunden hat:\n'+wish.map(w=>'- '+w.thema+(w.warum?' ('+w.warum+')':'')).join('\n');try{await navigator.clipboard.writeText(t);c.textContent='Kopiert ✓'}catch(e){c.textContent='Kopieren nicht möglich'}};
   $('fb-backchat').onclick=()=>showWish(false);
   try{window.kiraBridgeUI&&window.kiraBridgeUI(wishView)}catch(e){}
+  getSample().then(s=>{if(!s)renderKeyBox(wishView)});
 }
 const neuView=$('fb-neuview');let curView='chat';
 function setView(v){curView=v;const chatOn=v==='chat';
@@ -971,10 +1054,15 @@ async function ask(q){
   busy=true;setFace('thinking','denkt nach …');
   const w=bubble({role:'bot',text:'Ich schau in KIRA nach …'});w.classList.add('wait');
   const links=[];let vorgemerkt=false;
-  const sample=await getSample();
-  if(!sample){
+  const sample=await getSample();const apiKey=store.get('flovobot-apikey','');
+  if(!sample&&!apiKey){
+    const sa=smartAnswer(q);
+    if(sa.found){w.classList.remove('wait');const gh=/github\.io$/.test(location.hostname);
+      const msg={role:'bot',text:sa.text,links:sa.links,extra:''};
+      w.innerHTML=md(sa.text)+linkChips(sa.links);bindLinks(w);chat.push(msg);store.set('flovobot-chat',chat.slice(-30));
+      setFace('happy',gh?'Antwort aus KIRA':'offline · aus KIRA');speak(sa.text);busy=false;return;}
     const r=search(q,4);w.classList.remove('wait');
-    const gh=/github\.io$/.test(location.hostname);const text=(r.length?'Gerade habe ich keine KI-Verbindung, aber das hier passt in KIRA:':'Gerade habe ich keine KI-Verbindung und finde dazu nichts in KIRA. Ich habe das Thema vorgemerkt. 📌')+(gh?'\n\nIn dieser Handy-App kann ich nur suchen. Für echte Antworten öffne KIRA in Claude.':'');
+    const gh=/github\.io$/.test(location.hostname);const text=(r.length?'Eine fertige Antwort habe ich dazu nicht, aber diese Stellen in KIRA passen:':'Dazu steht noch nichts in KIRA. Ich habe das Thema vorgemerkt. 📌')+(gh?'\n\nFormulierte Antworten auf jede Frage gibt es mit KI: in der Claude-Version oder mit eigenem Schlüssel unter 📌.':'');
     if(!r.length){wish.push({thema:q,warum:'Flovo-Bot (offline) fand nichts',datum:new Date().toLocaleDateString('de-DE')});store.set('flovobot-wish',wish);updWish();setFace('sad','offline')}else setFace('happy','offline · Suche');
     const extra=r.map(e=>`<div class="fb-src"><b>${esc(e.title)}</b><br>${esc(e.text.slice(0,220))}…</div>`).join('');
     const msg={role:'bot',text,links:[...new Map(r.map(e=>[e.tab,{tab:e.tab}])).values()].slice(0,3),extra:extra+(gh?'<div class="fb-links"><a href="https://claude.ai/artifact/7TYrYNETpWLagpW83HytCB" target="_blank" rel="noopener">🤖 KIRA in Claude öffnen ↗</a></div>':'')};
@@ -990,7 +1078,8 @@ async function ask(q){
   ];
   ctrl=new AbortController();
   try{
-    const res=await sample(prompt,{tools:toolsDef,cache:false,modelTier:'default',signal:ctrl.signal,onText:({text})=>{w.classList.remove('wait');w.innerHTML=md(text);log.scrollTop=log.scrollHeight}});
+    const runner=sample||apiRunner(apiKey);
+    const res=await runner(prompt,{tools:toolsDef,cache:false,modelTier:'default',signal:ctrl.signal,onText:({text})=>{w.classList.remove('wait');w.innerHTML=md(text);log.scrollTop=log.scrollHeight}});
     const text=res.text||'Hm, da kam nichts zurück. Frag gern nochmal.';
     w.classList.remove('wait');w.innerHTML=md(text)+linkChips(links);bindLinks(w);
     chat.push({role:'bot',text,links});store.set('flovobot-chat',chat.slice(-30));
@@ -998,7 +1087,7 @@ async function ask(q){
   }catch(e){
     w.classList.remove('wait');
     const code=e&&e.code;
-    const t=code==='not_granted'?'Ich brauche deine Freigabe, um Claude fragen zu dürfen. Tippe nochmal auf Senden und erlaube es.':code==='rate_limited'?'Kurz durchatmen: Das Limit ist gerade erreicht. Versuch es in ein paar Minuten nochmal.':'Da ist etwas schiefgelaufen. Versuch es gleich nochmal.';
+    const t=code==='bad_key'?'Der API-Schlüssel stimmt nicht. Prüf ihn unter 📌.':code==='api_error'?'Die Anthropic-API hat gerade nicht geantwortet. Versuch es gleich nochmal.':code==='not_granted'?'Ich brauche deine Freigabe, um Claude fragen zu dürfen. Tippe nochmal auf Senden und erlaube es.':code==='rate_limited'?'Kurz durchatmen: Das Limit ist gerade erreicht. Versuch es in ein paar Minuten nochmal.':'Da ist etwas schiefgelaufen. Versuch es gleich nochmal.';
     if(code==='not_granted')samplePromise=null;
     w.innerHTML=md(t);setFace('sad','Problem');
   }finally{busy=false;ctrl=null}
