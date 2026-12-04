@@ -1047,7 +1047,7 @@ if(!store.get('flovobot-seen',false)){setTimeout(()=>{if(panel.hidden)$('fb-hint
 .kal-day.drop{background:#21c07a33}
 .kal-day .d{font-weight:800;font-size:.82rem}
 .kal-chip{display:block;width:100%;padding:3px 6px;border-radius:7px;font-size:.72rem;font-weight:700;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border:0;text-align:left;color:#06130d;cursor:grab}
-.s0{background:#c9b8ff}.s1{background:#9ad8ff}.s2{background:#ffd166}.s3{background:#5fe0a6}
+.s0{background:#b49cff}.s1{background:#6cc4ff}.s2{background:#ffb84d}.s3{background:#4fdc9b}
 .kal-dots{display:none;gap:3px;flex-wrap:wrap}
 .kal-dots i{width:7px;height:7px;border-radius:50%}
 .kal-legend{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 0;font-size:.78rem;color:#b9cfc3}
@@ -1076,7 +1076,7 @@ dialog.kal-dlg::backdrop{background:#020806cc}
 .kal-st{display:flex;flex-wrap:wrap;gap:6px}
 .kal-st button{min-height:38px;padding:0 12px;border-radius:10px;border:1px solid #ffffff26;background:#ffffff0d;color:#fff;font-weight:700}
 .kal-st button[aria-pressed=true]{color:#06130d;border-color:transparent}
-.kal-st button.s0{background:#c9b8ff}.kal-st button.s1{background:#9ad8ff}.kal-st button.s2{background:#ffd166}.kal-st button.s3{background:#5fe0a6}
+.kal-st button.s0{background:#b49cff}.kal-st button.s1{background:#6cc4ff}.kal-st button.s2{background:#ffb84d}.kal-st button.s3{background:#4fdc9b}
 .kal-pick{display:grid;gap:6px;max-height:50vh;overflow:auto}
 .kal-pick label{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;padding:10px;border-radius:12px;background:#ffffff0a;border:1px solid #ffffff16;color:#e6f3ec;font-weight:600;font-size:.88rem}
 .kal-pick input[type=checkbox]{width:22px;height:22px;min-height:0;margin-top:2px}
@@ -1120,6 +1120,7 @@ D=Object.assign(D,LS.get('kira-kalender',{}));
 
 async function save(){
   D.aktualisiert=new Date().toISOString();LS.set('kira-kalender',D);
+  document.dispatchEvent(new CustomEvent('kira:kalender'));
   if(docRef){saving=saving.then(()=>docRef.set(JSON.parse(JSON.stringify(D)))).catch(()=>{});}
   render();
 }
@@ -1133,7 +1134,7 @@ setTimeout(async()=>{
         if(first&&!v.entries.length&&D.entries.length){first=false;save();return}
         D=Object.assign({proWoche:2,tage:[2,4],zeit:'08:30'},v);LS.set('kira-kalender',D)}
       else if(first&&D.entries.length){save()}
-      first=false;ready=true;render()},()=>{ready=true;render()});
+      first=false;ready=true;render();document.dispatchEvent(new CustomEvent('kira:kalender'))},()=>{ready=true;render()});
   }catch(e){docRef=null}}
   ready=true;render();
 },0);
@@ -1199,8 +1200,9 @@ function render(){
   ${body}
   <div class="kal-legend">${STATUS.map((s,i)=>`<span><i class="s${i}"></i>${s}</span>`).join('')}</div>
   <div class="kal-actions"><button type="button" class="kal-btn pri" data-act="plan">🤖 Plan mit Claude</button><button type="button" class="kal-btn" data-act="import">📥 Aus „Meine Beiträge“${lokal?' ('+lokal+')':''}</button><button type="button" class="kal-btn" data-act="ics">📅 Alle in iPhone-Kalender</button><button type="button" class="kal-btn" data-act="settings">⚙️ Rhythmus</button></div>
-  <p class="kal-note">${db?'☁️ Wird in deinem Claude-Konto gespeichert und ist auf iPhone und Mac gleich.':('💾 Gerade nur auf diesem Gerät gespeichert.'+(/github\.io$/.test(location.hostname)?' Damit der Kalender auf iPhone und Mac gleich ist, öffne ihn in der <a href="https://claude.ai/artifact/7TYrYNETpWLagpW83HytCB" target="_blank" rel="noopener">Claude-Version von KIRA ↗</a>.':''))} Am Desktop kannst du Posts per Ziehen auf einen anderen Tag verschieben.</p>`;
+  <p class="kal-note">${db?'☁️ Wird in deinem Claude-Konto gespeichert und ist auf iPhone und Mac gleich.':('💾 Gerade nur auf diesem Gerät gespeichert.'+(/github\.io$/.test(location.hostname)?' Damit der Kalender auf iPhone und Mac gleich ist, öffne ihn in der <a href="https://claude.ai/artifact/7TYrYNETpWLagpW83HytCB" target="_blank" rel="noopener">Claude-Version von KIRA ↗</a>.':''))} Am Desktop kannst du Posts per Ziehen auf einen anderen Tag verschieben.</p><div id="kal-apple" class="kal-note"></div>`;
   bind();
+  try{window.kiraApple?.paint(app.querySelector('#kal-apple'))}catch(e){}
 }
 const item=e=>`<button type="button" class="kal-item" data-id="${e.id}"><span class="st s${e.status}">${STATUS[e.status]}</span><span><span class="t">${esc(e.titel)}</span><small>${fmt(e.datum)} · ${esc(e.zeit||'')} · ${esc(e.format||'Text-Post')}</small></span><span aria-hidden="true">›</span></button>`;
 
@@ -1476,6 +1478,71 @@ whenReady(async()=>{const d=await getDesk();if(!d?.fs)return;
   try{const icon=document.querySelector('link[rel="apple-touch-icon"]')?.href;if(icon&&icon.startsWith('data:image/png'))d.app.dock.setIcon(icon).catch(()=>{})}catch(e){}
   try{if(await d.permissions.state('full-access')==='granted'){await sync();setInterval(()=>sync().catch(()=>{}),30*60e3)}}catch(e){}
 });
+// ===== Apple-Kalender: KIRA-Posts in eigene iCloud-Kalender (eine Farbe je Status) =====
+const APPLE_CALS=[['LinkedIn · Idee',[46260,40092,65535]],['LinkedIn · Entwurf',[27756,50372,65535]],['LinkedIn · Geplant',[65535,47288,19789]],['LinkedIn · Veröffentlicht',[20303,56540,39835]]];
+const asq=s=>'"'+String(s??'').replace(/\\/g,'\\\\').replace(/"/g,'\\"').replace(/\r?\n/g,'\\n')+'"';
+function appleScript(list,fromIso){
+  const dt=(iso,hm,plus=0)=>{const [y,m,d]=iso.split('-').map(Number);let [hh,mi]=String(hm||'08:30').split(':').map(Number);mi=(mi||0)+plus;hh+=Math.floor(mi/60);mi%=60;return `my mkDate(${y}, ${m}, ${d}, ${hh}, ${mi})`};
+  const [fy,fm,fd]=fromIso.split('-').map(Number);
+  let s=`on mkDate(y, mo, dd, hh, mi)
+  set d to current date
+  set day of d to 1
+  set year of d to y
+  set month of d to mo
+  set day of d to dd
+  set hours of d to hh
+  set minutes of d to mi
+  set seconds of d to 0
+  return d
+end mkDate
+set fromD to my mkDate(${fy}, ${fm}, ${fd}, 0, 0)
+tell application "Calendar"
+`;
+  for(const [n,c] of APPLE_CALS)s+=`  if not (exists calendar ${asq(n)}) then make new calendar with properties {name:${asq(n)}}
+  try
+    set color of calendar ${asq(n)} to {${c.join(', ')}}
+  end try
+  delete (every event of calendar ${asq(n)} whose start date is greater than or equal to fromD)
+`;
+  for(const e of list){const cal=APPLE_CALS[Math.max(0,Math.min(3,e.status|0))][0];
+    s+=`  set ev to make new event at end of events of calendar ${asq(cal)} with properties {summary:${asq('LinkedIn: '+e.titel)}, start date:${dt(e.datum,e.zeit)}, end date:${dt(e.datum,e.zeit,30)}, description:${asq((e.format||'Text-Post')+' · '+['Idee','Entwurf','Geplant','Veröffentlicht'][e.status|0]+'\n\n'+String(e.text||'').slice(0,1500)+'\n\nAus KIRA · LinkedIn-Kalender')}}
+`;
+    if((e.status|0)<3)s+=`  tell ev to make new display alarm at end of display alarms with properties {trigger interval:-15}
+`;}
+  return s+`end tell
+return "ok"`;
+}
+let appleBusy=false,appleTimer=0;
+async function appleSync(force){
+  const d=await getDesk();if(!d?.childProcess)return 'nodesk';
+  let st='prompt';try{st=await d.permissions.state('full-access')}catch(e){}
+  if(st!=='granted'&&!force)return 'noperm';
+  const E=window.kiraKalender?.entries?.()||[];
+  const from=new Date(Date.now()-30*864e5);const fromIso=from.getFullYear()+'-'+String(from.getMonth()+1).padStart(2,'0')+'-'+String(from.getDate()).padStart(2,'0');
+  const list=E.filter(e=>e.datum>=fromIso).slice(0,300);
+  const hash=JSON.stringify(list.map(e=>[e.id,e.datum,e.zeit,e.titel,e.status,(e.text||'').length,e.format]));
+  if(!force&&hash===store.get('kira-apple-hash',''))return 'same';
+  if(appleBusy)return 'busy';appleBusy=true;
+  try{const r=await d.childProcess.exec('osascript -',{input:appleScript(list,fromIso),timeout:180000});
+    if(r.code!==0)throw new Error((r.stderr||'').slice(0,300)||'osascript '+r.code);
+    store.set('kira-apple-hash',hash);store.set('kira-apple-last',new Date().toISOString());store.set('kira-apple-on',true);return 'ok';
+  }finally{appleBusy=false;paintAll()}
+}
+function paintAll(){document.querySelectorAll('#kal-apple').forEach(el=>window.kiraApple.paint(el))}
+window.kiraApple={
+  sync:appleSync,
+  async paint(el){
+    if(!el)return;const d=await getDesk();const last=store.get('kira-apple-last','');
+    if(d?.childProcess){
+      el.innerHTML=(store.get('kira-apple-on',false)?`🍏 <b>Apple-Kalender verbunden.</b> Deine Posts stehen in iCloud in vier Kalendern „LinkedIn · Idee / Entwurf / Geplant / Veröffentlicht“, jeder in seiner Farbe, mit Erinnerung 15 Min. vorher. Zuletzt abgeglichen: ${last?new Date(last).toLocaleString('de-DE'):'–'} `:'🍏 <b>Mit Apple-Kalender verbinden:</b> Deine Posts erscheinen dann auf iPhone, iPad, Mac und Watch, eine Farbe je Status. ')+`<button type="button" class="kal-btn" style="margin-top:6px">${store.get('kira-apple-on',false)?'Jetzt abgleichen':'Verbinden'}</button>`;
+      el.querySelector('button').onclick=async e=>{e.target.textContent='Gleiche ab …';try{const r=await appleSync(true);e.target.textContent=r==='ok'?'Abgeglichen ✓':'Nicht möglich'}catch(err){e.target.textContent='Fehler';el.insertAdjacentHTML('beforeend','<br><small>Der Mac hat den Zugriff auf die Kalender-App verweigert oder sie reagiert nicht. Erlaube KIRA in Systemeinstellungen → Datenschutz & Sicherheit → Automation den Zugriff auf „Kalender“ und versuch es nochmal.</small>')}};
+    }else{
+      el.innerHTML=store.get('kira-apple-on',false)||last?`🍏 Apple-Kalender: zuletzt am ${new Date(last).toLocaleString('de-DE')} vom Mac abgeglichen. Neue Änderungen landen dort, sobald die KIRA-App auf dem Mac offen ist.`:'🍏 <b>Apple-Kalender:</b> Öffne KIRA einmal als Mac-App und tippe dort auf „Verbinden“. Danach stehen deine Posts in iCloud und damit auf iPhone, iPad, Mac und Watch, eine Farbe je Status.';
+    }
+  }
+};
+document.addEventListener('kira:kalender',()=>{clearTimeout(appleTimer);appleTimer=setTimeout(()=>{appleSync(false).catch(()=>{})},2500)});
+
 window.kiraBridgeUI=async function(view){
   const wrap=document.createElement('div');wrap.style.cssText='margin-top:22px;padding-top:16px;border-top:1px solid #ffffff1c';
   wrap.innerHTML='<h4>🖥️ Verbindung zum Flovo-Bot auf deinem Mac</h4><p class="kb-t">Wird geprüft …</p><div class="kb-b" style="display:flex;gap:8px;flex-wrap:wrap"></div>';
