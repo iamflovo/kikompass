@@ -30,7 +30,10 @@ export function parseFeed(body, source) {
       const title = line.replace(/^\s*[*-] /,'').replace(/\[([^\]]+)\]\([^)]+\)/g,'$1').replace(/[*`]/g,'').trim();
       if (!title) continue;
       const day = date.toISOString().slice(0, 10);
-      results.push({title:title.slice(0,220),url:source.url,date:day,provider:source.provider,source:source.label,language:source.language});
+      const rest = match[2].split('\n').filter(value => /^\s*[*-] /.test(value)).slice(1,5).map(value=>value.replace(/^\s*[*-] /,'').replace(/\[([^\]]+)\]\([^)]+\)/g,'$1').replace(/[*`]/g,'').trim()).join(' ');
+      const entry = {title:title.slice(0,220),url:source.url,date:day,provider:source.provider,source:source.label,language:source.language};
+      if (rest) entry.text = (title.length > 220 ? title + ' ' : '') + rest.slice(0,900);
+      results.push(entry);
       if (results.length >= (source.limit || 8)) break;
     }
     return results;
@@ -42,7 +45,11 @@ export function parseFeed(body, source) {
     if (!title || !Number.isFinite(date.valueOf())) continue;
     const searchText = [title,field(item,'description'),field(item,'summary'),field(item,'category')].join(' ');
     if (source.match && !source.match.test(searchText)) continue;
-    results.push({title:title.slice(0,220),url,date:date.toISOString().slice(0,10),provider:source.provider,source:source.label,language:source.language});
+    const entry = {title:title.slice(0,220),url,date:date.toISOString().slice(0,10),provider:source.provider,source:source.label,language:source.language};
+    // Anrisstext aus dem Feed (Google News liefert nur Titel und Medium, das ist kein Text)
+    const text = (field(item,'description') || field(item,'summary') || field(item,'content') || field(item,'content:encoded')).replace(/\s*(The post|Der Beitrag) .{0,200} (appeared first on|erschien zuerst auf) .*$/i,'').trim();
+    if (text && !/^Google News/.test(source.label) && text.length > 40 && !text.startsWith(title.slice(0,40))) entry.text = text.slice(0,900);
+    results.push(entry);
     if (results.length >= (source.limit || 8)) break;
   }
   return results;

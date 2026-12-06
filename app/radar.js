@@ -32,18 +32,24 @@ function sourceActions(url, originalUrl = url, knownGerman = false) {
   if (!safeUrl(originalUrl)) return actions;
   const german = knownGerman ? {kind:'original'} : germanSource(url);
   if (german?.kind === 'original') {
-    actions.append(link('Deutschsprachige Quelle ↗',originalUrl));
+    const a = link('Artikel lesen (deutsch) ↗',originalUrl); a.dataset.orig = '1';
+    actions.append(a);
     return actions;
   }
-  actions.append(link('Originalquelle ↗',originalUrl));
+  // Deutsch zuerst, das Original nur als kleiner Zusatz
   if (german) {
-    const translated = link(german.kind === 'edition' ? 'Deutsche Fassung ↗' : 'Auf Deutsch lesen ↗',german.url);
+    const translated = link(german.kind === 'edition' ? 'Deutsche Fassung lesen ↗' : 'Artikel auf Deutsch ↗',german.url);
+    translated.dataset.orig = '1';
     if (german.kind === 'machine') {
-      translated.title = 'Maschinelle Übersetzung über Google Übersetzer';
-      translated.setAttribute('aria-label','Auf Deutsch lesen · maschinelle Übersetzung über Google');
+      translated.title = 'Automatisch übersetzt über Google Übersetzer';
+      translated.setAttribute('aria-label','Artikel auf Deutsch · automatisch übersetzt über Google');
     }
     actions.append(translated);
   }
+  const original = link(german ? 'Original (englisch)' : 'Quelle öffnen ↗',originalUrl);
+  original.dataset.orig = '1';
+  if (german) original.className = 'radar-orig-link';
+  actions.append(original);
   return actions;
 }
 
@@ -95,9 +101,13 @@ function newsCard(item) {
   node.classList.add('tone-'+area.tone);
   meta.append(element('span',area.label,'area-chip'));
   if (window.kompassNeu?.has('news',keyOf(item))) { node.classList.add('is-new'); meta.prepend(element('span','Neu','badge new-badge')); }
-  node.append(meta,element('h3',item.title));
+  node.append(meta,element('h3',item.title_de || item.title));
+  if (item.title_de && item.title_de !== item.title && !/^Google News/.test(item.source || '')) node.append(element('small','Original: '+item.title,'mo-orig'));
   if (item.status) node.append(element('p',item.status,'radar-date'));
-  if (item.summary) node.append(element('p',item.summary));
+  const text = item.summary_de || item.summary;
+  if (text) node.append(element('p',text,'radar-summary'));
+  else if (item.language !== 'de') node.append(element('p','Zu dieser Meldung liefert die Quelle nur die Überschrift. Tipp auf „Artikel auf Deutsch“ für den ganzen Text.','radar-date'));
+  if (item.summary_quelle === 'uebersetzt') node.append(element('small','Automatisch übersetzter Anriss der Quelle','mo-orig'));
   node.append(praxisBlock(item));
   if (item.source) node.append(element('p',item.source,'radar-date'));
   const footer = element('div',null,'card-actions');
@@ -318,7 +328,7 @@ function modellZeile(x) {
   if (safeUrl(item.url)) { const a = link(titel,item.url); a.className = 'mo-titel'; li.append(a); }
   else li.append(element('b',titel,'mo-titel'));
   if (item.title_de && item.title_de !== item.title && !gn) li.append(element('small','Original: '+item.title,'mo-orig'));
-  if (item.summary) li.append(element('p',item.summary,'mo-text'));
+  if (item.summary_de || item.summary) li.append(element('p',item.summary_de || item.summary,'mo-text'));
   if (safeUrl(item.url) && item.language !== 'de') li.append(sourceActions(item.url,item.url,false));
   return li;
 }
@@ -411,6 +421,7 @@ async function refresh(scope,force) {
     if (!response.ok) throw new Error('Feed nicht verfügbar');
     const data = await response.json();
     liveFeeds[scope] = data;
+    window.KIRA_LIVE = [...(liveFeeds.live?.items||[]),...(liveFeeds.market?.items||[])];
     document.dispatchEvent(new CustomEvent('kompass:feeds',{detail:{scope}}));
     const ok = data.statuses.filter(source=>source.ok).length;
     status.textContent = 'Letzter Abruf: '+new Date(data.checkedAt).toLocaleString('de-DE',{timeZone:'Europe/Berlin'})+' Uhr · '+ok+' von '+data.statuses.length+' Feeds erreichbar.';

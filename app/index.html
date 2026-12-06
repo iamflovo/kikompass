@@ -880,6 +880,8 @@ function search(q,n=8){
 }
 
 // ---- Schlauer Suchmodus: fertige Antworten aus KIRA, ganz ohne KI ----
+// Alle News: redaktionelle Radar-Meldungen plus Live-Meldungen mit deutscher Kurzfassung
+const allNews=()=>{const seen=new Set();return[...(window.KIRA_RELEASES||[]),...(window.KIRA_LIVE||[]).filter(x=>x.summary_de).map(x=>({date:x.date,provider:x.provider,title:(x.title_de||x.title).replace(/\s[-–]\s[^-–]{2,60}$/,''),summary:x.summary_de,live:true}))].filter(r=>{const k=String(r.title).toLowerCase().slice(0,60);if(seen.has(k))return false;seen.add(k);return true}).sort((a,b)=>String(b.date).localeCompare(String(a.date)))};
 let CARDS=null;
 const plain=s=>String(s||'').replace(/<[^>]+>/g,' ').replace(/&amp;/g,'&').replace(/\s+/g,' ').trim();
 function buildCards(){
@@ -903,11 +905,11 @@ function smartAnswer(q){
   const ql=q.toLowerCase();const today=new Date();const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
   // Neuigkeiten
   if(/(neues|neuigkeit|neueste|news|was ist neu|aktuell|letzte release)/i.test(ql)){
-    let R=[...(window.KIRA_RELEASES||[])].sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+    let R=allNews();
     const p=['openai','chatgpt','anthropic','claude','google','gemini','grok','xai','microsoft','copilot','meta','mistral','deepseek','perplexity','amazon','alibaba'].find(x=>ql.includes(x));
     if(p){const map={chatgpt:'openai',claude:'anthropic',gemini:'google',grok:'xai',copilot:'microsoft'};const pp=map[p]||p;R=R.filter(r=>String(r.provider).toLowerCase().includes(pp))}
     R=R.slice(0,5);
-    if(R.length)return{found:true,text:'**Das Neueste'+(p?' zu '+({openai:'OpenAI',chatgpt:'ChatGPT',xai:'xAI',deepseek:'DeepSeek'}[p]||p.charAt(0).toUpperCase()+p.slice(1)):'')+' aus dem Radar:**\n'+R.map(r=>'- **'+r.title+'** ('+new Date(r.date).toLocaleDateString('de-DE')+', '+r.provider+')'+(r.impact?' – '+String(r.impact).split('. ')[0]+'.':'')).join('\n'),links:[{tab:'radar:live',label:'Radar öffnen'}]};
+    if(R.length)return{found:true,text:'**Das Neueste'+(p?' zu '+({openai:'OpenAI',chatgpt:'ChatGPT',xai:'xAI',deepseek:'DeepSeek'}[p]||p.charAt(0).toUpperCase()+p.slice(1)):'')+' aus dem Radar:**\n'+R.map(r=>'- **'+r.title+'** ('+new Date(r.date).toLocaleDateString('de-DE')+', '+r.provider+')'+(r.summary?' – '+String(r.summary).split(/(?<=[.!?])\s/).slice(0,2).join(' '):'')).join('\n'),links:[{tab:'radar:live',label:'Radar öffnen'}]};
   }
   // LinkedIn-Kalender
   if(/(kalender|geplant|plan|poste|posten|post).*(heute|morgen|woche|nächst|an)|was steht an|linkedin.*(plan|kalender)/i.test(ql)){
@@ -972,6 +974,10 @@ function renderWish(){
   $('fb-backchat').onclick=()=>showWish(false);
   try{window.kiraBridgeUI&&window.kiraBridgeUI(wishView)}catch(e){}
   getSample().then(s=>{if(!s)renderKeyBox(wishView)});
+  {const box=document.createElement('label');box.style.cssText='display:flex;gap:10px;align-items:center;margin-top:18px;padding-top:14px;border-top:1px solid #ffffff1c;cursor:pointer';
+   let an=true;try{an=localStorage.getItem('kira-links-de')!=='0'}catch(e){}
+   box.innerHTML='<input type="checkbox" style="width:20px;height:20px" '+(an?'checked':'')+'><span><b>🇩🇪 Links auf Deutsch öffnen</b><br><small>Englische Seiten öffnen automatisch übersetzt (Google Übersetzer). Aus = immer das Original.</small></span>';
+   box.querySelector('input').onchange=e=>{try{localStorage.setItem('kira-links-de',e.target.checked?'1':'0')}catch(x){}};wishView.appendChild(box);}
 }
 const neuView=$('fb-neuview');let curView='chat';
 function setView(v){curView=v;const chatOn=v==='chat';
@@ -1072,7 +1078,7 @@ async function ask(q){
   const prompt=INSTR()+(hist?`\n\nBisheriges Gespräch:\n${hist}`:'')+`\n\nNeue Nachricht von Flovo: ${q}`;
   const toolsDef=[
     {name:'kira_suchen',description:'Durchsucht alle Bereiche von KIRA (KI-Guide, Werkzeuge, Begriffe, Datenschutz, Hermes, Ideen, Mein Job, Skills, Radar-News usw.) und liefert die passendsten Textstellen mit Bereichs-ID. Mehrmals mit unterschiedlichen Suchwörtern aufrufen, wenn nötig.',inputSchema:{type:'object',properties:{suche:{type:'string',description:'Suchwörter, z. B. „MCP Konnektoren“'}},required:['suche']},execute:({suche})=>{const r=search(suche,8);return r.length?r.map(e=>({bereich:e.tab,bereichName:TABNAMES[e.tab]||e.tab,titel:e.title,text:e.text.slice(0,700)})):'Keine Treffer in KIRA.'}},
-    {name:'ki_news',description:'Liefert die neuesten KI-Meldungen aus dem KIRA-Radar (Datum, Anbieter, Titel, Zusammenfassung, Bedeutung).',inputSchema:{type:'object',properties:{anzahl:{type:'number'},anbieter:{type:'string',description:'optional, z. B. OpenAI, Google, Anthropic'}}},execute:({anzahl,anbieter})=>{let r=[...(window.KIRA_RELEASES||[])].sort((a,b)=>String(b.date).localeCompare(String(a.date)));if(anbieter)r=r.filter(x=>String(x.provider).toLowerCase().includes(String(anbieter).toLowerCase()));return r.slice(0,Math.min(+anzahl||8,15)).map(x=>({datum:x.date,anbieter:x.provider,titel:x.title,zusammenfassung:x.summary,bedeutung:x.impact}))}},
+    {name:'ki_news',description:'Liefert die neuesten KI-Meldungen aus dem KIRA-Radar (Datum, Anbieter, Titel, Zusammenfassung, Bedeutung).',inputSchema:{type:'object',properties:{anzahl:{type:'number'},anbieter:{type:'string',description:'optional, z. B. OpenAI, Google, Anthropic'}}},execute:({anzahl,anbieter})=>{let r=allNews();if(anbieter)r=r.filter(x=>String(x.provider).toLowerCase().includes(String(anbieter).toLowerCase()));return r.slice(0,Math.min(+anzahl||8,20)).map(x=>({datum:x.date,anbieter:x.provider,titel:x.title,zusammenfassung:x.summary,bedeutung:x.impact}))}},
     {name:'tab_link',description:'Zeigt unter der Antwort einen Knopf, der einen KIRA-Bereich öffnet.',inputSchema:{type:'object',properties:{bereich:{type:'string'},beschriftung:{type:'string'}},required:['bereich']},execute:({bereich,beschriftung})=>{if(!TABNAMES[bereich])return'Unbekannter Bereich. Gültig: '+VALID().join(', ');if(!links.some(l=>l.tab===bereich))links.push({tab:bereich,label:beschriftung||TABNAMES[bereich]});return'ok'}},
     {name:'thema_vormerken',description:'Merkt ein Thema vor, das in KIRA fehlt, damit Flovo es später ergänzen lassen kann.',inputSchema:{type:'object',properties:{thema:{type:'string'},warum:{type:'string'}},required:['thema']},execute:({thema,warum})=>{if(!wish.some(x=>x.thema===thema)){wish.push({thema:String(thema).slice(0,160),warum:String(warum||'').slice(0,160),datum:new Date().toLocaleDateString('de-DE')});store.set('flovobot-wish',wish);updWish()}vorgemerkt=true;return'vorgemerkt'}}
   ];
@@ -1522,6 +1528,25 @@ if(list){new MutationObserver(applyFeed).observe(list,{childList:true});applyFee
 // ===== Wochen-Quiz aus den News der letzten 7 Tage =====
 const wochePanel=document.querySelector('[data-radar-panel="woche"]');
 const whenReady=f=>document.readyState==='loading'?document.addEventListener('DOMContentLoaded',f):f();
+whenReady(()=>setTimeout(()=>{try{window.kompassRadar?.loadFeeds?.()}catch(e){}},2500));
+// ---- Externe Links automatisch auf Deutsch öffnen (abschaltbar unter 📌 im Flovo-Bot) ----
+(function(){
+  const DE=/(^|\.)(heise\.de|golem\.de|t3n\.de|the-decoder\.de|netzpolitik\.org|[a-z0-9-]+\.de|[a-z0-9-]+\.at|[a-z0-9-]+\.ch)$/i;
+  const APP=/(^|\.)(claude\.ai|claude\.com|console\.anthropic\.com|chatgpt\.com|gemini\.google\.com|accounts\.google\.com|notebooklm\.google\.com|grok\.com|x\.com|copilot\.microsoft\.com|m365\.cloud\.microsoft|perplexity\.ai|chat\.mistral\.ai|chat\.deepseek\.com|meta\.ai|linkedin\.com|news\.google\.com|youtube\.com|youtu\.be|apple\.com|apps\.apple\.com|play\.google\.com|translate\.goog|translate\.google\.com|github\.io)$/i;
+  window.kiraDeutschLink=function(href){
+    let u;try{u=new URL(href,location.href)}catch(e){return null}
+    if(u.protocol!=='https:'||u.origin===location.origin||DE.test(u.hostname)||APP.test(u.hostname))return null;
+    if(/[?&](hl|lang|locale)=de\b|\/de(-de)?(\/|$)/i.test(u.pathname+u.search))return null;
+    const t=new URL('https://translate.google.com/translate');t.search=new URLSearchParams({hl:'de',sl:'auto',tl:'de',u:u.href}).toString();return t.href;
+  };
+  const on=()=>{try{return localStorage.getItem('kira-links-de')!=='0'}catch(e){return true}};
+  document.addEventListener('click',e=>{
+    const a=e.target.closest&&e.target.closest('a[href]');
+    if(!a||a.dataset.orig||a.dataset.deLink||!on()||e.defaultPrevented)return;
+    const t=window.kiraDeutschLink(a.getAttribute('href'));if(!t)return;
+    a.dataset.deLink='1';a.dataset.origHref=a.href;a.href=t;a.target='_blank';a.rel='noopener noreferrer';a.title='Automatisch auf Deutsch übersetzt. Original: '+a.dataset.origHref;
+  },true);
+})();
 if(wochePanel)whenReady(()=>{
   const box=document.createElement('section');box.className='wq';box.id='kira-quiz';wochePanel.prepend(box);
   const all=(window.KIRA_RELEASES||[]).filter(r=>r&&r.title&&r.provider);

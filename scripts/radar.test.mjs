@@ -46,3 +46,11 @@ test('ISO-8859-1 feeds keep their umlauts',async()=>{
   const {decodeFeed} = await import('../server/feeds.js');
   assert.equal(decodeFeed(latin1,''),xml);
 });
+
+test('Feed-Anrisstexte werden für die deutsche Kurzfassung mitgenommen', async () => {
+  const {parseFeed} = await import('../server/feeds.js');
+  const [item] = parseFeed('<rss><item><title>New model launch</title><link>https://example.com/a</link><pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate><description>&lt;p&gt;Today we launch a faster model with a lower price for all developers.&lt;/p&gt;</description></item></rss>', {label:'Beispiel', provider:'Beispiel', url:'https://example.com'});
+  assert.equal(item.text, 'Today we launch a faster model with a lower price for all developers.');
+  const [gn] = parseFeed('<rss><item><title>Etwas - Medium</title><link>https://news.google.com/x</link><pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate><description>Etwas Medium und noch mehr Text der lang genug ist für den Test hier</description></item></rss>', {label:'Google News · Test', provider:'Google', url:'https://news.google.com'});
+  assert.equal(gn.text, undefined);
+});

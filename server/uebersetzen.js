@@ -45,6 +45,16 @@ async function mitMyMemory(text) {
   } catch { return null; }
 }
 
+export async function googleUebersetzen(text) {
+  try {
+    const res = await fetch('https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=de&dt=t&q=' + encodeURIComponent(text.slice(0, 1500)), {signal:AbortSignal.timeout(10000)});
+    if (!res.ok) return null;
+    const data = await res.json();
+    const t = (data?.[0] || []).map(x => x?.[0] || '').join('').trim();
+    return t ? glaetten(t) : null;
+  } catch { return null; }
+}
+
 export async function uebersetze(texte, vorher = {}) {
   let fest = {};
   try { fest = JSON.parse(await readFile(new URL('./uebersetzungen.json', import.meta.url), 'utf8')); } catch {}
@@ -56,8 +66,8 @@ export async function uebersetze(texte, vorher = {}) {
     else if (!istDeutsch(t)) offen.push(t);
   }
   Object.assign(ergebnis, await mitClaude(offen));
-  for (const t of offen.filter(t => !ergebnis[t]).slice(0, 60)) {
-    const d = await mitMyMemory(t);
+  for (const t of offen.filter(t => !ergebnis[t]).slice(0, 120)) {
+    const d = await googleUebersetzen(t) || await mitMyMemory(t);
     if (d) ergebnis[t] = d;
   }
   return ergebnis;
