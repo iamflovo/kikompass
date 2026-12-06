@@ -309,7 +309,7 @@ const KIS=[
  bad:['Modellnamen und Limits ändern sich oft (zuletzt Limits nach Abrechnungskorrektur ~40 % schneller erreicht)','Go ist werbefinanziert und enthält nicht die stärksten Modelle','Antwortet manchmal sehr selbstbewusst, auch wenn es falsch liegt: Fakten prüfen'],
  models:[['top','GPT-6.2 Astra','Das Spitzenmodell (seit 17.11.) für die schwierigsten Projekte: komplexe Analysen, Dokumente, Folien, harte Bugs.'],['all','GPT-6.2 Sol','Das Alltagsmodell: laut OpenAI fast so stark wie Astra zu etwa einem Fünftel der Kosten. Für die meisten Aufgaben die richtige Wahl.'],['spez','GPT-6.1 Terra','Spezialist für Schreiben, Bildverständnis und Computerarbeit (Maus und Tastatur bedienen), oft in Codex.'],['fast','Luna','Schnell und günstig für einfache, wiederkehrende Aufgaben wie Sortieren oder kurze Antworten.']],
  bars:{Schreiben:4,Recherche:5,Code:5,'Bilder & Video':4,Aktualität:4,Datenschutz:3,'Preis-Leistung':4},
- price:[['Free','0 €'],['Go','8 €'],['Plus','23 €'],['Pro','103 € / 229 €'],['Business','ab 23 € je Nutzer']],
+ price:[['Free','0 €'],['Go','8 €'],['Plus','23 €'],['Pro','103 € / 229 € / 510 €'],['Business','26 € je Nutzer (21 € bei Jahreszahlung)']],
  data:'Privat: Training mit Chats lässt sich in den Einstellungen abschalten. Business/Enterprise: standardmäßig kein Training mit Firmendaten. „Private Inference“ wird getestet.',
  bike:'Aus einer Liste von 40 Werkstattanfragen eine Auswertung mit Diagramm machen oder per Deep Research JobRad-Konditionen in der Region vergleichen.',
  prompt:'Du bist mein Recherche-Assistent für einen E-Bike-Fachhandel. Recherchiere die wichtigsten Neuerungen beim Dienstrad-Leasing in Deutschland seit Sommer 2026. Gib mir 5 Punkte mit Quelle und je einem Satz, was das für unseren Verkauf bedeutet.',
@@ -320,9 +320,9 @@ const KIS=[
  persona:'Wie ein ruhiger, gründlicher Kollege, der erst nachdenkt und dann sauber liefert. Stark bei Sprache, Struktur und Code, eher vorsichtig als vorlaut.',
  good:['Sehr natürliches Deutsch, gut für LinkedIn-Posts, Konzepte und Angebote','Claude Code und die Modelle Fable/Opus gelten als mit die stärksten beim Programmieren','Artifacts: eigene kleine Apps (wie KIRA!), seit 24.11. sogar als Desktop-App installierbar','Skills, über 10.000 Konnektoren per MCP, Claude in Chrome, Apple-Watch-App'],
  bad:['Keine eigene Bild- oder Videoerzeugung','Nutzungslimits im 5-Stunden-Fenster und pro Woche','Mythos 5.2 (das stärkste Modell) ist nicht öffentlich nutzbar'],
- models:[['top','Fable 5.2','Für anspruchsvolles Denken und lange Agenten-Aufgaben. Laut Artificial Analysis aktuell mit an der Spitze.'],['top','Opus 5.5','Für schwierige Wissensarbeit, Entwicklung und Agenten. Der „Profi“ für knifflige Fälle.'],['all','Sonnet 5.5','Schnell und vielseitig: der beste Start für die meisten Aufgaben.'],['fast','Haiku 5.5','Sehr schnell und günstig für viele kleine Aufgaben, etwa Anfragen vorsortieren.'],['spez','Mythos 5.2','Gleiches Grundmodell wie Fable, nur für ausgewählte Partner (z. B. Cybersicherheit), nicht öffentlich.']],
+ models:[['top','Fable 5.2','Für anspruchsvolles Denken und lange Agenten-Aufgaben. Laut Artificial Analysis aktuell mit an der Spitze. In Max und Ultra bis zum halben Wochenlimit enthalten, bei Pro nur über Extra-Guthaben.'],['top','Opus 5.5','Für schwierige Wissensarbeit, Entwicklung und Agenten. Der „Profi“ für knifflige Fälle.'],['all','Sonnet 5.5','Schnell und vielseitig: der beste Start für die meisten Aufgaben.'],['fast','Haiku 5.5','Sehr schnell und günstig für viele kleine Aufgaben, etwa Anfragen vorsortieren.'],['spez','Mythos 5.2','Gleiches Grundmodell wie Fable, nur für ausgewählte Partner (z. B. Cybersicherheit), nicht öffentlich.']],
  bars:{Schreiben:5,Recherche:4,Code:5,'Bilder & Video':1,Aktualität:4,Datenschutz:4,'Preis-Leistung':4},
- price:[['Free','0 €'],['Pro','ca. 21 €'],['Max','ca. 107 € / 214 €'],['Team','ab 25 $ je Platz']],
+ price:[['Free','0 €'],['Pro','ca. 21 €'],['Max','ca. 107 €'],['Ultra','ca. 214 €'],['Team','ab 25 $ je Platz']],
  data:'Privat: du entscheidest in den Einstellungen, ob Chats fürs Training genutzt werden. Team/Enterprise/API: standardmäßig kein Training. Euro-Preis siehst du erst im Checkout.',
  bike:'Ein Konzept für einen KI-Agenten im Service-Postfach schreiben oder aus Herstellerdaten saubere Produkttexte für den Shop machen.',
  prompt:'Schreibe mir einen LinkedIn-Post (max. 1.200 Zeichen) darüber, warum E-Bike-Händler 2027 ihre Produktdaten für KI-Einkaufsagenten fit machen müssen. Ton: locker, kompetent, keine Floskeln. Ende mit einer Frage an die Leser.',
@@ -340,7 +340,7 @@ const KIS=[
  bike:'Eine Produktfoto-Serie im Shop-Stil erzeugen, ein Werkstatt-Video schneiden lassen oder Kundengespräche mit Live Translate übersetzen.',
  prompt:'Ich lade dir 3 Fotos von einem E-Bike hoch. Schreibe mir dazu einen Instagram-Post mit 3 Hashtag-Vorschlägen und erstelle ein Bild im gleichen Stil für eine Story im Format 9:16. Verändere das Fahrrad nicht.',
  src:'https://gemini.google/de/subscriptions/'},
-{id:'grok',name:'Grok',maker:'SpaceXAI (früher xAI) · USA',c:'#e7e7f0',logo:'X',
+{id:'grok',name:'Grok',maker:'SpaceXAI (früher xAI, auf X schon SpaceXSI) · USA',c:'#e7e7f0',logo:'X',
  motto:'Der freche Trendscout mit direktem Draht zu X.',
  best:'Was gerade auf X diskutiert wird, Trends, Meinungen, schnelle Apps und Spiele bauen, Bilder und Videos (Grok Imagine).',
  persona:'Wie der Kollege, der immer weiß, was gerade im Netz los ist, und gerne mal einen lockeren Spruch macht. Schnell, direkt, manchmal ungefiltert.',
@@ -357,11 +357,11 @@ const KIS=[
  motto:'Der Büro-Assistent, der in Word, Excel und Teams wohnt.',
  best:'E-Mails in Outlook, Tabellen in Excel, Protokolle in Teams, Präsentationen in PowerPoint.',
  persona:'Wie eine Assistenz, die direkt in deinen Office-Programmen sitzt und deine Firmendokumente kennt, wenn die Firma es freigibt.',
- good:['Arbeitet direkt in Word, Excel, Outlook und Teams','Nutzt Modelle von OpenAI und eigene MAI-Modelle (u. a. MAI Code 2 in GitHub Copilot)','Fertige Agenten, z. B. für Vertrieb (Sales Development Agent)','Seit 4.12. laut Berichten auch ohne Microsoft-365-Abo buchbar'],
+ good:['Arbeitet direkt in Word, Excel, Outlook und Teams','Nutzt Modelle von OpenAI und eigene MAI-Modelle (u. a. MAI Code 2 in GitHub Copilot)','Fertige Agenten, z. B. für Vertrieb (Sales Development Agent)','Seit Anfang Dezember auch ohne Microsoft-365-Abo buchbar'],
  bad:['Kostenloser Copilot Chat und Microsoft 365 Copilot sind zwei verschiedene Dinge','Zugriff auf Firmendateien nur mit Lizenz und Freigabe','Ohne Microsoft-Umgebung kaum Vorteil'],
  models:[['all','Modelle von OpenAI','Im Hintergrund u. a. GPT-Modelle; welches genau, wählt Copilot oft selbst.'],['spez','MAI-Modelle','Sieben eigene Microsoft-Modelle (Ignite, 17.11.), z. B. MAI Code 2, vor allem günstiger.']],
  bars:{Schreiben:4,Recherche:3,Code:4,'Bilder & Video':3,Aktualität:4,Datenschutz:4,'Preis-Leistung':3},
- price:[['Copilot','0 €'],['M365 Copilot Business','18 $ je Nutzer (ohne Office-Apps)']],
+ price:[['Copilot','0 €'],['M365 Copilot Business','18 $ je Nutzer im 1. Jahr (Aktion bis 31.12.), danach 21 $, ohne Office-Apps']],
  data:'Im Firmenkonto mit Microsoft-365-Lizenz gelten die Datenschutzregeln von Microsoft 365, Firmendaten werden laut Microsoft nicht fürs Training genutzt.',
  bike:'Aus dem Teams-Meeting mit dem Filialleiter automatisch eine Aufgabenliste machen oder in Excel die Verkaufszahlen nach Marken auswerten.',
  prompt:'Fasse diese Excel-Tabelle mit den Werkstattaufträgen von November zusammen: Welche 3 Reparaturen kamen am häufigsten vor, wie lang war die durchschnittliche Wartezeit und wo gab es Ausreißer? Erstelle dazu ein Diagramm.',
@@ -383,11 +383,11 @@ const KIS=[
  motto:'Die KI, die in WhatsApp und Instagram schon auf dich wartet.',
  best:'Schnelle Fragen direkt in WhatsApp, Instagram und Messenger, Bilder, Einkaufshilfe.',
  persona:'Wie ein Bekannter, der in jeder Gruppe mitliest, wenn du ihn rufst: immer da, aber nicht der tiefste Denker.',
- good:['Direkt in WhatsApp, Instagram, Facebook und den Meta-Brillen','Neue Muse-Modellfamilie (ersetzt Llama) mit Denk-Modus','Agent „Muse“ kann laut Berichten in den USA einkaufen'],
+ good:['Direkt in WhatsApp, Instagram, Facebook und den Meta-Brillen','Neue Muse-Modellfamilie (ersetzt Llama) mit Denk-Modus','Agent „Muse“ kann laut Berichten in den USA einkaufen (Bezahlstufen 20 $ und 100 $; Stand Mitte November nicht in der EU)'],
  bad:['Viele neue Funktionen starten zuerst in den USA','In Ranglisten hinter OpenAI, Google und Anthropic','Seit Muse nicht mehr offen wie früher Llama (außer Glimmer)','Achtung Instagram: realistische KI-Bilder müssen gekennzeichnet werden, sonst weniger Reichweite'],
  models:[['top','Muse Wonder','Das stärkste Muse-Modell.'],['all','Muse Spark','Treibt die Meta-AI-App an, mit Denk-Modus „Contemplating“.'],['fast','Muse Ember','Sehr günstig für einfache Aufgaben.'],['open','Muse Glimmer','Offenes Modell, um Agenten selbst lokal zu betreiben.']],
  bars:{Schreiben:3,Recherche:3,Code:3,'Bilder & Video':4,Aktualität:3,Datenschutz:2,'Preis-Leistung':5},
- price:[['Meta AI','kostenlos']],
+ price:[['Meta AI','kostenlos'],['Muse-Agent','20 $ / 100 $ (laut Berichten, nicht in der EU)']],
  data:'Nutzt Daten aus dem Meta-Universum. Für Firmendaten ungeeignet; private Chats mit Meta AI sind nicht Ende-zu-Ende-verschlüsselt wie normale WhatsApp-Chats.',
  bike:'Mal eben in WhatsApp eine Antwort-Idee auf eine Kundenfrage holen oder Bildideen für eine Story ausprobieren.',
  prompt:'@Meta AI: Gib mir 3 kurze, freundliche Antworten auf die Kundenfrage „Kann ich mein E-Bike im Winter draußen stehen lassen?“',
@@ -398,10 +398,10 @@ const KIS=[
  persona:'Wie ein Kollege aus Paris: etwas weniger laut als die US-Riesen, dafür mit europäischem Datenschutz und offenen Modellen.',
  good:['Europäischer Anbieter, Rechenzentren in Europa','Work Mode: erledigt mehrstufige Aufgaben mit Outlook, SharePoint, Slack, GitHub','Offene Modelle wie Mistral Small 4 (Apache-2.0), z. B. jetzt in Firefox','Hieß bis vor kurzem „Le Chat“'],
  bad:['Bei schwierigen Aufgaben meist hinter den US-Spitzenmodellen','Kleineres Ökosystem','Nutzungslimits teils unklar beschrieben'],
- models:[['top','Mistral Large 4','Das große Modell, seit Oktober als Vorschau.'],['all','Mistral Medium 3.5','Starkes Allround-Modell für Chat, Code und Reasoning.'],['open','Mistral Small 4','Offen und frei nutzbar, auch zum Selbstbetrieb.'],['spez','Crashtral','Physik-KI, die Crashtests in Sekunden berechnet (3.12.). Zeigt, wohin Spezial-KIs gehen.']],
+ models:[['top','Mistral Large 4','Das große Modell, seit Herbst regulär verfügbar, mit offenen Gewichten. Laut Mistral der Nachfolger von Medium 3.5.'],['all','Mistral Medium 3.5','Bisheriger Allrounder, läuft aus: Abschaltung am 30.4.2027, Nachfolger ist Large 4.'],['open','Mistral Small 4','Offen und frei nutzbar, auch zum Selbstbetrieb.'],['spez','Crashtral','Physik-KI, die Crashtests in Sekunden berechnet (3.12.). Zeigt, wohin Spezial-KIs gehen.']],
  bars:{Schreiben:4,Recherche:3,Code:3,'Bilder & Video':2,Aktualität:3,Datenschutz:5,'Preis-Leistung':4},
  price:[['Free','0 €'],['Pro','17,99 €'],['Team','29,99 € je Nutzer']],
- data:'EU-Anbieter, für Firmen mit Auftragsverarbeitung. Mistral sagt bei Firefox zu, keine Daten zu speichern. Die beste Wahl, wenn „Daten in Europa“ Pflicht ist.',
+ data:'EU-Anbieter, für Firmen mit Auftragsverarbeitung. Achtung: Im privaten Konto ist das Training mit deinen Chats standardmäßig an, abschaltbar in den Kontoeinstellungen. Mistral sagt bei Firefox zu, keine Daten zu speichern. Die beste Wahl, wenn „Daten in Europa“ Pflicht ist.',
  bike:'Eine Kundenreklamation mit Namen und Adresse zusammenfassen lassen, wenn ihr dafür einen EU-Anbieter mit Vertrag nutzen wollt.',
  prompt:'Fasse diese Reklamations-E-Mail in 3 Sätzen zusammen, ordne sie einer Kategorie zu (Akku, Motor, Bremse, Sonstiges) und schlage einen freundlichen Antwortentwurf vor.',
  src:'https://mistral.ai/'},
@@ -409,9 +409,9 @@ const KIS=[
  motto:'Der Preisbrecher mit offenen Modellen aus China.',
  best:'Sehr günstige API, Mathe und Code, Modelle zum Selbstbetreiben (offene Gewichte, MIT-Lizenz).',
  persona:'Wie ein hochbegabter Student, der fast so gut ist wie die teuren Profis, aber einen Bruchteil kostet. Man muss nur genau hinschauen, wo die Daten landen.',
- good:['DeepSeek V4 Pro und Flash: nahe an den Spitzenmodellen bei Code und Mathe','1 Million Tokens Kontext','Offene Gewichte (MIT-Lizenz): kann auf eigenen Servern laufen','Extrem günstige API'],
+ good:['DeepSeek V4 Pro und V4.1 Flash: nahe an den Spitzenmodellen bei Code und Mathe','1 Million Tokens Kontext','Offene Gewichte (MIT-Lizenz): kann auf eigenen Servern laufen','Extrem günstige API'],
  bad:['App und API verarbeiten Daten in China: keine Kunden- oder Firmendaten','In mehreren Ländern eingeschränkt oder verboten','Zensur bei politischen Themen','Bei Wissensfragen etwas hinter der US-Spitze'],
- models:[['top','DeepSeek V4 Pro','1,6 Billionen Parameter, offizielle Version seit August. Stark bei Code und Mathe.'],['fast','DeepSeek V4 Flash','Kleiner und schneller, nah an Pro bei einfachen Agenten-Aufgaben.']],
+ models:[['top','DeepSeek V4 Pro','1,6 Billionen Parameter, offizielle Version seit August. Stark bei Code und Mathe.'],['fast','DeepSeek V4.1 Flash','Schnell und sehr günstig, versteht auch Bilder. Hat V4 Flash abgelöst (aktueller Stand vom 17.10.).']],
  bars:{Schreiben:3,Recherche:3,Code:4,'Bilder & Video':1,Aktualität:3,Datenschutz:1,'Preis-Leistung':5},
  price:[['Chat','kostenlos'],['API','sehr günstig, nach Verbrauch']],
  data:'Die DeepSeek-App/API speichert in China. Datenschutzfreundlich nur, wenn ihr das offene Modell selbst oder bei einem EU-Hoster betreibt.',
@@ -420,7 +420,7 @@ const KIS=[
  src:'https://api-docs.deepseek.com/'}
 ];
 const OTHERS=[
-['Qwen 4','Alibaba, China','Erstes offenes Qwen-4-Modell (4.12.) läuft auf dem eigenen Rechner, versteht Text, Bild und Video.'],
+['Qwen 4','Alibaba, China','Erstes offenes Qwen-4-Modell (4.12.) läuft auf dem eigenen Rechner, versteht Text, Bild und Video. Das Spitzenmodell Qwen4-Max (seit 16.11.) ist nicht offen und nur online nutzbar.'],
 ['Kimi','Moonshot AI, China','Starke offene Modelle, beliebt bei Entwicklern als günstige Alternative.'],
 ['GLM-5.4','Z.ai, China','Prüft Antworten in einem zweiten Durchgang, stark beim Programmieren.'],
 ['Amazon Ergo','AWS, USA','Erstes offenes Modell von Amazon (1.12.), sehr günstig über Bedrock.'],
@@ -429,8 +429,8 @@ const OTHERS=[
 ];
 const TIERS=[
 ['🏎️','Die Sportwagen','Spitzenklasse','#ffd166','Für die schwierigsten Aufgaben: lange Konzepte, harte Programmierprobleme, Analysen mit vielen Schritten. Langsamer, teurer, verbrauchen Limits schneller.',['GPT-6.2 Astra','Claude Fable 5.2','Claude Opus 5.5','Gemini 4 Carbon','Grok 4.7','DeepSeek V4 Pro']],
-['🚙','Die Allrounder','Für jeden Tag','#7b8cff','Für 80 % deiner Arbeit: Texte, Mails, Recherche, Tabellen, Ideen. Das beste Verhältnis aus Qualität, Tempo und Kosten.',['GPT-6.2 Sol','Claude Sonnet 5.5','Gemini 4 Neon','Muse Spark','Mistral Medium 3.5']],
-['🛵','Die Flitzer','Schnell & günstig','#2ee6a6','Für viele kleine, einfache Aufgaben: sortieren, kurz antworten, Daten umformen. Blitzschnell und billig, aber nicht für Knifflige.',['GPT Luna','Claude Haiku 5.5','Gemini 4 Hydrogen','Muse Ember','DeepSeek V4 Flash','Mistral Small 4']]
+['🚙','Die Allrounder','Für jeden Tag','#7b8cff','Für 80 % deiner Arbeit: Texte, Mails, Recherche, Tabellen, Ideen. Das beste Verhältnis aus Qualität, Tempo und Kosten.',['GPT-6.2 Sol','Claude Sonnet 5.5','Gemini 4 Neon','Muse Spark','Mistral Large 4']],
+['🛵','Die Flitzer','Schnell & günstig','#2ee6a6','Für viele kleine, einfache Aufgaben: sortieren, kurz antworten, Daten umformen. Blitzschnell und billig, aber nicht für Knifflige.',['GPT Luna','Claude Haiku 5.5','Gemini 4 Hydrogen','Muse Ember','DeepSeek V4.1 Flash','Mistral Small 4']]
 ];
 const TASKS=[
 ['✍️','Texte & LinkedIn-Posts',[['🥇','Claude (Sonnet 5.5 oder Opus 5.5)','Schreibt das natürlichste Deutsch und trifft deinen Ton am besten.'],['🥈','ChatGPT (Sol)','Gute Zweitmeinung, wenn du Varianten vergleichen willst.']],'Gib immer ein Beispiel von dir mit, dann klingt es nach dir.'],
@@ -443,9 +443,9 @@ const TASKS=[
 ['📊','Excel, Outlook, Teams',[['🥇','Microsoft 365 Copilot','Arbeitet direkt in euren Office-Programmen.'],['🥈','ChatGPT','Wenn du die Tabelle einfach hochlädst.']],'Copilot sieht Firmendateien nur mit Lizenz und Freigabe.'],
 ['📧','Gmail, Drive, Kalender',[['🥇','Gemini','Ist in die Google-Apps eingebaut.'],['🥈','Claude mit Konnektor','Kann Gmail und Kalender über Konnektoren lesen.']],'Nur verbinden, was du wirklich brauchst.'],
 ['🗣️','Sprechen & Übersetzen',[['🥇','Gemini Live','Antwortet in 0,39 Sekunden, übersetzt live in über 70 Sprachen.'],['🥈','ChatGPT Voice','Sehr natürliche Gespräche.']],'Praktisch im Laden bei Kunden, die kein Deutsch sprechen.'],
-['🛡️','Sensible Daten / nur EU',[['🥇','Mistral Vibe','Europäischer Anbieter mit EU-Rechenzentren.'],['🥈','Business-Tarife von Claude, ChatGPT oder Copilot','Kein Training mit Firmendaten, Verträge möglich.']],'Echte Kundendaten nur mit Vertrag zur Auftragsverarbeitung.'],
+['🛡️','Sensible Daten / nur EU',[['🥇','Mistral Vibe','Europäischer Anbieter mit EU-Rechenzentren.'],['🥈','Business-Tarife von Claude, ChatGPT oder Copilot','Kein Training mit Firmendaten, Verträge möglich.']],'Echte Kundendaten nur mit Vertrag zur Auftragsverarbeitung. Bei Mistral vorher das Training in den Einstellungen abschalten.'],
 ['🤖','Aufgaben im Hintergrund',[['🥇','ChatGPT Dots','Dauerhafte Agenten, seit 2.12. auch in Europa.'],['🥈','Claude mit Konnektoren & Skills oder Gemini Task-Modus','Erledigen mehrstufige Arbeit mit deinen Apps.']],'Agenten zuerst nur lesen lassen, nie gleich Mails verschicken lassen.'],
-['⚡','Viele kleine Aufgaben, günstig',[['🥇','Claude Haiku 5.5 / GPT Luna / Gemini Hydrogen','Die Flitzer: schnell und billig über die API.'],['🥈','DeepSeek V4 Flash oder Qwen 4','Noch günstiger, aber nur ohne echte Daten oder selbst betrieben.']],'Für Automationen in Make oder n8n zählt der Preis pro Aufgabe.'],
+['⚡','Viele kleine Aufgaben, günstig',[['🥇','Claude Haiku 5.5 / GPT Luna / Gemini Hydrogen','Die Flitzer: schnell und billig über die API.'],['🥈','DeepSeek V4.1 Flash oder Qwen 4','Noch günstiger, aber nur ohne echte Daten oder selbst betrieben.']],'Für Automationen in Make oder n8n zählt der Preis pro Aufgabe.'],
 ['⚙️','Abläufe automatisieren (z. B. JobRad-Leads)',[['🥇','Make + Tally','Formular rein, Daten prüfen, KI fasst zusammen, Aufgabe ins ERP – visuell ohne Code.'],['🥈','n8n','Mehr Kontrolle, auch selbst gehostet; gut für ERP-Schnittstellen.']],'Erst mit fünf fiktiven Anfragen testen, dann Dubletten und Fehlerfälle prüfen.'],
 ['🎵','Stimme, Jingles & Audio',[['🥇','ElevenLabs','Natürliche Sprecherstimmen für Reels und Werkstatt-Videos, auch als Konnektor in Claude.'],['🥈','Suno','Jingles und Hintergrundmusik.']],'Stimm- und Musikrechte vor der Veröffentlichung prüfen.'],
 ['🖼️','Design, Flyer & Kampagnen',[['🥇','Canva (mit Claude-Konnektor)','Claude schreibt Konzept und Text, Canva macht den bearbeitbaren Entwurf.'],['🥈','Gemini-Bilder, Firefly oder Midjourney','Für Bildideen und Illustrationen.']],'Echte Räder und Produktdaten im Entwurf genau prüfen.'],
@@ -468,8 +468,8 @@ const FAQ=[
 ['Sicherheit','Lernt die KI aus meinen Chats?','<p>Bei Privat-Tarifen oft ja, wenn du es nicht abschaltest (Einstellungen → Datenschutz/Training). Bei Business-, Team- und API-Zugängen von OpenAI, Anthropic, Google und Microsoft standardmäßig nicht.</p>'],
 ['Sicherheit','Warum erfindet die KI manchmal Dinge?','<p>Das heißt <b>Halluzination</b>: Die KI rechnet aus, welches Wort am wahrscheinlichsten passt, nicht was wahr ist. Darum: Preise, Daten, Paragraphen und EANs immer an der Originalquelle prüfen. Websuche einschalten hilft.</p>'],
 ['Sicherheit','Was ist mit dem KI-Kennzeichen auf Instagram?','<p>Seit 4.12. müssen auf Instagram auch realistische KI-<b>Fotos</b> gekennzeichnet werden, nicht nur Videos. Ungekennzeichnete Beiträge bekommen weniger Reichweite, bei Wiederholung fliegt das ganze Profil aus den Empfehlungen.</p>'],
-['Modelle','Was ist Claude Mythos?','<p>Das stärkste Modell von Anthropic, eine Stufe über Opus. Es ist nicht öffentlich, sondern nur für ausgewählte Partner (Project Glasswing). <b>Fable 5.2</b> ist das gleiche Grundmodell mit zusätzlichen Schutzmaßnahmen und für alle nutzbar.</p>'],
-['Modelle','Kommt bald Grok 5?','<p>Angekündigt ist es für „vor Ende 2026“, Stand 4.12. aber noch nicht erschienen. Das aktuelle Grok-Modell ist 4.7. Sobald es kommt, steht es im Radar.</p>'],
+['Modelle','Was ist Claude Mythos?','<p>Das stärkste Modell von Anthropic, eine Stufe über Opus. Es ist nicht öffentlich, sondern nur für ausgewählte Partner (Project Glasswing). <b>Fable 5.2</b> ist das gleiche Grundmodell mit zusätzlichen Schutzmaßnahmen und öffentlich verfügbar: in Max und Ultra bis zum halben Wochenlimit enthalten, bei Pro nur über Extra-Guthaben.</p>'],
+['Modelle','Kommt bald Grok 5?','<p>Angekündigt ist es für „vor Ende 2026“, Stand 6.12. aber noch nicht erschienen. Das aktuelle Grok-Modell ist 4.7. Sobald es kommt, steht es im Radar.</p>'],
 ['Modelle','Was sind offene Modelle?','<p>Modelle, deren „Gewichte“ man herunterladen und selbst betreiben kann, z. B. DeepSeek V4, Qwen 4, Mistral Small 4, Muse Glimmer, Amazon Ergo. Vorteil: Daten bleiben bei euch. Nachteil: Ihr braucht Technik und Rechenleistung.</p>'],
 ['Modelle','Kann die KI aktuelle Infos?','<p>Nur mit eingeschalteter Websuche. Das Grundwissen eines Modells endet an einem Stichtag. ChatGPT, Gemini, Grok und Perplexity suchen meist automatisch; bei Claude ist die Websuche ebenfalls verfügbar.</p>'],
 ['Basics','Assistent, Modell, Agent, Automation: was ist was?','<p><b>KI-Assistent:</b> die Anwendung für dich, z. B. Claude. <b>Modell:</b> das KI-System dahinter, z. B. Sonnet. <b>Agent:</b> KI mit Ziel und erlaubten Werkzeugen. <b>Automation:</b> verbindet Schritte nach festen Regeln, z. B. Make. Ein Agent braucht Zugang und Berechtigungen; er kann nicht automatisch in jedes System schauen.</p>'],
@@ -525,8 +525,8 @@ app.innerHTML=`
 <div class="kg-block" id="kg-s4"><h3><span class="kg-num">4</span>Der Modell-Übersetzer</h3><p class="kg-lead">Welches Modell bei welchem Anbieter in derselben Liga spielt. So weißt du sofort, was „Sol“ bei Google oder „Sonnet“ bei OpenAI wäre.</p>
 <div class="kg-matrix"><table><thead><tr><th>Liga</th><th>ChatGPT</th><th>Claude</th><th>Gemini</th><th>Grok</th><th>Meta</th><th>Mistral</th><th>DeepSeek</th></tr></thead><tbody>
 <tr><th>🏎️ Spitze</th><td><b>GPT-6.2 Astra</b></td><td><b>Fable 5.2</b>, Opus 5.5</td><td><b>4 Carbon</b></td><td><b>4.7</b></td><td>Muse Wonder</td><td>Large 4</td><td>V4 Pro</td></tr>
-<tr><th>🚙 Allround</th><td><b>GPT-6.2 Sol</b></td><td><b>Sonnet 5.5</b></td><td><b>4 Neon</b></td><td>4.6</td><td>Muse Spark</td><td>Medium 3.5</td><td>–</td></tr>
-<tr><th>🛵 Flitzer</th><td>Luna</td><td>Haiku 5.5</td><td>4 Hydrogen</td><td>–</td><td>Muse Ember</td><td>Small 4</td><td>V4 Flash</td></tr>
+<tr><th>🚙 Allround</th><td><b>GPT-6.2 Sol</b></td><td><b>Sonnet 5.5</b></td><td><b>4 Neon</b></td><td>4.6</td><td>Muse Spark</td><td>Medium 3.5 (läuft aus, dann Large 4)</td><td>–</td></tr>
+<tr><th>🛵 Flitzer</th><td>Luna</td><td>Haiku 5.5</td><td>4 Hydrogen</td><td>–</td><td>Muse Ember</td><td>Small 4</td><td>V4.1 Flash</td></tr>
 <tr><th>🧪 Spezial</th><td>Terra (Computer & Code)</td><td>Mythos 5.2 (gesperrt)</td><td>4 Live (Sprache)</td><td>Imagine (Bild/Video)</td><td>Glimmer (offen)</td><td>Crashtral (Physik)</td><td>–</td></tr>
 </tbody></table></div><p class="kg-swipe">← Tabelle seitlich wischen →</p></div>
 
@@ -652,7 +652,7 @@ const tools=[
 ['Odoo AI','Odoo','Business','KI-Agenten und Funktionen können direkt in Odoo-Prozessen eingesetzt werden.','Version, Plan, Verbrauchskosten, Berechtigungen und Module prüfen.','Einen Lead im Odoo-Kontext zusammenfassen und eine Aufgabe vorbereiten.','ERP, Odoo, Agenten, CRM','https://www.odoo.com/documentation/19.0/applications/productivity/ai/agents.html'],
 ['HubSpot AI','HubSpot','Business','KI-Funktionen und Agenten im CRM für Marketing, Vertrieb und Service.','Verfügbarkeit und Nutzung richten sich nach HubSpot-Paket und Credits.','Gesprächsnotizen zu einem Lead zusammenfassen.','CRM, Marketing, Vertrieb','https://www.hubspot.com/artificial-intelligence'],
 ['Salesforce Agentforce','Salesforce','Business','Agenten für CRM-Prozesse, Wissenszugriff und Service im Salesforce-Umfeld.','Eher für etablierte Salesforce-Umgebungen; Einführung und Kosten prüfen.','Serviceanfragen anhand freigegebener Informationen vorsortieren.','CRM, Service, Agenten','https://www.salesforce.com/agentforce/'],
-['Cursor','Anysphere','Apps & Code','KI-gestützte Entwicklungsumgebung für Arbeit direkt am Programmcode.','Grundkenntnisse und unabhängiges Testen sind für echte Apps wichtig.','Eine Produktfilter-Funktion für den Onlineshop erweitern und testen.','Code, Apps, Entwicklung','https://cursor.com'],
+['Cursor','SpaceX (früher Anysphere)','Apps & Code','KI-gestützte Entwicklungsumgebung für Arbeit direkt am Programmcode. Heißt jetzt Grok Build; die OpenAI-Modelle bleiben laut Einigung vom 2.12. verfügbar.','Grundkenntnisse und unabhängiges Testen sind für echte Apps wichtig.','Eine Produktfilter-Funktion für den Onlineshop erweitern und testen.','Code, Apps, Entwicklung','https://cursor.com'],
 ['GitHub Copilot','GitHub','Apps & Code','Programmierassistent in Entwicklungsumgebungen und GitHub.','Nicht mit Microsoft 365 Copilot verwechseln; Code prüfen und testen.','Eine Funktion für Werkstattdaten erstellen.','Code, Apps, GitHub','https://github.com/features/copilot'],
 ['Codex','OpenAI','Apps & Code','Programmieragent für Features, Fehleranalyse und Tests in Softwareprojekten.','Zugang, Modell und Umgebungsrechte hängen vom Tarif und Setup ab.','Analysiere einen Werkstattprototyp und behebe die Filterfunktion.','Code, Apps, Agent, Entwicklung','https://openai.com/codex/'],
 ['Lovable','Lovable','Apps & Code','Aus einer Beschreibung einen Web-App-Prototyp entwickeln.','Bei produktiven Apps Datenschutz, Berechtigungen und Code prüfen.','Erstelle einen klickbaren Werkstattannahme-Prototyp.','Apps, Prototyp, Website','https://lovable.dev'],
