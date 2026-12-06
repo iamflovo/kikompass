@@ -7,6 +7,7 @@ import {getFeeds} from '../server/feeds.js';
 import {getSkillRepos} from '../server/skills.js';
 import {deutscheZusammenfassungen} from '../server/zusammenfassen.js';
 import {webSuche} from '../server/websuche.js';
+import {wochenUebersicht} from '../server/uebersicht.js';
 
 const out = new URL('../dist/site/',import.meta.url);
 const app = new URL('../app/',import.meta.url);
@@ -23,12 +24,16 @@ await writeFile(new URL('.nojekyll',out),'');
 
 const skipFeeds = process.argv.includes('--no-feeds');
 const empty = list => ({checkedAt:new Date().toISOString(), statuses:list.filter(s=>s.feed).map(({id})=>({id,ok:false})), items:[]});
+const feeds = {};
 for (const [scope,list] of [['live',sources],['market',marketSources]]) {
   const data = skipFeeds ? empty(list) : await getFeeds(list);
   if (!skipFeeds) { await deutscheZusammenfassungen(data, scope); await webSuche(data, scope); }
+  feeds[scope] = data;
   await writeFile(new URL('radar-'+scope+'.json',out),JSON.stringify(data));
   console.log('radar-'+scope+'.json: '+data.items.length+' Meldungen, '+data.statuses.filter(s=>s.ok).length+'/'+data.statuses.length+' Feeds erreichbar');
 }
+const uebersicht = skipFeeds ? null : await wochenUebersicht(feeds.live, feeds.market);
+await writeFile(new URL('radar-digest.json',out),JSON.stringify(uebersicht || {}));
 const skills = skipFeeds ? {checkedAt:new Date().toISOString(), repos:[]} : await getSkillRepos();
 await writeFile(new URL('skills-live.json',out),JSON.stringify(skills));
 console.log('skills-live.json: '+skills.repos.filter(r=>r.ok).length+'/'+skills.repos.length+' Sammlungen erreichbar');

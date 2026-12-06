@@ -166,15 +166,43 @@ function renderAktuell(match, type) {
     box.replaceChildren(...(liveFeeds.live || liveFeeds.market ? [] : [element('p','Neueste Meldungen werden geladen …','notice')]));
     return;
   }
-  const head = element('div',null,'aktuell-head');
-  head.append(element('h3','🆕 Neu seit '+formatDate(editorialDate)),element('span',items.length+' Meldungen','badge'));
   const mehr = items.length > 12;
   const grid = element('div',null,'grid');
   grid.append(...items.slice(0,12).map(newsCard));
-  box.replaceChildren(head,element('p','Automatisch aus Live-Quellen und der täglichen Internet-Suche, mit deutscher Kurzfassung. Die redaktionell eingeordneten Meldungen stehen darunter.','notice'),grid);
-  if (mehr) box.append(element('p','+ '+(items.length-12)+' weitere unter „Live-Quellen“ und „KI-Markt & News“.','notice'));
+  const details = element('details',null,'aktuell-details');
+  if (box.querySelector('details')?.open) details.open = true;
+  details.append(element('summary','🆕 '+items.length+' neue Einzelmeldungen seit '+formatDate(editorialDate)+' lesen'),element('p','Automatisch aus Live-Quellen und der täglichen Internet-Suche, jeweils mit deutscher Kurzfassung.','notice'),grid);
+  if (mehr) details.append(element('p','+ '+(items.length-12)+' weitere unter „Live-Quellen“ und „KI-Markt & News“.','notice'));
+  box.replaceChildren(details);
 }
 document.addEventListener('kompass:feeds',()=>{ if (view==='brief') render(); });
+
+// „Das Wichtigste auf einen Blick“: von Claude geschriebene Übersicht aller Meldungen, in Themenkacheln
+let uebersicht = null;
+function renderUebersicht() {
+  let box = document.getElementById('radar-uebersicht');
+  if (!box) { box = element('section',null,'radar-uebersicht'); box.id = 'radar-uebersicht'; select('radar-brief').prepend(box); }
+  box.hidden = view!=='brief' || !uebersicht;
+  if (box.hidden) return;
+  const stand = new Date(uebersicht.erstellt).toLocaleString('de-DE',{timeZone:'Europe/Berlin',day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'});
+  const head = element('div',null,'uv-head');
+  head.append(element('h3','⚡ Das Wichtigste auf einen Blick'),element('small','aus '+uebersicht.anzahl+' Meldungen der letzten '+uebersicht.tage+' Tage · Stand '+stand+' Uhr'));
+  const grid = element('div',null,'uv-grid');
+  for (const k of uebersicht.kacheln) {
+    const tile = element('article',null,'uv-kachel');
+    tile.append(element('h4',k.icon+' '+k.thema));
+    const ul = element('ul'); for (const p of k.punkte) ul.append(element('li',p)); tile.append(ul);
+    grid.append(tile);
+  }
+  const parts = [head];
+  if (uebersicht.satz) parts.push(element('p',uebersicht.satz,'uv-satz'));
+  parts.push(grid);
+  if (uebersicht.fazit) { const f = element('p',null,'uv-fazit'); f.append(element('b','Für dich: '),document.createTextNode(uebersicht.fazit)); parts.push(f); }
+  box.replaceChildren(...parts);
+}
+fetch('radar-digest.json',{cache:'no-store',signal:AbortSignal.timeout(10000)}).then(r=>r.ok?r.json():null).then(d=>{
+  if (d?.kacheln?.length) { uebersicht = d; window.KIRA_DIGEST = d; renderUebersicht(); }
+}).catch(()=>{});
 
 function render() {
   const query = select('radar-search').value.toLowerCase().trim();
@@ -190,6 +218,7 @@ function render() {
       type ? 'Der Themenfilter gilt für das redaktionelle Marktbriefing.' : liveFeeds.market ? 'Keine passenden Live-Meldungen. Die Pressequellen findest du unten.' : '');
   }
   if (view==='live') renderCards('radar-live-news',(liveFeeds.live?.items||[]).filter(match),liveFeeds.live ? 'Keine passenden Live-Meldungen. Die Quellen findest du unten.' : '');
+  renderUebersicht();
   if (view==='brief') renderAktuell(match, type);
   if (view==='brief') renderCards('radar-news',refined([...releases].sort((a,b)=>b.date.localeCompare(a.date))),'Keine passenden Meldungen.');
   if (view==='saved') renderCards('radar-saved',[...saved.values()].filter(match),'Keine passenden Meldungen in deiner Merkliste.');

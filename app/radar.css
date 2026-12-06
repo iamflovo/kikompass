@@ -1887,6 +1887,20 @@ a.mo-titel:hover { text-decoration:underline; }
 .flovo-bot-panel .fb-modelle { padding-bottom:6px; }
 .flovo-bot-panel .fb-sec li > a, .flovo-bot-panel .fb-sec li > span { display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:3; overflow:hidden; }
 
-.radar-aktuell{margin:0 0 26px;padding:0 0 22px;border-bottom:1px solid #ffffff18}
-.radar-aktuell .aktuell-head{display:flex;align-items:center;gap:10px;margin:4px 0 6px}
-.radar-aktuell .aktuell-head h3{margin:0}
+
+.radar-uebersicht{margin:0 0 20px}
+.radar-uebersicht .uv-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:2px 0 6px}
+.radar-uebersicht .uv-head h3{margin:0}
+.radar-uebersicht .uv-head small{opacity:.65}
+.uv-satz{font-size:1.05rem;line-height:1.5;font-weight:600;margin:6px 0 14px}
+.uv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:12px}
+.uv-kachel{border:1px solid #ffffff1f;border-radius:16px;padding:14px 16px;background:#ffffff0a}
+.uv-kachel h4{margin:0 0 8px;font-size:1rem}
+.uv-kachel ul{margin:0;padding-left:18px}
+.uv-kachel li{margin:0 0 7px;font-size:.92rem;line-height:1.45;color:#e9e4f2}
+.uv-kachel li::marker{color:#9d8cc8}
+.uv-fazit{margin:14px 0 0;padding:12px 14px;border-radius:14px;background:#21c07a1f;border:1px solid #21c07a55;line-height:1.5}
+.radar-aktuell{margin:0 0 18px}
+.aktuell-details>summary{cursor:pointer;font-weight:700;padding:12px 14px;border:1px solid #ffffff22;border-radius:14px;background:#ffffff0a;list-style:none}
+.aktuell-details>summary::-webkit-details-marker{display:none}
+.aktuell-details[open]>summary{margin-bottom:10px}

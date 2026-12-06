@@ -911,6 +911,11 @@ function smartAnswer(q){
     R=R.slice(0,5);
     if(R.length)return{found:true,text:'**Das Neueste'+(p?' zu '+({openai:'OpenAI',chatgpt:'ChatGPT',xai:'xAI',deepseek:'DeepSeek'}[p]||p.charAt(0).toUpperCase()+p.slice(1)):'')+' aus dem Radar:**\n'+R.map(r=>'- **'+r.title+'** ('+new Date(r.date).toLocaleDateString('de-DE')+', '+r.provider+')'+(r.summary?' – '+String(r.summary).split(/(?<=[.!?])\s/).slice(0,2).join(' '):'')).join('\n'),links:[{tab:'radar:live',label:'Radar öffnen'}]};
   }
+  // Übersicht der Woche
+  if(/(zusammenfass|überblick|ueberblick|das wichtigste|auf einen blick|was ist (alles )?passiert|was war los)/i.test(ql)&&window.KIRA_DIGEST){
+    const d=window.KIRA_DIGEST;
+    return{found:true,text:'**Das Wichtigste der letzten '+d.tage+' Tage**'+(d.satz?'\n'+d.satz:'')+'\n\n'+d.kacheln.map(k=>'**'+k.icon+' '+k.thema+'**\n'+k.punkte.map(p=>'- '+p).join('\n')).join('\n\n')+(d.fazit?'\n\n💡 '+d.fazit:''),links:[{tab:'radar:brief',label:'Radar öffnen'}]};
+  }
   // LinkedIn-Kalender
   if(/(kalender|geplant|plan|poste|posten|post).*(heute|morgen|woche|nächst|an)|was steht an|linkedin.*(plan|kalender)/i.test(ql)){
     const E=(window.kiraKalender?.entries?.()||[]).filter(e=>e.datum>=iso(today)&&e.status<3).sort((a,b)=>(a.datum+a.zeit).localeCompare(b.datum+b.zeit)).slice(0,5);

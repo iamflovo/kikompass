@@ -56,11 +56,11 @@ export function alsMeldung(x) {
     provider:anbieter, source:'Websuche · ' + host(url.href), web:true};
 }
 
-export async function webSuche(feed, scope, {post = fetch, jetzt = Date.now()} = {}) {
+export async function webSuche(feed, scope, {post = fetch, jetzt = Date.now(), vorherDaten} = {}) {
   const key = process.env.ANTHROPIC_API_KEY;
   if (!key || scope !== 'market') return feed;
-  let vorher = {};
-  try {
+  let vorher = vorherDaten || {};
+  if (!vorherDaten) try {
     const res = await fetch('https://iamflovo.github.io/kikompass/radar-' + scope + '.json', {signal:AbortSignal.timeout(8000)});
     if (res.ok) vorher = await res.json();
   } catch {}

@@ -64,7 +64,31 @@ test('Websuche-Treffer werden geprüft und als deutsche Meldung übernommen', as
   process.env.ANTHROPIC_API_KEY = 'test';
   const antwort = JSON.stringify([{titel:'Neues Modell', text:'Ein ausreichend langer deutscher Text über eine neue Funktion.', url:'https://www.heise.de/x', datum:new Date().toISOString().slice(0,10), anbieter:'heise'}]);
   const post = async () => ({ok:true, json:async () => ({stop_reason:'end_turn', content:[{type:'text', text:antwort}]})});
-  const feed = await webSuche({items:[], statuses:[]}, 'market', {post});
+  const feed = await webSuche({items:[], statuses:[]}, 'market', {post, vorherDaten:{}});
   delete process.env.ANTHROPIC_API_KEY;
   assert.equal(feed.items.length, 1); assert.ok(feed.webChecked);
+});
+
+test('Wochenübersicht: Meldungen sammeln, Antwort prüfen, nur ohne frische Fassung neu schreiben', async () => {
+  const {sammle, pruefe, wochenUebersicht} = await import('../server/uebersicht.js');
+  const jetzt = Date.parse('2026-12-07T10:00:00Z');
+  const live = {items:[
+    {title:'Neu A', title_de:'Neu A – Medium', summary_de:'Ein Text über A.', date:'2026-12-06', provider:'X', source:'Quelle'},
+    {title:'Zu alt', summary_de:'Alt.', date:'2026-11-01', provider:'X', source:'Quelle'},
+    {title:'Ohne Text', date:'2026-12-06', provider:'X', source:'Quelle'},
+  ]};
+  const liste = sammle(live, {items:[]}, jetzt);
+  assert.ok(liste.some(i => i.titel === 'Neu A'));
+  assert.ok(!liste.some(i => i.titel === 'Zu alt' || i.titel === 'Ohne Text'));
+  assert.equal(pruefe({kacheln:[{thema:'Nur eine', punkte:['Ein ausreichend langer Punkt zum Test.']}]}, 9, jetzt), null);
+  const gut = {satz:'Satz', fazit:'Fazit', kacheln:[1,2].map(n => ({icon:'⚡', thema:'Thema ' + n, punkte:['Ein ausreichend langer Punkt Nummer ' + n + '.']}))};
+  assert.equal(pruefe(gut, 9, jetzt).kacheln.length, 2);
+  process.env.ANTHROPIC_API_KEY = 'test';
+  let aufrufe = 0;
+  const post = async () => { aufrufe++; return {ok:true, json:async () => ({content:[{type:'text', text:JSON.stringify(gut)}]})}; };
+  const frisch = await wochenUebersicht(live, {items:[]}, {post, jetzt, vorherDaten:{erstellt:new Date(jetzt - 3600e3).toISOString(), kacheln:[]}});
+  assert.equal(aufrufe, 0); assert.equal(frisch.kacheln.length, 0);
+  const alt = await wochenUebersicht(live, {items:[]}, {post, jetzt, vorherDaten:{erstellt:new Date(jetzt - 9 * 3600e3).toISOString(), kacheln:[]}});
+  delete process.env.ANTHROPIC_API_KEY;
+  assert.equal(aufrufe, 1); assert.equal(alt.kacheln.length, 2); // veraltete Fassung wird neu geschrieben
 });
