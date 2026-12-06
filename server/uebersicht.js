@@ -48,17 +48,22 @@ Regeln: 4 bis 6 Kacheln, je 2 bis 4 Punkte, jeder Punkt höchstens 200 Zeichen. 
 
 Meldungen:
 ${zeilen}`;
-  try {
-    const res = await post('https://api.anthropic.com/v1/messages', {
-      method:'POST', signal:AbortSignal.timeout(90000),
-      headers:{'content-type':'application/json', 'x-api-key':key, 'anthropic-version':'2023-06-01'},
-      body:JSON.stringify({model:MODELL, max_tokens:3000, messages:[{role:'user', content:anweisung}]}),
-    });
-    if (!res.ok) throw new Error('API ' + res.status);
-    const data = await res.json();
-    const raw = (data.content || []).filter(b => b.type === 'text').map(b => b.text).join('');
-    const ergebnis = pruefe(JSON.parse(raw.slice(raw.indexOf('{'), raw.lastIndexOf('}') + 1)), liste.length, jetzt);
-    if (ergebnis) { console.log('Übersicht: ' + ergebnis.kacheln.length + ' Kacheln aus ' + liste.length + ' Meldungen'); return ergebnis; }
-  } catch (fehler) { console.log('Übersicht nicht erstellt: ' + fehler.message); }
+  for (const modell of [MODELL, 'claude-sonnet-5-5']) {
+    try {
+      const res = await post('https://api.anthropic.com/v1/messages', {
+        method:'POST', signal:AbortSignal.timeout(120000),
+        headers:{'content-type':'application/json', 'x-api-key':key, 'anthropic-version':'2023-06-01'},
+        body:JSON.stringify({model:modell, max_tokens:4000, messages:[{role:'user', content:anweisung}]}),
+      });
+      if (!res.ok) throw new Error('API ' + res.status + ' ' + (await res.text().catch(() => '')).slice(0, 200));
+      const data = await res.json();
+      const raw = (data.content || []).filter(b => b.type === 'text').map(b => b.text).join('');
+      const von = raw.indexOf('{'), bis = raw.lastIndexOf('}');
+      if (von < 0 || bis <= von) throw new Error('keine JSON-Antwort (' + modell + ', ' + data.stop_reason + '): ' + raw.slice(0, 160).replace(/\n/g, ' '));
+      const ergebnis = pruefe(JSON.parse(raw.slice(von, bis + 1)), liste.length, jetzt);
+      if (ergebnis) { console.log('Übersicht: ' + ergebnis.kacheln.length + ' Kacheln aus ' + liste.length + ' Meldungen (' + modell + ')'); return ergebnis; }
+      throw new Error('Antwort unbrauchbar (' + modell + ')');
+    } catch (fehler) { console.log('Übersicht nicht erstellt: ' + fehler.message); }
+  }
   return vorher || null;
 }
