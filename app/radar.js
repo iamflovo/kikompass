@@ -144,6 +144,38 @@ function renderCards(id,items,empty) {
   select(id).replaceChildren(...(items.length ? items.map(newsCard) : [element('p',empty,'notice')]));
 }
 
+// Frische Meldungen seit dem redaktionellen Stand: kommen automatisch aus den Live-Feeds und der täglichen Internet-Suche
+function frischeMeldungen() {
+  const alle = [...(liveFeeds.live?.items||[]),...(liveFeeds.market?.items||[])].filter(i=>i.date > editorialDate && (i.summary_de || i.summary));
+  const bekannt = new Set([...releases,...marketNews].map(i=>String(i.title).toLowerCase().slice(0,40)));
+  const gesehen = new Set();
+  return alle.filter(i=>{
+    const k = String(i.title_de || i.title).toLowerCase().replace(/\s[-–]\s[^-–]{2,60}$/,'').slice(0,40);
+    if (bekannt.has(k) || gesehen.has(k) || gesehen.has(i.url)) return false;
+    gesehen.add(k); gesehen.add(i.url); return true;
+  }).sort((a,b)=>String(b.date).localeCompare(String(a.date)) || (b.web?1:0)-(a.web?1:0));
+}
+function renderAktuell(match, type) {
+  let box = document.getElementById('radar-aktuell');
+  if (!box) {
+    box = element('section',null,'radar-aktuell'); box.id = 'radar-aktuell';
+    select('radar-news').before(box);
+  }
+  const items = type ? [] : frischeMeldungen().filter(match);
+  if (!items.length) {
+    box.replaceChildren(...(liveFeeds.live || liveFeeds.market ? [] : [element('p','Neueste Meldungen werden geladen …','notice')]));
+    return;
+  }
+  const head = element('div',null,'aktuell-head');
+  head.append(element('h3','🆕 Neu seit '+formatDate(editorialDate)),element('span',items.length+' Meldungen','badge'));
+  const mehr = items.length > 12;
+  const grid = element('div',null,'grid');
+  grid.append(...items.slice(0,12).map(newsCard));
+  box.replaceChildren(head,element('p','Automatisch aus Live-Quellen und der täglichen Internet-Suche, mit deutscher Kurzfassung. Die redaktionell eingeordneten Meldungen stehen darunter.','notice'),grid);
+  if (mehr) box.append(element('p','+ '+(items.length-12)+' weitere unter „Live-Quellen“ und „KI-Markt & News“.','notice'));
+}
+document.addEventListener('kompass:feeds',()=>{ if (view==='brief') render(); });
+
 function render() {
   const query = select('radar-search').value.toLowerCase().trim();
   const provider = select('radar-provider').value;
@@ -158,6 +190,7 @@ function render() {
       type ? 'Der Themenfilter gilt für das redaktionelle Marktbriefing.' : liveFeeds.market ? 'Keine passenden Live-Meldungen. Die Pressequellen findest du unten.' : '');
   }
   if (view==='live') renderCards('radar-live-news',(liveFeeds.live?.items||[]).filter(match),liveFeeds.live ? 'Keine passenden Live-Meldungen. Die Quellen findest du unten.' : '');
+  if (view==='brief') renderAktuell(match, type);
   if (view==='brief') renderCards('radar-news',refined([...releases].sort((a,b)=>b.date.localeCompare(a.date))),'Keine passenden Meldungen.');
   if (view==='saved') renderCards('radar-saved',[...saved.values()].filter(match),'Keine passenden Meldungen in deiner Merkliste.');
   if (view==='betrieb') renderBetrieb(match);
@@ -487,6 +520,7 @@ function setView(next) {
   document.querySelectorAll('[data-radar-panel]').forEach(panel=>{panel.hidden=panel.dataset.radarPanel!==view;});
   render();
   const panel = feedPanels[view];
+  if (view==='brief') for (const scope of ['live','market']) if (!liveFeeds[scope] && !select(feedPanels[scope].button).disabled) void refresh(scope,false);
   if (panel && !liveFeeds[view] && !select(panel.button).disabled) void refresh(view,false);
   if (view==='betrieb' || view==='modelle') for (const scope of ['live','market']) if (!liveFeeds[scope] && !select(feedPanels[scope].button).disabled) void refresh(scope,false);
 }

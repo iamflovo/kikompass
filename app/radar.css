@@ -1886,3 +1886,7 @@ a.mo-titel:hover { text-decoration:underline; }
 .flovo-bot-panel .fb-head, .flovo-bot-panel .fb-modelle, .flovo-bot-panel .fb-fuss { flex:none; }
 .flovo-bot-panel .fb-modelle { padding-bottom:6px; }
 .flovo-bot-panel .fb-sec li > a, .flovo-bot-panel .fb-sec li > span { display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:3; overflow:hidden; }
+
+.radar-aktuell{margin:0 0 26px;padding:0 0 22px;border-bottom:1px solid #ffffff18}
+.radar-aktuell .aktuell-head{display:flex;align-items:center;gap:10px;margin:4px 0 6px}
+.radar-aktuell .aktuell-head h3{margin:0}
