@@ -54,3 +54,17 @@ test('Feed-Anrisstexte werden für die deutsche Kurzfassung mitgenommen', async 
   const [gn] = parseFeed('<rss><item><title>Etwas - Medium</title><link>https://news.google.com/x</link><pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate><description>Etwas Medium und noch mehr Text der lang genug ist für den Test hier</description></item></rss>', {label:'Google News · Test', provider:'Google', url:'https://news.google.com'});
   assert.equal(gn.text, undefined);
 });
+
+test('Websuche-Treffer werden geprüft und als deutsche Meldung übernommen', async () => {
+  const {alsMeldung, webSuche} = await import('../server/websuche.js');
+  assert.equal(alsMeldung({titel:'X', text:'zu kurz', url:'https://a.de/x'}), null);
+  assert.equal(alsMeldung({titel:'Titel', text:'Ein ausreichend langer deutscher Text über eine neue Funktion.', url:'http://a.de/x'}), null);
+  const m = alsMeldung({titel:'Neues Modell', text:'Ein ausreichend langer deutscher Text über eine neue Funktion.', url:'https://www.heise.de/x', datum:'2026-12-05', anbieter:'heise'});
+  assert.equal(m.web, true); assert.equal(m.source, 'Websuche · heise.de'); assert.equal(m.summary_quelle, 'ki');
+  process.env.ANTHROPIC_API_KEY = 'test';
+  const antwort = JSON.stringify([{titel:'Neues Modell', text:'Ein ausreichend langer deutscher Text über eine neue Funktion.', url:'https://www.heise.de/x', datum:new Date().toISOString().slice(0,10), anbieter:'heise'}]);
+  const post = async () => ({ok:true, json:async () => ({stop_reason:'end_turn', content:[{type:'text', text:antwort}]})});
+  const feed = await webSuche({items:[], statuses:[]}, 'market', {post});
+  delete process.env.ANTHROPIC_API_KEY;
+  assert.equal(feed.items.length, 1); assert.ok(feed.webChecked);
+});

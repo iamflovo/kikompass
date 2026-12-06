@@ -6,6 +6,7 @@ import {sources, marketSources} from '../app/radar-data.js';
 import {getFeeds} from '../server/feeds.js';
 import {getSkillRepos} from '../server/skills.js';
 import {deutscheZusammenfassungen} from '../server/zusammenfassen.js';
+import {webSuche} from '../server/websuche.js';
 
 const app = name => new URL('../app/'+name,import.meta.url);
 const out = new URL('../dist/artifact/',import.meta.url);
@@ -75,7 +76,7 @@ const skipFeeds = process.argv.includes('--no-feeds');
 const empty = list => ({checkedAt:new Date().toISOString(), statuses:list.filter(s=>s.feed).map(({id})=>({id,ok:false})), items:[]});
 for (const [scope,list] of [['live',sources],['market',marketSources]]) {
   const feed = skipFeeds ? empty(list) : await getFeeds(list);
-  if (!skipFeeds) await deutscheZusammenfassungen(feed, scope);
+  if (!skipFeeds) { await deutscheZusammenfassungen(feed, scope); await webSuche(feed, scope); }
   await writeFile(new URL('radar-'+scope+'.json',out),JSON.stringify(feed));
   console.log('radar-'+scope+'.json: '+feed.items.length+' Meldungen');
 }
