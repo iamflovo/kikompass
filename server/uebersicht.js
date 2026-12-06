@@ -53,7 +53,7 @@ ${zeilen}`;
       const res = await post('https://api.anthropic.com/v1/messages', {
         method:'POST', signal:AbortSignal.timeout(120000),
         headers:{'content-type':'application/json', 'x-api-key':key, 'anthropic-version':'2023-06-01'},
-        body:JSON.stringify({model:modell, max_tokens:4000, messages:[{role:'user', content:anweisung}]}),
+        body:JSON.stringify({model:modell, max_tokens:16000, messages:[{role:'user', content:anweisung}]}),
       });
       if (!res.ok) throw new Error('API ' + res.status + ' ' + (await res.text().catch(() => '')).slice(0, 200));
       const data = await res.json();
