@@ -101,13 +101,18 @@ function newsCard(item) {
   node.classList.add('tone-'+area.tone);
   meta.append(element('span',area.label,'area-chip'));
   if (window.kompassNeu?.has('news',keyOf(item))) { node.classList.add('is-new'); meta.prepend(element('span','Neu','badge new-badge')); }
+  const kz = kurzFuer(item.url);
+  if (kz) meta.append(ampel(kz.quelle));
+  if (item.url) { node.dataset.url = item.url; if (gelesen.has(item.url)) node.classList.add('gelesen'); }
   node.append(meta,element('h3',item.title_de || item.title));
+  if (kz) node.append(sterne(kz.relevanz,kz.bereich));
   if (item.title_de && item.title_de !== item.title && !/^Google News/.test(item.source || '')) node.append(element('small','Original: '+item.title,'mo-orig'));
   if (item.status) node.append(element('p',item.status,'radar-date'));
   const text = item.summary_de || item.summary;
-  if (text) node.append(element('p',text,'radar-summary'));
+  if (kz) node.append(kurzBlock(kz));
+  else if (text) node.append(element('p',text,'radar-summary'));
   else if (item.language !== 'de') node.append(element('p','Zu dieser Meldung liefert die Quelle nur die Überschrift. Tipp auf „Artikel auf Deutsch“ für den ganzen Text.','radar-date'));
-  if (item.summary_quelle === 'uebersetzt') node.append(element('small','Automatisch übersetzter Anriss der Quelle','mo-orig'));
+  if (!kz && item.summary_quelle === 'uebersetzt') node.append(element('small','Automatisch übersetzter Anriss der Quelle','mo-orig'));
   node.append(praxisBlock(item));
   if (item.source) node.append(element('p',item.source,'radar-date'));
   const footer = element('div',null,'card-actions');
@@ -166,7 +171,7 @@ function renderAktuell(match, type) {
     box = element('section',null,'radar-aktuell'); box.id = 'radar-aktuell';
     select('radar-news').before(box);
   }
-  const items = type ? [] : frischeMeldungen().filter(match);
+  const items = type ? [] : sortiere(frischeMeldungen().filter(match));
   if (!items.length) {
     box.replaceChildren(...(liveFeeds.live || liveFeeds.market ? [] : [element('p','Neueste Meldungen werden geladen …','notice')]));
     return;
@@ -207,7 +212,10 @@ function renderUebersicht() {
   box.dataset.sig = uebersicht.erstellt;
   const worte = [uebersicht.satz,uebersicht.fazit,...uebersicht.kacheln.flatMap(k=>k.punkte)].join(' ').split(/\s+/).length;
   const head = element('div',null,'uv-head');
-  head.append(element('span','⚡ Dein Briefing','uv-kicker'),element('span','⏱ '+Math.max(1,Math.round(worte/190))+' Min. · '+uebersicht.anzahl+' Meldungen · '+vorZeit(uebersicht.erstellt),'uv-pill'));
+  const hoeren = element('button','▶︎ Anhören','uv-play'); hoeren.type = 'button'; hoeren.id = 'uv-play';
+  hoeren.addEventListener('click',()=>briefingVorlesen(hoeren));
+  if (!('speechSynthesis' in window)) hoeren.hidden = true;
+  head.append(element('span','⚡ Dein Briefing','uv-kicker'),hoeren,element('span','⏱ '+Math.max(1,Math.round(worte/190))+' Min. · '+uebersicht.anzahl+' Meldungen · '+vorZeit(uebersicht.erstellt),'uv-pill'));
   const parts = [head];
   if (uebersicht.satz) parts.push(element('p',uebersicht.satz,'uv-satz'));
   const deck = element('div',null,'uv-deck'), dots = element('div',null,'uv-dots');
@@ -338,7 +346,9 @@ function render() {
   if (view==='live') renderCards('radar-live-news',(liveFeeds.live?.items||[]).filter(match),liveFeeds.live ? 'Keine passenden Live-Meldungen. Die Quellen findest du unten.' : '');
   if (view==='alle') renderAktuell(match, type);
   if (view==='brief') renderHome();
-  if (view==='alle') renderCards('radar-news',refined([...releases].sort((a,b)=>b.date.localeCompare(a.date))),'Keine passenden Meldungen.');
+  if (view==='alle') renderCards('radar-news',sortiere(refined([...releases].sort((a,b)=>b.date.localeCompare(a.date)))),'Keine passenden Meldungen.');
+  if (view==='rang') renderRangliste();
+  if (view==='alle') beobachteGelesen();
   if (view==='saved') renderCards('radar-saved',[...saved.values()].filter(match),'Keine passenden Meldungen in deiner Merkliste.');
   if (view==='betrieb') renderBetrieb(match);
   if (view==='woche') renderWoche();
@@ -353,8 +363,12 @@ function renderHome() {
   const sig = [liveFeeds.live?.checkedAt, liveFeeds.market?.checkedAt, uebersicht?.erstellt].join('|');
   if (sig !== pulseSig) { pulseSig = sig; renderPulse(); }
   renderNeu();
+  renderDossiers();
+  renderAusblick();
   const n = frischeMeldungen().length + releases.length;
-  select('home-alle-zahl').textContent = 'Alle ' + n + ' News ansehen';
+  const offen = ungelesen();
+  select('home-alle-zahl').textContent = 'Alle ' + n + ' News ansehen' + (offen ? ' · ' + offen + ' ungelesen' : '');
+  beobachteGelesen();
 }
 const geheZuTab = tab => { document.querySelector(`.tabs [data-tab="${tab}"]`)?.click(); window.scrollTo({top:0,behavior:'smooth'}); };
 function neueSkills() {
@@ -374,6 +388,8 @@ function renderNeu() {
   if (neu.linkedin?.length) karten.push(['✍️','LinkedIn-Ideen aus den News',neu.linkedin.map(l=>l.titel),'li',()=>{ geheZuTab('vertrieb'); setTimeout(()=>{ window.kiraLinkedIn?.setMode('ideen',true); document.getElementById('li-news-ideen')?.scrollIntoView({behavior:'smooth',block:'start'}); },120); }]);
   if (neu.modelle?.length) karten.push(['🤖','Neue Modelle & KIs',neu.modelle.map(m=>m.name+(m.anbieter ? ' · '+m.anbieter : '')),'mo',()=>{ setView('modelle'); select('radar').scrollIntoView({behavior:'smooth'}); }]);
   if (neu.begriffe?.length) karten.push(['📘','Neue Begriffe',neu.begriffe.map(b=>b.begriff),'be',()=>geheZuTab('begriffe')]);
+  const paket = extra.posts;
+  if (paket?.posts?.length && alterTage(paket.erstellt) <= 7) karten.unshift(['📦','Freitags-Paket: fertige Posts',paket.posts.map(p=>p.titel),'pk',()=>{ geheZuTab('vertrieb'); setTimeout(()=>{ window.kiraLinkedIn?.setMode('ideen',true); document.getElementById('li-paket')?.scrollIntoView({behavior:'smooth',block:'start'}); },120); }]);
   const skills = neueSkills();
   if (skills.length) karten.push(['🧩','Neue Claude-Skills',skills.map(s=>'/'+s),'sk',()=>geheZuTab('skills')]);
   box.hidden = !karten.length;
@@ -423,6 +439,199 @@ document.querySelectorAll('[data-go-view]').forEach(b=>b.addEventListener('click
   select('radar').scrollIntoView({behavior:'smooth',block:'start'});
 }));
 document.addEventListener('kompass:skills',()=>{ if (view==='brief') renderNeu(); });
+
+// ===== Extras: jede Meldung erklärt, Dossiers, Rangliste, Ausblick, Freitags-Paket, Gelesen =====
+const extra = {kurz:{}, dossiers:null, rangliste:null, ausblick:null, posts:null};
+window.KIRA_EXTRA = extra;
+const kurzFuer = url => url ? extra.kurz[url] : null;
+const ladeJSON = name => fetch(name,{cache:'no-store',signal:AbortSignal.timeout(10000)}).then(r=>r.ok?r.json():null).catch(()=>null);
+Promise.all(['radar-kurz.json','radar-dossiers.json','radar-rangliste.json','radar-ausblick.json','radar-wochenposts.json'].map(ladeJSON)).then(([k,d,r,a,p])=>{
+  if (k && typeof k === 'object') extra.kurz = k;
+  if (d?.dossiers?.length) extra.dossiers = d;
+  if (r?.kategorien?.length) extra.rangliste = r;
+  if (a?.termine?.length) extra.ausblick = a;
+  if (p?.posts?.length) extra.posts = p;
+  document.dispatchEvent(new CustomEvent('kompass:extras'));
+  if (['brief','alle','rang'].includes(view)) render();
+});
+const AMPEL = {offiziell:['🟢','Offizielle Quelle'], presse:['🔵','Presse'], bericht:['🟠','Laut Berichten']};
+function ampel(q) { const [i,t] = AMPEL[q] || AMPEL.presse; return element('span',i+' '+t,'ampel ampel-'+(q||'presse')); }
+function sterne(n,bereich) { const s = element('span',null,'sterne'); s.title = 'Wichtigkeit für dich: '+n+' von 5'; s.append(element('b','★'.repeat(n)+'☆'.repeat(5-n)),document.createTextNode(' für dich'+(bereich && bereich!=='Allgemein' ? ' · '+bereich : ''))); return s; }
+function kurzBlock(k) {
+  const box = element('div',null,'kurz');
+  for (const [label,wert] of [['Was',k.was],['Warum',k.warum],['Für dich',k.fuerDich]]) if (wert) { const p = element('p'); p.append(element('b',label),document.createTextNode(' '+wert)); box.append(p); }
+  return box;
+}
+// Sortieren in „Alle News“: Neueste, Wichtigste, nur Wichtige, nur Ungelesene
+function sortiere(items) {
+  const art = select('radar-sort')?.value || 'neu';
+  const rel = i => kurzFuer(i.url)?.relevanz || 0;
+  if (art==='wichtig') return [...items].sort((a,b)=>rel(b)-rel(a) || String(b.date).localeCompare(String(a.date)));
+  if (art==='top') return items.filter(i=>rel(i) >= 4);
+  if (art==='ungelesen') return items.filter(i=>i.url && !gelesen.has(i.url));
+  return items;
+}
+
+// Gelesen: geöffnete oder länger angesehene Meldungen werden blasser
+const GELESEN_KEY = 'kira-gelesen';
+const gelesen = new Set((()=>{ try { return JSON.parse(localStorage.getItem(GELESEN_KEY)||'[]'); } catch { return []; } })());
+let gelesenTimer = null;
+function markiereGelesen(url) {
+  if (!url || gelesen.has(url)) return;
+  gelesen.add(url);
+  document.querySelectorAll('.card[data-url]').forEach(c=>{ if (c.dataset.url===url) c.classList.add('gelesen'); });
+  clearTimeout(gelesenTimer);
+  gelesenTimer = setTimeout(()=>{ try { localStorage.setItem(GELESEN_KEY,JSON.stringify([...gelesen].slice(-1500))); } catch {} },400);
+}
+const ungelesen = () => frischeMeldungen().filter(i=>i.url && alterTage(i.date) <= 3 && !gelesen.has(i.url)).length;
+let sichtBeobachter = null;
+const sichtTimer = new Map();
+function beobachteGelesen() {
+  if (!('IntersectionObserver' in window)) return;
+  sichtBeobachter ??= new IntersectionObserver(eintraege=>{
+    for (const e of eintraege) {
+      const url = e.target.dataset.url;
+      if (e.isIntersecting) { if (!sichtTimer.has(e.target)) sichtTimer.set(e.target,setTimeout(()=>{ markiereGelesen(url); sichtBeobachter.unobserve(e.target); sichtTimer.delete(e.target); },2500)); }
+      else { clearTimeout(sichtTimer.get(e.target)); sichtTimer.delete(e.target); }
+    }
+  },{threshold:.7});
+  document.querySelectorAll('#radar .card[data-url]:not(.gelesen)').forEach(c=>sichtBeobachter.observe(c));
+}
+
+// Briefing zum Anhören (Sprachausgabe des Geräts, kostenlos)
+let vorlesen = false;
+function briefingText() {
+  const d = uebersicht; if (!d) return [];
+  const t = ['Dein KI-Briefing vom '+new Intl.DateTimeFormat('de-DE',{weekday:'long',day:'numeric',month:'long'}).format(new Date())+'.'];
+  const k = kompassStand; if (k) t.push('Der Kompass zeigt diese Woche auf '+k.leader.label+'. '+(d.kompass?.satz || ''));
+  if (d.satz) t.push(d.satz);
+  for (const kachel of d.kacheln) { t.push(kachel.thema.replace(/&/g,' und ')+'.'); t.push(...kachel.punkte); }
+  if (d.heiss?.length) { t.push('Heiß gerade:'); t.push(...d.heiss.slice(0,4).map(h=>h.titel+'. '+(h.warum||''))); }
+  const termine = extra.ausblick?.termine?.slice(0,2); if (termine?.length) { t.push('Was als Nächstes kommt:'); t.push(...termine.map(x=>formatDatum(x.datum)+': '+x.titel+'.')); }
+  if (d.fazit) t.push('Für dich: '+d.fazit);
+  return t.map(s=>String(s).replace(/https?:\/\/\S+/g,'').trim()).filter(Boolean);
+}
+function briefingVorlesen(knopf) {
+  const synth = window.speechSynthesis;
+  if (vorlesen) { vorlesen = false; synth.cancel(); knopf.textContent = '▶︎ Anhören'; return; }
+  const saetze = briefingText(); if (!saetze.length) return;
+  synth.cancel(); vorlesen = true; knopf.textContent = '■ Stopp';
+  const stimme = synth.getVoices().filter(v=>/^de/i.test(v.lang)).sort((a,b)=>(/premium|enhanced|neural|anna|helena/i.test(b.name)?1:0)-(/premium|enhanced|neural|anna|helena/i.test(a.name)?1:0))[0];
+  saetze.forEach((s,i)=>{
+    const u = new SpeechSynthesisUtterance(s); u.lang = 'de-DE'; if (stimme) u.voice = stimme; u.rate = 1.04;
+    if (i===saetze.length-1) u.onend = ()=>{ vorlesen = false; knopf.textContent = '▶︎ Anhören'; };
+    synth.speak(u);
+  });
+}
+const formatDatum = d => d.length===7 ? new Intl.DateTimeFormat('de-DE',{month:'long',year:'numeric'}).format(new Date(d+'-01')) : formatDate(d);
+
+// Themen-Dossiers: laufende Geschichten mit Zeitstrahl
+function renderDossiers() {
+  const box = select('radar-dossiers');
+  const ds = extra.dossiers?.dossiers || [];
+  box.hidden = !ds.length; if (!ds.length) return;
+  const head = element('div',null,'home-h');
+  head.append(element('h3','🧵 Die großen Geschichten'),element('span','Zusammenhänge statt Einzelmeldungen','home-hint'));
+  const deck = element('div',null,'ds-deck');
+  for (const d of ds) {
+    const b = element('button',null,'ds-karte'); b.type = 'button';
+    const top = element('span',null,'ds-top'); top.append(element('span',d.icon,'ds-icon'),element('b',d.titel));
+    b.append(top,element('p',d.stand,'ds-stand'),element('span',d.zeitstrahl.length+' Meldungen · zuletzt '+formatDate(d.zeitstrahl[0].datum)+' · öffnen →','ds-meta'));
+    b.addEventListener('click',()=>openDossier(d));
+    deck.append(b);
+  }
+  box.replaceChildren(head,deck);
+}
+function dialogKopf(meta,titel) {
+  const dialog = select('hot-dialog');
+  const head = element('div',null,'begriff-dialog-head');
+  const t = element('div'); t.append(element('span',meta,'hot-dialog-meta'),element('h3',titel));
+  const close = element('button','✕','begriff-close'); close.type = 'button'; close.setAttribute('aria-label','Schließen');
+  close.addEventListener('click',()=>dialog.close());
+  head.append(t,close);
+  return head;
+}
+function zeigeDialog(...teile) {
+  const dialog = select('hot-dialog'), body = select('hot-dialog-body');
+  body.replaceChildren(...teile); body.scrollTop = 0;
+  if (!dialog.open) dialog.showModal();
+}
+function meldungZuUrl(url, fallback = {}) {
+  const alle = [...releases,...marketNews,...(liveFeeds.live?.items||[]),...(liveFeeds.market?.items||[])];
+  const i = alle.find(x=>x.url===url);
+  return {provider:i?.provider || fallback.anbieter || '', date:i?.date || fallback.datum, type:i?.type, title:i?.title_de || i?.title || fallback.titel, summary:i?.summary_de || i?.summary || '', impact:i?.impact, url, language:i?.language};
+}
+function openDossier(d) {
+  const teile = [dialogKopf('Geschichte · '+d.zeitstrahl.length+' Meldungen',d.icon+' '+d.titel)];
+  const box = element('div',null,'erkl');
+  box.append(element('span','🧵 Stand heute','erkl-tag'),element('p',d.stand,'erkl-kurz'));
+  if (d.ausblick) box.append(erklBlock('Wie es weitergeht (Einschätzung)',d.ausblick));
+  teile.push(box);
+  const zeit = element('ol',null,'ds-zeit');
+  for (const e of d.zeitstrahl) {
+    const li = element('li'); const b = element('button',null,'ds-punkt'); b.type = 'button';
+    const kz = kurzFuer(e.url);
+    b.append(element('span',formatDate(e.datum)+' · '+(e.anbieter||''),'kd-meta'),element('b',e.titel));
+    if (kz) b.append(element('small',kz.was));
+    b.addEventListener('click',()=>openHot(meldungZuUrl(e.url,e)));
+    li.append(b); zeit.append(li);
+  }
+  teile.push(element('span','Zeitstrahl','kd-sub'),zeit);
+  zeigeDialog(...teile);
+}
+
+// Ausblick im Kompass: was als Nächstes kommt
+function renderAusblick() {
+  const box = select('kompass-ausblick');
+  const termine = (extra.ausblick?.termine || []).filter(t=>t.datum.slice(0,10) >= heuteIso().slice(0,t.datum.length)).slice(0,5);
+  box.hidden = !termine.length; if (!termine.length) return;
+  const ul = element('div',null,'ab-liste');
+  for (const t of termine) {
+    const z = element('div',null,'ab-zeile ab-'+t.art.toLowerCase());
+    const datum = element('span',null,'ab-datum');
+    if (t.datum.length===7) datum.append(element('b',new Intl.DateTimeFormat('de-DE',{month:'short'}).format(new Date(t.datum+'-01'))));
+    else { const d = new Date(t.datum); datum.append(element('b',String(d.getDate())),element('small',new Intl.DateTimeFormat('de-DE',{month:'short'}).format(d))); }
+    const txt = element('div'); txt.append(element('span',t.art,'ab-art'),element('b',t.titel));
+    if (t.text) txt.append(element('p',t.text));
+    if (t.url) { const a = link('Quelle ↗',t.url); a.className = 'ab-q'; txt.append(a); }
+    z.append(datum,txt); ul.append(z);
+  }
+  box.replaceChildren(element('span','🔭 Was als Nächstes kommt','kd-sub'),ul);
+}
+
+// Modell-Rangliste
+let rangKat = '';
+function renderRangliste() {
+  const box = select('radar-rang');
+  const r = extra.rangliste;
+  if (!r) { box.replaceChildren(element('p','Die Rangliste wird einmal pro Woche mit aktuellen Bestenlisten und Preisen erstellt. Sie erscheint hier nach dem nächsten Lauf.','notice')); return; }
+  if (!r.kategorien.some(k=>k.id===rangKat)) rangKat = r.kategorien[0].id;
+  const head = element('div',null,'rang-head');
+  head.append(element('span','🏆 KI-Rangliste · Stand '+formatDate(r.erstellt),'erkl-tag'),element('h3','Welche KI wofür am besten ist'));
+  if (r.fazit) head.append(element('p',r.fazit,'rang-fazit'));
+  const chips = element('div',null,'chip-row rang-chips');
+  for (const k of r.kategorien) { const c = element('button',k.titel,'chip'+(k.id===rangKat ? ' on' : '')); c.type = 'button'; c.setAttribute('aria-pressed',String(k.id===rangKat)); c.addEventListener('click',()=>{ rangKat = k.id; renderRangliste(); }); chips.append(c); }
+  const kat = r.kategorien.find(k=>k.id===rangKat);
+  const liste = element('ol',null,'rang-liste');
+  for (const p of kat.plaetze) {
+    const li = element('li',null,'rang-platz'+(p.rang===1 ? ' erster' : ''));
+    const bew = p.vorher==null ? element('span','neu','rang-bew neu') : p.vorher > p.rang ? element('span','▲'+(p.vorher-p.rang),'rang-bew k-up') : p.vorher < p.rang ? element('span','▼'+(p.rang-p.vorher),'rang-bew k-down') : element('span','–','rang-bew');
+    const kopf = element('div',null,'rang-kopf'); kopf.append(element('span',String(p.rang),'rang-nr'),element('b',p.name),element('span',p.anbieter,'mn-anb'),bew);
+    li.append(kopf);
+    if (p.warum) li.append(element('p',p.warum));
+    const fakten = element('div',null,'rang-fakten');
+    if (p.preis) fakten.append(element('span','💶 '+p.preis));
+    if (p.de) fakten.append(element('span','🇩🇪 '+p.de));
+    li.append(fakten);
+    const sb = erklaert.modelle?.[modellSchluessel(p.name)];
+    if (sb) { const b = element('button','📖 Steckbrief','button erkl-btn'); b.type = 'button'; b.addEventListener('click',()=>openSteckbrief(p.name,{...sb, anbieter:p.anbieter})); li.append(b); }
+    liste.append(li);
+  }
+  const teile = [head,chips,liste];
+  const q = erklQuellen(r.quellen); if (q) teile.push(q);
+  box.replaceChildren(...teile);
+}
+document.addEventListener('kompass:extras',()=>{ if (view==='brief') renderNeu(); });
 
 // ===== Wochenrückblick: Was ändert sich diese Woche für mich? =====
 function renderWoche() {
@@ -733,6 +942,7 @@ function setView(next) {
   view = next;
   select('radar-controls').hidden = !['alle','live','saved','market','betrieb'].includes(view);
   select('radar-type').hidden = view!=='alle';
+  select('radar-sort').hidden = view!=='alle';
   select('radar-hot').hidden = view!=='brief';
   select('radar-market-type').hidden = view!=='market';
   renderProviderOptions();
@@ -756,7 +966,7 @@ for (const [scope,panel] of Object.entries(feedPanels)) {
   select(panel.button).addEventListener('click',()=>void refresh(scope,true));
   renderSources(scope);
 }
-for (const id of ['radar-search','radar-provider','radar-type','radar-market-type']) select(id).addEventListener('input',render);
+for (const id of ['radar-search','radar-provider','radar-type','radar-market-type','radar-sort']) select(id).addEventListener('input',render);
 document.querySelectorAll('[data-radar-view]').forEach(button=>button.addEventListener('click',()=>{
   const next = button.dataset.radarView;
   const ziel = next==='market' ? '#markt' : next==='modelle' ? '#modelle' : '';
@@ -1060,7 +1270,11 @@ function openHot(item) {
   close.setAttribute('aria-label','Schließen');
   close.addEventListener('click',()=>dialog.close());
   head.append(titleBox,close);
+  if (item.url) markiereGelesen(item.url);
+  const kz = kurzFuer(item.url);
+  if (kz) { titleBox.append(ampel(kz.quelle)); }
   body.append(head,element('p',item.summary,'begriff-lead'));
+  if (kz && !erklaerungFuer(item.url)) body.append(kurzBlock(kz));
   if (item.impact) {
     const block = element('section',null,'hot-impact');
     block.append(element('h4','Was heißt das für dich?'),element('p',item.impact));

@@ -2037,3 +2037,68 @@ button.pulse-bar.sel .pulse-bar-label{color:#fff;font-weight:800}
 .erkl-quellen a{font-size:.86rem;color:#9fd0ff}
 .erkl-hinweis{margin:14px 0 8px;font-size:.86rem;color:#c8b3ba}
 .erkl-btn{border-color:#3fa7ff66!important;background:#3fa7ff1f!important;color:#dff0ff!important}
+
+/* ===== Extras: Kurz-Erklärung, Ampel, Relevanz, Gelesen ===== */
+.kurz{display:grid;gap:6px;margin:8px 0 10px;padding:12px 14px;border-radius:14px;background:#ffffff0a;border:1px solid #ffffff14}
+.kurz p{margin:0;font-size:.92rem;line-height:1.5;color:#ece4ea}
+.kurz b{display:inline-block;min-width:64px;font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#ff8fa3}
+.begriff-dialog .kurz{margin-top:14px}
+.ampel{font-size:.7rem;font-weight:800;padding:3px 8px;border-radius:99px;background:#ffffff10;border:1px solid #ffffff1f;white-space:nowrap}
+.ampel-offiziell{color:#7ff0b5}.ampel-presse{color:#9fd0ff}.ampel-bericht{color:#ffc27a}
+.sterne{display:block;margin:2px 0 4px;font-size:.76rem;color:#c9b6bd}
+.sterne b{color:#ffcf5c;letter-spacing:1px;font-size:.86rem}
+#radar .card.gelesen{opacity:.62}
+#radar .card.gelesen h3::after{content:" ✓";font-size:.8em;color:#7ff0b5}
+/* Briefing anhören */
+.uv-play{margin-left:auto;min-height:34px;padding:0 13px;border-radius:99px;border:1px solid #ff8fa366;background:#ff2e5726;color:#fff;font-weight:800;font-size:.8rem}
+.home .uv-head{flex-wrap:wrap}
+.home .uv-head .uv-pill{flex-basis:100%;width:max-content;max-width:100%}
+/* Dossiers */
+.home-dossiers{margin:0 0 24px}
+.ds-deck{display:grid;grid-auto-flow:column;grid-auto-columns:min(300px,80%);gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}
+.ds-deck::-webkit-scrollbar{display:none}
+.ds-karte{scroll-snap-align:start;display:flex;flex-direction:column;gap:8px;text-align:left;padding:15px;border-radius:20px;border:1px solid #ffb23f55;background:linear-gradient(150deg,#ffb23f22,#140c08 70%);color:#f7efe6;font:inherit}
+.ds-top{display:flex;align-items:center;gap:9px}
+.ds-icon{font-size:1.4rem}
+.ds-top b{font:800 1.02rem/1.25 Manrope,sans-serif}
+.ds-stand{margin:0;font-size:.88rem;line-height:1.45;color:#eadfd2;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.ds-meta{margin-top:auto;font-size:.76rem;font-weight:800;color:#ffcf8a}
+.ds-zeit{list-style:none;margin:0;padding:0 0 0 14px;border-left:2px solid #ffb23f66;display:grid;gap:8px}
+.ds-zeit li{position:relative}
+.ds-zeit li::before{content:"";position:absolute;left:-20px;top:16px;width:10px;height:10px;border-radius:50%;background:#ffb23f}
+.ds-punkt{display:grid;gap:3px;width:100%;text-align:left;padding:10px 12px;border-radius:14px;border:1px solid #ffffff14;background:#ffffff0a;color:#f7eef0;font:inherit}
+.ds-punkt b{font-size:.9rem;line-height:1.35}
+.ds-punkt small{font-size:.82rem;color:#d8cdd3;line-height:1.4}
+@media(max-width:780px){.ds-deck{margin:0 -16px;padding:0 16px 4px;scroll-padding-inline:16px}}
+/* Ausblick im Kompass */
+.kompass-ausblick{grid-column:1/-1;width:100%;text-align:left}
+.ab-liste{display:grid;gap:8px}
+.ab-zeile{display:grid;grid-template-columns:52px 1fr;gap:12px;align-items:start;padding:10px 12px;border-radius:14px;background:#ffffff0a;border:1px solid #ffffff14}
+.ab-datum{display:grid;place-items:center;padding:6px 0;border-radius:12px;background:#ff2e5726;color:#fff}
+.ab-datum b{font:800 1.15rem/1 Manrope,sans-serif}
+.ab-datum small{font-size:.68rem;text-transform:uppercase;letter-spacing:.06em;color:#ffc2cf}
+.ab-zeile b{font-size:.92rem;line-height:1.3;color:#fff}
+.ab-zeile p{margin:3px 0 0;font-size:.84rem;line-height:1.45;color:#dccdd2}
+.ab-art{display:inline-block;margin:0 0 3px;padding:2px 7px;border-radius:99px;font-size:.64rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:#ffffff14;color:#ffd1da}
+.ab-gerücht .ab-art{color:#ffc27a}.ab-frist .ab-art{color:#ff8fa3}.ab-start .ab-art{color:#7ff0b5}
+.ab-q{display:inline-block;margin-top:4px;font-size:.78rem}
+/* Rangliste */
+.rang-head h3{margin:8px 0 4px;font:800 1.5rem Manrope,sans-serif;letter-spacing:-.03em}
+.rang-fazit{margin:0 0 12px;color:#e8dde3;line-height:1.55}
+.rang-chips{margin:0 0 14px}
+.rang-liste{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:10px}
+.rang-platz{padding:14px 16px;border-radius:18px;background:#ffffff0a;border:1px solid #ffffff17}
+.rang-platz.erster{background:linear-gradient(140deg,#ffcf5c2e,#ffffff08);border-color:#ffcf5c80}
+.rang-kopf{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.rang-nr{width:32px;height:32px;display:grid;place-items:center;border-radius:10px;background:#ffffff1a;font:800 1rem Manrope,sans-serif}
+.erster .rang-nr{background:#ffcf5c;color:#1a1204}
+.rang-kopf b{font:800 1.08rem Manrope,sans-serif;color:#fff}
+.rang-bew{margin-left:auto;font-size:.76rem;font-weight:800;color:#b9a8ae}
+.rang-bew.neu{color:#9fd0ff}
+.rang-platz p{margin:8px 0 6px;font-size:.92rem;line-height:1.5;color:#ece4ea}
+.rang-fakten{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:.8rem;color:#d3c4ca;margin-bottom:6px}
+/* LinkedIn: Freitags-Paket */
+.lp-paket{margin:0 0 18px;padding:16px;border-radius:22px;background:linear-gradient(150deg,#ff9a3d2b,#ffffff05);border:1px solid #ff9a3d66}
+.lp-paket-text{margin:0;max-height:220px;overflow:auto;white-space:pre-wrap;font:inherit;font-size:.86rem;line-height:1.5;color:#efe6ea;padding:10px;border-radius:12px;background:#00000038}
+#vertrieb[data-lmode]:not([data-lmode=ideen]) .lp-paket{display:none!important}
+.neu-pk{--t:#ff9a3d}

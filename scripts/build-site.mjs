@@ -7,7 +7,8 @@ import {getFeeds} from '../server/feeds.js';
 import {getSkillRepos} from '../server/skills.js';
 import {deutscheZusammenfassungen} from '../server/zusammenfassen.js';
 import {webSuche} from '../server/websuche.js';
-import {wochenUebersicht} from '../server/uebersicht.js';
+import {wochenUebersicht, sammle} from '../server/uebersicht.js';
+import {kurzErklaerungen, themenDossiers, modellRangliste, ausblick, freitagsPaket} from '../server/extras.js';
 import {erklaere} from '../server/erklaeren.js';
 
 const out = new URL('../dist/site/',import.meta.url);
@@ -36,6 +37,22 @@ for (const [scope,list] of [['live',sources],['market',marketSources]]) {
 const uebersicht = skipFeeds ? null : await wochenUebersicht(feeds.live, feeds.market);
 await writeFile(new URL('radar-digest.json',out),JSON.stringify(uebersicht || {}));
 if (!skipFeeds) await writeFile(new URL('radar-erklaert.json',out),JSON.stringify(await erklaere(uebersicht)));
+if (!skipFeeds) {
+  // Extras: jede Meldung kurz erklärt, Dossiers, Rangliste, Ausblick, Freitags-Paket (jeweils mit eigenem Takt)
+  const liste = sammle(feeds.live, feeds.market);
+  const extras = {
+    'radar-kurz.json':() => kurzErklaerungen(liste),
+    'radar-dossiers.json':() => themenDossiers(liste),
+    'radar-rangliste.json':() => modellRangliste(),
+    'radar-ausblick.json':() => ausblick(),
+    'radar-wochenposts.json':() => freitagsPaket(uebersicht),
+  };
+  for (const [datei, fn] of Object.entries(extras)) {
+    let daten = null;
+    try { daten = await fn(); } catch (fehler) { console.log(datei + ': ' + fehler.message); }
+    await writeFile(new URL(datei,out),JSON.stringify(daten || {}));
+  }
+}
 const skills = skipFeeds ? {checkedAt:new Date().toISOString(), repos:[]} : await getSkillRepos();
 await writeFile(new URL('skills-live.json',out),JSON.stringify(skills));
 console.log('skills-live.json: '+skills.repos.filter(r=>r.ok).length+'/'+skills.repos.length+' Sammlungen erreichbar');

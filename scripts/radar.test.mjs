@@ -118,3 +118,36 @@ test('Erklärungen: nur neue Meldungen und Modelle erklären, alte wiederverwend
   assert.ok(e.news['https://a.de/2'] && e.news['https://a.de/1'] && !e.news['https://alt.de']);
   assert.equal(e.modelle[modellSchluessel('GPT-6 mini')].name, 'GPT-6 mini');
 });
+
+test('Extras: Kurz-Erklärung, Dossiers, Rangliste, Ausblick und Freitags-Paket prüfen und zwischenspeichern', async () => {
+  const x = await import('../server/extras.js');
+  const jetzt = Date.parse('2026-12-11T10:00:00Z'); // Freitag
+  const liste = Array.from({length:9}, (_, i) => ({url:'https://n.de/' + i, datum:'2026-12-0' + (i % 9 + 1), anbieter:'X', titel:'Meldung ' + i, text:'Inhalt ' + i}));
+  assert.equal(x.pruefeKurz({was:'zu kurz', fuerDich:'x'}), null);
+  assert.equal(x.pruefeKurz({was:'OpenAI senkt die Preise für kleine Modelle deutlich.', warum:'Billiger.', fuerDich:'Shop-Chat wird günstiger.', relevanz:9, quelle:'quatsch'}).relevanz, 5);
+  assert.equal(x.leseJSON('vorher {"a":"x\ny"} nachher').a, 'x y');
+  process.env.ANTHROPIC_API_KEY = 'test';
+  const antworten = [];
+  const post = async (url, opt) => { const p = JSON.parse(opt.body).messages[0].content; antworten.push(p.slice(0, 40));
+    const text = p.includes('Kurz-Erklärung') ? JSON.stringify(liste.slice(0, 9).map((m, i) => ({nr:i + 1, was:'Etwas ist passiert bei Meldung ' + i + '.', warum:'Darum.', fuerDich:'Für den Shop wichtig.', relevanz:3, quelle:'presse', bereich:'Shop'})))
+      : p.includes('GESCHICHTEN') ? JSON.stringify({dossiers:[{id:'preise', titel:'Preiskampf', nrs:[1, 2, 3], stand:'Stand.', ausblick:'Weiter.'}, {titel:'Einzel', nrs:[4]}]})
+      : p.includes('Rangliste') ? JSON.stringify({kategorien:['text', 'recherche', 'bild'].map(id => ({id, plaetze:[{name:'A'}, {name:'B'}]})), quellen:[{url:'https://lmarena.ai'}]})
+      : p.includes('KOMMENDEN') ? JSON.stringify({termine:[{datum:'2026-12-20', titel:'Start X', art:'Start'}, {datum:'2026-11-01', titel:'Vorbei'}]})
+      : JSON.stringify({posts:[{titel:'Post', text:'Hook\n\n' + 'Text '.repeat(40), flovo:'Flovo grinst'}]});
+    return {ok:true, json:async () => ({stop_reason:'end_turn', content:[{type:'text', text}]})}; };
+  const kurz = await x.kurzErklaerungen(liste, {post, jetzt, vorherDaten:{'https://n.de/0':{was:'alt', am:'2026-12-10T00:00:00Z'}}});
+  assert.equal(Object.keys(kurz).length, 9); assert.equal(kurz['https://n.de/0'].was, 'alt');
+  const d = await x.themenDossiers(liste, {post, jetzt, vorherDaten:null});
+  assert.equal(d.dossiers.length, 1); assert.equal(d.dossiers[0].zeitstrahl.length, 3);
+  const r = await x.modellRangliste({post, jetzt, vorherDaten:{erstellt:'2026-12-01T00:00:00Z', kategorien:[{id:'text', plaetze:[{name:'B'}, {name:'A'}]}]}});
+  assert.equal(r.kategorien[0].plaetze[0].vorher, 2);
+  const ohneNeu = await x.modellRangliste({post, jetzt, vorherDaten:{erstellt:'2026-12-10T00:00:00Z', kategorien:[]}});
+  assert.equal(ohneNeu.erstellt, '2026-12-10T00:00:00Z');
+  const a = await x.ausblick({post, jetzt, vorherDaten:null});
+  assert.equal(a.termine.length, 1);
+  const f = await x.freitagsPaket({kacheln:[{punkte:['P']}], satz:'S'}, {post, jetzt, vorherDaten:null});
+  assert.equal(f.posts.length, 1); assert.equal(f.woche, x.kalenderwoche(jetzt));
+  const nochmal = await x.freitagsPaket({kacheln:[{punkte:['P']}]}, {post, jetzt, vorherDaten:f});
+  assert.equal(nochmal, f);
+  delete process.env.ANTHROPIC_API_KEY;
+});

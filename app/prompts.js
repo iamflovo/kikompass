@@ -520,7 +520,8 @@ function build() {
   const bau = el('section', null, 'box lp-build'); bau.setAttribute('aria-label', 'Dein Prompt');
   grid.append(liste, bau);
   const kiIdeen = el('section', null, 'lp-ki-ideen'); kiIdeen.id = 'li-news-ideen'; kiIdeen.hidden = true;
-  root.append(kiIdeen, dailyBox, today, tippBox, grid);
+  const paketBox = el('section', null, 'lp-paket'); paketBox.id = 'li-paket'; paketBox.hidden = true;
+  root.append(paketBox, kiIdeen, dailyBox, today, tippBox, grid);
 
   // ----- Themenliste -----
   const lHead = el('div', null, 'lp-step'); lHead.append(el('b', '1'), el('span', 'Thema wählen'));
@@ -927,13 +928,37 @@ function build() {
     }
     kiIdeen.replaceChildren(head, karten);
   }
+  // Freitags-Paket: fertige Posts zur KI-Woche (radar-wochenposts.json)
+  function renderPaket() {
+    const paket = window.KIRA_EXTRA?.posts;
+    paketBox.hidden = !paket?.posts?.length;
+    if (paketBox.hidden) return;
+    const p = profil();
+    const head = el('div', null, 'lp-ki-head');
+    head.append(el('b', '📦 Freitags-Paket · ' + String(paket.woche || '').replace(/^\d{4}-W/, 'KW ')), el('small', 'Drei fertige Posts zur KI-Woche, kurz und knackig. [Platzhalter] mit deinem Erlebnis füllen, dann posten.'));
+    const karten = el('div', null, 'lp-ki-grid');
+    for (const post of paket.posts) {
+      const k = el('article', null, 'lp-ki-karte lp-paket-karte');
+      k.append(el('span', post.format === 'flovo' ? '🤖 mit Flovo-Bot' : post.format === 'karussell' ? '🎠 Karussell' : '📝 Text', 'lp-ki-winkel'), el('h4', post.titel));
+      const pre = el('pre', post.text, 'lp-paket-text');
+      k.append(pre);
+      const aktionen = el('div', null, 'lp-ki-aktionen');
+      const b1 = el('button', 'Kopieren', 'lab-btn'); b1.type = 'button'; b1.addEventListener('click', () => kopieren(post.text, b1));
+      const flovoPrompt = 'Erstelle mit meinem Skill „flovo-bot“ in der 2D-Version eine LinkedIn-Grafik zu diesem Post (Hochformat 1080 × 1350 Pixel). Flovo-Bot versetzt sich in den Post hinein. Idee: ' + (post.flovo || 'passend zum Hook') + '. Headline im Bild höchstens 6 Wörter, sonst kein Text. Die Figur nie neu erfinden.\n\nDer Post:\n' + post.text;
+      const b2 = el('button', '🤖 Grafik-Prompt', 'lab-btn ghost'); b2.type = 'button'; b2.addEventListener('click', () => kopieren(flovoPrompt, b2));
+      const stil = 'Schreib diesen LinkedIn-Post so um, dass er klingt wie ich. Kurz und knackig, keine Floskeln, nichts erfinden, [Platzhalter] stehen lassen, wenn ich nichts angebe.' + (p.beispiele ? '\n\nSo klinge ich (Beispiele):\n' + String(p.beispiele).slice(0, 1500) : '') + (p.phrasen ? '\nTypische Formulierungen: ' + p.phrasen : '') + '\n\nDer Post:\n' + post.text;
+      const b3 = el('button', '✍️ In meinem Stil', 'lab-btn ghost'); b3.type = 'button'; b3.addEventListener('click', () => kopieren(stil, b3));
+      aktionen.append(b1, b2, b3); k.append(aktionen); karten.append(k);
+    }
+    paketBox.replaceChildren(head, karten);
+  }
   function refresh() {
     themen = alleThemen();
     fit.clear();
     tipps = empfehlungen(themen, st.used, 12, st.fokus);
     heute = daily(themen, st.fokus);
     if (!gewaehlt) aktuell = themen.find(t => t.id === st.wahl) || tagesThema() || null;
-    renderKats(); renderRows(); renderDaily(); renderToday(); renderTipps(); renderBau(); renderKiIdeen();
+    renderKats(); renderRows(); renderDaily(); renderToday(); renderTipps(); renderBau(); renderKiIdeen(); renderPaket();
     document.dispatchEvent(new CustomEvent('kompass:labs'));
   }
 
@@ -942,6 +967,7 @@ function build() {
   document.addEventListener('kompass:feeds', refresh);
   document.addEventListener('kompass:skills', refresh);
   document.addEventListener('kompass:digest', refresh);
+  document.addEventListener('kompass:extras', renderPaket);
   document.addEventListener('kompass:page', e => { if (e.detail?.page === 'vertrieb') window.kompassRadar?.loadFeeds?.(); });
   if (location.hash === '#vertrieb') setTimeout(() => window.kompassRadar?.loadFeeds?.(), 800);
   window.addEventListener('storage', e => { if (e.key === 'kompass-linkedin-profil') renderVorschau(); });
