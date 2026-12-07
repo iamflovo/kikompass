@@ -1920,3 +1920,80 @@ a.mo-titel:hover { text-decoration:underline; }
 .aktuell-details>summary{cursor:pointer;font-weight:700;padding:12px 14px;border:1px solid #ffffff22;border-radius:14px;background:#ffffff0a;list-style:none}
 .aktuell-details>summary::-webkit-details-marker{display:none}
 .aktuell-details[open]>summary{margin-bottom:10px}
+
+/* ===== Startseite (Briefing) – klare Reihenfolge: Briefing · Heiß gerade · Kompass · Neu in KIRA · Weiter ===== */
+.home{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.home .radar-uebersicht{order:0}
+.home .uv-head{justify-content:space-between}
+.uv-kicker{font:800 .78rem 'DM Sans',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#ff8fa3}
+.home .uv-pill{font-size:.72rem;opacity:.85}
+.home .uv-satz{font:800 clamp(1.25rem,4.6vw,1.7rem)/1.25 Manrope,sans-serif;letter-spacing:-.025em;margin:10px 0 16px;color:#fff;text-wrap:balance}
+.home .uv-kachel{padding:15px 16px 12px}
+.home .uv-kachel li{font-size:.9rem;line-height:1.45;margin-bottom:7px}
+.home .hotdeck-head h3::before{display:none}
+.home-dot{display:inline-block;width:10px;height:10px;margin-right:9px;border-radius:50%;background:#ff2e57;box-shadow:0 0 0 4px #ff2e5733;vertical-align:2px;animation:live 1.8s ease-out infinite}
+.home .hot-card{min-height:230px}
+.home-h{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0 0 10px}
+.home-h h3{margin:0;font:800 1.35rem Manrope,sans-serif;letter-spacing:-.03em}
+.home-hint{font-size:.76rem;font-weight:700;color:#a8949b}
+.home-neu{margin:0 0 24px}
+.neu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.neu-karte{--t:#ff4d6d;display:flex;flex-direction:column;gap:8px;text-align:left;padding:14px 15px;border-radius:20px;border:1px solid color-mix(in srgb,var(--t) 40%,transparent);background:linear-gradient(150deg,color-mix(in srgb,var(--t) 20%,#130a12),#130a12 75%);color:#f6eef2;font:inherit;transition:transform .15s}
+.neu-karte:active{transform:scale(.98)}
+.neu-li{--t:#3fa7ff}.neu-mo{--t:#9d7bff}.neu-be{--t:#35d0a0}.neu-sk{--t:#ffb23f}
+.neu-top{display:flex;align-items:center;gap:9px}
+.neu-icon{font-size:1.3rem}
+.neu-top b{flex:1;font:800 1rem Manrope,sans-serif}
+.neu-zahl{min-width:26px;height:26px;display:grid;place-items:center;border-radius:99px;background:var(--t);color:#0d0710;font-weight:800;font-size:.8rem}
+.neu-karte ul{margin:0;padding-left:18px;display:grid;gap:3px}
+.neu-karte li{font-size:.88rem;line-height:1.35;color:#e6dce2;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.neu-karte li::marker{color:var(--t)}
+.neu-go{font-size:.8rem;font-weight:800;color:color-mix(in srgb,var(--t) 60%,#fff)}
+.home-weiter{display:grid;gap:10px;margin:0 0 30px}
+.home-alle{display:flex;align-items:center;gap:14px;width:100%;padding:16px 18px;border-radius:20px;border:0;text-align:left;color:#fff;font:inherit;background:linear-gradient(120deg,#ff2e57,#b4234a 60%,#6b1a46);box-shadow:0 16px 30px -18px #ff2e57}
+.home-alle span{flex:1;display:grid;gap:3px}
+.home-alle b{font:800 1.1rem Manrope,sans-serif}
+.home-alle small{font-size:.8rem;opacity:.85}
+.home-alle i{font-style:normal;font-size:1.4rem;font-weight:800}
+.home-links{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.home-links::-webkit-scrollbar{display:none}
+.home-links button{flex:none;min-height:42px;padding:0 14px;border-radius:99px;border:1px solid #ffffff26;background:#ffffff0f;color:#f3ecf0;font-weight:700;font-size:.86rem}
+/* Modelle-Tab: neu erschienen */
+.modelle-neu{margin:0 0 22px}
+.mn-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.mn-karte{padding:14px 16px;border-radius:18px;background:linear-gradient(150deg,#9d7bff26,#ffffff06);border:1px solid #9d7bff55}
+.mn-top{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.mn-top b{font:800 1.05rem Manrope,sans-serif;color:#fff}
+.mn-anb{font-size:.75rem;font-weight:700;color:#c9b8ff}
+.mn-karte p{margin:6px 0 8px;font-size:.9rem;line-height:1.5;color:#e6e0f5}
+.mn-quelle a{font-size:.82rem}
+@media(max-width:780px){
+  .home .pulse{grid-template-columns:118px 1fr;justify-items:start;text-align:left;gap:6px 14px;padding:16px;align-items:center}
+  .home .pulse-scope{width:118px;grid-row:1}
+  .home .pulse-text{display:contents}
+  .home .pulse-live{grid-column:2;grid-row:1;align-self:start;font-size:.62rem}
+  .home .pulse-text h3{grid-column:2;grid-row:1;align-self:end;font-size:1.2rem;margin:0}
+  .home .pulse-text p{grid-column:1/-1;margin:6px 0 4px;font-size:.84rem;max-width:none}
+  .home .pulse-bars{grid-column:1/-1}
+  .home .pulse-dial .axis{font-size:9.5px}
+  .neu-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:80%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -16px;padding:0 16px 4px;scroll-padding-inline:16px}
+  .neu-grid::-webkit-scrollbar{display:none}
+  .neu-karte{scroll-snap-align:start}
+}
+/* LinkedIn: Formate in Gruppen, Ideen aus den News */
+.lp-fmt-h{grid-column:1/-1;font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#a8949b;margin:6px 0 -2px}
+.lp-tile.flovo{border-color:#ff9a3d88!important;background:linear-gradient(150deg,#ff9a3d2e,#ffffff08)!important}
+.lp-ki-ideen{margin:0 0 18px;padding:16px;border-radius:22px;background:linear-gradient(150deg,#3fa7ff26,#9d7bff14 60%,#ffffff05);border:1px solid #3fa7ff55}
+.lp-ki-head{display:grid;gap:2px;margin:0 0 12px}
+.lp-ki-head b{font:800 1.2rem Manrope,sans-serif;color:#fff}
+.lp-ki-head small{color:#cfd9ea;font-size:.84rem}
+.lp-ki-grid{display:grid;grid-auto-flow:column;grid-auto-columns:min(320px,86%);gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}
+.lp-ki-grid::-webkit-scrollbar{display:none}
+@media(min-width:900px){.lp-ki-grid{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);overflow:visible}}
+.lp-ki-karte{scroll-snap-align:start;display:flex;flex-direction:column;gap:7px;padding:14px;border-radius:18px;background:#0d0b18cc;border:1px solid #ffffff1c}
+.lp-ki-winkel{align-self:flex-start;padding:3px 9px;border-radius:99px;background:#3fa7ff33;color:#bfe0ff;font-size:.7rem;font-weight:800}
+.lp-ki-karte h4{margin:0;font:800 1rem/1.3 Manrope,sans-serif;color:#fff}
+.lp-ki-hook{margin:0;font-size:.88rem;line-height:1.45;color:#e8e2f2;font-style:italic}
+.lp-ki-q{color:#a8a0bb;font-size:.75rem}
+.lp-ki-aktionen{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+#vertrieb[data-lmode]:not([data-lmode=ideen]) .lp-ki-ideen{display:none!important}

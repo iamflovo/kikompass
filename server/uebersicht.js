@@ -1,6 +1,7 @@
 // „Das Wichtigste auf einen Blick“: Claude fasst alle Meldungen der letzten 7 Tage (redaktionell, Live-Feeds,
 // Internet-Suche) zu wenigen Themenkacheln zusammen, damit man nicht jede Meldung lesen muss.
-// Wird höchstens alle 5 Stunden neu geschrieben (Kosten), sonst bleibt die letzte Fassung. Ohne Schlüssel: keine Übersicht.
+// Liefert außerdem „Heiß gerade“, den Trend-Kompass sowie neue Begriffe, Modelle und LinkedIn-Ideen.
+// Wird höchstens alle 3 Stunden neu geschrieben (Kosten), sonst bleibt die letzte Fassung. Ohne Schlüssel: keine Übersicht.
 import {releases, marketNews} from '../app/radar-data.js';
 
 const MODELL = 'claude-haiku-5-5';
@@ -24,7 +25,7 @@ export function pruefe(roh, anzahl, jetzt = Date.now(), liste = []) {
   if (!roh || typeof roh !== 'object' || !Array.isArray(roh.kacheln)) return null;
   const kacheln = roh.kacheln.slice(0, 6).map(k => ({
     icon:text(k?.icon, 4) || '•', thema:text(k?.thema, 40),
-    punkte:(Array.isArray(k?.punkte) ? k.punkte : []).map(p => text(p, 230)).filter(p => p.length > 15).slice(0, 4),
+    punkte:(Array.isArray(k?.punkte) ? k.punkte : []).map(p => text(p, 230)).filter(p => p.length > 15).slice(0, 3),
   })).filter(k => k.thema && k.punkte.length);
   if (kacheln.length < 2) return null;
   const benutzt = new Set();
@@ -34,7 +35,19 @@ export function pruefe(roh, anzahl, jetzt = Date.now(), liste = []) {
     benutzt.add(m.url);
     return {titel:m.titel, anbieter:m.anbieter, datum:m.datum, url:m.url, text:m.text, warum:text(x.warum, 240), typ:TYPEN[x.typ] || 'Unternehmen & Markt'};
   }).filter(Boolean).slice(0, 8);
-  return {erstellt:new Date(jetzt).toISOString(), tage:TAGE, anzahl, satz:text(roh.satz, 260), kacheln, fazit:text(roh.fazit, 300), heiss};
+  const meldung = nr => { const m = liste[Number(nr) - 1]; return m && /^https:\/\//.test(m.url) ? {titel:m.titel, anbieter:m.anbieter, datum:m.datum, url:m.url, text:m.text} : null; };
+  const feld = (arr, max, fn) => (Array.isArray(arr) ? arr : []).map(x => { try { return fn(x || {}); } catch { return null; } }).filter(Boolean).slice(0, max);
+  const neu = roh.neu && typeof roh.neu === 'object' ? roh.neu : {};
+  const begriffe = feld(neu.begriffe, 4, x => { const b = {begriff:text(x.begriff, 40), erklaerung:text(x.erklaerung, 260), beispiel:text(x.beispiel, 220)}; return b.begriff && b.erklaerung.length > 20 ? b : null; });
+  const modelle = feld(neu.modelle, 5, x => { const m = {name:text(x.name, 40), anbieter:text(x.anbieter, 30), wofuer:text(x.wofuer, 220), quelle:meldung(x.nr)}; return m.name && m.wofuer.length > 15 ? m : null; });
+  const linkedin = feld(neu.linkedin, 3, x => { const l = {titel:text(x.titel, 120), hook:text(x.hook, 150), winkel:text(x.winkel, 40), quelle:meldung(x.nr)}; return l.titel && l.hook ? l : null; });
+  let kompass = null;
+  const k = roh.kompass && typeof roh.kompass === 'object' ? roh.kompass : null;
+  if (k) {
+    const werte = Object.fromEntries(['Agenten', 'Modelle', 'Regeln', 'Business'].map(a => [a, Math.max(0, Math.min(100, Number(k[a]) || 0))]));
+    if (Object.values(werte).some(v => v > 0)) kompass = {...werte, satz:text(k.satz, 220)};
+  }
+  return {erstellt:new Date(jetzt).toISOString(), tage:TAGE, anzahl, satz:text(roh.satz, 260), kacheln, fazit:text(roh.fazit, 300), heiss, kompass, neu:{begriffe, modelle, linkedin}};
 }
 
 export async function wochenUebersicht(live, market, {post = fetch, jetzt = Date.now(), vorherDaten} = {}) {
@@ -44,15 +57,15 @@ export async function wochenUebersicht(live, market, {post = fetch, jetzt = Date
   if (vorher === undefined) {
     try { const res = await fetch('https://iamflovo.github.io/kikompass/radar-digest.json', {signal:AbortSignal.timeout(8000)}); vorher = res.ok ? await res.json() : null; } catch { vorher = null; }
   }
-  if (vorher?.erstellt && (vorher.heiss || vorherDaten) && jetzt - new Date(vorher.erstellt).getTime() < ABSTAND_STUNDEN * 36e5) return vorher;
+  if (vorher?.erstellt && (vorher.neu || vorherDaten) && jetzt - new Date(vorher.erstellt).getTime() < ABSTAND_STUNDEN * 36e5) return vorher;
   const liste = sammle(live, market, jetzt);
   if (liste.length < 5) return vorher || null;
   const zeilen = liste.map((i, n) => `${n + 1}|${i.datum}|${i.anbieter}|${i.update ? '[Update] ' : ''}${i.titel}|${i.text}`).join('\n');
   const anweisung = `Du schreibst die Startseite eines deutschen KI-Radars für jemanden, der NICHT alle Meldungen lesen will, aber danach alles Wichtige wissen muss. Heute ist ${new Date(jetzt).toISOString().slice(0, 10)}.
 Unten stehen ${liste.length} Meldungen der letzten ${TAGE} Tage (Format: Nr|Datum|Anbieter|Titel|Inhalt). Fasse ALLE zu einer Übersicht zusammen: Wer mehrere Meldungen zum selben Thema hat, bekommt EINEN Punkt. Kleinkram (Versionssprünge, Fehlerbehebungen) wird zu einem Sammelpunkt.
 Antworte NUR mit JSON:
-{"satz":"1 Satz: Das Wichtigste der Woche","kacheln":[{"icon":"ein Emoji","thema":"kurzes Thema, z. B. Modelle & Updates","punkte":["je 1 klarer Satz mit Anbieter, Zahl, Datum oder Preis, wenn genannt"]}],"fazit":"1–2 Sätze: Was heißt das für einen Online-Shop und Fahrradhändler, und was sollte er diese Woche tun?","heiss":[{"nr":Nummer aus der Liste,"typ":"Modell|Agent|Produkt|Regeln|Business|Handel","warum":"1 Satz: Warum das wichtig ist und was es bedeutet"}]}
-Regeln: "heiss" sind die 6 bis 8 wichtigsten und frischesten Einzelmeldungen (Nummer aus der Liste, jede nur einmal, möglichst Primärquellen). 4 bis 6 Kacheln, je 2 bis 4 Punkte, jeder Punkt höchstens 200 Zeichen. Sortiere die Kacheln nach Wichtigkeit (z. B. Modelle & Updates, Produkte & Preise, Handel & Marketing, Recht & Sicherheit, Agenten & Werkzeuge, Branche). Sachlich, konkret, Deutsch, nichts erfinden, nur was in den Meldungen steht. Unsicheres („laut Berichten“, „offenbar“) so kennzeichnen.
+{"satz":"1 Satz: Das Wichtigste der Woche","kacheln":[{"icon":"ein Emoji","thema":"kurzes Thema, z. B. Modelle & Updates","punkte":["je 1 klarer Satz mit Anbieter, Zahl, Datum oder Preis, wenn genannt"]}],"fazit":"1–2 Sätze: Was heißt das für einen Online-Shop und Fahrradhändler, und was sollte er diese Woche tun?","heiss":[{"nr":Nummer aus der Liste,"typ":"Modell|Agent|Produkt|Regeln|Business|Handel","warum":"1 Satz: Warum das wichtig ist und was es bedeutet"}],"kompass":{"Agenten":0-100,"Modelle":0-100,"Regeln":0-100,"Business":0-100,"satz":"1 Satz: Wohin sich KI diese Woche bewegt"},"neu":{"begriffe":[{"begriff":"Fachbegriff aus den Meldungen","erklaerung":"2 einfache Sätze, was er bedeutet","beispiel":"1 Satz: Beispiel aus dem Fahrradhandel oder Onlineshop"}],"modelle":[{"nr":Nummer,"name":"Name des neuen Modells oder KI-Werkzeugs","anbieter":"Firma","wofuer":"1 Satz: Was kann es und wofür ist es gut"}],"linkedin":[{"nr":Nummer,"titel":"Post-Idee als Thema","hook":"erste Zeile, höchstens 140 Zeichen, Ich-Form","winkel":"z. B. News einordnen, These, Selbst getestet, Kritisch hinterfragen"}]}}
+Regeln: "heiss" sind die 6 bis 8 wichtigsten und frischesten Einzelmeldungen (Nummer aus der Liste, jede nur einmal, möglichst Primärquellen). "kompass" verteilt das Gewicht der Woche auf Agenten, Modelle (inkl. Chips), Regeln (Recht, Sicherheit, Forschung) und Business (Produkte, Handel, Markt); Summe 100. "neu.begriffe": 2 bis 4 Fachbegriffe, die in den Meldungen neu oder wichtig sind und die ein Praktiker nachschlagen würde (keine Allerweltsbegriffe wie KI oder Chatbot). "neu.modelle": 2 bis 5 neu erschienene oder neu vorgestellte Modelle und KI-Werkzeuge. "neu.linkedin": 3 Post-Ideen für einen E-Commerce- und Digital-Sales-Manager eines Fahrradhändlers, der auf LinkedIn über KI im Handel schreibt. 4 bis 6 Kacheln, je 2 bis 3 Punkte, jeder Punkt höchstens 180 Zeichen. Sortiere die Kacheln nach Wichtigkeit (z. B. Modelle & Updates, Produkte & Preise, Handel & Marketing, Recht & Sicherheit, Agenten & Werkzeuge, Branche). Sachlich, konkret, Deutsch, nichts erfinden, nur was in den Meldungen steht. Unsicheres („laut Berichten“, „offenbar“) so kennzeichnen.
 
 Meldungen:
 ${zeilen}`;

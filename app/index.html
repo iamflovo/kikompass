@@ -17,7 +17,7 @@ details summary{cursor:pointer;color:#a9243f;min-height:32px}details[open] summa
       <button class="nav-group" type="button" data-nav-target="kiguide"><svg class="nav-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5c3-1.2 6-1.2 9 .8 3-2 6-2 9-.8v13c-3-1.2-6-1.2-9 .8-3-2-6-2-9-.8z"/><path d="M12 6.3v13"/></svg><span>Wissen</span></button>
     </div>
     <div class="nav-secondary" aria-label="Seiten im Bereich">
-      <div class="nav-section" data-nav-section="radar"><button class="tab on" type="button" data-radar-view="brief">Briefing</button><button class="tab" type="button" data-radar-view="modelle">Modelle &amp; Updates</button>
+      <div class="nav-section" data-nav-section="radar"><button class="tab on" type="button" data-radar-view="brief">Briefing</button><button class="tab" type="button" data-radar-view="alle">Alle News</button><button class="tab" type="button" data-radar-view="modelle">Modelle &amp; Updates</button>
     <button class="tab" type="button" data-radar-view="woche">Wochenrückblick</button>
     <button class="tab" type="button" data-radar-view="betrieb">Für den Betrieb</button>
     <button class="tab" type="button" data-radar-view="market">KI-Markt &amp; News</button>
@@ -59,7 +59,11 @@ details summary{cursor:pointer;color:#a9243f;min-height:32px}details[open] summa
 <section id="radar" class="section active">
   <div class="sectionhead radar-head"><div><span class="radar-today" id="radar-today">KI-Radar</span><h2>KI-Radar</h2><p class="sub" id="radar-sub">Meldungen prüfen, einordnen und direkt im Betrieb nutzen.</p></div></div>
   <div id="radar-hero" class="view-hero" hidden></div>
-  <div id="radar-hot">
+  <div id="radar-hot" class="home">
+    <div class="hotdeck-head"><h3><span class="home-dot"></span>Heiß gerade</h3><span class="hotdeck-hint" id="hot-hint">wischen →</span></div>
+    <div class="hotdeck" id="hotdeck" role="list" aria-label="Die heißesten Meldungen"></div>
+    <div class="hotdeck-dots" id="hot-dots" aria-hidden="true"></div>
+    <dialog id="hot-dialog" class="begriff-dialog hot-dialog" aria-label="Meldung im Detail"><div class="begriff-dialog-body" id="hot-dialog-body"></div></dialog>
     <div class="pulse" aria-labelledby="pulse-heading">
       <div class="pulse-scope" aria-hidden="true">
         <div class="pulse-sweep"></div>
@@ -74,19 +78,19 @@ details summary{cursor:pointer;color:#a9243f;min-height:32px}details[open] summa
         <div class="pulse-bars" id="pulse-bars"></div>
       </div>
     </div>
-    <div class="hotdeck-head"><h3>Heiß gerade</h3><span class="hotdeck-hint" id="hot-hint">wischen →</span></div>
-    <div class="hotdeck" id="hotdeck" role="list" aria-label="Die heißesten Meldungen"></div>
-    <div class="hotdeck-dots" id="hot-dots" aria-hidden="true"></div>
-    <dialog id="hot-dialog" class="begriff-dialog hot-dialog" aria-label="Meldung im Detail"><div class="begriff-dialog-body" id="hot-dialog-body"></div></dialog>
+    <section class="home-neu" id="radar-neu" hidden></section>
+    <nav class="home-weiter" aria-label="Weiter zu allen Meldungen">
+      <button type="button" class="home-alle" data-go-view="alle"><span><b id="home-alle-zahl">Alle News</b><small>Jede Meldung mit deutscher Kurzfassung, Ablauf und Prompt</small></span><i aria-hidden="true">→</i></button>
+      <div class="home-links"><button type="button" data-go-view="market">📰 Presse &amp; Markt</button><button type="button" data-go-view="modelle">🤖 Modelle</button><button type="button" data-go-view="woche">📅 Woche</button><button type="button" data-go-view="betrieb">🚲 Für den Betrieb</button></div>
+    </nav>
   </div>
-  
   <div class="radar-controls" id="radar-controls">
     <input id="radar-search" aria-label="Updates suchen" placeholder="Nach Modell, Anbieter oder Thema suchen">
     <select id="radar-provider" aria-label="Anbieter"><option value="">Alle Anbieter</option></select>
     <select id="radar-market-type" aria-label="Nachrichtenthema" hidden><option value="">Alle Nachrichtenthemen</option><option>Unternehmen &amp; Markt</option><option>Chips &amp; Infrastruktur</option><option>Politik &amp; Regulierung</option><option>Forschung</option></select>
     <select id="radar-type" aria-label="Meldungsart"><option value="">Alle Arten</option><option>Modell</option><option>Produkt</option><option>Agent</option><option>Vertrieb</option></select>
   </div>
-  <div id="radar-brief" data-radar-panel="brief">
+  <div id="radar-brief" data-radar-panel="alle" hidden>
     <p class="notice" id="radar-editorial-date"></p><div id="radar-news" class="grid"></div>
   </div>
   <div data-radar-panel="woche" hidden><div id="radar-woche"></div></div>
@@ -108,6 +112,8 @@ details summary{cursor:pointer;color:#a9243f;min-height:32px}details[open] summa
     <p class="notice" id="radar-live-status" role="status">Die Feeds werden beim Öffnen dieser Ansicht geladen.</p>
     <div id="radar-live-news" class="grid"></div>
     <div class="box"><h3>Quellen und Abrufstatus</h3><ul id="radar-source-list"></ul></div>
+    <details class="box"><summary><b>Quellen auf Deutsch lesen</b></summary><p>„Auf Deutsch lesen“ öffnet eine deutsche Fassung des Anbieters, falls hinterlegt. Sonst öffnet sich Google Übersetzer. Bei Artikeln, die sich dort nicht laden lassen, kannst du auf dem iPhone die Originalseite in Safari öffnen und im Seitenmenü „Übersetzen auf Deutsch“ auswählen, sofern Safari es anbietet.</p></details>
+    <details class="box"><summary><b>KIRA als App auf dem Home-Bildschirm</b></summary><p>Öffne die Seite in Safari auf dem iPhone und wähle im Teilen-Menü „Zum Home-Bildschirm“. KIRA öffnet sich mit eigenem Icon. Für Live-Meldungen und Zugang zur privaten Seite ist eine Verbindung nötig.</p></details>
   </div>
   <div data-radar-panel="sales" hidden>
     <div class="box"><h3>Wofür Vertriebsteams KI einsetzen</h3><p>In der von Salesforce veröffentlichten Befragung von über 4.000 Vertriebsfachleuten nutzen laut Anbieter 87 % der erfassten Vertriebsorganisationen KI, etwa für Recherche, Prognosen, Lead-Bewertung oder E-Mail-Entwürfe. 54 % der befragten Verkäufer geben an, Agenten bereits genutzt zu haben. Die Zahlen sind Selbstauskünfte aus einer Anbieterbefragung. Sie belegen weder Marktanteile einzelner Tools noch Verbreitung im deutschen Fahrradhandel.</p><a href="https://www.salesforce.com/news/stories/state-of-sales-report-announcement-2026/" target="_blank" rel="noopener">Salesforce State of Sales · Februar 2026 ↗</a></div>
@@ -118,8 +124,6 @@ details summary{cursor:pointer;color:#a9243f;min-height:32px}details[open] summa
     </div>
   </div>
     <div data-radar-panel="saved" hidden><p class="notice">Deine Merkliste liegt im Browser auf diesem Gerät.</p><div id="radar-saved" class="grid"></div></div>
-  <details class="box"><summary><b>Quellen auf Deutsch lesen</b></summary><p>„Auf Deutsch lesen“ öffnet eine deutsche Fassung des Anbieters, falls hinterlegt. Sonst öffnet sich Google Übersetzer. Bei Artikeln, die sich dort nicht laden lassen, kannst du auf dem iPhone die Originalseite in Safari öffnen und im Seitenmenü „Übersetzen auf Deutsch“ auswählen, sofern Safari es anbietet.</p></details>
-  <details class="box"><summary><b>KIRA als App auf dem Home-Bildschirm</b></summary><p>Öffne die Seite in Safari auf dem iPhone und wähle im Teilen-Menü „Zum Home-Bildschirm“. KIRA öffnet sich mit eigenem Icon. Für Live-Meldungen und Zugang zur privaten Seite ist eine Verbindung nötig.</p></details>
 </section>
 
 <section id="skills" class="section"><span class="kicker">Werkzeuge · Claude-Skills</span><h2>Skills: Claude bekommt Superkräfte</h2><p class="sub">Was ein Skill ist, was dir /skill bringt und welche Skills gerade am beliebtesten sind, jeweils mit Nutzen für Vertrieb, E-Commerce und ERP. Dazu ein Baukasten für deine eigenen Skills. Die Zahlen aus den Skill-Sammlungen werden alle paar Stunden aktualisiert.</p><div id="sk-app" class="lab"></div></section>

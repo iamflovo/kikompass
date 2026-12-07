@@ -595,7 +595,7 @@ function tile(b) {
   meta.append(el('span', b.prompts.length + (b.prompts.length === 1 ? ' Prompt' : ' Prompts')));
   if (b.ideen.length) meta.append(el('span', b.ideen.length + ' Ideen'));
   meta.append(el('span', 'Öffnen →', 'begriff-open'));
-  if (window.kompassNeu?.has('begriffe', b.name)) { node.classList.add('is-new'); top.append(el('span', 'Neu', 'begriff-neu')); }
+  if (b.news || window.kompassNeu?.has('begriffe', b.name)) { node.classList.add('is-new'); top.append(el('span', 'Neu', 'begriff-neu')); }
   node.append(top, el('span', b.name, 'begriff-name'), el('span', b.alias, 'begriff-alias'), el('span', b.erklaerung, 'begriff-kurz'), meta);
   node.addEventListener('click', () => open(b));
   return node;
@@ -685,13 +685,30 @@ function render() {
     && [b.name, b.alias, b.erklaerung, b.beispiel, ...b.ideen].join(' ').toLowerCase().includes(q))
     .sort((a, b) => {
       const rank = x => x.name.toLowerCase() === q ? 0 : x.name.toLowerCase().includes(q) ? 1 : 2;
-      return rank(a) - rank(b) || a.name.localeCompare(b.name, 'de');
+      return rank(a) - rank(b) || (b.news ? 1 : 0) - (a.news ? 1 : 0) || a.name.localeCompare(b.name, 'de');
     });
   count.textContent = items.length === begriffe.length ? begriffe.length + ' Begriffe' : items.length + ' von ' + begriffe.length + ' Begriffen';
   list.replaceChildren(...(items.length ? items.map(tile) : [el('div', 'Kein Begriff gefunden. Versuche ein anderes Stichwort.', 'empty')]));
 }
 
-window.kompassBegriffe = {list:begriffe, farben, open, render};
+// Neue Begriffe aus den KI-News (vom Briefing auf dem Server erkannt) kommen automatisch dazu, ganz oben.
+const NEWS_BEREICH = 'Neu aus den News';
+function ergaenze(neue) {
+  let n = 0;
+  for (const x of neue || []) {
+    const name = String(x?.begriff || '').trim();
+    if (!name || !x.erklaerung || begriffe.some(b => b.name.toLowerCase() === name.toLowerCase() || String(b.alias).toLowerCase() === name.toLowerCase())) continue;
+    begriffe.push({name, alias:'gerade in den KI-News', bereich:NEWS_BEREICH, erklaerung:x.erklaerung, beispiel:x.beispiel || 'Noch kein Beispiel: frag Claude mit dem Prompt unten.', ideen:[], verwandt:[], news:true,
+      prompts:[{titel:'Genauer erklären', text:`Erkläre mir den Begriff „${name}“ einfach und auf Deutsch. Ich bin E-Commerce- und Digital-Sales-Manager bei einem Fahrrad- und E-Bike-Händler mit Onlineshop und Filialen. 1) Was bedeutet der Begriff? 2) Warum taucht er gerade in den KI-News auf? 3) Drei konkrete Ideen, wie ich ihn im Shop, Vertrieb oder ERP nutzen kann. 4) Worauf muss ich achten (Kosten, Datenschutz, Grenzen)? Nenne Quellen.`}]});
+    n++;
+  }
+  if (!n) return;
+  farben[NEWS_BEREICH] = '#e0326a';
+  if (!bereiche.includes(NEWS_BEREICH)) bereiche.splice(1, 0, NEWS_BEREICH);
+  render();
+}
+
+window.kompassBegriffe = {list:begriffe, farben, open, render, ergaenze};
 search.addEventListener('input', render);
 // Suchleiste klebt direkt unter der Navigation: deren Höhe als CSS-Variable bereitstellen.
 const nav = document.querySelector('.tabs');

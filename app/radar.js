@@ -170,12 +170,12 @@ function renderAktuell(match, type) {
   const grid = element('div',null,'grid');
   grid.append(...items.slice(0,12).map(newsCard));
   const details = element('details',null,'aktuell-details');
-  if (box.querySelector('details')?.open) details.open = true;
+  details.open = !box.querySelector('details') || box.querySelector('details').open;
   details.append(element('summary','🆕 '+items.length+' neue Einzelmeldungen seit '+formatDate(editorialDate)+' lesen'),element('p','Automatisch aus Live-Quellen und der täglichen Internet-Suche, jeweils mit deutscher Kurzfassung.','notice'),grid);
   if (mehr) details.append(element('p','+ '+(items.length-12)+' weitere unter „Live-Quellen“ und „KI-Markt & News“.','notice'));
   box.replaceChildren(details);
 }
-document.addEventListener('kompass:feeds',()=>{ aktualisiereStand(); if (view==='brief') render(); });
+document.addEventListener('kompass:feeds',()=>{ aktualisiereStand(); if (view==='brief' || view==='alle') render(); });
 
 // „Das Wichtigste auf einen Blick“: von Claude geschriebenes Briefing aller Meldungen als wischbares Story-Deck
 let uebersicht = null;
@@ -198,11 +198,12 @@ function renderUebersicht() {
   let box = document.getElementById('radar-uebersicht');
   if (!box) { box = element('section',null,'radar-uebersicht'); box.id = 'radar-uebersicht'; select('radar-hot').prepend(box); }
   box.hidden = !uebersicht;
-  if (!uebersicht) return;
+  if (!uebersicht || box.dataset.sig === uebersicht.erstellt) { aktualisiereStand(); return; }
+  box.dataset.sig = uebersicht.erstellt;
   const worte = [uebersicht.satz,uebersicht.fazit,...uebersicht.kacheln.flatMap(k=>k.punkte)].join(' ').split(/\s+/).length;
   const head = element('div',null,'uv-head');
-  head.append(element('h3','⚡ Das Wichtigste auf einen Blick'),element('span','⏱ '+Math.max(1,Math.round(worte/190))+' Min. Lesezeit','uv-pill'));
-  const parts = [head,element('p','Aus '+uebersicht.anzahl+' Meldungen der letzten '+uebersicht.tage+' Tage · '+vorZeit(uebersicht.erstellt),'uv-meta')];
+  head.append(element('span','⚡ Dein Briefing','uv-kicker'),element('span','⏱ '+Math.max(1,Math.round(worte/190))+' Min. · '+uebersicht.anzahl+' Meldungen · '+vorZeit(uebersicht.erstellt),'uv-pill'));
+  const parts = [head];
   if (uebersicht.satz) parts.push(element('p',uebersicht.satz,'uv-satz'));
   const deck = element('div',null,'uv-deck'), dots = element('div',null,'uv-dots');
   uebersicht.kacheln.forEach((k,index)=>{
@@ -230,7 +231,7 @@ function renderUebersicht() {
   aktualisiereStand();
 }
 fetch('radar-digest.json',{cache:'no-store',signal:AbortSignal.timeout(10000)}).then(r=>r.ok?r.json():null).then(d=>{
-  if (d?.kacheln?.length) { uebersicht = d; window.KIRA_DIGEST = d; renderUebersicht(); if (d.heiss?.length) renderHotDeck(d.heiss.map(x=>({provider:x.anbieter,date:x.datum,type:x.typ,title:x.titel,summary:x.text,impact:x.warum,url:x.url,hot:true}))); }
+  if (d?.kacheln?.length) { uebersicht = d; window.KIRA_DIGEST = d; renderUebersicht(); verteileNeues(); document.dispatchEvent(new CustomEvent('kompass:digest')); if (view==='brief') renderHome(); if (d.heiss?.length) renderHotDeck(d.heiss.map(x=>({provider:x.anbieter,date:x.datum,type:x.typ,title:x.titel,summary:x.text,impact:x.warum,url:x.url,hot:true}))); }
 }).catch(()=>{});
 
 function render() {
@@ -247,14 +248,91 @@ function render() {
       type ? 'Der Themenfilter gilt für das redaktionelle Marktbriefing.' : liveFeeds.market ? 'Keine passenden Live-Meldungen. Die Pressequellen findest du unten.' : '');
   }
   if (view==='live') renderCards('radar-live-news',(liveFeeds.live?.items||[]).filter(match),liveFeeds.live ? 'Keine passenden Live-Meldungen. Die Quellen findest du unten.' : '');
-  if (view==='brief') renderAktuell(match, type);
-  if (view==='brief') renderCards('radar-news',refined([...releases].sort((a,b)=>b.date.localeCompare(a.date))),'Keine passenden Meldungen.');
+  if (view==='alle') renderAktuell(match, type);
+  if (view==='brief') renderHome();
+  if (view==='alle') renderCards('radar-news',refined([...releases].sort((a,b)=>b.date.localeCompare(a.date))),'Keine passenden Meldungen.');
   if (view==='saved') renderCards('radar-saved',[...saved.values()].filter(match),'Keine passenden Meldungen in deiner Merkliste.');
   if (view==='betrieb') renderBetrieb(match);
   if (view==='woche') renderWoche();
   if (view==='modelle') renderModelle();
   renderHero();
 }
+
+// ===== Startseite: Briefing, Heiß gerade, Kompass, Neu in KIRA =====
+let pulseSig = '';
+function renderHome() {
+  renderUebersicht();
+  const sig = [liveFeeds.live?.checkedAt, liveFeeds.market?.checkedAt, uebersicht?.erstellt].join('|');
+  if (sig !== pulseSig) { pulseSig = sig; renderPulse(); }
+  renderNeu();
+  const n = frischeMeldungen().length + releases.length;
+  select('home-alle-zahl').textContent = 'Alle ' + n + ' News ansehen';
+}
+const geheZuTab = tab => { document.querySelector(`.tabs [data-tab="${tab}"]`)?.click(); window.scrollTo({top:0,behavior:'smooth'}); };
+function neueSkills() {
+  const live = window.kompassSkills?.live?.();
+  if (!live?.firstSeen) return [];
+  const out = [];
+  for (const r of live.repos || []) for (const n of r.skills || []) {
+    const f = live.firstSeen[r.id + '/' + n];
+    if (f && f !== 'basis' && alterTage(f) <= 7) out.push(n);
+  }
+  return out;
+}
+function renderNeu() {
+  const box = select('radar-neu');
+  const neu = uebersicht?.neu || {};
+  const karten = [];
+  if (neu.linkedin?.length) karten.push(['✍️','LinkedIn-Ideen aus den News',neu.linkedin.map(l=>l.titel),'li',()=>{ geheZuTab('vertrieb'); setTimeout(()=>{ window.kiraLinkedIn?.setMode('ideen',true); document.getElementById('li-news-ideen')?.scrollIntoView({behavior:'smooth',block:'start'}); },120); }]);
+  if (neu.modelle?.length) karten.push(['🤖','Neue Modelle & KIs',neu.modelle.map(m=>m.name+(m.anbieter ? ' · '+m.anbieter : '')),'mo',()=>{ setView('modelle'); select('radar').scrollIntoView({behavior:'smooth'}); }]);
+  if (neu.begriffe?.length) karten.push(['📘','Neue Begriffe',neu.begriffe.map(b=>b.begriff),'be',()=>geheZuTab('begriffe')]);
+  const skills = neueSkills();
+  if (skills.length) karten.push(['🧩','Neue Claude-Skills',skills.map(s=>'/'+s),'sk',()=>geheZuTab('skills')]);
+  box.hidden = !karten.length;
+  if (!karten.length) return;
+  const grid = element('div',null,'neu-grid');
+  for (const [icon,titel,liste,ton,go] of karten) {
+    const b = element('button',null,'neu-karte neu-'+ton); b.type = 'button';
+    const top = element('span',null,'neu-top');
+    top.append(element('span',icon,'neu-icon'),element('b',titel),element('span',String(liste.length),'neu-zahl'));
+    const ul = element('ul');
+    for (const x of liste.slice(0,3)) ul.append(element('li',x));
+    b.append(top,ul,element('span',liste.length > 3 ? '+ '+(liste.length-3)+' weitere · öffnen →' : 'Öffnen →','neu-go'));
+    b.addEventListener('click',go);
+    grid.append(b);
+  }
+  const head = element('div',null,'home-h');
+  head.append(element('h3','✨ Neu in KIRA'),element('span','automatisch aus den News','home-hint'));
+  box.replaceChildren(head,grid);
+}
+// Neues aus dem Briefing in die passenden Tabs verteilen: Begriffe, Modelle, LinkedIn (prompts.js hört auf kompass:digest)
+function verteileNeues() {
+  const neu = uebersicht?.neu;
+  if (!neu) return;
+  const begriffe = () => window.kompassBegriffe?.ergaenze?.(neu.begriffe || []);
+  if (window.kompassBegriffe) begriffe(); else window.addEventListener('load',begriffe,{once:true});
+  const panel = document.querySelector('[data-radar-panel="modelle"]');
+  let mbox = document.getElementById('modelle-neu');
+  if (!neu.modelle?.length) { mbox?.remove(); return; }
+  if (!mbox) { mbox = element('section',null,'modelle-neu'); mbox.id = 'modelle-neu'; panel.prepend(mbox); }
+  const head = element('div',null,'home-h');
+  head.append(element('h3','🤖 Neu erschienen'),element('span','aus den News der letzten 7 Tage','home-hint'));
+  const grid = element('div',null,'mn-grid');
+  for (const m of neu.modelle) {
+    const c = element('article',null,'mn-karte');
+    const t = element('div',null,'mn-top');
+    t.append(element('b',m.name),element('span',m.anbieter || '','mn-anb'));
+    c.append(t,element('p',m.wofuer));
+    if (m.quelle?.url) { const a = sourceActions(m.quelle.url); a.classList.add('mn-quelle'); c.append(a); }
+    grid.append(c);
+  }
+  mbox.replaceChildren(head,grid);
+}
+document.querySelectorAll('[data-go-view]').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelector(`.tabs [data-radar-view="${b.dataset.goView}"]`)?.click();
+  select('radar').scrollIntoView({behavior:'smooth',block:'start'});
+}));
+document.addEventListener('kompass:skills',()=>{ if (view==='brief') renderNeu(); });
 
 // ===== Wochenrückblick: Was ändert sich diese Woche für mich? =====
 function renderWoche() {
@@ -563,8 +641,8 @@ function keepVisible(tab) {
 
 function setView(next) {
   view = next;
-  select('radar-controls').hidden = !['brief','live','saved','market','betrieb'].includes(view);
-  select('radar-type').hidden = view!=='brief';
+  select('radar-controls').hidden = !['alle','live','saved','market','betrieb'].includes(view);
+  select('radar-type').hidden = view!=='alle';
   select('radar-hot').hidden = view!=='brief';
   select('radar-market-type').hidden = view!=='market';
   renderProviderOptions();
@@ -577,12 +655,12 @@ function setView(next) {
   document.querySelectorAll('[data-radar-panel]').forEach(panel=>{panel.hidden=panel.dataset.radarPanel!==view;});
   render();
   const panel = feedPanels[view];
-  if (view==='brief') for (const scope of ['live','market']) if (!liveFeeds[scope] && !select(feedPanels[scope].button).disabled) void refresh(scope,false);
+  if (view==='brief' || view==='alle') for (const scope of ['live','market']) if (!liveFeeds[scope] && !select(feedPanels[scope].button).disabled) void refresh(scope,false);
   if (panel && !liveFeeds[view] && !select(panel.button).disabled) void refresh(view,false);
   if (view==='betrieb' || view==='modelle') for (const scope of ['live','market']) if (!liveFeeds[scope] && !select(feedPanels[scope].button).disabled) void refresh(scope,false);
 }
 
-select('radar-editorial-date').textContent = 'Redaktionell eingeordnet · Stand '+formatDate(editorialDate)+' (mit Ablauf und fertigem Prompt für den Betrieb)';
+select('radar-editorial-date').textContent = 'Oben die neuesten Meldungen aus Live-Quellen und Internet-Suche, darunter die redaktionell eingeordneten (Stand '+formatDate(editorialDate)+') mit Ablauf und fertigem Prompt für den Betrieb.';
 select('radar-market-date').textContent = 'Marktbriefing · Stand '+formatDate(editorialDate);
 for (const [scope,panel] of Object.entries(feedPanels)) {
   select(panel.button).addEventListener('click',()=>void refresh(scope,true));
@@ -681,22 +759,39 @@ const svgNode = (tag, attrs) => {
   return node;
 };
 
+// Thema einer Meldung: redaktionelle Art oder (bei Live-Meldungen ohne Art) anhand des Titels
+const AXIS_RX = [
+  ['agent',/agent|agentic|operator|computer use|codex|claude code|copilot studio|workflow|automati/i],
+  ['rules',/gesetz|regul|verordnung|eu[- ]|ai act|datenschutz|privacy|sicherheit|security|lücke|klage|lawsuit|gericht|urheber|copyright|verbot|forschung|research|studie|paper/i],
+  ['model',/modell|model|gpt|gemini|claude|llama|qwen|deepseek|mistral|grok|weights|benchmark|chip|gpu|nvidia|rechenzentr|token/i],
+];
+function axisFor(item) {
+  if (item.type) return axisOf(item);
+  const t = [item.title_de,item.title,item.summary_de].filter(Boolean).join(' ');
+  const hit = AXIS_RX.find(([,rx])=>rx.test(t));
+  return axes.find(a=>a.key===(hit ? hit[0] : 'biz'));
+}
+function kompassDaten() {
+  const frisch = [...(liveFeeds.live?.items||[]),...(liveFeeds.market?.items||[])].filter(i=>alterTage(i.date) <= 7);
+  const heissUrls = new Set((uebersicht?.heiss||[]).map(x=>x.url));
+  if (frisch.length >= 8) return {live:true, items:frisch.map(i=>({...i, hot:heissUrls.has(i.url), alter:alterTage(i.date)}))};
+  return {live:false, items:[...releases,...marketNews].filter(i=>daysAgo(i.date) >= 0 && daysAgo(i.date) <= 7).map(i=>({...i, alter:daysAgo(i.date)}))};
+}
 function renderPulse() {
-  const recent = [...releases,...marketNews].filter(item=>daysAgo(item.date) >= 0 && daysAgo(item.date) <= 7);
+  const {live, items:recent} = kompassDaten();
   const weights = Object.fromEntries(axes.map(axis=>[axis.key,0]));
+  for (const item of recent) weights[axisFor(item).key] += (item.hot ? 2 : 1) * (1 - Math.min(item.alter,9) / 10);
+  // Hat Claude die Woche eingeordnet, zählt dessen Gewichtung (die Punkte bleiben die echten Meldungen).
+  const k = uebersicht?.kompass;
+  if (k) { weights.agent = k.Agenten; weights.model = k.Modelle; weights.rules = k.Regeln; weights.biz = k.Business; }
   let x = 0, y = 0;
-  for (const item of recent) {
-    const weight = (item.hot ? 2 : 1) * (1 - daysAgo(item.date) / 10);
-    const axis = axisOf(item);
-    weights[axis.key] += weight;
-    const rad = axis.angle * Math.PI / 180;
-    x += Math.sin(rad) * weight; y += Math.cos(rad) * weight;
-  }
+  for (const axis of axes) { const rad = axis.angle * Math.PI / 180; x += Math.sin(rad) * weights[axis.key]; y += Math.cos(rad) * weights[axis.key]; }
   const angle = (Math.atan2(x, y) * 180 / Math.PI + 360) % 360;
   const leader = axes.reduce((best,axis)=>weights[axis.key] > weights[best.key] ? axis : best, axes[0]);
   const total = Object.values(weights).reduce((a,b)=>a+b,0) || 1;
 
   const dial = select('pulse-dial');
+  dial.replaceChildren();
   for (let i = 0; i < 72; i++) {
     const major = i % 18 === 0, mid = i % 6 === 0;
     const rad = i * 5 * Math.PI / 180, r1 = major ? 80 : mid ? 84 : 87, r2 = 91;
@@ -710,11 +805,11 @@ function renderPulse() {
     dial.append(label);
   }
   // Jede Meldung als Punkt: Richtung = Thema, Abstand zur Mitte = Alter.
-  recent.forEach((item,index)=>{
-    const axis = axisOf(item);
+  recent.slice(0,90).forEach((item,index)=>{
+    const axis = axisFor(item);
     const spread = ((index * 37) % 50) - 25;
     const rad = (axis.angle + spread) * Math.PI / 180;
-    const r = 22 + daysAgo(item.date) * 7.5;
+    const r = 22 + Math.min(item.alter,7) * 7.5;
     const dot = svgNode('circle',{cx:100+Math.sin(rad)*r, cy:100-Math.cos(rad)*r, r: item.hot ? 3.2 : 2, class: item.hot ? 'blip hot' : 'blip'});
     dot.style.animationDelay = (index * .13 % 2.4) + 's';
     dial.append(dot);
@@ -722,13 +817,14 @@ function renderPulse() {
 
   const needle = select('pulse-needle');
   requestAnimationFrame(()=>requestAnimationFrame(()=>{ needle.style.transform = `rotate(${angle}deg)`; }));
-  select('pulse-stand').textContent = 'Kompass · Stand ' + formatDate(editorialDate);
+  select('pulse-stand').textContent = live ? 'Trend-Kompass · live, letzte 7 Tage' : 'Trend-Kompass · Stand ' + formatDate(editorialDate);
   const heading = select('pulse-heading');
   heading.textContent = 'Die Nadel zeigt diese Woche auf ';
   heading.append(element('em',leader.label));
   const hot = recent.filter(item=>item.hot).length;
-  select('pulse-meta').textContent = `${recent.length} Meldungen in 7 Tagen, ${hot} davon heiß. Je näher ein Punkt an der Mitte, desto frischer.`;
+  select('pulse-meta').textContent = (k?.satz ? k.satz + ' ' : '') + `${recent.length} Meldungen in 7 Tagen${hot ? ', ' + hot + ' davon heiß' : ''}. Je näher ein Punkt an der Mitte, desto frischer.`;
   const bars = select('pulse-bars');
+  bars.replaceChildren();
   for (const axis of axes) {
     const share = Math.round(weights[axis.key] / total * 100);
     const row = element('div',null,'pulse-bar' + (axis===leader ? ' lead' : ''));
@@ -809,13 +905,6 @@ function openHot(item) {
 
 renderPulse();
 renderHotDeck();
-// Trend-Kompass (redaktionell) nach unten, klappbar: die erste Seite beginnt mit dem Frischen
-{
-  const kompass = document.createElement('details'); kompass.className = 'box radar-kompass';
-  const s = document.createElement('summary'); s.innerHTML = '<b>📡 Trend-Kompass der Woche</b> <small>redaktionell, Stand '+formatDate(editorialDate)+'</small>';
-  kompass.append(s,document.querySelector('.pulse'));
-  select('radar-brief').append(kompass);
-}
 
 // ===== Eigene Bühne für jeden Radar-Tab =====
 const toneOf = {betrieb:'amber', modelle:'violet', market:'cyan', live:'green', sales:'emerald', grok:'ice', saved:'gold'};
@@ -932,7 +1021,7 @@ window.kompassRadar = {
     showPage('radar',true);
     for (const id of ['radar-provider','radar-type','radar-market-type']) select(id).value = '';
     select('radar-search').value = item.title;
-    setView(market ? 'market' : 'brief');
+    setView(market ? 'market' : 'alle');
     requestAnimationFrame(()=>select('radar-controls').scrollIntoView({block:'start',behavior:'smooth'}));
   },
 };

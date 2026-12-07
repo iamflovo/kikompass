@@ -85,6 +85,8 @@ test('Wochenübersicht: Meldungen sammeln, Antwort prüfen, nur ohne frische Fas
   assert.equal(pruefe(gut, 9, jetzt).kacheln.length, 2);
   const mitHeiss = pruefe({...gut, heiss:[{nr:1, typ:'Modell', warum:'Wichtig für den Shop.'},{nr:1, typ:'Modell', warum:'Doppelt'},{nr:99, warum:'Gibt es nicht'}]}, 9, jetzt, liste.map(i => ({...i, url:'https://example.com/a'})));
   assert.equal(mitHeiss.heiss.length, 1); assert.equal(mitHeiss.heiss[0].titel, liste[0].titel);
+  const mitNeu = pruefe({...gut, kompass:{Agenten:40, Modelle:30, Regeln:10, Business:20, satz:'Agenten vorn.'}, neu:{begriffe:[{begriff:'MCP', erklaerung:'Ein offener Standard, mit dem KI-Agenten Werkzeuge nutzen.'},{begriff:'', erklaerung:'leer'}], modelle:[{nr:1, name:'Modell A', anbieter:'X', wofuer:'Schreibt schnell gute Texte.'}], linkedin:[{nr:1, titel:'Idee', hook:'Ich habe A getestet.'}]}}, 9, jetzt, liste.map(i => ({...i, url:'https://example.com/a'})));
+  assert.equal(mitNeu.kompass.Agenten, 40); assert.equal(mitNeu.neu.begriffe.length, 1); assert.equal(mitNeu.neu.modelle[0].quelle.url, 'https://example.com/a'); assert.equal(mitNeu.neu.linkedin.length, 1);
   process.env.ANTHROPIC_API_KEY = 'test';
   let aufrufe = 0;
   const post = async () => { aufrufe++; return {ok:true, json:async () => ({content:[{type:'text', text:JSON.stringify(gut)}]})}; };

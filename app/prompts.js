@@ -18,16 +18,17 @@ const tageAlt = s => (Date.now() - new Date(s)) / 864e5;
 // ---------------------------------------------------------------------
 // Format: bestimmt den ersten Satz („Erstelle mir … zum Thema: XY“) und die Formregeln
 const FORMATE = {
-  post:{icon:'📝', label:'Text-Post', satz:'Erstelle mir einen LinkedIn-Post zum Thema:', regeln:['Kurze Absätze mit 1–3 Sätzen, viel Weißraum, gut auf dem Handy lesbar.']},
-  bild:{icon:'🖼️', label:'Post mit Bild', satz:'Erstelle mir einen LinkedIn-Post mit Bild zum Thema:', regeln:['Dazu eine konkrete Bildidee (Motiv, Stil, Text im Bild max. 6 Wörter) und einen Alt-Text.']},
-  karussell:{icon:'🎠', label:'Karussell', satz:'Erstelle mir ein LinkedIn-Karussell zum Thema:', regeln:['8 Folien: Folie 1 Aufhänger, Folien 2–7 je ein Gedanke (Überschrift max. 6 Wörter, Text max. 25 Wörter), Folie 8 Fazit und Frage.', 'Dazu ein Begleittext für den Post (max. 600 Zeichen).']},
+  post:{icon:'📝', label:'Nur Text', satz:'Erstelle mir einen LinkedIn-Post zum Thema:', regeln:['Kurze Absätze mit 1–3 Sätzen, viel Weißraum, gut auf dem Handy lesbar.']},
+  bild:{icon:'📷', label:'Mit Foto', satz:'Erstelle mir einen LinkedIn-Post mit Foto zum Thema:', regeln:['Dazu eine Fotoidee aus meinem echten Arbeitsalltag (Laden, Werkstatt oder Schreibtisch; was genau im Bild zu sehen ist) und einen Alt-Text mit höchstens 120 Zeichen.', 'Falls ich kein passendes Foto habe: zusätzlich ein Bild-Prompt für ein KI-Bild im Hochformat 4:5, ohne Text im Bild, ohne Logos und ohne erkennbare Personen. KI-Bilder kennzeichne ich als KI-generiert.']},
+  flovo:{icon:'🤖', label:'Mit Flovo-Bot', satz:'Erstelle mir einen LinkedIn-Post mit einer Flovo-Bot-Grafik zum Thema:', regeln:['Der Text ist kurz und knackig: höchstens 900 Zeichen, kurze Absätze.', 'Erstelle danach die Grafik mit meinem Skill „flovo-bot“ in der 2D-Version: Flovo-Bot versetzt sich in den Post hinein, mit Pose, Ausdruck und Outfit passend zum Thema. Die Figur nie neu erfinden und kein anderes Bild-KI-Werkzeug dafür nutzen.', 'Grafik im Hochformat 1080 × 1350 Pixel mit einer kurzen Headline aus dem Hook (höchstens 6 Wörter), sonst kein Text. Schick mir die Grafik als PNG und einen Alt-Text mit höchstens 120 Zeichen.']},
+  karussell:{icon:'🎠', label:'Karussell (PDF)', satz:'Erstelle mir ein LinkedIn-Karussell (PDF-Dokument) zum Thema:', regeln:['8 Folien: Folie 1 Aufhänger, Folien 2–7 je ein Gedanke (Überschrift max. 6 Wörter, Text max. 25 Wörter), Folie 8 Fazit und Frage.', 'Format 1080 × 1350 Pixel, als PDF hochladen. Dazu ein Begleittext für den Post (max. 600 Zeichen).']},
   umfrage:{icon:'📊', label:'Umfrage', satz:'Erstelle mir eine LinkedIn-Umfrage zum Thema:', regeln:['Eine Frage (max. 140 Zeichen) und 4 Antworten (je max. 30 Zeichen), die echte Unterschiede abbilden.', 'Begleittext max. 500 Zeichen mit meiner eigenen Tendenz.']},
-  dokument:{icon:'📄', label:'PDF-Guide', satz:'Erstelle mir einen LinkedIn-Dokument-Post (PDF-Leitfaden) zum Thema:', regeln:['Gliederung für 6–10 Seiten mit Titel, Kernaussage und 3 Stichpunkten je Seite.', 'Dazu ein Begleittext, der neugierig auf den Leitfaden macht.']},
-  video:{icon:'🎬', label:'Video-Skript', satz:'Erstelle mir ein Skript für ein LinkedIn-Video (60 Sekunden) zum Thema:', regeln:['Gesprochene Sprache, Szenen mit Zeitangaben, die ersten 3 Sekunden müssen packen.', 'Dazu Untertitel-Kurzfassung und ein Begleittext.']},
+  video:{icon:'🎬', label:'Video', satz:'Erstelle mir ein Skript für ein LinkedIn-Video (60 Sekunden) zum Thema:', regeln:['Gesprochene Sprache, Szenen mit Zeitangaben, die ersten 3 Sekunden müssen packen.', 'Dazu Untertitel-Kurzfassung und ein Begleittext.']},
   artikel:{icon:'📰', label:'Artikel', satz:'Erstelle mir einen LinkedIn-Artikel zum Thema:', regeln:['700–1.000 Wörter mit Titel, Einleitung, 3–5 Zwischenüberschriften und Fazit.', 'Dazu ein kurzer Post (max. 500 Zeichen), der den Artikel ankündigt.']},
-  hooks:{icon:'🪝', label:'10 Hooks', satz:'Erstelle mir 10 starke Einstiegszeilen für einen LinkedIn-Post zum Thema:', regeln:['Jede Zeile max. 140 Zeichen, 10 verschiedene Stile (Zahl, Frage, These, Geständnis, Szene, Vorher/Nachher …).', 'Markiere deine drei Favoriten und begründe kurz.']},
-  kommentare:{icon:'💬', label:'Kommentare', satz:'Erstelle mir 5 kluge Kommentare für Beiträge anderer zum Thema:', regeln:['Je 2–4 Sätze, mit eigenem Gedanken, Erfahrung oder Gegenfrage, ohne Lob-Floskeln und ohne Eigenwerbung.']},
   serie:{icon:'🧵', label:'Mini-Serie', satz:'Erstelle mir eine LinkedIn-Serie aus 3 Posts zum Thema:', regeln:['3 Posts, die aufeinander aufbauen, je mit eigenem Einstieg und einem Verweis auf den nächsten Teil.']},
+  // Helfer: kein eigener Beitrag, sondern Bausteine rund um den Post
+  hooks:{icon:'🪝', label:'10 Hooks testen', helfer:true, satz:'Erstelle mir 10 starke Einstiegszeilen für einen LinkedIn-Post zum Thema:', regeln:['Jede Zeile max. 140 Zeichen, 10 verschiedene Stile (Zahl, Frage, These, Geständnis, Szene, Vorher/Nachher …).', 'Markiere deine drei Favoriten und begründe kurz.']},
+  kommentare:{icon:'💬', label:'Kommentare bei anderen', helfer:true, satz:'Erstelle mir 5 kluge Kommentare für Beiträge anderer zum Thema:', regeln:['Je 2–4 Sätze, mit eigenem Gedanken, Erfahrung oder Gegenfrage, ohne Lob-Floskeln und ohne Eigenwerbung.']},
 };
 // Aufbau-Formeln: geben dem Post Struktur und Tiefe
 const FORMELN = {
@@ -76,6 +77,7 @@ const REZEPTE = {
   story:{icon:'❤️', label:'Persönliche Story', o:{format:'post', formel:'erfahrung', ziel:'vertrauen', laenge:'mittel', hook:'szene', cta:'erfahrung'}},
   news:{icon:'📡', label:'News einordnen', o:{format:'post', formel:'einordnung', ziel:'expertise', laenge:'mittel', hook:'zahl', cta:'frage', quelle:true}},
   diskussion:{icon:'🔥', label:'Diskussion starten', o:{format:'umfrage', formel:'frage', ziel:'diskussion', laenge:'kurz', hook:'frage', cta:'meinung'}},
+  flovo:{icon:'🤖', label:'Flovo-Bot-Post', o:{format:'flovo', formel:'auto', ziel:'reichweite', laenge:'kurz', hook:'auto', cta:'frage'}},
   guide:{icon:'📚', label:'Karussell-Guide', o:{format:'karussell', formel:'anleitung', ziel:'expertise', laenge:'mittel', hook:'zahl', cta:'speichern'}},
   kritisch:{icon:'🧐', label:'Kritisch hinterfragen', o:{format:'post', formel:'kritisch', ziel:'haltung', laenge:'mittel', hook:'zweifel', cta:'meinung'}},
   heikel:{icon:'⚠️', label:'Heikle News einordnen', o:{format:'post', formel:'heikel', ziel:'haltung', laenge:'mittel', hook:'frage', cta:'meinung', quelle:true}},
@@ -152,7 +154,7 @@ const EMPFEHLUNGEN = [
   E('stammdaten', 'erp', 'Saubere Stammdaten: der langweiligste und wichtigste Job im Handel',
     'PDF-Guides halten Leser am längsten (Verweildauer). Und das Thema ist dein Alltag – niemand kann es glaubwürdiger.',
     'Unvollständige oder doppelte Artikeldaten kosten an jeder Stelle: Shop, Marktplätze, Lager, KI-Sichtbarkeit, Retouren. Eine Checkliste, woran man gute Stammdaten erkennt und wie man sie im Alltag sauber hält.',
-    o5('dokument', 'checkliste', 'expertise', 'these', 'speichern')),
+    o5('karussell', 'checkliste', 'expertise', 'these', 'speichern')),
   E('agent-kauf', 'ecom', 'Was passiert, wenn Kunden ihren KI-Agenten zum Fahrradkauf schicken?',
     'Agentic Commerce ist eines der großen KI-Themen – du kannst es als einer der Ersten auf den Fachhandel übertragen.',
     'KI-Agenten vergleichen, reservieren und kaufen zunehmend im Auftrag ihrer Nutzer. Was heißt das für Beratung, Probefahrt, Preise und Produktdaten im Fahrradhandel?',
@@ -188,7 +190,7 @@ const EMPFEHLUNGEN = [
   E('dienstrad', 'vertrieb', 'Dienstrad-Leasing: die 7 Fragen, die Firmen wirklich stellen',
     'Bringt Kontakte: Entscheider aus Firmen lesen mit. Als PDF-Guide gut zu speichern und weiterzuleiten.',
     'Arbeitgeber fragen nach Kosten, Steuer, Versicherung, Abwicklung, Rückgabe und Service. Eine klare Übersicht hilft beim Einstieg.',
-    o5('dokument', 'checkliste', 'kontakte', 'frage', 'kontakt'), [1, 2, 3, 9, 10]),
+    o5('karussell', 'checkliste', 'kontakte', 'frage', 'kontakt'), [1, 2, 3, 9, 10]),
   E('eigene-app', 'claude', 'Ich habe mir eine KI-App für meinen Job gebaut – ohne Entwickler zu sein',
     'Deine eigene, echte Geschichte. Zeigt Machertum und macht Mut – genau das teilen Leute weiter.',
     'Mit Claude ist eine kleine App entstanden, die KI-News, Prompts und Werkzeuge für den Arbeitsalltag bündelt. Was ging leicht, was war schwer, was würde ich anderen raten. Keine Firmennamen.',
@@ -376,10 +378,20 @@ function bibliothek() {
   for (const [name, teile] of SERIEN) teile.forEach((t, i) => out.push({id:'se-' + hashId(name + i), kats:['serie'], xy:'Serie „' + name + '“, Teil ' + (i + 1) + '/' + teile.length + ': ' + t, kontext:i ? 'Teil einer fortlaufenden Serie, knüpfe kurz an den vorigen Teil an.' : 'Auftakt einer Serie: kündige an, was die Leser in den nächsten Wochen erwartet.', art:'serie'}));
   return out;
 }
+// Post-Ideen, die Claude beim Briefing aus den News vorschlägt (radar-digest.json)
+function digestThemen() {
+  const ideen = window.KIRA_DIGEST?.neu?.linkedin || [];
+  return ideen.map(x => {
+    const q = x.quelle;
+    return {id:'d-' + hashId(x.titel), kats:['heute', 'news'], xy:x.titel, art:'news', hot:true, ki:true, hook:x.hook, winkel:x.winkel, datum:q?.datum || new Date().toISOString().slice(0, 10),
+      kontext:[q ? 'Die Meldung: ' + q.titel + (q.text ? '. ' + q.text.replace(/\.$/, '') : '') + '.' : '', 'Vorgeschlagener Einstieg (gern verbessern): „' + x.hook.replace(/[.!]$/, '') + '“', x.winkel ? '· Winkel: ' + x.winkel : ''].filter(Boolean).join(' '),
+      quelle:{name:q?.anbieter || '', datum:q?.datum || '', url:/^https:\/\//.test(q?.url || '') ? q.url : ''}};
+  });
+}
 function alleThemen() {
   const seen = new Set();
   const out = [];
-  for (const t of [...newsThemen(), ...skillThemen(), ...bibliothek()]) {
+  for (const t of [...digestThemen(), ...newsThemen(), ...skillThemen(), ...bibliothek()]) {
     if (seen.has(t.id)) continue;
     seen.add(t.id);
     if (t.datum && tageAlt(t.datum) <= 2 && !t.kats.includes('heute')) t.kats.push('heute');
@@ -392,7 +404,7 @@ function alleThemen() {
 // ---------------------------------------------------------------------
 // Prompt bauen
 // ---------------------------------------------------------------------
-const opt = o => ({...OPT_DEFAULT, ...(o || {})});
+const opt = o => { const r = {...OPT_DEFAULT, ...(o || {})}; if (!FORMATE[r.format]) r.format = 'post'; return r; };
 function ersteZeile(t, o) { return (FORMATE[o.format] || FORMATE.post).satz + ' ' + t.xy; }
 // Heikle Meldungen: Kritik, Risiken, Konflikte, Pannen, Recht. Hier lohnt sich ein kritischer Blick.
 const HEIKEL = /klage|verklagt|kritik|kritisier|warn|risik|datenschutz|leak|panne|ausfall|offline|entlass|stellenabbau|jobs? (fallen|weg)|verbot|verbiet|strafe|bußgeld|manipul|fake|deepfake|betrug|sicherheitslücke|gehackt|hack|urheber|kontrovers|streit|rückruf|rolle rückwärts|überwach|bias|diskrimin|halluzin|abmahn|kartell|monopol|lawsuit|\bban\b|fine[ds]?\b|breach|layoff|controvers|concern|backlash|investigat|ermittl|probe\b|scam|ki-training|training (mit|on) (nutzer|user)|umstritten|kontroll(verlust|e verlieren)|out of control/i;
@@ -507,7 +519,8 @@ function build() {
   const liste = el('section', null, 'box lp-list'); liste.setAttribute('aria-label', 'Themen');
   const bau = el('section', null, 'box lp-build'); bau.setAttribute('aria-label', 'Dein Prompt');
   grid.append(liste, bau);
-  root.append(dailyBox, today, tippBox, grid);
+  const kiIdeen = el('section', null, 'lp-ki-ideen'); kiIdeen.id = 'li-news-ideen'; kiIdeen.hidden = true;
+  root.append(kiIdeen, dailyBox, today, tippBox, grid);
 
   // ----- Themenliste -----
   const lHead = el('div', null, 'lp-step'); lHead.append(el('b', '1'), el('span', 'Thema wählen'));
@@ -624,12 +637,14 @@ function build() {
       return b;
     }));
     // Formate
-    formate.replaceChildren(...Object.entries(FORMATE).map(([id, f]) => {
-      const b = el('button', null, 'lp-tile' + (o.format === id ? ' on' : '')); b.type = 'button'; b.setAttribute('aria-pressed', String(o.format === id));
+    const kachel = ([id, f]) => {
+      const b = el('button', null, 'lp-tile' + (o.format === id ? ' on' : '') + (id === 'flovo' ? ' flovo' : '')); b.type = 'button'; b.setAttribute('aria-pressed', String(o.format === id));
       b.append(el('i', f.icon), el('span', f.label));
       b.addEventListener('click', () => setze({format:id}));
       return b;
-    }));
+    };
+    const alle = Object.entries(FORMATE);
+    formate.replaceChildren(el('span', 'Beitrag', 'lp-fmt-h'), ...alle.filter(([, f]) => !f.helfer).map(kachel), el('span', 'Helfer rund um den Post', 'lp-fmt-h'), ...alle.filter(([, f]) => f.helfer).map(kachel));
     // Formel
     const fs = select('Aufbau', Object.entries(FORMELN).map(([k, v]) => [k, v.label]), o.formel, v => setze({formel:v}));
     fs.querySelector('span').remove();
@@ -782,7 +797,7 @@ function build() {
     const t = pool[Math.floor(Math.random() * pool.length)];
     if (!t) return;
     const pick = arr => arr[Math.floor(Math.random() * arr.length)];
-    const formate = ['post', 'post', 'post', 'bild', 'karussell', 'umfrage', 'dokument', 'video', 'serie'];
+    const formate = ['post', 'post', 'post', 'bild', 'karussell', 'umfrage', 'flovo', 'video', 'serie'];
     const formeln = Object.keys(FORMELN).filter(f => f !== 'auto' && (t.art === 'news' || !['einordnung', 'heikel'].includes(f)));
     const o = {format:pick(formate), formel:pick(formeln), ziel:pick(Object.keys(ZIELE)), hook:pick(Object.keys(HOOKS)), cta:pick(Object.keys(CTAS).filter(c => c !== 'keiner'))};
     if (t.heikel && Math.random() < 0.6) Object.assign(o, {formel:pick(['kritisch', 'heikel', 'advocatus']), ziel:'haltung', hook:'zweifel'});
@@ -892,13 +907,33 @@ function build() {
     tipp.append(ul, plan);
     tippBox.append(head, karten, tipp);
   }
+  function renderKiIdeen() {
+    const ideen = themen.filter(t => t.ki);
+    kiIdeen.hidden = !ideen.length;
+    if (!ideen.length) return;
+    const head = el('div', null, 'lp-ki-head');
+    head.append(el('b', '✨ Frisch aus den News'), el('small', 'Claude hat aus den Meldungen der Woche diese Post-Ideen für dich herausgesucht.'));
+    const karten = el('div', null, 'lp-ki-grid');
+    for (const t of ideen) {
+      const k = el('article', null, 'lp-ki-karte');
+      if (t.winkel) k.append(el('span', t.winkel, 'lp-ki-winkel'));
+      k.append(el('h4', t.xy), el('p', '„' + t.hook + '“', 'lp-ki-hook'));
+      if (t.quelle?.name) k.append(el('small', 'Aufhänger: ' + t.quelle.name + (t.quelle.datum ? ' · ' + fmtDate(t.quelle.datum) : ''), 'lp-ki-q'));
+      const aktionen = el('div', null, 'lp-ki-aktionen');
+      const los = (format) => { mix = ''; setze({format, quelle:true}); waehle(t, false); window.kiraLinkedIn?.setMode('bauen', true); };
+      const a = el('button', '📝 Post bauen', 'lab-btn'); a.type = 'button'; a.addEventListener('click', () => los('post'));
+      const b = el('button', '🤖 Mit Flovo-Bot', 'lab-btn ghost'); b.type = 'button'; b.addEventListener('click', () => los('flovo'));
+      aktionen.append(a, b); k.append(aktionen); karten.append(k);
+    }
+    kiIdeen.replaceChildren(head, karten);
+  }
   function refresh() {
     themen = alleThemen();
     fit.clear();
     tipps = empfehlungen(themen, st.used, 12, st.fokus);
     heute = daily(themen, st.fokus);
     if (!gewaehlt) aktuell = themen.find(t => t.id === st.wahl) || tagesThema() || null;
-    renderKats(); renderRows(); renderDaily(); renderToday(); renderTipps(); renderBau();
+    renderKats(); renderRows(); renderDaily(); renderToday(); renderTipps(); renderBau(); renderKiIdeen();
     document.dispatchEvent(new CustomEvent('kompass:labs'));
   }
 
@@ -906,6 +941,7 @@ function build() {
   document.addEventListener('kompass:radar', refresh);
   document.addEventListener('kompass:feeds', refresh);
   document.addEventListener('kompass:skills', refresh);
+  document.addEventListener('kompass:digest', refresh);
   document.addEventListener('kompass:page', e => { if (e.detail?.page === 'vertrieb') window.kompassRadar?.loadFeeds?.(); });
   if (location.hash === '#vertrieb') setTimeout(() => window.kompassRadar?.loadFeeds?.(), 800);
   window.addEventListener('storage', e => { if (e.key === 'kompass-linkedin-profil') renderVorschau(); });
