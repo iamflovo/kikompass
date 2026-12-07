@@ -66,7 +66,7 @@ export async function wochenUebersicht(live, market, {post = fetch, jetzt = Date
   if (vorher === undefined) {
     try { const res = await fetch('https://iamflovo.github.io/kikompass/radar-digest.json', {signal:AbortSignal.timeout(8000)}); vorher = res.ok ? await res.json() : null; } catch { vorher = null; }
   }
-  if (vorher?.erstellt && (vorher.neu || vorherDaten) && jetzt - new Date(vorher.erstellt).getTime() < ABSTAND_STUNDEN * 36e5) return vorher;
+  if (vorher?.erstellt && (vorher.kompass?.verlauf || vorherDaten) && jetzt - new Date(vorher.erstellt).getTime() < ABSTAND_STUNDEN * 36e5) return vorher;
   const liste = sammle(live, market, jetzt);
   if (liste.length < 5) return vorher || null;
   const zeilen = liste.map((i, n) => `${n + 1}|${i.datum}|${i.anbieter}|${i.update ? '[Update] ' : ''}${i.titel}|${i.text}`).join('\n');
