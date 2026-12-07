@@ -5,7 +5,13 @@
 
 const MODELL = 'claude-sonnet-5-5';
 const MAX_NEU = 8, BEHALTEN_TAGE = 21;
-const text = (x, n) => String(x ?? '').replace(/\s+/g, ' ').trim().slice(0, n);
+// Kürzen ohne mitten im Satz abzubrechen: am letzten Satzende, sonst am letzten Wort mit „…“
+const text = (x, n) => {
+  const s = String(x ?? '').replace(/\s+/g, ' ').trim();
+  if (s.length <= n) return s;
+  const teil = s.slice(0, n), ende = Math.max(teil.lastIndexOf('. '), teil.lastIndexOf('! '), teil.lastIndexOf('? '));
+  return ende > n * 0.5 ? teil.slice(0, ende + 1) : teil.slice(0, teil.lastIndexOf(' ')) + ' …';
+};
 const liste = (x, max, n) => (Array.isArray(x) ? x : []).map(y => text(y, n)).filter(y => y.length > 8).slice(0, max);
 const quellen = x => (Array.isArray(x) ? x : []).map(q => ({titel:text(q?.titel, 120), url:String(q?.url || '')}))
   .filter(q => { try { const u = new URL(q.url); return u.protocol === 'https:' && !u.username && !u.password; } catch { return false; } }).slice(0, 4);
@@ -13,14 +19,14 @@ export const modellSchluessel = name => text(name, 60).toLowerCase().replace(/[^
 
 export function pruefeNews(roh) {
   if (!roh || typeof roh !== 'object') return null;
-  const e = {kurz:text(roh.kurz, 220), worum:text(roh.worum, 600), hintergrund:text(roh.hintergrund, 600), wichtig:text(roh.wichtig, 450),
+  const e = {kurz:text(roh.kurz, 320), worum:text(roh.worum, 600), hintergrund:text(roh.hintergrund, 600), wichtig:text(roh.wichtig, 450),
     fuerDich:liste(roh.fuerDich, 3, 220), offen:text(roh.offen, 300), quellen:quellen(roh.quellen),
     begriffe:(Array.isArray(roh.begriffe) ? roh.begriffe : []).map(b => ({begriff:text(b?.begriff, 40), erklaerung:text(b?.erklaerung, 220)})).filter(b => b.begriff && b.erklaerung.length > 10).slice(0, 3)};
   return e.kurz && e.worum.length > 40 && e.wichtig ? e : null;
 }
 export function pruefeModell(roh) {
   if (!roh || typeof roh !== 'object') return null;
-  const e = {kurz:text(roh.kurz, 220), was:text(roh.was, 600), staerken:liste(roh.staerken, 4, 180), grenzen:liste(roh.grenzen, 3, 180),
+  const e = {kurz:text(roh.kurz, 320), was:text(roh.was, 600), staerken:liste(roh.staerken, 4, 180), grenzen:liste(roh.grenzen, 3, 180),
     wofuer:liste(roh.wofuer, 3, 200), zugang:text(roh.zugang, 300), vergleich:text(roh.vergleich, 400), quellen:quellen(roh.quellen)};
   return e.kurz && e.was.length > 40 && e.staerken.length ? e : null;
 }
