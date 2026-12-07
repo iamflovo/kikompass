@@ -2051,6 +2051,8 @@ button.pulse-bar.sel .pulse-bar-label{color:#fff;font-weight:800}
 #radar .card.gelesen h3::after{content:" ✓";font-size:.8em;color:#7ff0b5}
 /* Briefing anhören */
 .uv-play{margin-left:auto;min-height:34px;padding:0 13px;border-radius:99px;border:1px solid #ff8fa366;background:#ff2e5726;color:#fff;font-weight:800;font-size:.8rem}
+.uv-ton{margin:8px 0 0;font-size:.85rem;opacity:.85}
+.uv-ton[hidden]{display:none}
 .home .uv-head{flex-wrap:wrap}
 .home .uv-head .uv-pill{max-width:100%}
 /* Dossiers */

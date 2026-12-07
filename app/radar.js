@@ -516,17 +516,43 @@ function briefingText() {
   if (d.fazit) t.push('Für dich: '+d.fazit);
   return t.map(s=>String(s).replace(/https?:\/\/\S+/g,'').trim()).filter(Boolean);
 }
+// Satz für Satz statt alles auf einmal, und kein cancel() direkt vor dem Start: Handy-Browser verschlucken das sonst lautlos.
+let sprechLauf = 0, aktuellerSatz = null; // aktuellerSatz festhalten, sonst räumt der Browser ihn mitten im Vorlesen weg
 function briefingVorlesen(knopf) {
   const synth = window.speechSynthesis;
-  if (vorlesen) { vorlesen = false; synth.cancel(); knopf.textContent = '▶︎ Anhören'; return; }
+  let hinweis = document.getElementById('uv-ton');
+  if (!hinweis) { hinweis = element('p',null,'uv-ton'); hinweis.id = 'uv-ton'; hinweis.setAttribute('role','status'); knopf.parentElement.after(hinweis); }
+  const zeige = t => { hinweis.textContent = t; hinweis.hidden = !t; };
+  const ende = (t = '') => { sprechLauf++; vorlesen = false; aktuellerSatz = null; knopf.textContent = '▶︎ Anhören'; zeige(t); };
+  if (vorlesen) { ende(); synth.cancel(); return; }
   const saetze = briefingText(); if (!saetze.length) return;
-  synth.cancel(); vorlesen = true; knopf.textContent = '■ Stopp';
-  const stimme = synth.getVoices().filter(v=>/^de/i.test(v.lang)).sort((a,b)=>(/premium|enhanced|neural|anna|helena/i.test(b.name)?1:0)-(/premium|enhanced|neural|anna|helena/i.test(a.name)?1:0))[0];
-  saetze.forEach((s,i)=>{
-    const u = new SpeechSynthesisUtterance(s); u.lang = 'de-DE'; if (stimme) u.voice = stimme; u.rate = 1.04;
-    if (i===saetze.length-1) u.onend = ()=>{ vorlesen = false; knopf.textContent = '▶︎ Anhören'; };
+  const lauf = ++sprechLauf;
+  vorlesen = true; knopf.textContent = '■ Stopp'; zeige('Vorlesen startet …');
+  try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch {}
+  const gut = v => (v.localService ? 2 : 0) + (/premium|enhanced|neural|anna|helena/i.test(v.name) ? 1 : 0);
+  const stimme = synth.getVoices().filter(v=>/^de/i.test(v.lang)).sort((x,y)=>gut(y)-gut(x))[0];
+  const sprich = (i, mitStimme) => {
+    if (lauf !== sprechLauf) return;
+    if (i >= saetze.length) { ende(); return; }
+    const u = aktuellerSatz = new SpeechSynthesisUtterance(saetze[i]);
+    u.lang = 'de-DE'; u.rate = 1.04; if (mitStimme && stimme) u.voice = stimme;
+    const gilt = () => lauf === sprechLauf && aktuellerSatz === u;
+    // Startet nichts, einmal mit der Standardstimme versuchen, danach ehrlich Bescheid sagen
+    const klemmt = () => {
+      if (!gilt()) return;
+      clearTimeout(wache); aktuellerSatz = null;
+      synth.cancel();
+      if (mitStimme) setTimeout(()=>sprich(i,false),150);
+      else ende('Dein Browser liest gerade nicht vor. Prüfe, ob in den Handy-Einstellungen eine deutsche Stimme installiert ist, oder öffne KIRA in Safari bzw. Chrome.');
+    };
+    const wache = setTimeout(klemmt,3000);
+    u.onstart = () => { if (gilt()) { clearTimeout(wache); zeige('Kein Ton? Stummschalter ausschalten und Lautstärke hochdrehen.'); } };
+    u.onend = () => { if (gilt()) { clearTimeout(wache); sprich(i+1,mitStimme); } };
+    u.onerror = klemmt;
     synth.speak(u);
-  });
+    if (synth.paused) synth.resume();
+  };
+  if (synth.speaking || synth.pending) { synth.cancel(); setTimeout(()=>sprich(0,true),150); } else sprich(0,true);
 }
 const formatDatum = d => d.length===7 ? new Intl.DateTimeFormat('de-DE',{month:'long',year:'numeric'}).format(new Date(d+'-01')) : formatDate(d);
 

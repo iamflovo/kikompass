@@ -13,6 +13,7 @@ Neueste Einträge oben. Einträge, die älter als 30 Tage sind, werden zusammeng
 - Texte in „Heiß gerade“ und im Briefing werden nicht mehr mitten im Satz abgeschnitten.
 - LinkedIn-Ideen: Prompt verbietet erfundene Erlebnisse (vorbeugend).
 - Flovo-Bot ordnet Live-Meldungen ihre Erklärung zu; Info-Pille im Briefing nicht mehr überbreit.
+- „Anhören“ im Briefing blieb stumm (von Florian gemeldet): liest jetzt Satz für Satz, versucht bei Hängern die Standardstimme und zeigt einen Hinweis. Auf echtem Handy noch zu bestätigen.
 
 **Offen:**
 - GitHub startet geplante Läufe viel seltener als stündlich (zuletzt 6 bis 10 Stunden Abstand).
