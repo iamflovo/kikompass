@@ -105,7 +105,13 @@ function library() {
 function starButton(getEntry) {
   const b = el('button', null, 'ks-star');
   b.type = 'button';
-  const paint = on => { b.textContent = on ? '★ Im Werkzeugkasten' : '☆ In den Werkzeugkasten'; b.setAttribute('aria-pressed', String(on)); b.classList.toggle('on', on); };
+  // Nur ändern, wenn sich etwas ändert: sonst löst jedes Neuzeichnen den Beobachter unten aus (Endlosschleife, App ruckelt)
+  const paint = on => {
+    const text = on ? '★ Im Werkzeugkasten' : '☆ In den Werkzeugkasten';
+    if (b.textContent !== text) b.textContent = text;
+    if (b.getAttribute('aria-pressed') !== String(on)) b.setAttribute('aria-pressed', String(on));
+    b.classList.toggle('on', on);
+  };
   b.addEventListener('click', () => { const e = getEntry(); if (e?.text) paint(kastenToggle(e)); });
   b.repaint = () => { const e = getEntry(); paint(!!e?.text && kastenHas(e.text)); };
   b.repaint();

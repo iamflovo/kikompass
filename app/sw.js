@@ -13,15 +13,25 @@ self.addEventListener('activate', event => {
     .then(() => self.clients.claim()));
 });
 
+// Erst frisch laden. Bei schwachem Netz nicht ewig warten: nach kurzer Zeit die gespeicherte Fassung zeigen
+// und im Hintergrund weiterladen, damit die App beim nächsten Öffnen aktuell ist.
 async function networkFirst(request) {
   const cache = await caches.open(CACHE);
-  try {
-    const response = await fetch(request);
-    if (response.ok) cache.put(request.mode === 'navigate' ? 'index.html' : stripQuery(request.url), response.clone());
+  const key = request.mode === 'navigate' ? 'index.html' : stripQuery(request.url);
+  const netz = fetch(request).then(response => {
+    if (response.ok) cache.put(key, response.clone()).catch(() => {});
     return response;
-  } catch {
-    return (await cache.match(request.mode === 'navigate' ? 'index.html' : stripQuery(request.url))) || Response.error();
-  }
+  });
+  const gespeichert = await cache.match(key);
+  if (!gespeichert) { try { return await netz; } catch { return Response.error(); } }
+  const warten = /\.json$/.test(key) ? 6000 : 3500;
+  const zeit = new Promise(resolve => setTimeout(() => resolve(null), warten));
+  try {
+    const schnell = await Promise.race([netz, zeit]);
+    if (schnell) return schnell;
+  } catch {}
+  netz.catch(() => {});
+  return gespeichert;
 }
 
 function stripQuery(value) {
