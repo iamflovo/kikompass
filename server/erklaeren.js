@@ -65,7 +65,9 @@ async function frage(anweisung, key, post) {
   }
   const von = antwort.indexOf('{'), bis = antwort.lastIndexOf('}');
   if (von < 0 || bis <= von) throw new Error('keine JSON-Antwort');
-  return JSON.parse(antwort.slice(von, bis + 1));
+  const roh = antwort.slice(von, bis + 1);
+  // Zeilenumbrüche mitten in Texten machen JSON ungültig: dann Steuerzeichen durch Leerzeichen ersetzen
+  try { return JSON.parse(roh); } catch { return JSON.parse(roh.replace(/[\u0000-\u001f]+/g, ' ')); }
 }
 
 export async function erklaere(digest, {post = fetch, jetzt = Date.now(), vorherDaten} = {}) {
@@ -80,8 +82,9 @@ export async function erklaere(digest, {post = fetch, jetzt = Date.now(), vorher
   if (!key || !digest) return ergebnis;
   const heute = new Date(jetzt).toISOString().slice(0, 10);
   const auftraege = [];
-  for (const m of digest.heiss || []) if (m?.url && !ergebnis.news[m.url]) auftraege.push({art:'news', schluessel:m.url, m});
+  // Modelle zuerst (wenige, aber oft gefragt), dann die heißesten Meldungen
   for (const m of digest.neu?.modelle || []) { const s = modellSchluessel(m?.name); if (s && !ergebnis.modelle[s]) auftraege.push({art:'modell', schluessel:s, m}); }
+  for (const m of digest.heiss || []) if (m?.url && !ergebnis.news[m.url]) auftraege.push({art:'news', schluessel:m.url, m});
   const jetztDran = auftraege.slice(0, MAX_NEU);
   let ok = 0;
   // Höchstens drei gleichzeitig, damit die API nicht bremst
