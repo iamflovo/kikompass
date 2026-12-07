@@ -82,7 +82,8 @@ export async function erklaere(digest, {post = fetch, jetzt = Date.now(), vorher
     try { const res = await fetch('https://iamflovo.github.io/kikompass/radar-erklaert.json', {signal:AbortSignal.timeout(8000)}); vorher = res.ok ? await res.json() : null; } catch { vorher = null; }
   }
   const grenze = jetzt - BEHALTEN_TAGE * 864e5;
-  const behalte = obj => Object.fromEntries(Object.entries(obj || {}).filter(([, e]) => new Date(e?.erstellt || 0).getTime() >= grenze));
+  // Alte Fassungen, deren Kurzsatz mitten im Satz abgeschnitten war, werden neu geschrieben
+  const behalte = obj => Object.fromEntries(Object.entries(obj || {}).filter(([, e]) => new Date(e?.erstellt || 0).getTime() >= grenze && /[.!?…“"]$/.test(String(e?.kurz || '').trim())));
   const ergebnis = {erstellt:new Date(jetzt).toISOString(), news:behalte(vorher?.news), modelle:behalte(vorher?.modelle)};
   const key = process.env.ANTHROPIC_API_KEY;
   if (!key || !digest) return ergebnis;
