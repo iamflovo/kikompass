@@ -196,7 +196,7 @@ function aktualisiereStand() {
 }
 function renderUebersicht() {
   let box = document.getElementById('radar-uebersicht');
-  if (!box) { box = element('section',null,'radar-uebersicht'); box.id = 'radar-uebersicht'; select('radar-hot').prepend(box); }
+  if (!box) { box = element('section',null,'radar-uebersicht'); box.id = 'radar-uebersicht'; select('radar-hot').querySelector('.pulse').after(box); }
   box.hidden = !uebersicht;
   if (!uebersicht || box.dataset.sig === uebersicht.erstellt) { aktualisiereStand(); return; }
   box.dataset.sig = uebersicht.erstellt;
@@ -817,24 +817,101 @@ function renderPulse() {
 
   const needle = select('pulse-needle');
   requestAnimationFrame(()=>requestAnimationFrame(()=>{ needle.style.transform = `rotate(${angle}deg)`; }));
-  select('pulse-stand').textContent = live ? 'Trend-Kompass · live, letzte 7 Tage' : 'Trend-Kompass · Stand ' + formatDate(editorialDate);
+  select('pulse-stand').textContent = live ? 'Dein KI-Kompass · live, letzte 7 Tage' : 'Dein KI-Kompass · Stand ' + formatDate(editorialDate);
   const heading = select('pulse-heading');
   heading.textContent = 'Die Nadel zeigt diese Woche auf ';
   heading.append(element('em',leader.label));
   const hot = recent.filter(item=>item.hot).length;
   select('pulse-meta').textContent = (k?.satz ? k.satz + ' ' : '') + `${recent.length} Meldungen in 7 Tagen${hot ? ', ' + hot + ' davon heiß' : ''}. Je näher ein Punkt an der Mitte, desto frischer.`;
+  kompassStand = {weights, total, leader, recent, live};
+  if (!kompassGewaehlt) kompassWahl = leader.key;
+  renderKompassAuswahl();
+}
+// Auswahl im Kompass: Balken antippen → Einordnung von Claude, Veränderung, Verlauf und die wichtigsten Meldungen dieser Richtung
+let kompassStand = null, kompassWahl = '', kompassGewaehlt = false;
+const ACHS_NAME = {agent:'Agenten', model:'Modelle', rules:'Regeln', biz:'Business'};
+function kompassBasis() {
+  const v = uebersicht?.kompass?.verlauf || [];
+  const heute = heuteIso();
+  const alt = v.filter(e=>e.tag < heute);
+  if (alt.length) {
+    const ziel = alt.find(e=>tageSeit(e.tag) <= 7) || alt[0];
+    const sum = Object.values(ACHS_NAME).reduce((s,n)=>s+(Number(ziel[n])||0),0) || 1;
+    return {seit:ziel.tag, anteile:Object.fromEntries(Object.entries(ACHS_NAME).map(([k,n])=>[k,(Number(ziel[n])||0)/sum*100]))};
+  }
+  // Ohne Verlauf: die Woche davor aus den Feeds (8 bis 14 Tage alt)
+  const vorher = [...(liveFeeds.live?.items||[]),...(liveFeeds.market?.items||[])].filter(i=>{ const t = alterTage(i.date); return t >= 8 && t <= 14; });
+  if (vorher.length < 6) return null;
+  const w = {agent:0,model:0,rules:0,biz:0};
+  for (const i of vorher) w[axisFor(i).key]++;
+  return {seit:'vorwoche', anteile:Object.fromEntries(Object.entries(w).map(([k,n])=>[k,n/vorher.length*100]))};
+}
+function sparkline(werte) {
+  const svg = svgNode('svg',{viewBox:'0 0 60 18', class:'k-spark', 'aria-hidden':'true'});
+  const max = Math.max(...werte, 1), min = Math.min(...werte, 0);
+  const pts = werte.map((w,i)=>`${(i/(werte.length-1))*58+1},${17-((w-min)/((max-min)||1))*15}`).join(' ');
+  svg.append(svgNode('polyline',{points:pts}));
+  return svg;
+}
+function renderKompassAuswahl() {
+  if (!kompassStand) return;
+  const {weights, total, leader, recent} = kompassStand;
+  const basis = kompassBasis();
+  const verlauf = (uebersicht?.kompass?.verlauf || []);
   const bars = select('pulse-bars');
   bars.replaceChildren();
   for (const axis of axes) {
     const share = Math.round(weights[axis.key] / total * 100);
-    const row = element('div',null,'pulse-bar' + (axis===leader ? ' lead' : ''));
+    const row = element('button',null,'pulse-bar' + (axis===leader ? ' lead' : '') + (axis.key===kompassWahl ? ' sel' : ''));
+    row.type = 'button'; row.setAttribute('role','tab'); row.setAttribute('aria-selected',String(axis.key===kompassWahl));
     const track = element('span',null,'pulse-track');
     const fill = element('i');
     fill.style.setProperty('--w', share + '%');
     track.append(fill);
-    row.append(element('span',axis.short || axis.label,'pulse-bar-label'),track,element('b',share + ' %'));
+    const wert = element('b',share + ' %');
+    if (basis) {
+      const d = Math.round(share - basis.anteile[axis.key]);
+      if (Math.abs(d) >= 2) wert.append(element('small',(d > 0 ? '▲' : '▼') + Math.abs(d), d > 0 ? 'k-up' : 'k-down'));
+    }
+    row.append(element('span',axis.short || axis.label,'pulse-bar-label'),track,wert);
+    row.addEventListener('click',()=>{ kompassWahl = axis.key; kompassGewaehlt = true; renderKompassAuswahl(); });
     bars.append(row);
   }
+  select('pulse-dial').querySelectorAll('text.axis').forEach((t,i)=>t.classList.toggle('sel',axes[i].key===kompassWahl));
+  // Detail der gewählten Richtung
+  const axis = axes.find(a=>a.key===kompassWahl);
+  const box = select('kompass-detail');
+  const name = ACHS_NAME[axis.key];
+  const head = element('div',null,'kd-head');
+  head.append(element('span',axis.label,'kd-name'),element('span',Math.round(weights[axis.key]/total*100)+' % der Woche','kd-share'));
+  if (basis) {
+    const d = Math.round(weights[axis.key]/total*100 - basis.anteile[axis.key]);
+    head.append(element('span',(d > 0 ? '▲ +' : d < 0 ? '▼ ' : '± ')+d+' Punkte '+(basis.seit==='vorwoche' ? 'zur Vorwoche' : 'seit '+formatDate(basis.seit)),'kd-delta '+(d > 0 ? 'k-up' : d < 0 ? 'k-down' : '')));
+  }
+  const parts = [head];
+  const text = uebersicht?.kompass?.achsen?.[name];
+  if (text) parts.push(element('p',text,'kd-text'));
+  if (verlauf.length >= 3) {
+    const sp = element('div',null,'kd-verlauf');
+    sp.append(element('small','Verlauf '+verlauf.length+' Tage'),sparkline(verlauf.map(e=>Number(e[name])||0)));
+    parts.push(sp);
+  }
+  const heissUrls = new Set((uebersicht?.heiss||[]).map(x=>x.url));
+  const titelGesehen = new Set();
+  const liste = recent.filter(i=>{ const t = String(i.title_de || i.title).toLowerCase().slice(0,50); if (titelGesehen.has(t) || axisFor(i).key!==axis.key) return false; titelGesehen.add(t); return true; })
+    .sort((a,b)=>(heissUrls.has(b.url)?1:0)-(heissUrls.has(a.url)?1:0) || a.alter-b.alter).slice(0,4);
+  if (liste.length) {
+    const ul = element('div',null,'kd-liste');
+    for (const i of liste) {
+      const b = element('button',null,'kd-item'); b.type = 'button';
+      const heiss = (uebersicht?.heiss||[]).find(x=>x.url===i.url);
+      b.append(element('span',(heissUrls.has(i.url) ? '🔥 ' : '')+(i.provider || i.source || '')+' · '+(i.alter===0 ? 'heute' : i.alter===1 ? 'gestern' : 'vor '+i.alter+' Tagen'),'kd-meta'),element('b',i.title_de || i.title));
+      b.addEventListener('click',()=>openHot({provider:i.provider || i.source || '', date:i.date, type:heiss?.typ || i.type, title:i.title_de || i.title, summary:i.summary_de || i.summary || '', impact:heiss?.warum || i.impact, url:i.url, language:i.language}));
+      ul.append(b);
+    }
+    parts.push(element('span','Die wichtigsten Meldungen dazu','kd-sub'),ul);
+  } else parts.push(element('p','Diese Woche keine einzelne Meldung in dieser Richtung.','kd-text'));
+  box.replaceChildren(...parts);
 }
 
 const typeTone = {Agent:'violet', Modell:'indigo', Vertrieb:'green', Produkt:'amber', Forschung:'teal', 'Politik & Regulierung':'slate', 'Unternehmen & Markt':'rose', 'Chips & Infrastruktur':'orange'};

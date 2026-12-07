@@ -70,7 +70,7 @@ test('Websuche-Treffer werden geprüft und als deutsche Meldung übernommen', as
 });
 
 test('Wochenübersicht: Meldungen sammeln, Antwort prüfen, nur ohne frische Fassung neu schreiben', async () => {
-  const {sammle, pruefe, wochenUebersicht} = await import('../server/uebersicht.js');
+  const {sammle, pruefe, wochenUebersicht, verlaufMit} = await import('../server/uebersicht.js');
   const jetzt = Date.parse('2026-12-07T10:00:00Z');
   const live = {items:[
     {title:'Neu A', title_de:'Neu A – Medium', summary_de:'Ein Text über A.', date:'2026-12-06', provider:'X', source:'Quelle'},
@@ -86,7 +86,9 @@ test('Wochenübersicht: Meldungen sammeln, Antwort prüfen, nur ohne frische Fas
   const mitHeiss = pruefe({...gut, heiss:[{nr:1, typ:'Modell', warum:'Wichtig für den Shop.'},{nr:1, typ:'Modell', warum:'Doppelt'},{nr:99, warum:'Gibt es nicht'}]}, 9, jetzt, liste.map(i => ({...i, url:'https://example.com/a'})));
   assert.equal(mitHeiss.heiss.length, 1); assert.equal(mitHeiss.heiss[0].titel, liste[0].titel);
   const mitNeu = pruefe({...gut, kompass:{Agenten:40, Modelle:30, Regeln:10, Business:20, satz:'Agenten vorn.'}, neu:{begriffe:[{begriff:'MCP', erklaerung:'Ein offener Standard, mit dem KI-Agenten Werkzeuge nutzen.'},{begriff:'', erklaerung:'leer'}], modelle:[{nr:1, name:'Modell A', anbieter:'X', wofuer:'Schreibt schnell gute Texte.'}], linkedin:[{nr:1, titel:'Idee', hook:'Ich habe A getestet.'}]}}, 9, jetzt, liste.map(i => ({...i, url:'https://example.com/a'})));
-  assert.equal(mitNeu.kompass.Agenten, 40); assert.equal(mitNeu.neu.begriffe.length, 1); assert.equal(mitNeu.neu.modelle[0].quelle.url, 'https://example.com/a'); assert.equal(mitNeu.neu.linkedin.length, 1);
+  assert.equal(mitNeu.kompass.Agenten, 40); 
+  const v = verlaufMit([{tag:'2026-12-06', Agenten:10, Modelle:40, Regeln:20, Business:30}, {tag:'2026-12-07', Agenten:1, Modelle:1, Regeln:1, Business:1}], mitNeu.kompass, jetzt);
+  assert.equal(v.length, 2); assert.equal(v[1].Agenten, 40); assert.equal(mitNeu.neu.begriffe.length, 1); assert.equal(mitNeu.neu.modelle[0].quelle.url, 'https://example.com/a'); assert.equal(mitNeu.neu.linkedin.length, 1);
   process.env.ANTHROPIC_API_KEY = 'test';
   let aufrufe = 0;
   const post = async () => { aufrufe++; return {ok:true, json:async () => ({content:[{type:'text', text:JSON.stringify(gut)}]})}; };

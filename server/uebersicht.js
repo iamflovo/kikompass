@@ -45,9 +45,18 @@ export function pruefe(roh, anzahl, jetzt = Date.now(), liste = []) {
   const k = roh.kompass && typeof roh.kompass === 'object' ? roh.kompass : null;
   if (k) {
     const werte = Object.fromEntries(['Agenten', 'Modelle', 'Regeln', 'Business'].map(a => [a, Math.max(0, Math.min(100, Number(k[a]) || 0))]));
-    if (Object.values(werte).some(v => v > 0)) kompass = {...werte, satz:text(k.satz, 220)};
+    const achsen = Object.fromEntries(Object.keys(werte).map(a => [a, text(k.achsen?.[a], 200)]).filter(([, t]) => t.length > 10));
+    if (Object.values(werte).some(v => v > 0)) kompass = {...werte, satz:text(k.satz, 220), achsen};
   }
   return {erstellt:new Date(jetzt).toISOString(), tage:TAGE, anzahl, satz:text(roh.satz, 260), kacheln, fazit:text(roh.fazit, 300), heiss, kompass, neu:{begriffe, modelle, linkedin}};
+}
+
+// Verlauf des Kompasses: ein Eintrag pro Tag (der letzte des Tages zählt), höchstens 30 Tage.
+export function verlaufMit(alt, k, jetzt = Date.now()) {
+  const tag = new Date(jetzt).toISOString().slice(0, 10);
+  const liste = (Array.isArray(alt) ? alt : []).filter(e => e && e.tag && e.tag !== tag);
+  liste.push({tag, Agenten:k.Agenten, Modelle:k.Modelle, Regeln:k.Regeln, Business:k.Business});
+  return liste.sort((a, b) => a.tag.localeCompare(b.tag)).slice(-30);
 }
 
 export async function wochenUebersicht(live, market, {post = fetch, jetzt = Date.now(), vorherDaten} = {}) {
@@ -64,7 +73,7 @@ export async function wochenUebersicht(live, market, {post = fetch, jetzt = Date
   const anweisung = `Du schreibst die Startseite eines deutschen KI-Radars für jemanden, der NICHT alle Meldungen lesen will, aber danach alles Wichtige wissen muss. Heute ist ${new Date(jetzt).toISOString().slice(0, 10)}.
 Unten stehen ${liste.length} Meldungen der letzten ${TAGE} Tage (Format: Nr|Datum|Anbieter|Titel|Inhalt). Fasse ALLE zu einer Übersicht zusammen: Wer mehrere Meldungen zum selben Thema hat, bekommt EINEN Punkt. Kleinkram (Versionssprünge, Fehlerbehebungen) wird zu einem Sammelpunkt.
 Antworte NUR mit JSON:
-{"satz":"1 Satz: Das Wichtigste der Woche","kacheln":[{"icon":"ein Emoji","thema":"kurzes Thema, z. B. Modelle & Updates","punkte":["je 1 klarer Satz mit Anbieter, Zahl, Datum oder Preis, wenn genannt"]}],"fazit":"1–2 Sätze: Was heißt das für einen Online-Shop und Fahrradhändler, und was sollte er diese Woche tun?","heiss":[{"nr":Nummer aus der Liste,"typ":"Modell|Agent|Produkt|Regeln|Business|Handel","warum":"1 Satz: Warum das wichtig ist und was es bedeutet"}],"kompass":{"Agenten":0-100,"Modelle":0-100,"Regeln":0-100,"Business":0-100,"satz":"1 Satz: Wohin sich KI diese Woche bewegt"},"neu":{"begriffe":[{"begriff":"Fachbegriff aus den Meldungen","erklaerung":"2 einfache Sätze, was er bedeutet","beispiel":"1 Satz: Beispiel aus dem Fahrradhandel oder Onlineshop"}],"modelle":[{"nr":Nummer,"name":"Name des neuen Modells oder KI-Werkzeugs","anbieter":"Firma","wofuer":"1 Satz: Was kann es und wofür ist es gut"}],"linkedin":[{"nr":Nummer,"titel":"Post-Idee als Thema","hook":"erste Zeile, höchstens 140 Zeichen, Ich-Form","winkel":"z. B. News einordnen, These, Selbst getestet, Kritisch hinterfragen"}]}}
+{"satz":"1 Satz: Das Wichtigste der Woche","kacheln":[{"icon":"ein Emoji","thema":"kurzes Thema, z. B. Modelle & Updates","punkte":["je 1 klarer Satz mit Anbieter, Zahl, Datum oder Preis, wenn genannt"]}],"fazit":"1–2 Sätze: Was heißt das für einen Online-Shop und Fahrradhändler, und was sollte er diese Woche tun?","heiss":[{"nr":Nummer aus der Liste,"typ":"Modell|Agent|Produkt|Regeln|Business|Handel","warum":"1 Satz: Warum das wichtig ist und was es bedeutet"}],"kompass":{"Agenten":0-100,"Modelle":0-100,"Regeln":0-100,"Business":0-100,"satz":"1 Satz: Wohin sich KI diese Woche bewegt","achsen":{"Agenten":"1 Satz: Was bei Agenten gerade passiert, mit Anbieter","Modelle":"1 Satz zu Modellen und Chips","Regeln":"1 Satz zu Recht, Sicherheit, Forschung","Business":"1 Satz zu Produkten, Handel, Markt"}},"neu":{"begriffe":[{"begriff":"Fachbegriff aus den Meldungen","erklaerung":"2 einfache Sätze, was er bedeutet","beispiel":"1 Satz: Beispiel aus dem Fahrradhandel oder Onlineshop"}],"modelle":[{"nr":Nummer,"name":"Name des neuen Modells oder KI-Werkzeugs","anbieter":"Firma","wofuer":"1 Satz: Was kann es und wofür ist es gut"}],"linkedin":[{"nr":Nummer,"titel":"Post-Idee als Thema","hook":"erste Zeile, höchstens 140 Zeichen, Ich-Form","winkel":"z. B. News einordnen, These, Selbst getestet, Kritisch hinterfragen"}]}}
 Regeln: "heiss" sind die 6 bis 8 wichtigsten und frischesten Einzelmeldungen (Nummer aus der Liste, jede nur einmal, möglichst Primärquellen). "kompass" verteilt das Gewicht der Woche auf Agenten, Modelle (inkl. Chips), Regeln (Recht, Sicherheit, Forschung) und Business (Produkte, Handel, Markt); Summe 100. "neu.begriffe": 2 bis 4 Fachbegriffe, die in den Meldungen neu oder wichtig sind und die ein Praktiker nachschlagen würde (keine Allerweltsbegriffe wie KI oder Chatbot). "neu.modelle": 2 bis 5 neu erschienene oder neu vorgestellte Modelle und KI-Werkzeuge. "neu.linkedin": 3 Post-Ideen für einen E-Commerce- und Digital-Sales-Manager eines Fahrradhändlers, der auf LinkedIn über KI im Handel schreibt. 4 bis 6 Kacheln, je 2 bis 3 Punkte, jeder Punkt höchstens 180 Zeichen. Sortiere die Kacheln nach Wichtigkeit (z. B. Modelle & Updates, Produkte & Preise, Handel & Marketing, Recht & Sicherheit, Agenten & Werkzeuge, Branche). Sachlich, konkret, Deutsch, nichts erfinden, nur was in den Meldungen steht. Unsicheres („laut Berichten“, „offenbar“) so kennzeichnen.
 
 Meldungen:
@@ -82,6 +91,7 @@ ${zeilen}`;
       const von = raw.indexOf('{'), bis = raw.lastIndexOf('}');
       if (von < 0 || bis <= von) throw new Error('keine JSON-Antwort (' + modell + ', ' + data.stop_reason + '): ' + raw.slice(0, 160).replace(/\n/g, ' '));
       const ergebnis = pruefe(JSON.parse(raw.slice(von, bis + 1)), liste.length, jetzt, liste);
+      if (ergebnis?.kompass) ergebnis.kompass.verlauf = verlaufMit(vorher?.kompass?.verlauf, ergebnis.kompass, jetzt);
       if (ergebnis) { console.log('Übersicht: ' + ergebnis.kacheln.length + ' Kacheln aus ' + liste.length + ' Meldungen (' + modell + ')'); return ergebnis; }
       throw new Error('Antwort unbrauchbar (' + modell + ')');
     } catch (fehler) { console.log('Übersicht nicht erstellt: ' + fehler.message); }

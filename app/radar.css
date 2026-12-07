@@ -1968,14 +1968,10 @@ a.mo-titel:hover { text-decoration:underline; }
 .mn-karte p{margin:6px 0 8px;font-size:.9rem;line-height:1.5;color:#e6e0f5}
 .mn-quelle a{font-size:.82rem}
 @media(max-width:780px){
-  .home .pulse{grid-template-columns:118px 1fr;justify-items:start;text-align:left;gap:6px 14px;padding:16px;align-items:center}
-  .home .pulse-scope{width:118px;grid-row:1}
-  .home .pulse-text{display:contents}
-  .home .pulse-live{grid-column:2;grid-row:1;align-self:start;font-size:.62rem}
-  .home .pulse-text h3{grid-column:2;grid-row:1;align-self:end;font-size:1.2rem;margin:0}
-  .home .pulse-text p{grid-column:1/-1;margin:6px 0 4px;font-size:.84rem;max-width:none}
-  .home .pulse-bars{grid-column:1/-1}
-  .home .pulse-dial .axis{font-size:9.5px}
+  .home .pulse{padding:20px 16px 16px;gap:12px;margin:0 0 24px}
+  .home .pulse-scope{width:min(210px,58vw)}
+  .home .pulse-text h3{font-size:1.45rem;margin:10px 0 6px}
+  .home .pulse-text p{margin:0 0 12px}
   .neu-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:80%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -16px;padding:0 16px 4px;scroll-padding-inline:16px}
   .neu-grid::-webkit-scrollbar{display:none}
   .neu-karte{scroll-snap-align:start}
@@ -1997,3 +1993,31 @@ a.mo-titel:hover { text-decoration:underline; }
 .lp-ki-q{color:#a8a0bb;font-size:.75rem}
 .lp-ki-aktionen{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
 #vertrieb[data-lmode]:not([data-lmode=ideen]) .lp-ki-ideen{display:none!important}
+
+/* ===== Kompass als Herzstück: Richtungen antippen ===== */
+.home .pulse{margin-top:4px;box-shadow:0 30px 60px -36px #ff2e57,inset 0 1px 0 #ffffff1a}
+.kompass-detail{grid-column:1/-1;width:100%;text-align:left;padding:14px 14px 12px;border-radius:20px;background:#00000038;border:1px solid #ffffff1a}
+.kompass-detail:empty{display:none}
+.pulse-bars{gap:6px}
+button.pulse-bar{appearance:none;width:100%;min-height:38px;padding:4px 10px;border-radius:12px;border:1px solid transparent;background:transparent;color:inherit;font:inherit;font-size:.82rem;text-align:left;cursor:pointer;grid-template-columns:76px 1fr 64px;transition:background .2s,border-color .2s}
+button.pulse-bar:hover{background:#ffffff0a}
+button.pulse-bar.sel{background:#ffffff14;border-color:#ff8fa366}
+button.pulse-bar.sel .pulse-bar-label{color:#fff;font-weight:800}
+.pulse-bar b{display:flex;justify-content:flex-end;align-items:baseline;gap:5px}
+.pulse-bar b small,.kd-delta{font-size:.7rem;font-weight:800}
+.k-up{color:#5ef0a8}.k-down{color:#ff8fa3}
+.pulse-dial .axis.sel{fill:#fff;font-weight:800}
+.kd-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 10px;margin:0 0 6px}
+.kd-name{font:800 1.1rem Manrope,sans-serif;color:#fff}
+.kd-share{font-size:.8rem;font-weight:700;color:#e8d5da}
+.kd-delta{padding:2px 8px;border-radius:99px;background:#ffffff12}
+.kd-text{margin:0 0 10px;font-size:.92rem;line-height:1.5;color:#f3e6ea}
+.kd-verlauf{display:flex;align-items:center;gap:10px;margin:0 0 10px;font-size:.72rem;color:#c8b3ba}
+.k-spark{width:90px;height:22px}
+.k-spark polyline{fill:none;stroke:#ff8fa3;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.kd-sub{display:block;margin:4px 0 6px;font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#ff8fa3}
+.kd-liste{display:grid;gap:6px}
+.kd-item{appearance:none;display:grid;gap:2px;width:100%;text-align:left;padding:10px 12px;border-radius:14px;border:1px solid #ffffff14;background:#ffffff0a;color:#f7eef0;font:inherit;cursor:pointer}
+.kd-item b{font-size:.9rem;line-height:1.35;font-weight:700}
+.kd-meta{font-size:.72rem;color:#c8b3ba;font-weight:700}
+.kd-item:active{transform:scale(.99)}
