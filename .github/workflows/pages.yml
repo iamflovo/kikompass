@@ -4,8 +4,8 @@ on:
   push:
     branches: [main]
   schedule:
-    # Alle 6 Stunden die Live-Feeds neu abrufen (Zeiten in UTC)
-    - cron: '17 */3 * * *'
+    # Stündlich die Live-Feeds neu abrufen (Zeiten in UTC). GitHub verzögert geplante Läufe oft, daher häufig.
+    - cron: '7 * * * *'
   workflow_dispatch:
 
 permissions:

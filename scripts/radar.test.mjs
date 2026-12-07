@@ -83,6 +83,8 @@ test('Wochenübersicht: Meldungen sammeln, Antwort prüfen, nur ohne frische Fas
   assert.equal(pruefe({kacheln:[{thema:'Nur eine', punkte:['Ein ausreichend langer Punkt zum Test.']}]}, 9, jetzt), null);
   const gut = {satz:'Satz', fazit:'Fazit', kacheln:[1,2].map(n => ({icon:'⚡', thema:'Thema ' + n, punkte:['Ein ausreichend langer Punkt Nummer ' + n + '.']}))};
   assert.equal(pruefe(gut, 9, jetzt).kacheln.length, 2);
+  const mitHeiss = pruefe({...gut, heiss:[{nr:1, typ:'Modell', warum:'Wichtig für den Shop.'},{nr:1, typ:'Modell', warum:'Doppelt'},{nr:99, warum:'Gibt es nicht'}]}, 9, jetzt, liste.map(i => ({...i, url:'https://example.com/a'})));
+  assert.equal(mitHeiss.heiss.length, 1); assert.equal(mitHeiss.heiss[0].titel, liste[0].titel);
   process.env.ANTHROPIC_API_KEY = 'test';
   let aufrufe = 0;
   const post = async () => { aufrufe++; return {ok:true, json:async () => ({content:[{type:'text', text:JSON.stringify(gut)}]})}; };
