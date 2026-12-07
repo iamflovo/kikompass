@@ -17,5 +17,6 @@ Neueste Einträge oben. Einträge, die älter als 30 Tage sind, werden zusammeng
 **Offen:**
 - GitHub startet geplante Läufe viel seltener als stündlich (zuletzt 6 bis 10 Stunden Abstand).
 - Ist die veröffentlichte `radar-digest.json` beim Build einmal nicht erreichbar, beginnt der Kompass-Verlauf von vorn.
+- 3 Feeds antworten nicht (2 von 23 Live, 1 von 13 Markt); welche, steht nur in den Live-JSONs.
 
-**Next Level (vorgeschlagen, Antwort offen):** „Seit deinem letzten Besuch“ im Kompass: die 3 wichtigsten neuen Meldungen plus Nadel-Bewegung seit dem letzten Öffnen.
+**Next Level (vorgeschlagen, Antwort offen):** „Dein Test der Woche“ im Kompass: ein 15-Minuten-Test passend zur Nadelrichtung mit fertigem Prompt; Ergebnis kurz eintippen, daraus entsteht ein LinkedIn-Prompt mit echtem Erlebnis.
