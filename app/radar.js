@@ -583,7 +583,10 @@ function openDossier(d) {
 // Ausblick im Kompass: was als Nächstes kommt
 function renderAusblick() {
   const box = select('kompass-ausblick');
-  const termine = (extra.ausblick?.termine || []).filter(t=>t.datum.slice(0,10) >= heuteIso().slice(0,t.datum.length)).slice(0,5);
+  // Höchstens 2 Gerüchte, damit belegte Termine nicht untergehen
+  let geruechte = 0;
+  const termine = (extra.ausblick?.termine || []).filter(t=>t.datum.slice(0,10) >= heuteIso().slice(0,t.datum.length))
+    .filter(t=>t.art!=='Gerücht' || ++geruechte <= 2).slice(0,5);
   box.hidden = !termine.length; if (!termine.length) return;
   const ul = element('div',null,'ab-liste');
   for (const t of termine) {
