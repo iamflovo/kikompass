@@ -101,7 +101,7 @@ function newsCard(item) {
   node.classList.add('tone-'+area.tone);
   meta.append(element('span',area.label,'area-chip'));
   if (window.kompassNeu?.has('news',keyOf(item))) { node.classList.add('is-new'); meta.prepend(element('span','Neu','badge new-badge')); }
-  const kz = kurzFuer(item.url);
+  const kz = kurzFuer(item.url,item.date);
   if (kz) meta.append(ampel(kz.quelle));
   if (item.url) { node.dataset.url = item.url; if (gelesen.has(item.url)) node.classList.add('gelesen'); }
   node.append(meta,element('h3',item.title_de || item.title));
@@ -335,7 +335,7 @@ function render() {
   const provider = select('radar-provider').value;
   const type = select(view==='market' ? 'radar-market-type' : 'radar-type').value;
   const match = item => (!provider || item.provider===provider)
-    && [item.title,item.summary,item.impact,item.provider,item.source].filter(Boolean).join(' ').toLowerCase().includes(query);
+    && [item.title,item.title_de,item.summary,item.summary_de,kurzFuer(item.url,item.date)?.was,item.impact,item.provider,item.source].filter(Boolean).join(' ').toLowerCase().includes(query);
   const refined = items => items.filter(item=>match(item)&&(!type || item.type===type));
   if (view==='market') {
     renderCards('radar-market-news',refined(marketNews),'Keine passenden Meldungen im Marktbriefing.');
@@ -443,7 +443,12 @@ document.addEventListener('kompass:skills',()=>{ if (view==='brief') renderNeu()
 // ===== Extras: jede Meldung erklärt, Dossiers, Rangliste, Ausblick, Freitags-Paket, Gelesen =====
 const extra = {kurz:{}, dossiers:null, rangliste:null, ausblick:null, posts:null};
 window.KIRA_EXTRA = extra;
-const kurzFuer = url => url ? extra.kurz[url] : null;
+// Mehrere Meldungen können denselben Link haben (Preisupdate, Versionshinweise). Erklärt werden nur Meldungen
+// der letzten 7 Tage, eine deutlich ältere mit gleichem Link bekommt deshalb nicht die fremde Erklärung.
+const kurzFuer = (url, datum) => {
+  const k = url ? extra.kurz[url] : null;
+  return k && datum && k.am && new Date(k.am) - new Date(datum) > 8 * 864e5 ? null : k;
+};
 const ladeJSON = name => fetch(name,{cache:'no-store',signal:AbortSignal.timeout(10000)}).then(r=>r.ok?r.json():null).catch(()=>null);
 Promise.all(['radar-kurz.json','radar-dossiers.json','radar-rangliste.json','radar-ausblick.json','radar-wochenposts.json'].map(ladeJSON)).then(([k,d,r,a,p])=>{
   if (k && typeof k === 'object') extra.kurz = k;
@@ -465,7 +470,7 @@ function kurzBlock(k) {
 // Sortieren in „Alle News“: Neueste, Wichtigste, nur Wichtige, nur Ungelesene
 function sortiere(items) {
   const art = select('radar-sort')?.value || 'neu';
-  const rel = i => kurzFuer(i.url)?.relevanz || 0;
+  const rel = i => kurzFuer(i.url,i.date)?.relevanz || 0;
   if (art==='wichtig') return [...items].sort((a,b)=>rel(b)-rel(a) || String(b.date).localeCompare(String(a.date)));
   if (art==='top') return items.filter(i=>rel(i) >= 4);
   if (art==='ungelesen') return items.filter(i=>i.url && !gelesen.has(i.url));
@@ -570,7 +575,7 @@ function openDossier(d) {
   const zeit = element('ol',null,'ds-zeit');
   for (const e of d.zeitstrahl) {
     const li = element('li'); const b = element('button',null,'ds-punkt'); b.type = 'button';
-    const kz = kurzFuer(e.url);
+    const kz = kurzFuer(e.url,e.datum);
     b.append(element('span',formatDate(e.datum)+' · '+(e.anbieter||''),'kd-meta'),element('b',e.titel));
     if (kz) b.append(element('small',kz.was));
     b.addEventListener('click',()=>openHot(meldungZuUrl(e.url,e)));
@@ -1274,7 +1279,7 @@ function openHot(item) {
   close.addEventListener('click',()=>dialog.close());
   head.append(titleBox,close);
   if (item.url) markiereGelesen(item.url);
-  const kz = kurzFuer(item.url);
+  const kz = kurzFuer(item.url,item.date);
   if (kz) { titleBox.append(ampel(kz.quelle)); }
   body.append(head,element('p',item.summary,'begriff-lead'));
   if (kz && !erklaerungFuer(item.url)) body.append(kurzBlock(kz));

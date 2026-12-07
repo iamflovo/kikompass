@@ -2052,7 +2052,7 @@ button.pulse-bar.sel .pulse-bar-label{color:#fff;font-weight:800}
 /* Briefing anhören */
 .uv-play{margin-left:auto;min-height:34px;padding:0 13px;border-radius:99px;border:1px solid #ff8fa366;background:#ff2e5726;color:#fff;font-weight:800;font-size:.8rem}
 .home .uv-head{flex-wrap:wrap}
-.home .uv-head .uv-pill{flex-basis:100%;width:max-content;max-width:100%}
+.home .uv-head .uv-pill{max-width:100%}
 /* Dossiers */
 .home-dossiers{margin:0 0 24px}
 .ds-deck{display:grid;grid-auto-flow:column;grid-auto-columns:min(300px,80%);gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}

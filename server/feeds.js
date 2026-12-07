@@ -31,7 +31,8 @@ export function parseFeed(body, source) {
       if (!title) continue;
       const day = date.toISOString().slice(0, 10);
       const rest = match[2].split('\n').filter(value => /^\s*[*-] /.test(value)).slice(1,5).map(value=>value.replace(/^\s*[*-] /,'').replace(/\[([^\]]+)\]\([^)]+\)/g,'$1').replace(/[*`]/g,'').trim()).join(' ');
-      const entry = {title:title.slice(0,220),url:source.url,date:day,provider:source.provider,source:source.label,language:source.language};
+      // Alle Einträge stehen auf derselben Seite: Datum anhängen, damit jeder einen eigenen Link-Schlüssel hat
+      const entry = {title:title.slice(0,220),url:source.url+'#'+day,date:day,provider:source.provider,source:source.label,language:source.language};
       if (rest) entry.text = (title.length > 220 ? title + ' ' : '') + rest.slice(0,900);
       results.push(entry);
       if (results.length >= (source.limit || 8)) break;

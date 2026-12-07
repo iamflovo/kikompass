@@ -13,6 +13,7 @@ test('RSS and Atom provide dated, safely linked release titles',()=>{
 test('Claude markdown supports the last dated section and strips markdown links',()=>{
   const doc = '## Updates\n### November 9, 2026\n* **New model** [docs](https://example.com)\n### November 5, 2026\n* Another model';
   assert.deepEqual(parseFeed(doc,{...source,kind:'claude'}).map(item=>item.title),['New model docs','Another model']);
+  assert.equal(new Set(parseFeed(doc,{...source,kind:'claude'}).map(item=>item.url)).size,2);
 });
 test('one unavailable feed does not erase working feeds',async()=>{
   const result = await getFeeds([source,{...source,id:'unavailable',feed:'https://example.org/feed'}],async url=>

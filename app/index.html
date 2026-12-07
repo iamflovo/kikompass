@@ -890,7 +890,7 @@ function search(q,n=8){
 
 // ---- Schlauer Suchmodus: fertige Antworten aus KIRA, ganz ohne KI ----
 // Alle News: redaktionelle Radar-Meldungen plus Live-Meldungen mit deutscher Kurzfassung
-const allNews=()=>{const seen=new Set();return[...(window.KIRA_RELEASES||[]),...(window.KIRA_LIVE||[]).filter(x=>x.summary_de).map(x=>({date:x.date,provider:x.provider,title:(x.title_de||x.title).replace(/\s[-–]\s[^-–]{2,60}$/,''),summary:x.summary_de,live:true}))].filter(r=>{const k=String(r.title).toLowerCase().slice(0,60);if(seen.has(k))return false;seen.add(k);return true}).sort((a,b)=>String(b.date).localeCompare(String(a.date)))};
+const allNews=()=>{const seen=new Set();return[...(window.KIRA_RELEASES||[]),...(window.KIRA_LIVE||[]).filter(x=>x.summary_de).map(x=>({date:x.date,provider:x.provider,title:(x.title_de||x.title).replace(/\s[-–]\s[^-–]{2,60}$/,''),summary:x.summary_de,url:x.url,live:true}))].filter(r=>{const k=String(r.title).toLowerCase().slice(0,60);if(seen.has(k))return false;seen.add(k);return true}).sort((a,b)=>String(b.date).localeCompare(String(a.date)))};
 let CARDS=null;
 const plain=s=>String(s||'').replace(/<[^>]+>/g,' ').replace(/&amp;/g,'&').replace(/\s+/g,' ').trim();
 function buildCards(){
