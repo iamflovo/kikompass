@@ -98,3 +98,23 @@ test('Wochenübersicht: Meldungen sammeln, Antwort prüfen, nur ohne frische Fas
   delete process.env.ANTHROPIC_API_KEY;
   assert.equal(aufrufe, 1); assert.equal(alt.kacheln.length, 2); // veraltete Fassung wird neu geschrieben
 });
+
+test('Erklärungen: nur neue Meldungen und Modelle erklären, alte wiederverwenden, Antworten prüfen', async () => {
+  const {erklaere, pruefeNews, pruefeModell, modellSchluessel} = await import('../server/erklaeren.js');
+  assert.equal(pruefeNews({kurz:'x'}), null);
+  assert.equal(pruefeModell({kurz:'Ein Modell.', was:'Kurz.'}), null);
+  const jetzt = Date.parse('2026-12-07T10:00:00Z');
+  const news = {kurz:'OpenAI senkt Preise.', worum:'OpenAI bringt ein kleines Modell, das halb so viel kostet wie das bisherige.', hintergrund:'Vorher gab es nur große Modelle.', wichtig:'Günstigere Chatbots.', fuerDich:['Shop-Chat günstiger testen.'], begriffe:[{begriff:'Token', erklaerung:'Ein Wortstück, nach dem abgerechnet wird.'}], quellen:[{titel:'OpenAI', url:'https://openai.com/x'}, {titel:'böse', url:'javascript:alert(1)'}]};
+  const modell = {kurz:'Ein schnelles Modell.', was:'Ein kleines, schnelles Sprachmodell für Chatbots und Texte im Alltag.', staerken:['Schnell und günstig'], grenzen:['Weniger gründlich'], wofuer:['Produkttexte vorschreiben'], zugang:'API', vergleich:'Kleiner als GPT-6.', quellen:[]};
+  assert.equal(pruefeNews(news).quellen.length, 1);
+  process.env.ANTHROPIC_API_KEY = 'test';
+  let aufrufe = 0;
+  const post = async (url, opt) => { aufrufe++; const body = JSON.parse(opt.body); const istModell = body.messages[0].content.includes('Steckbrief'); return {ok:true, json:async () => ({stop_reason:'end_turn', content:[{type:'text', text:JSON.stringify(istModell ? modell : news)}]})}; };
+  const digest = {heiss:[{titel:'A', url:'https://a.de/1', anbieter:'X', datum:'2026-12-07', text:'t'}, {titel:'B', url:'https://a.de/2', anbieter:'X', datum:'2026-12-07', text:'t'}], neu:{modelle:[{name:'GPT-6 mini', anbieter:'OpenAI', wofuer:'Chat'}]}};
+  const vorherDaten = {news:{'https://a.de/1':{...news, erstellt:'2026-12-06T10:00:00Z'}, 'https://alt.de':{...news, erstellt:'2026-10-01T10:00:00Z'}}, modelle:{}};
+  const e = await erklaere(digest, {post, jetzt, vorherDaten});
+  delete process.env.ANTHROPIC_API_KEY;
+  assert.equal(aufrufe, 2); // nur B und das Modell
+  assert.ok(e.news['https://a.de/2'] && e.news['https://a.de/1'] && !e.news['https://alt.de']);
+  assert.equal(e.modelle[modellSchluessel('GPT-6 mini')].name, 'GPT-6 mini');
+});

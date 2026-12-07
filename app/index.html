@@ -926,6 +926,17 @@ function smartAnswer(q){
     const E=(window.kiraKalender?.entries?.()||[]).filter(e=>e.datum>=iso(today)&&e.status<3).sort((a,b)=>(a.datum+a.zeit).localeCompare(b.datum+b.zeit)).slice(0,5);
     return{found:true,text:E.length?'**Als Nächstes auf LinkedIn:**\n'+E.map(e=>'- '+new Date(e.datum).toLocaleDateString('de-DE',{weekday:'short',day:'numeric',month:'short'})+' '+(e.zeit||'')+': **'+e.titel+'** ('+['Idee','Entwurf','Geplant'][e.status|0]+')').join('\n'):'In deinem LinkedIn-Kalender ist gerade nichts geplant. Lass dir unter „4 · Kalender“ von Claude einen Plan machen oder plane selbst einen Post.',links:[{tab:'vertrieb',label:'Zum Kalender'}],kalender:true};
   }
+  // Richtig erklärt: Steckbriefe neuer Modelle und Erklärungen wichtiger Meldungen (radar-erklaert.json)
+  const EK=window.KIRA_ERKLAERT;
+  if(EK&&/(erklär|erklaer|was ist|was kann|steckbrief|was bedeutet|worum geht|hintergrund|was heißt|was heisst)/i.test(ql)){
+    const li=(t,a)=>a&&a.length?'\n**'+t+'**\n'+a.map(x=>'- '+x).join('\n'):'';
+    const m=Object.values(EK.modelle||{}).find(m=>m.name&&ql.includes(m.name.toLowerCase()));
+    if(m)return{found:true,text:'**📖 '+m.name+(m.anbieter?' ('+m.anbieter+')':'')+'**\n'+m.kurz+'\n\n'+m.was+li('Stärken',m.staerken)+li('Grenzen',m.grenzen)+li('Wofür du es nutzen kannst',m.wofuer)+(m.zugang?'\n\n**Zugang & Preis:** '+m.zugang:'')+(m.vergleich?'\n\n**Im Vergleich:** '+m.vergleich:''),links:[{tab:'radar:modelle',label:'Neue Modelle ansehen'}]};
+    const w=ql.split(/[^a-z0-9äöüß.-]+/).filter(x=>x.length>3&&!/^(erklär|erklaer|bitte|meldung|mir|dass|diese|was|ist)/.test(x));
+    let bn=null,bh=1;
+    for(const n of Object.values(EK.news||{})){const T=String(n.titel||'').toLowerCase();const hit=w.filter(x=>T.includes(x)).length;if(hit>bh){bh=hit;bn=n}}
+    if(bn)return{found:true,text:'**📖 '+bn.titel+'**\n'+bn.kurz+'\n\n**Worum es geht:** '+bn.worum+(bn.hintergrund?'\n\n**Hintergrund:** '+bn.hintergrund:'')+'\n\n**Warum das wichtig ist:** '+bn.wichtig+li('Was heißt das für dich?',bn.fuerDich)+(bn.offen?'\n\n**Noch offen:** '+bn.offen:''),links:[{tab:'radar:brief',label:'Zur Startseite'}]};
+  }
   if(!CARDS)CARDS=buildCards();
   const ts=terms(q);
   let best=null,bs=0;

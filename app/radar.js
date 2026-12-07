@@ -111,6 +111,11 @@ function newsCard(item) {
   node.append(praxisBlock(item));
   if (item.source) node.append(element('p',item.source,'radar-date'));
   const footer = element('div',null,'card-actions');
+  if (erklaerungFuer(item.url)) {
+    const erkl = element('button','📖 Richtig erklärt','button erkl-btn'); erkl.type = 'button';
+    erkl.addEventListener('click',()=>openHot({provider:item.provider || item.source || '', date:item.date, type:item.type, title:item.title_de || item.title, summary:item.summary_de || item.summary || '', impact:item.impact, url:item.url, language:item.language}));
+    footer.append(erkl);
+  }
   if (safeUrl(item.url)) footer.append(sourceActions(item.url,item.originalUrl,item.language==='de'));
   const key = keyOf(item);
   const button = element('button',saved.has(key) ? 'Gemerkt ✓' : 'Merken','button');
@@ -234,6 +239,89 @@ fetch('radar-digest.json',{cache:'no-store',signal:AbortSignal.timeout(10000)}).
   if (d?.kacheln?.length) { uebersicht = d; window.KIRA_DIGEST = d; renderUebersicht(); verteileNeues(); document.dispatchEvent(new CustomEvent('kompass:digest')); if (view==='brief') renderHome(); if (d.heiss?.length) renderHotDeck(d.heiss.map(x=>({provider:x.anbieter,date:x.datum,type:x.typ,title:x.titel,summary:x.text,impact:x.warum,url:x.url,hot:true}))); }
 }).catch(()=>{});
 
+// ===== „Richtig erklärt“: Hintergrund, Bedeutung und Begriffe zu wichtigen Meldungen und neuen Modellen =====
+let erklaert = {news:{}, modelle:{}};
+const modellSchluessel = name => String(name ?? '').replace(/\s+/g,' ').trim().slice(0,60).toLowerCase().replace(/[^a-z0-9äöüß.]+/g,'-');
+const erklaerungFuer = url => url ? erklaert.news?.[url] : null;
+fetch('radar-erklaert.json',{cache:'no-store',signal:AbortSignal.timeout(10000)}).then(r=>r.ok?r.json():null).then(d=>{
+  if (!d?.news) return;
+  erklaert = d; window.KIRA_ERKLAERT = d;
+  verteileNeues();
+  if (view==='alle') render();
+  if (view==='brief') renderKompassAuswahl();
+}).catch(()=>{});
+function erklBlock(titel, inhalt) {
+  const s = element('section',null,'erkl-block');
+  s.append(element('h4',titel));
+  if (Array.isArray(inhalt)) { const ul = element('ul'); for (const x of inhalt) ul.append(element('li',x)); s.append(ul); }
+  else s.append(element('p',inhalt));
+  return s;
+}
+function erklQuellen(qs) {
+  if (!qs?.length) return null;
+  const s = element('section',null,'erkl-block erkl-quellen');
+  s.append(element('h4','Quellen'));
+  for (const q of qs) { const a = link((q.titel || new URL(q.url).hostname) + ' ↗', q.url); s.append(a); }
+  return s;
+}
+function erklaerungNews(e) {
+  const box = element('div',null,'erkl');
+  box.append(element('span','📖 Richtig erklärt','erkl-tag'),element('p',e.kurz,'erkl-kurz'));
+  box.append(erklBlock('Worum es geht',e.worum));
+  if (e.hintergrund) box.append(erklBlock('Hintergrund',e.hintergrund));
+  box.append(erklBlock('Warum das wichtig ist',e.wichtig));
+  if (e.fuerDich?.length) box.append(erklBlock('Was heißt das für dich?',e.fuerDich));
+  if (e.begriffe?.length) {
+    const s = element('section',null,'erkl-block');
+    s.append(element('h4','Begriffe kurz erklärt'));
+    const dl = element('dl',null,'erkl-begriffe');
+    for (const b of e.begriffe) dl.append(element('dt',b.begriff),element('dd',b.erklaerung));
+    s.append(dl); box.append(s);
+  }
+  if (e.offen) box.append(erklBlock('Noch offen',e.offen));
+  const q = erklQuellen(e.quellen); if (q) box.append(q);
+  return box;
+}
+function erklaerungModell(e) {
+  const box = element('div',null,'erkl');
+  box.append(element('span','📖 Steckbrief','erkl-tag'),element('p',e.kurz,'erkl-kurz'),erklBlock('Was ist das?',e.was));
+  if (e.staerken?.length) box.append(erklBlock('Stärken',e.staerken));
+  if (e.grenzen?.length) box.append(erklBlock('Grenzen',e.grenzen));
+  if (e.wofuer?.length) box.append(erklBlock('Wofür du es nutzen kannst',e.wofuer));
+  if (e.zugang) box.append(erklBlock('Zugang & Preis',e.zugang));
+  if (e.vergleich) box.append(erklBlock('Im Vergleich',e.vergleich));
+  const q = erklQuellen(e.quellen); if (q) box.append(q);
+  return box;
+}
+// Ohne fertige Erklärung: ein Prompt, mit dem Claude die Meldung genauso gründlich erklärt
+function erklaerPrompt(item) {
+  return `Erkläre mir diese KI-Meldung richtig, auf Deutsch und in einfachen Worten. Ich bin E-Commerce- und Digital-Sales-Manager bei einem Fahrrad- und E-Bike-Händler (Onlineshop, Marketing, Social Media, ERP) und kein Entwickler.
+
+Meldung: ${item.title_de || item.title}${item.provider ? ' (' + item.provider + (item.date ? ', ' + item.date : '') + ')' : ''}
+${item.summary_de || item.summary ? 'Kurzfassung: ' + (item.summary_de || item.summary) + '\n' : ''}${item.url ? 'Quelle: ' + item.url + '\n' : ''}
+Recherchiere im Netz nach und gliedere so:
+1. In einem Satz: Was ist passiert?
+2. Worum es genau geht (Zahlen, Preise, Termine)
+3. Hintergrund: Wie kam es dazu, wer steckt dahinter?
+4. Warum ist das wichtig?
+5. Was heißt das konkret für meinen Onlineshop, Marketing oder Vertrieb?
+6. Fachbegriffe kurz erklärt
+7. Was ist noch unklar?
+Nenne deine Quellen und kennzeichne Unbelegtes.`;
+}
+function openSteckbrief(name, e) {
+  const dialog = select('hot-dialog'), body = select('hot-dialog-body');
+  const head = element('div',null,'begriff-dialog-head');
+  const t = element('div');
+  t.append(element('span',(e.anbieter || 'Neues Modell') + ' · Steckbrief','hot-dialog-meta'),element('h3',name));
+  const close = element('button','✕','begriff-close'); close.type = 'button'; close.setAttribute('aria-label','Schließen');
+  close.addEventListener('click',()=>dialog.close());
+  head.append(t,close);
+  body.replaceChildren(head,erklaerungModell(e));
+  body.scrollTop = 0;
+  if (!dialog.open) dialog.showModal();
+}
+
 function render() {
   const query = select('radar-search').value.toLowerCase().trim();
   const provider = select('radar-provider').value;
@@ -323,6 +411,8 @@ function verteileNeues() {
     const t = element('div',null,'mn-top');
     t.append(element('b',m.name),element('span',m.anbieter || '','mn-anb'));
     c.append(t,element('p',m.wofuer));
+    const sb = erklaert.modelle?.[modellSchluessel(m.name)];
+    if (sb) { const b = element('button','📖 Steckbrief: '+(sb.kurz ? 'was es kann' : 'öffnen'),'button erkl-btn'); b.type = 'button'; b.addEventListener('click',()=>openSteckbrief(m.name,{...sb, anbieter:m.anbieter || sb.anbieter})); c.append(b); }
     if (m.quelle?.url) { const a = sourceActions(m.quelle.url); a.classList.add('mn-quelle'); c.append(a); }
     grid.append(c);
   }
@@ -905,7 +995,7 @@ function renderKompassAuswahl() {
     for (const i of liste) {
       const b = element('button',null,'kd-item'); b.type = 'button';
       const heiss = (uebersicht?.heiss||[]).find(x=>x.url===i.url);
-      b.append(element('span',(heissUrls.has(i.url) ? '🔥 ' : '')+(i.provider || i.source || '')+' · '+(i.alter===0 ? 'heute' : i.alter===1 ? 'gestern' : 'vor '+i.alter+' Tagen'),'kd-meta'),element('b',i.title_de || i.title));
+      b.append(element('span',(heissUrls.has(i.url) ? '🔥 ' : '')+(erklaerungFuer(i.url) ? '📖 ' : '')+(i.provider || i.source || '')+' · '+(i.alter===0 ? 'heute' : i.alter===1 ? 'gestern' : 'vor '+i.alter+' Tagen'),'kd-meta'),element('b',i.title_de || i.title));
       b.addEventListener('click',()=>openHot({provider:i.provider || i.source || '', date:i.date, type:heiss?.typ || i.type, title:i.title_de || i.title, summary:i.summary_de || i.summary || '', impact:heiss?.warum || i.impact, url:i.url, language:i.language}));
       ul.append(b);
     }
@@ -956,6 +1046,8 @@ function renderHotDeck(frisch) {
 }
 let updateHot = null;
 
+// Der Dialog muss außerhalb von #radar-hot liegen, sonst bleibt er in anderen Tabs unsichtbar
+document.body.append(select('hot-dialog'));
 function openHot(item) {
   const dialog = select('hot-dialog'), body = select('hot-dialog-body');
   body.replaceChildren();
@@ -974,10 +1066,18 @@ function openHot(item) {
     block.append(element('h4','Was heißt das für dich?'),element('p',item.impact));
     body.append(block);
   }
+  const e = erklaerungFuer(item.url);
+  if (e) body.append(erklaerungNews(e));
+  else {
+    const b = element('button','📖 Genauer erklären lassen (Prompt für Claude kopieren)','button erkl-btn'); b.type = 'button';
+    b.addEventListener('click',async()=>{ try { await navigator.clipboard.writeText(erklaerPrompt(item)); b.textContent = 'Kopiert ✓ – jetzt in Claude einfügen'; } catch { b.textContent = 'Kopieren nicht möglich'; } });
+    body.append(element('p','Für diese Meldung gibt es noch keine ausführliche Erklärung. Die wichtigsten Meldungen erklärt KIRA automatisch.','erkl-hinweis'),b);
+  }
   const actions = sourceActions(item.url, item.url, item.language==='de');
   actions.classList.add('hot-actions');
   body.append(actions);
-  dialog.showModal();
+  body.scrollTop = 0;
+  if (!dialog.open) dialog.showModal();
 }
 
 renderPulse();

@@ -2021,3 +2021,19 @@ button.pulse-bar.sel .pulse-bar-label{color:#fff;font-weight:800}
 .kd-item b{font-size:.9rem;line-height:1.35;font-weight:700}
 .kd-meta{font-size:.72rem;color:#c8b3ba;font-weight:700}
 .kd-item:active{transform:scale(.99)}
+
+/* ===== Richtig erklärt ===== */
+.erkl{margin:16px 0 6px;padding:16px;border-radius:18px;background:linear-gradient(160deg,#3fa7ff1f,#9d7bff14 60%,#ffffff05);border:1px solid #3fa7ff4d}
+.erkl-tag{display:inline-block;padding:4px 10px;border-radius:99px;background:#3fa7ff33;color:#cfe6ff;font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.erkl-kurz{margin:10px 0 4px;font:800 1.08rem/1.4 Manrope,sans-serif;color:#fff}
+.erkl-block{margin:12px 0 0}
+.erkl-block h4{margin:0 0 4px;font:800 .72rem Manrope,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:#8fc9ff}
+.erkl-block p,.erkl-block li,.erkl-begriffe dd{margin:0;font-size:.94rem;line-height:1.55;color:#ece6f4}
+.erkl-block ul{margin:0;padding-left:18px;display:grid;gap:4px}
+.erkl-begriffe{margin:0;display:grid;gap:6px}
+.erkl-begriffe dt{font-weight:800;color:#fff;font-size:.9rem}
+.erkl-begriffe dd{margin:0 0 2px}
+.erkl-quellen{display:grid;gap:4px}
+.erkl-quellen a{font-size:.86rem;color:#9fd0ff}
+.erkl-hinweis{margin:14px 0 8px;font-size:.86rem;color:#c8b3ba}
+.erkl-btn{border-color:#3fa7ff66!important;background:#3fa7ff1f!important;color:#dff0ff!important}

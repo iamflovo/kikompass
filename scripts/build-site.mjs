@@ -8,6 +8,7 @@ import {getSkillRepos} from '../server/skills.js';
 import {deutscheZusammenfassungen} from '../server/zusammenfassen.js';
 import {webSuche} from '../server/websuche.js';
 import {wochenUebersicht} from '../server/uebersicht.js';
+import {erklaere} from '../server/erklaeren.js';
 
 const out = new URL('../dist/site/',import.meta.url);
 const app = new URL('../app/',import.meta.url);
@@ -34,6 +35,7 @@ for (const [scope,list] of [['live',sources],['market',marketSources]]) {
 }
 const uebersicht = skipFeeds ? null : await wochenUebersicht(feeds.live, feeds.market);
 await writeFile(new URL('radar-digest.json',out),JSON.stringify(uebersicht || {}));
+if (!skipFeeds) await writeFile(new URL('radar-erklaert.json',out),JSON.stringify(await erklaere(uebersicht)));
 const skills = skipFeeds ? {checkedAt:new Date().toISOString(), repos:[]} : await getSkillRepos();
 await writeFile(new URL('skills-live.json',out),JSON.stringify(skills));
 console.log('skills-live.json: '+skills.repos.filter(r=>r.ok).length+'/'+skills.repos.length+' Sammlungen erreichbar');
