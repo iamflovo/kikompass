@@ -201,8 +201,8 @@ function aktualisiereStand() {
   const sub = document.getElementById('radar-sub');
   if (!sub || !zeiten.length) return;
   const neuest = new Date(Math.max(...zeiten)).toISOString();
-  const alt = (Date.now() - new Date(neuest)) / 36e5 > 9;
-  sub.replaceChildren(element('span',null,'stand-punkt' + (alt ? ' alt' : '')),document.createTextNode(' Aktualisiert ' + vorZeit(neuest) + (alt ? '. GitHub verzögert die nächste Prüfung gerade.' : ' · wird stündlich geprüft')));
+  const alt = (Date.now() - new Date(neuest)) / 36e5 > 30;
+  sub.replaceChildren(element('span',null,'stand-punkt' + (alt ? ' alt' : '')),document.createTextNode(' Aktualisiert ' + vorZeit(neuest) + (alt ? '. GitHub verzögert die nächste Prüfung gerade.' : ' · wird täglich geprüft')));
 }
 function renderUebersicht() {
   let box = document.getElementById('radar-uebersicht');
