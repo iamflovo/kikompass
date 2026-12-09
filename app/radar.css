@@ -2123,3 +2123,65 @@ button.pulse-bar.sel .pulse-bar-label{color:#fff;font-weight:800}
 .lp-h-staerke small{color:#e5cdd5;margin-right:4px}
 .lp-paket-meinung{margin:0;font-size:.82rem;color:#ffd9a8;line-height:1.4}
 @media(max-width:780px){.lp-h-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}.lp-h-grid::-webkit-scrollbar{display:none}.lp-h-opt{scroll-snap-align:start}}
+
+/* ===== Die Woche in 60 Sekunden (Story) ===== */
+.st-start{display:inline-flex;align-items:center;gap:9px;margin:4px 0 14px;min-height:42px;padding:0 16px 0 6px;border-radius:99px;border:1px solid #ff8fa366;background:linear-gradient(90deg,#ff2e5733,#ff2e5714);color:#fff;font:800 .9rem 'DM Sans',sans-serif;cursor:pointer}
+.st-start:hover{background:linear-gradient(90deg,#ff2e5755,#ff2e5726)}
+.st-start-play{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#ff2e57;color:#fff;font-size:.72rem;padding-left:2px}
+.st-start.frisch .st-start-play{animation:st-puls 2s ease-in-out infinite}
+@keyframes st-puls{0%,100%{box-shadow:0 0 0 0 #ff2e5799}50%{box-shadow:0 0 0 7px #ff2e5700}}
+.st-dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#0d0609;color:#fff;overflow:hidden}
+.st-dialog::backdrop{background:#0d0609f2}
+html.st-offen{overflow:hidden}
+.st-rahmen{position:relative;display:flex;flex-direction:column;width:100%;height:100%;height:100dvh;margin:0 auto;overflow:hidden;background:#14080e}
+@media(min-width:700px){.st-dialog{background:transparent}.st-rahmen{width:420px;height:min(860px,94vh);margin-top:max(3vh,calc((100vh - 860px)/2));border-radius:28px;box-shadow:0 40px 100px -30px #000}}
+.st-fortschritt{position:absolute;z-index:3;left:12px;right:12px;top:max(10px,env(safe-area-inset-top));display:flex;gap:4px}
+.st-fortschritt span{flex:1;height:3px;border-radius:3px;background:#ffffff38;overflow:hidden}
+.st-fortschritt i{display:block;height:100%;width:0;background:#fff}
+.st-fortschritt span.fertig i{width:100%}
+.st-fortschritt span.on i{animation:st-lauf var(--dauer) linear forwards}
+.st-fortschritt.pause span.on i{animation-play-state:paused}
+@keyframes st-lauf{from{width:0}to{width:100%}}
+@media(prefers-reduced-motion:reduce){.st-fortschritt span.on i{animation:none;width:100%}.st-start.frisch .st-start-play{animation:none}}
+.st-kopf{position:absolute;z-index:3;left:16px;right:8px;top:calc(max(10px,env(safe-area-inset-top)) + 10px);display:flex;align-items:center;justify-content:space-between}
+.st-titel{font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#ffffffb3}
+.st-zu{width:44px;height:44px;border:0;border-radius:50%;background:transparent;color:#fff;font-size:1.2rem;cursor:pointer}
+.st-buehne{flex:1;display:flex;flex-direction:column;justify-content:center;padding:84px 24px calc(28px + env(safe-area-inset-bottom));overflow-y:auto;user-select:none;-webkit-user-select:none;touch-action:pan-y;cursor:pointer;background:radial-gradient(120% 70% at 85% 0%,#ff2e5740,transparent 60%),linear-gradient(170deg,#2a0d18,#14080e 70%)}
+.st-buehne.st-satz,.st-buehne.st-fazit{background:radial-gradient(110% 70% at 0% 100%,#7a3fa055,transparent 60%),linear-gradient(170deg,#1d0e24,#14080e 75%)}
+.st-buehne.st-heiss.t1{background:radial-gradient(120% 70% at 85% 0%,#4b5aa866,transparent 60%),linear-gradient(170deg,#121634,#0d0a18 75%)}
+.st-buehne.st-heiss.t2{background:radial-gradient(120% 70% at 85% 0%,#c25a1266,transparent 60%),linear-gradient(170deg,#2a140a,#140b07 75%)}
+.st-buehne.st-heiss.t3{background:radial-gradient(120% 70% at 85% 0%,#1f6f8b66,transparent 60%),linear-gradient(170deg,#0b2128,#071214 75%)}
+.st-buehne.st-post{background:radial-gradient(120% 80% at 50% 110%,#2e7d4f55,transparent 60%),linear-gradient(170deg,#0f2118,#08120d 75%)}
+.st-inhalt{display:flex;flex-direction:column;gap:14px;animation:st-ein .35s ease-out}
+@keyframes st-ein{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.st-inhalt{animation:none}}
+.st-kicker{font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#ffb3c1}
+.st-inhalt h2{margin:0;font:800 1.75rem/1.15 Manrope,sans-serif;letter-spacing:-.02em;color:#fff;overflow-wrap:anywhere}
+.st-inhalt h2 em{font-style:normal;color:#ff8fa3}
+.st-inhalt h2.st-satz{font-size:1.5rem;line-height:1.25}
+.st-inhalt h2.st-hook{font-size:1.55rem;line-height:1.25}
+.st-lead{margin:0;font-size:1.05rem;line-height:1.45;color:#ffffffe0}
+.st-klein{margin:0;font-size:.95rem;line-height:1.45;color:#ffffffb8}
+.st-meta{font-size:.85rem;font-weight:700;color:#ffffffb3}
+.st-bars{display:grid;gap:10px;margin:6px 0}
+.st-bar{display:grid;grid-template-columns:76px 1fr 72px;align-items:center;gap:10px;font-size:.92rem;color:#ffffffc7}
+.st-bar b{text-align:right;color:#fff}
+.st-bar.lead{color:#fff;font-weight:800}
+.st-track{height:8px;border-radius:8px;background:#ffffff1f;overflow:hidden}
+.st-track i{display:block;height:100%;width:var(--w);border-radius:8px;background:#ffffff80}
+.st-bar.lead .st-track i{background:linear-gradient(90deg,#ff2e57,#ffb38a)}
+.st-bar small{font-size:.75rem}
+.st-bar .k-up{color:#7ee2a8}.st-bar .k-down{color:#ff8fa3}
+.st-liste{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:12px}
+.st-liste li{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border-radius:16px;background:#ffffff12}
+.st-liste .st-icon{font-size:1.3rem;line-height:1.3}
+.st-liste b{display:block;font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;color:#ffb3c1;margin-bottom:2px}
+.st-liste span{font-size:.95rem;line-height:1.4;color:#ffffffe6}
+.st-warum{padding:14px 16px;border-radius:16px;background:#ffffff14;border-left:3px solid #ff8fa3}
+.st-warum b{display:block;font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;color:#ffb3c1;margin-bottom:4px}
+.st-warum p{margin:0;font-size:1.02rem;line-height:1.45;color:#fff}
+.st-chip{align-self:flex-start;padding:5px 11px;border-radius:99px;background:#ffffff1f;font-size:.82rem;font-weight:700}
+.st-aktionen{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.st-btn{min-height:46px;padding:0 18px;border-radius:99px;border:0;background:#ff2e57;color:#fff;font:800 .95rem 'DM Sans',sans-serif;cursor:pointer}
+.st-btn.ghost{background:#ffffff1f;border:1px solid #ffffff38}
+.st-inhalt > .st-btn{align-self:flex-start}

@@ -362,6 +362,7 @@ function renderHome() {
   renderUebersicht();
   const sig = [liveFeeds.live?.checkedAt, liveFeeds.market?.checkedAt, uebersicht?.erstellt].join('|');
   if (sig !== pulseSig) { pulseSig = sig; renderPulse(); }
+  storyKnopf();
   renderNeu();
   renderDossiers();
   renderAusblick();
@@ -370,6 +371,146 @@ function renderHome() {
   select('home-alle-zahl').textContent = 'Alle ' + n + ' News ansehen' + (offen ? ' · ' + offen + ' ungelesen' : '');
   beobachteGelesen();
 }
+// ===== Die Woche in 60 Sekunden: Story aus dem Briefing (Kompass, Wichtigstes, Heiß gerade, Fazit, Post-Idee) =====
+const STORY_KEY = 'kira-story-gesehen', STORY_MS = 7500;
+let story = null;
+function storyFolien() {
+  const u = uebersicht;
+  if (!u) return [];
+  const folien = [];
+  const wann = d => { const n = tageSeit(d); return n <= 0 ? 'heute' : n === 1 ? 'gestern' : 'vor ' + n + ' Tagen'; };
+  if (kompassStand) {
+    const {weights, total, leader} = kompassStand, basis = kompassBasis();
+    const f = element('div',null,'st-inhalt');
+    const h = element('h2','Die Nadel zeigt auf '); h.append(element('em',leader.label));
+    f.append(element('span','🧭 Dein Kompass','st-kicker'),h);
+    if (u.kompass?.satz) f.append(element('p',u.kompass.satz,'st-lead'));
+    const bars = element('div',null,'st-bars');
+    for (const axis of axes) {
+      const share = Math.round(weights[axis.key] / total * 100);
+      const row = element('div',null,'st-bar' + (axis===leader ? ' lead' : ''));
+      const track = element('span',null,'st-track'), fill = element('i'); fill.style.setProperty('--w', share + '%'); track.append(fill);
+      const wert = element('b',share + ' %');
+      if (basis) { const d = Math.round(share - basis.anteile[axis.key]); if (Math.abs(d) >= 2) wert.append(element('small',(d > 0 ? ' ▲' : ' ▼') + Math.abs(d), d > 0 ? 'k-up' : 'k-down')); }
+      row.append(element('span',axis.short || axis.label),track,wert); bars.append(row);
+    }
+    f.append(bars);
+    const achse = u.kompass?.achsen?.[ACHS_NAME[leader.key]];
+    if (achse) f.append(element('p',achse,'st-klein'));
+    folien.push({ton:'kompass', el:f});
+  }
+  if (u.satz || u.kacheln?.length) {
+    const f = element('div',null,'st-inhalt');
+    f.append(element('span','⚡ Das Wichtigste','st-kicker'));
+    if (u.satz) f.append(element('h2',u.satz,'st-satz'));
+    const ul = element('ul',null,'st-liste');
+    for (const k of (u.kacheln || []).slice(0,3)) { const li = element('li'); li.append(element('span',k.icon,'st-icon')); const t = element('div'); t.append(element('b',k.thema),element('span',k.punkte[0])); li.append(t); ul.append(li); }
+    f.append(ul);
+    folien.push({ton:'satz', el:f});
+  }
+  const heiss = (u.heiss || []).slice(0,4);
+  heiss.forEach((x,i)=>{
+    const f = element('div',null,'st-inhalt');
+    f.append(element('span','🔥 Heiß gerade · ' + (i+1) + ' von ' + heiss.length,'st-kicker'));
+    f.append(element('span',[x.anbieter, wann(x.datum), x.typ].filter(Boolean).join(' · '),'st-meta'),element('h2',x.titel));
+    const w = element('div',null,'st-warum'); w.append(element('b','Was heißt das für dich?'),element('p',x.warum)); f.append(w);
+    const mehr = element('button','Ganze Meldung →','st-btn ghost'); mehr.type = 'button';
+    mehr.addEventListener('click',()=>{ storySchliessen(); openHot({provider:x.anbieter,date:x.datum,type:x.typ,title:x.titel,summary:x.text,impact:x.warum,url:x.url,hot:true}); });
+    f.append(mehr);
+    folien.push({ton:'heiss t' + (i % 4), el:f, url:x.url});
+  });
+  if (u.fazit) {
+    const f = element('div',null,'st-inhalt');
+    f.append(element('span','💡 Für dich diese Woche','st-kicker'),element('h2',u.fazit,'st-satz'));
+    folien.push({ton:'fazit', el:f});
+  }
+  const idee = u.neu?.linkedin?.[0];
+  const f = element('div',null,'st-inhalt');
+  if (idee) {
+    f.append(element('span','✍️ Dein Post dazu','st-kicker'),element('h2','„' + idee.hook.replace(/[„“"]/g,'') + '“','st-hook'));
+    if (idee.winkel) f.append(element('span',idee.winkel,'st-chip'));
+  } else f.append(element('span','✅ Fertig','st-kicker'),element('h2','Du bist auf dem neuesten Stand.','st-satz'));
+  const aktionen = element('div',null,'st-aktionen');
+  if (idee) {
+    const bau = element('button','📝 Post bauen','st-btn'); bau.type = 'button';
+    bau.addEventListener('click',()=>{ storySchliessen(); window.kiraLinkedIn?.setMode?.('bauen',false); if (window.kompassPrompts?.thema) window.kompassPrompts.thema(idee.titel); else location.hash = '#vertrieb'; });
+    aktionen.append(bau);
+  }
+  const nochmal = element('button','↺ Nochmal','st-btn ghost'); nochmal.type = 'button'; nochmal.addEventListener('click',()=>storyZeige(0));
+  const fertig = element('button','Fertig','st-btn ghost'); fertig.type = 'button'; fertig.addEventListener('click',storySchliessen);
+  aktionen.append(nochmal,fertig); f.append(aktionen);
+  folien.push({ton:'post', el:f, ende:true});
+  return folien;
+}
+function storyZeige(i) {
+  if (!story) return;
+  const n = story.folien.length;
+  if (i < 0) i = 0;
+  if (i >= n) { storySchliessen(); return; }
+  story.i = i;
+  const folie = story.folien[i];
+  story.buehne.className = 'st-buehne st-' + folie.ton;
+  story.buehne.replaceChildren(folie.el);
+  story.buehne.setAttribute('aria-label','Karte ' + (i+1) + ' von ' + n);
+  [...story.balken.children].forEach((b,j)=>{ b.className = j < i ? 'fertig' : j === i ? (folie.ende ? 'fertig' : 'on') : ''; });
+  story.balken.classList.remove('pause');
+  if (folie.url) markiereGelesen(folie.url);
+}
+function storySchliessen() { if (story?.dialog.open) story.dialog.close(); }
+function storyOeffnen() {
+  if (!uebersicht) return;
+  let dialog = select('story-dialog');
+  if (!dialog) {
+    dialog = element('dialog',null,'st-dialog'); dialog.id = 'story-dialog'; dialog.setAttribute('aria-label','Die Woche in 60 Sekunden');
+    const rahmen = element('div',null,'st-rahmen');
+    const balken = element('div',null,'st-fortschritt'); balken.style.setProperty('--dauer', STORY_MS + 'ms');
+    const kopf = element('div',null,'st-kopf');
+    const zu = element('button','✕','st-zu'); zu.type = 'button'; zu.setAttribute('aria-label','Schließen'); zu.addEventListener('click',storySchliessen);
+    kopf.append(element('span','KIRA · Die Woche in 60 Sekunden','st-titel'),zu);
+    const buehne = element('div',null,'st-buehne'); buehne.setAttribute('aria-live','polite');
+    rahmen.append(balken,kopf,buehne); dialog.append(rahmen); document.body.append(dialog);
+    story = {dialog, balken, buehne, folien:[], i:0};
+    // Weiter, wenn der Balken voll ist (CSS-Animation, kein Timer)
+    balken.addEventListener('animationend',()=>storyZeige(story.i + 1));
+    let druck = null;
+    buehne.addEventListener('pointerdown',e=>{ if (e.target.closest('button,a')) return; druck = {x:e.clientX, y:e.clientY, t:Date.now()}; balken.classList.add('pause'); });
+    buehne.addEventListener('pointercancel',()=>{ druck = null; balken.classList.remove('pause'); });
+    buehne.addEventListener('pointerup',e=>{
+      if (!druck) return;
+      const dx = e.clientX - druck.x, dy = e.clientY - druck.y, lang = Date.now() - druck.t > 350;
+      druck = null; balken.classList.remove('pause');
+      if (dy > 90 && Math.abs(dy) > Math.abs(dx)) { storySchliessen(); return; }
+      if (Math.abs(dx) > 50) { storyZeige(story.i + (dx < 0 ? 1 : -1)); return; }
+      if (lang) return; // Gedrückt halten = anhalten zum Lesen
+      const r = buehne.getBoundingClientRect();
+      storyZeige(story.i + (e.clientX - r.left < r.width * .3 ? -1 : 1));
+    });
+    dialog.addEventListener('keydown',e=>{ if (e.key === 'ArrowRight') storyZeige(story.i + 1); else if (e.key === 'ArrowLeft') storyZeige(story.i - 1); });
+    dialog.addEventListener('close',()=>{ story.buehne.replaceChildren(); document.documentElement.classList.remove('st-offen'); });
+  }
+  story.folien = storyFolien();
+  story.balken.replaceChildren(...story.folien.map(()=>{ const b = element('span'); b.append(element('i')); return b; }));
+  document.documentElement.classList.add('st-offen');
+  dialog.showModal();
+  storyZeige(0);
+  try { localStorage.setItem(STORY_KEY, uebersicht.erstellt); } catch {}
+  select('st-start')?.classList.remove('frisch');
+}
+function storyKnopf() {
+  let b = select('st-start');
+  if (!b) {
+    b = element('button',null,'st-start'); b.id = 'st-start'; b.type = 'button';
+    b.append(element('span','▶','st-start-play'),element('span','Die Woche in 60 Sekunden'));
+    b.addEventListener('click',storyOeffnen);
+    select('pulse-meta').after(b);
+  }
+  b.hidden = !uebersicht;
+  if (!uebersicht) return;
+  let gesehen = '';
+  try { gesehen = localStorage.getItem(STORY_KEY) || ''; } catch {}
+  b.classList.toggle('frisch', gesehen !== uebersicht.erstellt);
+}
+
 const geheZuTab = tab => { document.querySelector(`.tabs [data-tab="${tab}"]`)?.click(); window.scrollTo({top:0,behavior:'smooth'}); };
 function neueSkills() {
   const live = window.kompassSkills?.live?.();

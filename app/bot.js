@@ -4,6 +4,7 @@
 'use strict';
 const SEEN = 'kira-bot-gesehen';
 const KIRA_NEU = [
+  ['2026-12-09', '▶️', 'Die Woche in 60 Sekunden', 'Im Kompass: Story zum Durchtippen mit Kompass, dem Wichtigsten, Heiß gerade, Fazit und fertigem Post-Hook. Gedrückt halten zum Lesen.', 'radar'],
   ['2026-12-04', '🍏', 'Apple-Kalender', 'Geplante LinkedIn-Posts landen über die KIRA-Mac-App in iCloud: vier Kalender, eine Farbe je Status, auf allen Apple-Geräten.', 'vertrieb'],
   ['2026-12-04', '📅', 'LinkedIn-Kalender', 'Posts planen, verschieben, mit Claude einen 4-Wochen-Plan machen und Erinnerungen in den iPhone-Kalender schicken.', 'vertrieb'],
   ['2026-12-04', '💬', 'Flovo-Bot beantwortet Fragen', 'Unten rechts: Er kennt alles in KIRA, merkt fehlende Themen vor und zeigt dir hier, was neu ist.'],
