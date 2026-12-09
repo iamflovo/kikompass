@@ -44,7 +44,7 @@ export async function claude(anweisung, {post = fetch, modell = HAIKU, suche = 0
       headers:{'content-type':'application/json', 'x-api-key':key, 'anthropic-version':'2023-06-01'},
       body:JSON.stringify({model:modell, max_tokens, ...(tools ? {tools} : {}), messages:nachricht}),
     });
-    if (!res.ok) throw new Error('API ' + res.status);
+    if (!res.ok) { let grund = ''; try { grund = (await res.json())?.error?.message || ''; } catch {} throw new Error('API ' + res.status + (grund ? ': ' + grund.slice(0, 160) : '')); }
     const data = await res.json();
     antwort = (data.content || []).filter(b => b.type === 'text').map(b => b.text).join('\n');
     if (data.stop_reason !== 'pause_turn') break;
