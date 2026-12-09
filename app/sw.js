@@ -28,7 +28,7 @@ async function networkFirst(request) {
   const zeit = new Promise(resolve => setTimeout(() => resolve(null), warten));
   try {
     const schnell = await Promise.race([netz, zeit]);
-    if (schnell) return schnell;
+    if (schnell?.ok) return schnell; // Serverfehler (z. B. während eines Deploys): lieber die gespeicherte Fassung
   } catch {}
   netz.catch(() => {});
   return gespeichert;

@@ -2,6 +2,19 @@
 
 Neueste Einträge oben. Einträge, die älter als 30 Tage sind, werden zusammengefasst.
 
+## 2026-12-09
+**Geprüft:** Workflow-Läufe (15 grün) und Build-Log, 33 Tests, Build, alle Seiten und Radar-Tabs bei 390 × 844 und 1280 × 800 mit Beispieldaten (keine Fehler, keine Schleifen, kein Überlaufen), Klickwege (Kompass, Heiß-Karte, Neu-in-KIRA, Alle News, Suche, Begriffe-Dialog, LinkedIn „Post bauen“/„Mit Flovo-Bot“ nennt Skill flovo-bot).
+**Nicht geprüft:** Inhalte der Live-JSONs (WebFetch wieder ohne Freigabe). Laut Build-Log: 21/23 Live-Feeds, 12/13 Markt-Feeds, 9/9 Skill-Sammlungen.
+
+**Behoben** (Commit „KIRA-Pflege 9.12.“):
+- Kompass: Meldungspunkte lagen über den Richtungsnamen (z. B. „Modelle“ kaum lesbar). Namen jetzt obenauf mit dunklem Rand.
+- Service Worker: Antwortet der Server mit Fehler (z. B. während eines Deploys), zeigt die App die gespeicherte Fassung statt einer Fehlerseite.
+- Claude-Skills: Laden der Live-Liste bricht nach 10 s ab statt ewig zu warten.
+
+**Offen:** Geplante Läufe weiter nur alle 8 bis 13 Stunden (GitHub-Drosselung). 2 Live-Feeds und 1 Markt-Feed antworten nicht.
+
+**Next Level (vorgeschlagen, Antwort offen):** „Die Woche in 60 Sekunden“: Story-Modus wie bei Instagram, aus dem Briefing (Kompass, Heiß gerade, Fazit) 6 bis 8 Vollbild-Karten zum Durchtippen, letzte Karte mit fertigem LinkedIn-Hook.
+
 ## 2026-12-07
 **Geprüft:** Workflow-Läufe und Logs, 33 Tests, Build, alle Seiten und Radar-Tabs bei 390 × 844 und 1280 × 800 mit Beispieldaten (Abstürze, Schleifen, Überlaufen, Klickwege).
 **Nicht geprüft:** Inhalte der Live-JSONs (WebFetch ohne Freigabe, Build-Artefakt vom Netzwerk gesperrt).

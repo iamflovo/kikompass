@@ -189,7 +189,7 @@ function neuEntdeckt() {
 }
 async function loadLive() {
   try {
-    const res = await fetch('skills-live.json', {cache:'no-cache'});
+    const res = await fetch('skills-live.json', {cache:'no-cache', signal:AbortSignal.timeout(10000)});
     if (res.ok) live = await res.json();
   } catch {}
   document.dispatchEvent(new CustomEvent('kompass:skills'));

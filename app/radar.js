@@ -1132,12 +1132,6 @@ function renderPulse() {
     dial.append(svgNode('line',{x1:100+Math.sin(rad)*r1, y1:100-Math.cos(rad)*r1, x2:100+Math.sin(rad)*r2, y2:100-Math.cos(rad)*r2, class: major ? 'tick major' : mid ? 'tick mid' : 'tick'}));
   }
   for (const r of [30,52,74]) dial.append(svgNode('circle',{cx:100, cy:100, r, class:'ring'}));
-  for (const axis of axes) {
-    const rad = axis.angle * Math.PI / 180;
-    const label = svgNode('text',{x:100+Math.sin(rad)*68, y:100-Math.cos(rad)*68+3, class: axis===leader ? 'axis lead' : 'axis'});
-    label.textContent = axis.short || axis.label;
-    dial.append(label);
-  }
   // Jede Meldung als Punkt: Richtung = Thema, Abstand zur Mitte = Alter.
   recent.slice(0,90).forEach((item,index)=>{
     const axis = axisFor(item);
@@ -1148,6 +1142,13 @@ function renderPulse() {
     dot.style.animationDelay = (index * .13 % 2.4) + 's';
     dial.append(dot);
   });
+  // Beschriftung zuletzt, damit die Punkte sie nicht verdecken.
+  for (const axis of axes) {
+    const rad = axis.angle * Math.PI / 180;
+    const label = svgNode('text',{x:100+Math.sin(rad)*68, y:100-Math.cos(rad)*68+3, class: axis===leader ? 'axis lead' : 'axis'});
+    label.textContent = axis.short || axis.label;
+    dial.append(label);
+  }
 
   const needle = select('pulse-needle');
   requestAnimationFrame(()=>requestAnimationFrame(()=>{ needle.style.transform = `rotate(${angle}deg)`; }));

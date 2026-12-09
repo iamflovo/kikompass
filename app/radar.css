@@ -438,7 +438,7 @@ th { font-size:12px; text-transform:uppercase; letter-spacing:.06em; }
 .pulse-dial .tick.mid { stroke:#ffffff5c; }
 .pulse-dial .tick.major { stroke:#ff8fa3; stroke-width:1.6; }
 .pulse-dial .ring { fill:none; stroke:#ffffff12; stroke-dasharray:2 3; }
-.pulse-dial .axis { fill:#ffffff8c; font:700 7.5px 'DM Sans',sans-serif; letter-spacing:.06em; text-anchor:middle; text-transform:uppercase; }
+.pulse-dial .axis { paint-order:stroke; stroke:#14080e; stroke-width:2.4px; stroke-linejoin:round; fill:#ffffff8c; font:700 7.5px 'DM Sans',sans-serif; letter-spacing:.06em; text-anchor:middle; text-transform:uppercase; }
 .pulse-dial .axis.lead { fill:#ffd1da; }
 .pulse-dial .blip { fill:#ffc2cf; opacity:.75; }
 .pulse-dial .blip.hot { fill:#ff4d6d; opacity:1; filter:drop-shadow(0 0 3px #ff4d6d); animation:blip 2.4s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
