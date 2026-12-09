@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -30,6 +30,14 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      # Rohdaten in den Zweig „daten“ legen, damit Claude sie im Chat aufbereiten kann (ohne API-Guthaben)
+      - name: Daten für die Chat-Aufbereitung sichern
+        if: github.event_name != 'pull_request'
+        run: |
+          mkdir -p /tmp/daten && cp dist/site/radar-*.json /tmp/daten/ 2>/dev/null || true
+          cd /tmp/daten && git init -q -b daten && git add -A
+          git -c user.name=kira-bot -c user.email=kira-bot@users.noreply.github.com commit -qm "Daten $(date -u +%FT%TZ)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" daten
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

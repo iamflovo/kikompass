@@ -10,6 +10,7 @@ import {webSuche} from '../server/websuche.js';
 import {wochenUebersicht, sammle} from '../server/uebersicht.js';
 import {kurzErklaerungen, themenDossiers, modellRangliste, ausblick, freitagsPaket} from '../server/extras.js';
 import {erklaere} from '../server/erklaeren.js';
+import {chatDatei, mischeKurz, mischeDigest, mischeNeuer, mischeErklaert} from '../server/chat.js';
 
 const out = new URL('../dist/site/',import.meta.url);
 const app = new URL('../app/',import.meta.url);
@@ -34,15 +35,15 @@ for (const [scope,list] of [['live',sources],['market',marketSources]]) {
   await writeFile(new URL('radar-'+scope+'.json',out),JSON.stringify(data));
   console.log('radar-'+scope+'.json: '+data.items.length+' Meldungen, '+data.statuses.filter(s=>s.ok).length+'/'+data.statuses.length+' Feeds erreichbar');
 }
-const uebersicht = skipFeeds ? null : await wochenUebersicht(feeds.live, feeds.market);
+const uebersicht = skipFeeds ? null : mischeDigest(await wochenUebersicht(feeds.live, feeds.market), await chatDatei('digest.json'));
 await writeFile(new URL('radar-digest.json',out),JSON.stringify(uebersicht || {}));
-if (!skipFeeds) await writeFile(new URL('radar-erklaert.json',out),JSON.stringify(await erklaere(uebersicht)));
+if (!skipFeeds) await writeFile(new URL('radar-erklaert.json',out),JSON.stringify(mischeErklaert(await erklaere(uebersicht), await chatDatei('erklaert.json'))));
 if (!skipFeeds) {
   // Extras: jede Meldung kurz erklärt, Dossiers, Rangliste, Ausblick, Freitags-Paket (jeweils mit eigenem Takt)
   const liste = sammle(feeds.live, feeds.market);
   const extras = {
-    'radar-kurz.json':() => kurzErklaerungen(liste),
-    'radar-dossiers.json':() => themenDossiers(liste),
+    'radar-kurz.json':async () => mischeKurz(await kurzErklaerungen(liste), await chatDatei('kurz.json')),
+    'radar-dossiers.json':async () => mischeNeuer(await themenDossiers(liste), await chatDatei('dossiers.json')),
     'radar-rangliste.json':() => modellRangliste(),
     'radar-ausblick.json':() => ausblick(),
     'radar-wochenposts.json':() => freitagsPaket(uebersicht),
