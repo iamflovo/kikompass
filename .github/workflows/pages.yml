@@ -29,7 +29,7 @@ jobs:
       - run: npm run build:site
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # Kein ANTHROPIC_API_KEY mehr: Claude bereitet die Daten täglich im Chat auf (Ordner chat/), das spart API-Kosten.
       # Rohdaten in den Zweig „daten“ legen, damit Claude sie im Chat aufbereiten kann (ohne API-Guthaben)
       - name: Daten für die Chat-Aufbereitung sichern
         if: github.event_name != 'pull_request'

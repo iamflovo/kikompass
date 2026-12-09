@@ -44,9 +44,9 @@ if (!skipFeeds) {
   const extras = {
     'radar-kurz.json':async () => mischeKurz(await kurzErklaerungen(liste), await chatDatei('kurz.json')),
     'radar-dossiers.json':async () => mischeNeuer(await themenDossiers(liste), await chatDatei('dossiers.json')),
-    'radar-rangliste.json':() => modellRangliste(),
-    'radar-ausblick.json':() => ausblick(),
-    'radar-wochenposts.json':() => freitagsPaket(uebersicht),
+    'radar-rangliste.json':async () => mischeNeuer(await modellRangliste(), await chatDatei('rangliste.json')),
+    'radar-ausblick.json':async () => mischeNeuer(await ausblick(), await chatDatei('ausblick.json')),
+    'radar-wochenposts.json':async () => mischeNeuer(await freitagsPaket(uebersicht), await chatDatei('wochenposts.json')),
   };
   for (const [datei, fn] of Object.entries(extras)) {
     let daten = null;

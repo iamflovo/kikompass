@@ -62,11 +62,12 @@ export function verlaufMit(alt, k, jetzt = Date.now()) {
 
 export async function wochenUebersicht(live, market, {post = fetch, jetzt = Date.now(), vorherDaten} = {}) {
   const key = process.env.ANTHROPIC_API_KEY;
-  if (!key) return null;
   let vorher = vorherDaten;
   if (vorher === undefined) {
     try { const res = await fetch('https://iamflovo.github.io/kikompass/radar-digest.json', {signal:AbortSignal.timeout(8000)}); vorher = res.ok ? await res.json() : null; } catch { vorher = null; }
   }
+  // Ohne Schlüssel schreibt Claude das Briefing im Chat (chat/digest.json); bis dahin bleibt das letzte stehen
+  if (!key) return vorher?.kacheln?.length ? vorher : null;
   if (vorher?.erstellt && (vorher.kompass?.verlauf || vorherDaten) && jetzt - new Date(vorher.erstellt).getTime() < ABSTAND_STUNDEN * 36e5) return vorher;
   const liste = sammle(live, market, jetzt);
   if (liste.length < 5) return vorher || null;
