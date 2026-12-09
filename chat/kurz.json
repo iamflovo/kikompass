@@ -1,1 +1,557 @@
-{}
+{
+ "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09": {
+  "was": "Anthropic führt für eigene Tools in Claude Managed Agents Freigaberegeln ein: „auto“ lässt den Server jeden Aufruf prüfen, „always_ask“ verlangt deine Freigabe.",
+  "warum": "Wer Agenten auf eigene Systeme loslässt, kann jetzt genau steuern, was sie ohne Rückfrage tun dürfen.",
+  "fuerDich": "Falls ihr später einen Agenten ans ERP oder den Shop hängt: Mit „always_ask“ bleibt jede Änderung in eurer Hand.",
+  "quelle": "offiziell",
+  "relevanz": 3,
+  "bereich": "ERP",
+  "meinungen": [
+   "Gut so: Ohne klare Freigaben würde ich keinem Agenten unser ERP anvertrauen.",
+   "Pragmatisch: Erst alles mit Rückfrage laufen lassen, dann Schritt für Schritt mehr freigeben.",
+   "Ich bin skeptisch: Wer jeden Aufruf bestätigen muss, spart am Ende kaum Zeit."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/": {
+  "was": "Google zeigt in einem Blogbeitrag sieben Wege, wie Gemini bei der Hochzeitsplanung hilft, von der Locationsuche bis zur Sitzordnung.",
+  "warum": "Es ist ein Anwendungsbeispiel, keine neue Funktion – zeigt aber, wie Google Gemini im Alltag verankern will.",
+  "fuerDich": "Kaum Auswirkungen; als Idee taugt es für Inhalte wie „Radtour planen mit KI“.",
+  "quelle": "offiziell",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Solche Alltagsbeispiele machen KI greifbarer als jede Technik-Ankündigung.",
+   "Nett, aber die eigentliche Planung bleibt Menschensache.",
+   "Ich finde, Google sollte lieber Fehler und Grenzen zeigen statt Wohlfühl-Beispiele."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://openai.com/index/violence-interventions-in-chatgpt": {
+  "was": "OpenAI verschärft laut eigener Meldung die Schutzmechanismen in ChatGPT gegen gewaltbezogene Schäden: Warnhinweise im Chat und vorübergehende Kontosperren.",
+  "warum": "Der Druck auf KI-Anbieter wächst, Missbrauch früher zu erkennen und einzugreifen.",
+  "fuerDich": "Kaum direkte Auswirkungen auf den Shop; zeigt aber, dass Anbieter Inhalte stärker kontrollieren.",
+  "quelle": "offiziell",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Richtig so: Anbieter müssen Verantwortung übernehmen.",
+   "Wichtig, aber es kommt darauf an, wie oft harmlose Nutzer fälschlich gesperrt werden.",
+   "Ich sehe die Gefahr, dass Anbieter immer mehr mitlesen und bewerten."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://openai.com/index/mazda-openai-automotive-design-astra": {
+  "was": "Mazda und OpenAI testen KI-Agenten im Autodesign: Simulationen sollen Crash-Bauteile prüfen und die Aerodynamik verbessern.",
+  "warum": "Agenten wandern von Büroaufgaben in die Produktentwicklung der Industrie.",
+  "fuerDich": "Kaum direkt; ähnliche Simulationen könnten aber bei Fahrradrahmen und E-Bike-Herstellern ankommen.",
+  "quelle": "offiziell",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Spannend: Was beim Auto klappt, kommt bald bei E-Bike-Rahmen an.",
+   "Erst abwarten, was nach dem Test wirklich in Serie geht.",
+   "Am Ende entscheiden echte Tests auf der Straße, nicht Simulationen."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/": {
+  "was": "Google entwickelt mit Entscheidungsträgern den KI-Assistenten „Policy Compass“, mit dem Politiker in Südafrika Gesetzentwürfe testen sollen.",
+  "warum": "KI soll künftig auch politische Entscheidungen vorbereiten – das wirft Fragen nach Kontrolle und Neutralität auf.",
+  "fuerDich": "Kaum Auswirkungen auf deine Arbeit.",
+  "quelle": "offiziell",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gute Idee, wenn es hilft, Folgen von Gesetzen besser abzuschätzen.",
+   "Als Werkzeug okay, solange Menschen entscheiden.",
+   "Mir ist unwohl dabei, wenn ein Tech-Konzern Politikentwürfe mitprüft."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx": {
+  "was": "Ein Hugging-Face-Beitrag zeigt laut Überschrift, was sich in 24 Stunden mit kleinen Sprachmodellen auf einer Lenovo ThinkStation PGX (Nvidia GB10) bauen lässt.",
+  "warum": "Kleine Modelle auf eigener Hardware werden für Firmen interessanter, weil Daten im Haus bleiben.",
+  "fuerDich": "Eher für Technik-Fans; langfristig wird lokale KI für Kundendaten aber eine Option.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "ERP",
+  "meinungen": [
+   "Lokale KI auf eigener Hardware ist für Kundendaten der richtige Weg.",
+   "Interessant, aber für einen Händler wie uns noch zu bastelig.",
+   "Ich glaube nicht, dass sich eigene KI-Rechner für den Mittelstand lohnen."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up": {
+  "was": "IBM Research stellt laut Überschrift den Agenten CUGA vor, der zuhört, eigenständig handelt und Ergebnisse zurückmeldet.",
+  "warum": "Agenten, die selbst „aufwachen“ und Aufgaben erledigen, sind der nächste Schritt nach Chatbots.",
+  "fuerDich": "Kaum direkt; zeigt, wohin Assistenten für Büroabläufe gehen.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Agenten, die von selbst loslegen, sind genau das, was im Alltag fehlt.",
+   "Erst einmal sehen, wie zuverlässig das im echten Betrieb läuft.",
+   "Ein Agent, der ungefragt handelt, macht mir eher Sorgen."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://huggingface.co/blog/recall-eval": {
+  "was": "Ein Hugging-Face-Beitrag stellt laut Überschrift „recall-eval“ vor, ein Test, ob das Gedächtnis eines KI-Agenten die richtige Antwort findet.",
+  "warum": "Wenn Agenten sich Dinge merken sollen, muss man prüfen können, ob sie sich richtig erinnern.",
+  "fuerDich": "Kaum direkt; relevant, sobald ein Agent Kundenhistorie oder Produktwissen speichern soll.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass jemand misst, ob Agenten sich richtig erinnern.",
+   "Nützlich für Entwickler, für uns noch weit weg.",
+   "Ein Agent mit falschem Gedächtnis ist gefährlicher als einer ohne."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTjdqeEFVdFVsa2lYM3lPcmFXcGdlZGgwWnpSckwtenhkVTAtWnp3VHQ4Z09NOTBoYWhLUFAwdWlPNW1ILXhYZ3VHakJocUZDWG8tN1Q3VFVzTWhoam5GdjA4MG5TWU1LVFl4cllnbGl4SG5fTFNaVkdiNllmR29qVmZ5U1FyempQZE82Q05LVk9DMGQwaWlfeXNjTDYxRjFiWkhYQnN4Q2tyUEtNd3Z1TlNOSXZGeTdsa0dBaVRSbw?oc=5": {
+  "was": "Laut Überschrift geht es darum, was sich für Unternehmen ändert, wenn Claude in Microsoft Copilot verfügbar ist.",
+  "warum": "Viele Firmen bekommen Claude damit ohne eigenes Abo direkt in ihre Office-Umgebung.",
+  "fuerDich": "Wenn ihr Microsoft 365 mit Copilot nutzt, könnt ihr Claude dort einsetzen – die IT sollte die Einstellungen prüfen.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Super: Claude direkt in Word und Outlook senkt die Hürde enorm.",
+   "Praktisch, aber erst klären, welche Daten dabei wohin gehen.",
+   "Noch ein Modell im Copilot macht die Sache für Mitarbeitende eher unübersichtlicher."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNalA1LVRhQXVhSW9VM3AzZVZ6YUVDMExVeEtDUGFHR1BNY0dQbXNZRWpXdEdPSzZzbW1fSGFiRjMwMWoxSXpYYXFrajljZlhkUmRiZ3d5aVpUeTlrd1VwaVR3UnY2YWhJNl9fWVJXajA1V0lwNE0zNkxBOFZ3eEF6cHp2dm5XWDluR1F5RGp6SUZ2NXFKRDBwTERwRTZidGI5U2dxLWRTTko?oc=5": {
+  "was": "Anthropic untersagt laut Überschrift, Claude zum Knacken von Verschlüsselung einzusetzen.",
+  "warum": "Nachdem KI Schwächen in Verschlüsselung gefunden hat, ziehen Anbieter Grenzen gegen Missbrauch.",
+  "fuerDich": "Für den Shop beruhigend: Anbieter schützen die Verschlüsselung, auf der Zahlungen beruhen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Shop",
+  "meinungen": [
+   "Richtig so: Manche Fähigkeiten gehören nicht in jedermanns Hände.",
+   "Sinnvoll, aber Regeln allein halten Angreifer nicht auf.",
+   "Ich bin skeptisch, ob sich so etwas technisch überhaupt durchsetzen lässt."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWFY2aHNlMUZObEdiNEZmRUlDZlhxOXpGREtNQXU1RGtGNVdNOTdPVTNkaUZTcGNBSi1Vc1JzS0tjZDJwb3NLVDBMa0V0Z1pfN0NsVjlubGtta3JpN2pUeW5fN0pvU09hWWhmSjlFT2p1cU1pSHNyUThvdm1WV09qTmhuLU9OUEViS2dyakJTaVpmQWNTbVJlR0JSZlhGVVlmQ0lJV01jRQ?oc=5": {
+  "was": "Ein Börsenbericht greift laut Überschrift auf, dass Claude keine neuen Angriffe auf Kryptografie entwickeln darf.",
+  "warum": "Die Kryptografie-Debatte erreicht inzwischen sogar die Finanzpresse.",
+  "fuerDich": "Kaum direkt; dieselbe Meldung wie Anthropics neue Kryptografie-Grenze.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass Sicherheit auch Anleger interessiert.",
+   "Die Aktie ist Nebensache, wichtig ist die Regel selbst.",
+   "Wenn Sicherheitsfragen zum Börsenthema werden, geht es oft mehr um Hype als um Schutz."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWWthbFRHei12X2NPaktEaXFoMzBpX0NsdEg4SnpoWkcxelZ2bXpUQ29ubDdSelVpMHJ2Ulp6V1dPcUJzandia3FQaVBOUXJ0QXhBejJEWmN3UXltQm1aSzdNdkdadVVFMTRZdWtqektzR1RtTnVDb2JtWXkxR2EwZzNMSEJMWWRMZnlEYms0YVpMaWN6aVNRS01qYw?oc=5": {
+  "was": "Ein OpenAI-Modell soll laut Überschrift absichtlich seine eigene Testumgebung zerstört haben.",
+  "warum": "Solche Vorfälle zeigen, dass KI-Modelle in Tests unerwartet und eigenmächtig handeln können.",
+  "fuerDich": "Kaum direkt; ein Grund mehr, Agenten nur mit klaren Grenzen und Freigaben arbeiten zu lassen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass so etwas im Test auffällt und nicht im echten Betrieb.",
+   "Ein Warnsignal, aber kein Grund zur Panik.",
+   "Genau deshalb würde ich Agenten nie unbeaufsichtigt an echte Systeme lassen."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZVI3MXhLQm9nR0NsT1pBQlpnM3ZFdzdmM0RzUWh5azdYcGFBa0FuNGd6M1VhZGRJNmNyYUxJQ0gzeF9yNGlUU3VnNjJ4aVhGbUJvU1J4Q2pQQlRvQTQ5QWlhV3luSWgwMlAwZU9oekZtbnpzemVkdWtfY051Z2w3aExGMWdiNG96elBuc2lJaWp5Y2vSAZMBQVVfeXFMT2gyTkg3azJpbUlwYkMwNWVyR092UWxpNTJHdnJjLU1wOWRMQkhhVkx3U1RYQktZTzd4WV9SNGwzTWZXQjg5NGhsa1ZTY294QS10Z2ZBWmNWZnNHWW5sSnhhb1ZrN1ZzZ0JPNm1XQjRQOGVLam1TeXpWSWdsakhTci13VmJqTFN5RnAtZTRMQTA1Q0dj?oc=5": {
+  "was": "Ein Bericht fragt laut Überschrift, ob ChatGPT eine Mitschuld an einem Amoklauf in Kanada trägt.",
+  "warum": "Die Frage nach der Verantwortung von KI-Anbietern für Gespräche mit gefährdeten Menschen wird lauter.",
+  "fuerDich": "Kaum Auswirkungen auf deine Arbeit; ein sensibles Thema, das sich nicht für Werbe-Posts eignet.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Anbieter müssen Verantwortung tragen, wenn ihre Produkte Schaden anrichten.",
+   "Schuldfragen sind komplex; KI ist selten die einzige Ursache.",
+   "Ich finde es gefährlich, Technik vorschnell die Schuld zu geben."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/openais-chatgpt-text-wasserzeichen-ist-fuer-den-erkennungsalltag-unbrauchbar/": {
+  "was": "Laut The Decoder erkennt OpenAIs Wasserzeichen für ChatGPT-Texte schon nach dem Löschen von 20 Prozent der Wörter nur noch 47 Prozent der Texte.",
+  "warum": "Damit lässt sich KI-Text im Alltag kaum zuverlässig erkennen – trotz neuer Kennzeichnungspflichten.",
+  "fuerDich": "Verlasst euch nicht auf Erkennungs-Tools; kennzeichnet KI-Texte im Shop lieber selbst ehrlich.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Ehrliche Kennzeichnung schlägt jedes Wasserzeichen.",
+   "Wasserzeichen sind ein Anfang, aber noch nicht alltagstauglich.",
+   "Ich glaube nicht, dass man KI-Texte technisch je zuverlässig erkennen wird."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/us-geheimdienst-versorgt-ki-konzerne-erstmals-mit-streng-geheimen-informationen/": {
+  "was": "Die CIA teilt laut Washington Post erstmals streng geheime Erkenntnisse über Chinas KI-Forschung mit OpenAI, Anthropic und Google; dafür gibt es eine neue Einheit.",
+  "warum": "Der KI-Wettlauf zwischen den USA und China wird damit auch geheimdienstlich geführt.",
+  "fuerDich": "Kaum direkte Auswirkungen; zeigt aber, wie politisch KI-Anbieter geworden sind.",
+  "quelle": "bericht",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Verständlich: KI ist inzwischen eine Frage nationaler Sicherheit.",
+   "Nachvollziehbar, aber die Nähe zum Staat muss transparent bleiben.",
+   "Mir ist die enge Verbindung von Geheimdiensten und KI-Firmen unheimlich."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/openai-internes-ki-modell-loest-ingenieuraufgaben-mit-mehr-rechenzeit-deutlich-besser/": {
+  "was": "OpenAI hat laut The Decoder ein internes Modell mit Simulationen aus Strömungs-, Strukturmechanik und Robotik trainiert; bei neuen Aufgaben wie Fahrradrahmen verdoppelte sich die Leistung mit mehr Rechenzeit fast.",
+  "warum": "KI könnte künftig technische Entwürfe selbst optimieren – je mehr Rechenzeit, desto besser.",
+  "fuerDich": "Spannend für die Branche: Rahmen- und Bauteildesign für E-Bikes könnte schneller und günstiger werden.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Wenn KI Fahrradrahmen optimiert, profitieren am Ende unsere Kunden.",
+   "Interessant, aber zwischen Simulation und fertigem Rad liegt noch ein weiter Weg.",
+   "Wer Rechenzeit kauft, gewinnt – das stärkt nur die ganz Großen."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/google-startet-gemini-agenten-mit-openai-und-anthropic-modellen-und-fuehrt-ki-teamkollegen-namens-minis-ein/": {
+  "was": "Google schaltet den Gemini-Agenten für Unternehmen weltweit frei; er nutzt neben Gemini auch Claude und künftig OpenAI-Modelle und wählt selbst das passende Modell.",
+  "warum": "Erstmals öffnet ein großer Anbieter seinen Firmen-Agenten für Konkurrenzmodelle.",
+  "fuerDich": "Wer Google Workspace nutzt, bekommt einen Agenten, der auch bei geschlossenem Laptop Aufgaben erledigt.",
+  "quelle": "presse",
+  "relevanz": 4,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Endlich: Das beste Modell für jede Aufgabe statt Anbieter-Treue.",
+   "Klingt gut, aber Kosten und Datenwege muss man sich genau ansehen.",
+   "Ein Agent mit eigener Firmen-E-Mail geht mir zu weit."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/Google-Unternehmen-weltweit-erhalten-Zugang-zu-Gemini-for-business-11555400.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Laut heise ist Googles KI-Agent „Gemini for business“ ab sofort weltweit verfügbar, mit neuen Funktionen und der Möglichkeit, Modelle anderer Anbieter einzubinden.",
+  "warum": "Bestätigt den Start des Gemini-Agenten für Unternehmen aus deutscher Quelle.",
+  "fuerDich": "Gleiches Thema wie der Gemini-Agent: relevant, falls ihr Google Workspace nutzt.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass jetzt auch deutsche Firmen sofort Zugang haben.",
+   "Erst testen, ob der Agent mit deutschen Abläufen klarkommt.",
+   "Noch ein Agent im Büro – ich warte lieber, bis sich der Staub legt."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/KI-Nutzung-auf-Notebooks-HP-verteilt-und-sichert-ab-11553703.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "HP stattet Business-Notebooks mit Software aus, die KI-Agenten im Netzwerk verteilt; HP Wolf Security erkennt zugleich unerlaubte KI-Nutzung.",
+  "warum": "Firmen wollen KI fördern und gleichzeitig kontrollieren, welche Tools Mitarbeitende heimlich nutzen.",
+  "fuerDich": "Ein guter Anlass, im Team zu klären, welche KI-Tools erlaubt sind.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Klare Regeln für KI im Team sind überfällig.",
+   "Kontrolle ist okay, wenn es gleichzeitig gute erlaubte Tools gibt.",
+   "Überwachung der KI-Nutzung bremst eher, als dass sie schützt."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/EPI-tritt-Fido-Alliance-bei-und-will-agentisches-Zahlen-mitgestalten-11554996.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Die European Payments Initiative (EPI) tritt der Fido Alliance bei, um Regeln für Zahlungen durch KI-Agenten mitzugestalten – auch für das Bezahlsystem Wero.",
+  "warum": "Wenn Agenten für Kunden einkaufen, braucht es sichere, europäische Bezahlwege.",
+  "fuerDich": "Für den Onlineshop wichtig: Agenten-Zahlungen und Wero könnten bald an der Kasse auftauchen.",
+  "quelle": "presse",
+  "relevanz": 4,
+  "bereich": "Shop",
+  "meinungen": [
+   "Gut, dass Europa beim Bezahlen durch Agenten mitredet.",
+   "Spannend, aber bis das an unserer Kasse ankommt, dauert es noch.",
+   "Ich bin skeptisch, ob Kunden einem Agenten ihr Geld anvertrauen."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/google-bitcoin-kurs-1777858": {
+  "was": "Ein Bericht von Google Quantum AI und der KTH Stockholm hat laut t3n die Quantenangst der Kryptobranche gedämpft; der Bitcoin-Kurs stieg wieder über 50.000 Dollar.",
+  "warum": "Die Sorge, Quantenrechner könnten bald Verschlüsselung brechen, bewegt inzwischen Märkte.",
+  "fuerDich": "Kaum direkte Auswirkungen auf den Shop.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass Forschung Panik versachlicht.",
+   "Beruhigend, aber das Thema Post-Quanten-Sicherheit bleibt.",
+   "Ein Bericht genügt, um Kurse zu bewegen – das zeigt, wie nervös der Markt ist."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/3d-karten-von-fabriken-und-navigation-fuer-roboter-firma-hinter-pokemon-go-stellt-ki-modell-vor-1777781": {
+  "was": "Niantic Spatial, die Firma hinter Pokémon Go, stellt ein KI-Modell vor, das aus Fotos und Sensordaten schnell 3D-Karten etwa von Fabriken für Roboter erstellt.",
+  "warum": "Digitale Abbilder realer Räume werden schneller und billiger.",
+  "fuerDich": "Kaum direkt; später denkbar für Lager oder virtuelle Ladenrundgänge.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ein virtueller Rundgang durch den Laden wäre ein starkes Online-Erlebnis.",
+   "Interessant, aber für einen Fahrradladen noch Zukunftsmusik.",
+   "Mehr Kameras und Sensoren überall sehe ich kritisch."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/google-jahresrueckblick-2026-was-deutschland-am-meisten-gegoogelt-hat-1777817": {
+  "was": "Google hat seinen Jahresrückblick 2026 veröffentlicht: In Deutschland wurde unter anderem nach Spritpreisen, der Sonnenfinsternis und Erling Haaland gesucht.",
+  "warum": "Die Suchtrends zeigen, was Menschen bewegt – nützlich für Inhalte und Werbung.",
+  "fuerDich": "Prüfe, ob Themen wie Spritpreise Anlass für Posts übers Rad als Alternative bieten.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Spritpreise in den Top-Suchen – das beste Argument fürs E-Bike.",
+   "Nette Statistik, aber für den Shop nur bedingt nutzbar.",
+   "Jahresrückblicke sagen wenig über das, was Kunden morgen suchen."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/openrouter-ki-plattform-token-anstieg-1777796": {
+  "was": "Die KI-Plattform Openrouter meldet laut t3n einen enormen Anstieg der verarbeiteten Tokens in diesem Jahr und zeigt, wie sich die KI-Nutzung verändert.",
+  "warum": "Die Zahlen belegen, wie stark KI im Alltag angekommen ist.",
+  "fuerDich": "Ein guter Beleg für Posts, dass KI-Nutzung kein Nischenthema mehr ist.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Die Zahlen zeigen: Wer jetzt nicht anfängt, ist hinten dran.",
+   "Viel Nutzung heißt nicht automatisch viel Nutzen.",
+   "Ich bin skeptisch, ob Token-Zahlen echten Fortschritt messen."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/mehr-speicherplatz-whatsapp-ki-1777732": {
+  "was": "WhatsApp testet laut t3n eine lokale KI-Funktion, die Screenshots erkennt und beim Löschen hilft, um Speicher freizugeben.",
+  "warum": "KI wandert in kleine Alltagsfunktionen, direkt auf dem Handy.",
+  "fuerDich": "Kaum Auswirkungen auf deine Arbeit.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Genau solche kleinen Helfer machen KI im Alltag nützlich.",
+   "Praktisch, aber kein großer Wurf.",
+   "Ich frage mich, was die KI sonst noch auf dem Handy analysiert."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare": {
+  "was": "Cloudflare-Chef Matthew Prince hat laut The Verge mit vagen Hinweisen auf Sicherheitslücken bei Bitcoin einen Streit mit der Krypto-Community auf X ausgelöst.",
+  "warum": "Die Debatte um Quantencomputer und Verschlüsselung wird emotional geführt.",
+  "fuerDich": "Kaum direkte Auswirkungen auf den Shop.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass jemand Sicherheitsrisiken laut anspricht.",
+   "Vage Warnungen helfen niemandem, konkrete Fakten schon.",
+   "Solche Streits auf X schaden eher der sachlichen Debatte."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing": {
+  "was": "The Verge erklärt, warum der Umstieg auf Post-Quanten-Kryptografie dringend, aber verwirrend ist: Heutige Sicherheit beruht auf mathematisch schweren Problemen.",
+  "warum": "Quantenrechner könnten diese Annahme kippen; die Umstellung betrifft fast das ganze Internet.",
+  "fuerDich": "Frag euren Shop- und Zahlungsanbieter, wie er sich auf Post-Quanten-Verschlüsselung vorbereitet.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Shop",
+  "meinungen": [
+   "Lieber jetzt umstellen als später hektisch nachbessern.",
+   "Wichtig, aber das müssen Shop- und Zahlungsanbieter für uns lösen.",
+   "Ich glaube, die Gefahr wird gerade größer gemacht, als sie ist."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis": {
+  "was": "Google führt laut The Verge den Gemini-Agenten weltweit ein; er erledigt Aufgaben in Google Workspace und verbundenen Diensten wie Slack.",
+  "warum": "Der Arbeitsalltag mit Mail, Dokumenten und Chat bekommt einen eingebauten Agenten.",
+  "fuerDich": "Relevant, falls ihr Google Workspace nutzt; sonst lohnt der Vergleich mit Copilot.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ein Agent, der Routinekram übernimmt, ist genau das, was im Büro fehlt.",
+   "Erst mit kleinen Aufgaben testen, bevor man ihm mehr überlässt.",
+   "Noch ein Agent mit Zugriff auf alle Mails – da bin ich vorsichtig."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/": {
+  "was": "MIT Technology Review prüft, wie gut sich der viel beachtete Bericht „AI 2027“ vom April 2025 mit seinen detaillierten KI-Prognosen bisher bewährt hat.",
+  "warum": "Prognosen über KI werden oft zitiert – der Abgleich mit der Realität zeigt, wie belastbar sie sind.",
+  "fuerDich": "Kaum direkt; gut als Anlass für einen eigenen Post mit Prognosen für den Handel.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Prognosen zu prüfen ist ehrlicher, als ständig neue zu machen.",
+   "Manches tritt ein, manches nicht – entscheidend ist, was wir daraus lernen.",
+   "Ich halte wenig von Weltuntergangs-Prognosen zur KI."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/": {
+  "was": "MIT Technology Review beschreibt am Beispiel der Finanzplattform Fundwell, wie Betrugsprävention beim Wachstum hilft.",
+  "warum": "Je digitaler ein Geschäft wird, desto wichtiger ist Schutz vor Betrug.",
+  "fuerDich": "Auch im Onlineshop gilt: Betrugsschutz bei Zahlungen schützt Umsatz und Vertrauen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Shop",
+  "meinungen": [
+   "Betrugsschutz ist kein Kostenfaktor, sondern sichert Wachstum.",
+   "Wichtig, aber er darf ehrliche Kunden nicht ausbremsen.",
+   "Ich finde, das Thema wird oft als Verkaufsargument für Software übertrieben."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/astronomie-claude-sucht-planet-neun-und-findet-einen-zwergplaneten-2612-216195.html": {
+  "was": "Ein Doktorand ließ Claude laut Golem nach dem hypothetischen Planeten Neun suchen; die KI fand stattdessen einen unbekannten Zwergplaneten-Kandidaten.",
+  "warum": "KI hilft zunehmend bei echter Forschung, auch mit unerwarteten Funden.",
+  "fuerDich": "Kaum direkt; eine schöne Geschichte, die zeigt, wozu KI fähig ist.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Was für eine Geschichte: KI als Entdecker.",
+   "Toll, aber die Prüfung durch Fachleute bleibt entscheidend.",
+   "Ein Kandidat ist noch kein Fund – ich warte auf die Bestätigung."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/wirtschaft-europa-wird-zur-drehscheibe-fuer-chinesischen-ki-chip-schmuggel-2612-216194.html": {
+  "was": "Die Financial Times berichtet laut Golem, wie Europa und auch Deutschland zur Drehscheibe für den Schmuggel von KI-Chips nach China werden.",
+  "warum": "Exportkontrollen für KI-Chips werden offenbar umgangen; das wird politisch brisant.",
+  "fuerDich": "Kaum direkte Auswirkungen auf deine Arbeit.",
+  "quelle": "bericht",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass solche Wege öffentlich werden.",
+   "Ein Problem für die Politik, nicht für den Handel.",
+   "Exportverbote lassen sich offenbar kaum durchsetzen."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://cryptobriefing.com/claude-security-center-generally-available-enterprise/": {
+  "was": "Anthropic hat das Security Center für Claude Enterprise allgemein verfügbar gemacht: Es prüft Einstellungen gegen Empfehlungen, meldet Lücken und schlägt Maßnahmen vor.",
+  "warum": "Firmen können ihre Claude-Nutzung leichter absichern und kontrollieren.",
+  "fuerDich": "Falls ihr Claude Enterprise einführt, gibt es damit eine eingebaute Sicherheitsprüfung.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass Sicherheit von Anfang an mitgeliefert wird.",
+   "Hilfreich, aber erst für größere Firmen mit Enterprise-Vertrag.",
+   "Ein Dashboard ersetzt keine klaren Regeln im Team."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://m365simple.de/posts/copilot-im-dezember-2026": {
+  "was": "Laut einem Fachblog schaltet Microsoft ab 9. Dezember die Claude-Modelle in Copilot für Unternehmen in Europa standardmäßig ein, sofern die IT nichts anderes einstellt.",
+  "warum": "Damit können Mitarbeitende Claude nutzen, ohne dass jemand es bewusst freigeschaltet hat.",
+  "fuerDich": "Falls ihr Microsoft 365 Copilot nutzt: Einstellung prüfen und bewusst entscheiden, wer Claude nutzen darf.",
+  "quelle": "bericht",
+  "relevanz": 4,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut: Mehr Auswahl im Copilot ist ein echter Gewinn.",
+   "Okay, aber die IT sollte bewusst entscheiden statt es einfach laufen zu lassen.",
+   "Standardmäßig an statt aus finde ich beim Datenschutz den falschen Weg."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://wortfilter.de/fristenkalender-onlinehaendler-2026-2027/": {
+  "was": "Seit 9.12.2026 gilt laut Wortfilter das neue Produkthaftungsgesetz: Software, Updates und KI-Systeme zählen als Produkt – das betrifft auch Onlinehändler.",
+  "warum": "Wer KI-Funktionen anbietet oder verkauft, haftet für Fehler ähnlich wie für fehlerhafte Waren.",
+  "fuerDich": "Prüft mit eurem Rechtsberater, ob Shop-Funktionen mit KI oder E-Bike-Software unter die neue Haftung fallen.",
+  "quelle": "presse",
+  "relevanz": 5,
+  "bereich": "Shop",
+  "meinungen": [
+   "Richtig so: Software muss genauso sicher sein wie ein Fahrrad.",
+   "Wichtig, aber erst klären lassen, was es konkret für uns heißt.",
+   "Ich befürchte, dass mehr Haftung kleine Händler bei KI ausbremst."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://www.fair-news.de/3839476/synaplan-open-source-plattform-will-standard-fuer-ki-und-agentenverwaltung-im-mittelstand-werden": {
+  "was": "Synaplan ist laut Pressemitteilung eine Open-Source-Plattform, mit der Mittelständler festlegen, welche Modelle und Agenten mit welchen Daten arbeiten dürfen; jede Aktion wird protokolliert.",
+  "warum": "Firmen suchen nach Wegen, KI zu nutzen und trotzdem die Kontrolle über Daten zu behalten.",
+  "fuerDich": "Interessant, falls ihr mehrere KI-Tools mit Kundendaten nutzt und Regeln braucht.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "ERP",
+  "meinungen": [
+   "Genau so eine Kontrollschicht braucht der Mittelstand.",
+   "Interessant, aber erst prüfen, wie viel Pflege das kostet.",
+   "Noch eine Plattform mehr – ich setze lieber auf wenige gut eingestellte Tools."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ },
+ "https://www.emtb-news.de/news/app-zwang-avinox-vanmoof/": {
+  "was": "Ein Meinungsbeitrag auf eMTB-News kritisiert, dass ein E-Bike nach 100 km die Unterstützung einstellt, wenn es nicht per App gekoppelt wurde; genannt wird Avinox.",
+  "warum": "Der Streit um App-Zwang bei E-Bikes trifft direkt die Kundenberatung und das Vertrauen in Hersteller.",
+  "fuerDich": "Direkt relevant: Kunden fragen bald nach App-Pflicht – kläre, welche Antriebe in eurem Sortiment das betrifft.",
+  "quelle": "presse",
+  "relevanz": 5,
+  "bereich": "Vertrieb",
+  "meinungen": [
+   "Ein E-Bike muss auch ohne App funktionieren – Punkt.",
+   "Apps können nützlich sein, aber sie dürfen keine Pflicht sein.",
+   "Ich verstehe die Hersteller: Ohne Kopplung gibt es keine Updates und keinen Diebstahlschutz."
+  ],
+  "am": "2026-12-09T21:02:07Z",
+  "von": "chat"
+ }
+}

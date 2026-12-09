@@ -1,0 +1,257 @@
+{
+ "erstellt": "2026-12-09T21:03:01Z",
+ "news": {
+  "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09": {
+   "titel": "Claude Managed Agents: Berechtigungsregeln für eigene Tools",
+   "kurz": "Anthropic gibt Firmen mehr Kontrolle darüber, was ihre Claude-Agenten mit eigenen Werkzeugen tun dürfen.",
+   "worum": "Für eigene Tools in Claude Managed Agents gibt es jetzt Freigaberegeln: Bei „auto“ prüft der Server jeden Aufruf, bei „always_ask“ muss ein Mensch jeden Aufruf freigeben. Die eigene Anwendung führt nur erlaubte Aufrufe aus. Dazu kommen eine IP-Allowlist, die sich per Admin API lesen und ersetzen lässt (Beta), und „Async Tools“: Langsame Werkzeuge melden erst „läuft“ und liefern das Ergebnis später.",
+   "hintergrund": "Managed Agents sind Anthropics Angebot, Agenten auf Anthropics Servern laufen zu lassen. Je mehr Firmen Agenten an eigene Systeme anbinden, desto wichtiger wird die Frage, was ein Agent ohne Rückfrage tun darf.",
+   "wichtig": "Freigaberegeln sind die Grundlage dafür, Agenten überhaupt an echte Firmendaten zu lassen. Ohne sie bleibt jede Anbindung ans ERP oder an den Shop ein Risiko.",
+   "fuerDich": [
+    "Wenn ihr später einen Agenten an ERP oder Shop anbindet: zuerst alles auf „always_ask“ stellen.",
+    "Mit Async Tools kann ein Agent auch langsame Abfragen, etwa Lagerbestand aus dem ERP, sauber abwarten.",
+    "Für den Start reicht das Wissen, dass es diese Stellschrauben gibt – bauen muss das ein Entwickler."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Agent",
+     "erklaerung": "Eine KI, die selbst Schritte ausführt und Werkzeuge benutzt, statt nur zu antworten."
+    },
+    {
+     "begriff": "IP-Allowlist",
+     "erklaerung": "Liste der Internet-Adressen, von denen aus der Zugriff erlaubt ist."
+    }
+   ],
+   "offen": "Wie die Regeln im Alltag zu bedienen sind, zeigt erst die Praxis.",
+   "quellen": [
+    {
+     "titel": "Claude Release Notes",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09"
+    }
+   ],
+   "erstellt": "2026-12-09T21:03:01Z",
+   "von": "chat"
+  },
+  "https://the-decoder.de/google-startet-gemini-agenten-mit-openai-und-anthropic-modellen-und-fuehrt-ki-teamkollegen-namens-minis-ein/": {
+   "titel": "Google startet Gemini-Agenten mit OpenAI- und Anthropic-Modellen und führt KI-Teamkollegen namens \"Minis\" ein",
+   "kurz": "Googles Firmen-Agent Gemini ist weltweit verfügbar und nutzt neben Gemini auch Claude und künftig OpenAI-Modelle.",
+   "worum": "Der Gemini-Agent für Unternehmen wählt für jede Aufgabe selbst das passende Modell, auch von der Konkurrenz. Er arbeitet mehrstufig in der Cloud weiter, selbst wenn der Laptop zu ist. Neu sind „Minis“: spezialisierte KI-Teamkollegen mit eigener Firmen-E-Mail-Adresse.",
+   "hintergrund": "Bisher setzte jeder große Anbieter vor allem auf die eigenen Modelle. Microsoft hatte Claude bereits in Copilot aufgenommen; Google zieht jetzt nach und geht mit dem automatischen Modellwechsel noch weiter.",
+   "wichtig": "Der Wettbewerb verlagert sich vom besten Modell zur besten Arbeitsumgebung. Für Firmen heißt das: weniger Bindung an einen Modellanbieter.",
+   "fuerDich": [
+    "Nutzt ihr Google Workspace, lohnt ein Test mit kleinen Aufgaben wie Mails sortieren oder Berichte vorbereiten.",
+    "Vorher klären, welche Daten der Agent sehen darf, besonders bei Kundendaten.",
+    "KI-Kollegen mit eigener E-Mail werfen Fragen auf: Wer haftet, wer antwortet Kunden?"
+   ],
+   "begriffe": [
+    {
+     "begriff": "Minis",
+     "erklaerung": "Googles Name für spezialisierte KI-Assistenten, die wie Teammitglieder Aufgaben übernehmen."
+    }
+   ],
+   "offen": "Ab wann OpenAI-Modelle dazukommen und was das kostet, steht in der Meldung nicht.",
+   "quellen": [
+    {
+     "titel": "The Decoder",
+     "url": "https://the-decoder.de/google-startet-gemini-agenten-mit-openai-und-anthropic-modellen-und-fuehrt-ki-teamkollegen-namens-minis-ein/"
+    }
+   ],
+   "erstellt": "2026-12-09T21:03:01Z",
+   "von": "chat"
+  },
+  "https://the-decoder.de/openai-internes-ki-modell-loest-ingenieuraufgaben-mit-mehr-rechenzeit-deutlich-besser/": {
+   "titel": "OpenAI: Internes KI-Modell löst Ingenieuraufgaben mit mehr Rechenzeit deutlich besser",
+   "kurz": "OpenAI hat ein internes Modell auf technische Simulationen trainiert, und es optimiert Entwürfe wie Fahrradrahmen deutlich besser, wenn es mehr Rechenzeit bekommt.",
+   "worum": "Das Modell lernte mit Aufgaben aus Strömungsmechanik, Strukturmechanik und Robotik, technische Entwürfe selbst zu verbessern. Bei Aufgaben, die es vorher nicht kannte, etwa Luftwiderstand, Fahrradrahmen oder Roboterhände, verdoppelte sich die Leistung mit mehr Rechenzeit nahezu.",
+   "hintergrund": "Bisher galt: Ein Modell wird vor allem durch mehr Training besser. Hier zeigt OpenAI, dass auch mehr Rechenzeit beim Lösen, also längeres Nachdenken, große Sprünge bringt.",
+   "wichtig": "OpenAI sieht darin die Grundlage für Fähigkeiten der nächsten Modellgeneration. KI könnte damit in die Produktentwicklung der Industrie einziehen.",
+   "fuerDich": [
+    "Für die Branche spannend: Rahmen, Bauteile und Aerodynamik von E-Bikes könnten künftig mit KI optimiert werden.",
+    "Ein guter Aufhänger für einen Post über KI in der Fahrradentwicklung.",
+    "Für den Shop selbst ändert sich vorerst nichts."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Rechenzeit",
+     "erklaerung": "Wie lange und mit wie viel Rechenleistung ein Modell an einer Aufgabe arbeiten darf."
+    }
+   ],
+   "offen": "Das Modell ist intern; ob und wann es verfügbar wird, ist offen.",
+   "quellen": [
+    {
+     "titel": "The Decoder",
+     "url": "https://the-decoder.de/openai-internes-ki-modell-loest-ingenieuraufgaben-mit-mehr-rechenzeit-deutlich-besser/"
+    }
+   ],
+   "erstellt": "2026-12-09T21:03:01Z",
+   "von": "chat"
+  },
+  "https://openai.com/index/vulnerability-response-with-ai": {
+   "titel": "Koordinierte Reaktion auf kritische Sicherheitslücken",
+   "kurz": "OpenAI setzt seinen Programmier-Agenten Codex ein, um auf kritische Sicherheitslücken schneller und koordinierter zu reagieren.",
+   "worum": "Laut OpenAI bewertet Codex Risiken über mehrere Softwareprodukte hinweg und hilft, die Reaktion auf kritische Lücken zu koordinieren. Abwehrmaßnahmen werden getestet, bevor offizielle Patches verfügbar sind.",
+   "hintergrund": "In den letzten Tagen haben KI-Modelle Schwächen in Verschlüsselung und Software gefunden. Anbieter zeigen nun, dass dieselbe Technik auch zur Abwehr taugt.",
+   "wichtig": "Sicherheit wird zum Wettlauf zwischen Angreifern und Verteidigern, die beide KI einsetzen. Je schneller Lücken geschlossen werden, desto sicherer sind auch Shops und Zahlungen.",
+   "fuerDich": [
+    "Shop-System, Plugins und Zahlungsanbieter immer zeitnah aktualisieren – Lücken werden schneller gefunden.",
+    "Beim Dienstleister nachfragen, wie er auf kritische Lücken reagiert."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Patch",
+     "erklaerung": "Ein Update, das eine Sicherheitslücke schließt."
+    },
+    {
+     "begriff": "Codex",
+     "erklaerung": "OpenAIs KI-Agent für Programmieraufgaben."
+    }
+   ],
+   "offen": "Wie gut das in der Praxis funktioniert, belegt die Meldung nicht mit Zahlen.",
+   "quellen": [
+    {
+     "titel": "OpenAI",
+     "url": "https://openai.com/index/vulnerability-response-with-ai"
+    }
+   ],
+   "erstellt": "2026-12-09T21:03:01Z",
+   "von": "chat"
+  },
+  "https://www.golem.de/news/ki-und-verschluesselung-anthropic-zieht-bei-claude-die-krypto-bremse-2612-216157.html": {
+   "titel": "KI und Verschlüsselung: Anthropic begrenzt Claude bei Kryptografie",
+   "kurz": "Anthropic führt Schutzmaßnahmen ein, damit Claude nicht beim Knacken von Verschlüsselung hilft.",
+   "worum": "Laut Golem soll Claude künftig keine Hilfe mehr beim Brechen von Verschlüsselung leisten. Andere Berichte vom selben Tag sprechen davon, dass Claude keine neuen Angriffe auf Kryptografie entwickeln darf.",
+   "hintergrund": "Kurz zuvor hatten OpenAI und Anthropic gemeinsam erklärt, dass ihre KI-Forscher mathematische Schwächen in Verschlüsselungsverfahren gefunden haben. Die neuen Grenzen sind die Reaktion darauf.",
+   "wichtig": "Verschlüsselung schützt Zahlungen, Passwörter und Kundendaten. Wenn KI sie angreifen kann, müssen Anbieter Missbrauch verhindern und das Internet muss auf neue Verfahren umstellen.",
+   "fuerDich": [
+    "Kein Grund zur Panik für den Shop, aber ein Grund, Zahlungs- und Shopanbieter nach ihrer Umstellung auf neue Verschlüsselung zu fragen.",
+    "Gutes Thema für einen Post über Verantwortung von KI-Anbietern."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Kryptografie",
+     "erklaerung": "Die Wissenschaft der Verschlüsselung, auf der sichere Zahlungen und Logins beruhen."
+    },
+    {
+     "begriff": "Post-Quanten-Kryptografie",
+     "erklaerung": "Neue Verschlüsselung, die auch gegen Quantenrechner und starke KI sicher sein soll."
+    }
+   ],
+   "offen": "Wie streng die Grenze technisch umgesetzt wird, beschreibt die Meldung nicht genau.",
+   "quellen": [
+    {
+     "titel": "Golem.de",
+     "url": "https://www.golem.de/news/ki-und-verschluesselung-anthropic-zieht-bei-claude-die-krypto-bremse-2612-216157.html"
+    }
+   ],
+   "erstellt": "2026-12-09T21:03:01Z",
+   "von": "chat"
+  },
+  "https://wortfilter.de/fristenkalender-onlinehaendler-2026-2027/": {
+   "titel": "Neues Produkthaftungsrecht gilt ab heute auch für KI und Software",
+   "kurz": "Seit 9. Dezember 2026 gelten Software, Updates und KI-Systeme rechtlich als Produkt – Händler können dafür haften wie für fehlerhafte Ware.",
+   "worum": "Laut dem Fristenkalender von Wortfilter gilt seit 09.12.2026 das neue Produkthaftungsgesetz. Software, Updates und KI-Systeme zählen als Produkt. Außerdem nennt der Kalender den 02.12.2026 als Stichtag der KI-Verordnung: Generative KI-Systeme, die schon vor dem 02.08.2026 am Markt waren, müssen seitdem Wasserzeichen nutzen.",
+   "hintergrund": "Das neue Recht setzt eine EU-Richtlinie um, die die alte Produkthaftung an die digitale Welt anpasst. Bisher war umstritten, ob Software überhaupt ein Produkt ist.",
+   "wichtig": "Wer Software oder KI-Funktionen in Verkehr bringt, trägt mehr Verantwortung für Schäden. Das betrifft Hersteller, kann aber auch Händler treffen.",
+   "fuerDich": [
+    "Mit Rechtsberatung klären, ob KI-Funktionen im Shop oder Software in verkauften E-Bikes (Antrieb, App) unter die Haftung fallen.",
+    "Bei Lieferanten nachfragen, wie lange sie Updates für Antriebe und Displays liefern.",
+    "Für KI-Bilder und -Texte im Shop auf Kennzeichnung achten."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Produkthaftung",
+     "erklaerung": "Haftung für Schäden, die ein fehlerhaftes Produkt verursacht, auch ohne eigenes Verschulden."
+    }
+   ],
+   "offen": "Ich bin kein Anwalt: Was genau für Händler gilt, sollte eine Rechtsberatung prüfen.",
+   "quellen": [
+    {
+     "titel": "Wortfilter Fristenkalender",
+     "url": "https://wortfilter.de/fristenkalender-onlinehaendler-2026-2027/"
+    }
+   ],
+   "erstellt": "2026-12-09T21:03:01Z",
+   "von": "chat"
+  },
+  "https://m365simple.de/posts/copilot-im-dezember-2026": {
+   "titel": "Microsoft Copilot: Claude-Modelle in Europa standardmäßig aktiv",
+   "kurz": "Microsoft schaltet laut einem Fachblog ab 9. Dezember Claude in Copilot für Unternehmen in Europa standardmäßig ein.",
+   "worum": "Bisher waren die Claude-Modelle von Anthropic in Copilot für europäische Firmen standardmäßig aus. Jetzt sind sie an, wenn die IT nichts anderes einstellt. Admins können sie abschalten oder auf Gruppen beschränken. Bis Ende Dezember entfallen außerdem sechs Copilot-Funktionen, darunter die eigenständigen Word-, Excel- und PowerPoint-Agents im Copilot-Chat.",
+   "hintergrund": "Microsoft hatte Claude zunächst außerhalb Europas angeboten. Bei Datenverarbeitung durch einen weiteren Anbieter gelten in Europa strengere Regeln, deshalb war es bisher aus.",
+   "wichtig": "Mitarbeitende können Claude plötzlich nutzen, ohne dass jemand bewusst entschieden hat. Das betrifft Datenschutz und interne KI-Regeln.",
+   "fuerDich": [
+    "Falls ihr Microsoft 365 Copilot habt: mit der IT klären, ob Claude an bleiben soll.",
+    "In die interne KI-Richtlinie aufnehmen, welche Modelle für Kundendaten erlaubt sind.",
+    "Wer die wegfallenden Word-, Excel- oder PowerPoint-Agents nutzt, sollte Alternativen suchen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Standardmäßig aktiv",
+     "erklaerung": "Die Funktion ist eingeschaltet, solange niemand sie bewusst ausschaltet."
+    }
+   ],
+   "offen": "Die Quelle ist ein Fachblog, keine offizielle Microsoft-Meldung.",
+   "quellen": [
+    {
+     "titel": "m365simple.de",
+     "url": "https://m365simple.de/posts/copilot-im-dezember-2026"
+    }
+   ],
+   "erstellt": "2026-12-09T21:03:01Z",
+   "von": "chat"
+  },
+  "https://the-decoder.de/us-geheimdienst-versorgt-ki-konzerne-erstmals-mit-streng-geheimen-informationen/": {
+   "titel": "US-Geheimdienst versorgt KI-Konzerne erstmals mit streng geheimen Informationen",
+   "kurz": "Die CIA teilt laut Washington Post erstmals streng geheime Erkenntnisse über Chinas KI-Forschung mit OpenAI, Anthropic und Google.",
+   "worum": "Für den Austausch wurde eigens eine neue Einheit gegründet. Damit bricht die CIA mit der langjährigen Regel, keine Spionageergebnisse an Privatfirmen weiterzugeben.",
+   "hintergrund": "Die USA und China liefern sich einen Wettlauf um die stärkste KI. Washington behandelt KI inzwischen als Frage der nationalen Sicherheit.",
+   "wichtig": "Die führenden KI-Firmen rücken noch enger an den Staat. Das kann ihre Entwicklung beeinflussen und wirft Fragen nach Unabhängigkeit auf.",
+   "fuerDich": [
+    "Für die tägliche Arbeit keine direkten Folgen.",
+    "Gut zu wissen, wenn es um die Frage geht, welchem Anbieter man Daten anvertraut."
+   ],
+   "begriffe": [],
+   "offen": "Die Meldung beruht auf einem Bericht der Washington Post; offizielle Bestätigungen nennt sie nicht.",
+   "quellen": [
+    {
+     "titel": "The Decoder",
+     "url": "https://the-decoder.de/us-geheimdienst-versorgt-ki-konzerne-erstmals-mit-streng-geheimen-informationen/"
+    }
+   ],
+   "erstellt": "2026-12-09T21:03:01Z",
+   "von": "chat"
+  }
+ },
+ "modelle": {
+  "synaplan": {
+   "name": "Synaplan",
+   "anbieter": "Synaplan (Open Source)",
+   "kurz": "Synaplan ist laut Pressemitteilung eine Open-Source-Plattform, mit der Firmen KI-Modelle und Agenten zentral steuern.",
+   "was": "Synaplan versteht sich als Kontroll- und Verwaltungsschicht: Unternehmen legen fest, welche Sprachmodelle und Agenten mit welchen Daten arbeiten dürfen. Lokale und Cloud-Modelle laufen nebeneinander, und jede KI-Aktion wird protokolliert.",
+   "staerken": [
+    "Open Source, also ohne Bindung an einen Anbieter",
+    "Lokale und Cloud-Modelle in einem System",
+    "Protokoll jeder KI-Aktion",
+    "Anbindung an Nextcloud, ownCloud, Collabora, openDesk, Outlook und Notion"
+   ],
+   "grenzen": [
+    "Bisher nur aus einer Pressemitteilung bekannt",
+    "Einrichtung und Pflege brauchen IT-Wissen"
+   ],
+   "wofuer": [
+    "Regeln, welche KI auf Kundendaten zugreifen darf",
+    "Nachweisen, wer wann welche KI genutzt hat"
+   ],
+   "zugang": "Open Source; Preise für Support nicht bekannt.",
+   "vergleich": "Kein eigenes Sprachmodell, sondern eine Steuerzentrale über Modellen wie ChatGPT, Claude oder lokalen Modellen.",
+   "quellen": [
+    {
+     "titel": "fair-news Pressemitteilung",
+     "url": "https://www.fair-news.de/3839476/synaplan-open-source-plattform-will-standard-fuer-ki-und-agentenverwaltung-im-mittelstand-werden"
+    }
+   ],
+   "erstellt": "2026-12-09T21:03:01Z",
+   "von": "chat"
+  }
+ }
+}
