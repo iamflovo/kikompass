@@ -64,15 +64,18 @@ export function pruefeKurz(x) {
   if (!x || typeof x !== 'object') return null;
   const k = {was:text(x.was, 260), warum:text(x.warum, 260), fuerDich:text(x.fuerDich, 260),
     quelle:QUELLEN.includes(x.quelle) ? x.quelle : 'presse', relevanz:Math.max(1, Math.min(5, Math.round(Number(x.relevanz) || 1))),
-    bereich:BEREICHE.includes(x.bereich) ? x.bereich : 'Allgemein'};
+    bereich:BEREICHE.includes(x.bereich) ? x.bereich : 'Allgemein',
+    meinungen:(Array.isArray(x.meinungen) ? x.meinungen : []).map(m => text(m, 200)).filter(m => m.length > 15).slice(0, 3)};
   return k.was.length > 20 && k.fuerDich.length > 10 ? k : null;
 }
 export async function kurzErklaerungen(liste, {post = fetch, jetzt = Date.now(), vorherDaten} = {}) {
   const vorher = await ladeVorher('radar-kurz.json', vorherDaten);
   const grenze = jetzt - 14 * 864e5;
   const ergebnis = Object.fromEntries(Object.entries(vorher || {}).filter(([, e]) => new Date(e?.am || 0).getTime() >= grenze));
+  // Ältere Einträge ohne Meinungsvorschläge werden einmal neu geschrieben
+  const fertig = e => e && Array.isArray(e.meinungen) && e.meinungen.length;
   if (!process.env.ANTHROPIC_API_KEY) return ergebnis;
-  const offen = liste.filter(i => i.url && !ergebnis[i.url]).slice(0, 80);
+  const offen = liste.filter(i => i.url && !fertig(ergebnis[i.url])).slice(0, 80);
   let ok = 0;
   for (let i = 0; i < offen.length; i += 20) {
     const teil = offen.slice(i, i + 20);
@@ -80,7 +83,7 @@ export async function kurzErklaerungen(liste, {post = fetch, jetzt = Date.now(),
     const anweisung = `${LESER}
 Für jede Meldung unten (Format: Nr|Datum|Anbieter|Titel|Inhalt|Link) schreibe eine Kurz-Erklärung, damit er den Artikel nicht öffnen muss. Nur was in der Meldung steht, nichts erfinden.
 Antworte NUR mit einem JSON-Array, ein Eintrag je Meldung:
-[{"nr":1,"was":"1 Satz: Was ist passiert, konkret mit Anbieter, Zahl oder Preis","warum":"1 Satz: Warum ist das wichtig","fuerDich":"1 Satz: Was heißt das für Shop, Marketing, Vertrieb oder ERP eines Fahrradhändlers (ehrlich: ‚kaum Auswirkungen‘, wenn es nicht passt)","quelle":"offiziell (Hersteller/Behörde selbst) | presse (seriöse Medien) | bericht (Gerüchte, ‚laut Insidern‘, unbestätigt)","relevanz":1-5,"bereich":"Shop|Marketing|Vertrieb|ERP|Allgemein"}]
+[{"nr":1,"was":"1 Satz: Was ist passiert, konkret mit Anbieter, Zahl oder Preis","warum":"1 Satz: Warum ist das wichtig","fuerDich":"1 Satz: Was heißt das für Shop, Marketing, Vertrieb oder ERP eines Fahrradhändlers (ehrlich: ‚kaum Auswirkungen‘, wenn es nicht passt)","quelle":"offiziell (Hersteller/Behörde selbst) | presse (seriöse Medien) | bericht (Gerüchte, ‚laut Insidern‘, unbestätigt)","relevanz":1-5,"bereich":"Shop|Marketing|Vertrieb|ERP|Allgemein","meinungen":["3 mögliche Meinungen für einen LinkedIn-Post dazu, je 1 Satz in Ich-Form, klar unterschiedlich: 1. zustimmend, 2. abwägend/pragmatisch, 3. kritisch oder gegen den Strom"]}]
 relevanz: 5 = sofort für seine Arbeit wichtig, 3 = gut zu wissen, 1 = nur für Fachleute. Einfaches Deutsch.
 
 ${zeilen}`;
@@ -211,7 +214,7 @@ export function kalenderwoche(jetzt) {
 }
 export function pruefePosts(roh) {
   const posts = (Array.isArray(roh?.posts) ? roh.posts : []).map(p => ({titel:text(p?.titel, 100), text:String(p?.text || '').trim().slice(0, 1500),
-    flovo:text(p?.flovo, 300), format:['text', 'flovo', 'karussell'].includes(p?.format) ? p.format : 'flovo'})).filter(p => p.titel && p.text.length > 120).slice(0, 3);
+    flovo:text(p?.flovo, 300), meinung:text(p?.meinung, 200), allgemein:p?.allgemein === true, format:['text', 'flovo', 'karussell'].includes(p?.format) ? p.format : 'flovo'})).filter(p => p.titel && p.text.length > 120).slice(0, 4);
   return posts.length ? posts : null;
 }
 export async function freitagsPaket(digest, {post = fetch, jetzt = Date.now(), vorherDaten} = {}) {
@@ -224,9 +227,9 @@ export async function freitagsPaket(digest, {post = fetch, jetzt = Date.now(), v
 Sein Stil: kurz und knackig, locker, Ich-Form, ehrlich, ohne Floskeln („Gamechanger“, „spannende Reise“), ohne Lebensgeschichte und OHNE erfundene Erlebnisse, Zahlen oder Kunden. Wo ein eigenes Erlebnis passen würde, setze [Platzhalter in eckigen Klammern].
 Das war die KI-Woche:
 - ${woche_text}
-Schreibe 3 fertige Posts zu den 3 stärksten Themen. Jeder Post: Hook in der ersten Zeile (max. 140 Zeichen), kurze Absätze, 500–900 Zeichen, Frage ans Netzwerk am Ende, 3–5 Hashtags, kein Link im Text.
+Schreibe 3 fertige Posts zu den 3 stärksten Themen der Woche und zusätzlich 1 allgemeinen Post ohne News-Bezug (z. B. Arbeitsalltag, Learning der Woche, Teamarbeit zwischen Laden und Online, Weiterbildung), also 4 Posts. Jeder Post vertritt eine klare Meinung (Haltung), mal zustimmend, mal skeptisch, mal pragmatisch. Jeder Post: Hook in der ersten Zeile (max. 140 Zeichen), kurze Absätze, 500–900 Zeichen, Frage ans Netzwerk am Ende, 3–5 Hashtags, kein Link im Text.
 Antworte NUR mit JSON:
-{"posts":[{"titel":"Thema","format":"flovo|text|karussell","text":"der fertige Post mit Zeilenumbrüchen als \\n","flovo":"Bildidee für seinen Avatar Flovo-Bot (2D): Pose, Ausdruck, Outfit, Headline max. 6 Wörter"}]}`;
+{"posts":[{"titel":"Thema","allgemein":false,"meinung":"Die Haltung des Posts in 1 Satz","format":"flovo|text|karussell","text":"der fertige Post mit Zeilenumbrüchen als \\n","flovo":"Bildidee für seinen Avatar Flovo-Bot (2D): Pose, Ausdruck, Outfit, Headline max. 6 Wörter"}]}`;
   try {
     const posts = pruefePosts(leseJSON(await claude(anweisung, {post})));
     if (posts) { console.log('Freitags-Paket: ' + posts.length + ' Posts für ' + woche); return {erstellt:new Date(jetzt).toISOString(), woche, posts}; }

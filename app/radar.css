@@ -2104,3 +2104,22 @@ button.pulse-bar.sel .pulse-bar-label{color:#fff;font-weight:800}
 .lp-paket-text{margin:0;max-height:220px;overflow:auto;white-space:pre-wrap;font:inherit;font-size:.86rem;line-height:1.5;color:#efe6ea;padding:10px;border-radius:12px;background:#00000038}
 #vertrieb[data-lmode]:not([data-lmode=ideen]) .lp-paket{display:none!important}
 .neu-pk{--t:#ff9a3d}
+
+/* ===== LinkedIn: Deine Meinung ===== */
+.lp-haltung{min-width:0;max-width:100%;box-sizing:border-box;margin:6px 0 14px;padding:14px;border-radius:20px;background:linear-gradient(150deg,#ff6b8f24,#ffffff06);border:1px solid #ff6b8f55}
+.lp-h-kopf{display:grid;gap:2px;margin:0 0 10px}
+.lp-h-kopf b{font:800 1.08rem Manrope,sans-serif;color:#fff}
+.lp-h-kopf small{color:#e5cdd5;font-size:.8rem}
+.lp-h-grid{min-width:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
+.lp-h-opt{display:grid;gap:3px;text-align:left;padding:10px 12px;border-radius:14px;border:1px solid #ffffff1f;background:#0000002e;color:#f4ecef;font:inherit;cursor:pointer;transition:border-color .15s,background .15s}
+.lp-h-opt.spez{border-color:#ffcf5c66}
+.lp-h-opt.on{border-color:#ff6b8f;background:#ff6b8f33;box-shadow:0 0 0 2px #ff6b8f55}
+.lp-h-opt.frag{border-style:dashed}
+.lp-h-label{font-size:.76rem;font-weight:800;letter-spacing:.03em;color:#ffb3c4}
+.lp-h-opt.spez .lp-h-label{color:#ffd98a}
+.lp-h-text{font-size:.86rem;line-height:1.4}
+.lp-h-feld{width:100%;margin-top:10px;box-sizing:border-box;min-height:58px!important;height:auto}
+.lp-h-staerke{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:8px}
+.lp-h-staerke small{color:#e5cdd5;margin-right:4px}
+.lp-paket-meinung{margin:0;font-size:.82rem;color:#ffd9a8;line-height:1.4}
+@media(max-width:780px){.lp-h-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}.lp-h-grid::-webkit-scrollbar{display:none}.lp-h-opt{scroll-snap-align:start}}

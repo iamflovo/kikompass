@@ -130,14 +130,14 @@ test('Extras: Kurz-Erklärung, Dossiers, Rangliste, Ausblick und Freitags-Paket 
   process.env.ANTHROPIC_API_KEY = 'test';
   const antworten = [];
   const post = async (url, opt) => { const p = JSON.parse(opt.body).messages[0].content; antworten.push(p.slice(0, 40));
-    const text = p.includes('Kurz-Erklärung') ? JSON.stringify(liste.slice(0, 9).map((m, i) => ({nr:i + 1, was:'Etwas ist passiert bei Meldung ' + i + '.', warum:'Darum.', fuerDich:'Für den Shop wichtig.', relevanz:3, quelle:'presse', bereich:'Shop'})))
+    const text = p.includes('Kurz-Erklärung') ? JSON.stringify(liste.slice(0, 9).map((m, i) => ({nr:i + 1, was:'Etwas ist passiert bei Meldung ' + i + '.', warum:'Darum.', fuerDich:'Für den Shop wichtig.', relevanz:3, quelle:'presse', bereich:'Shop', meinungen:['Ich finde das sinnvoll für Händler.', 'Erst testen, dann urteilen.', 'Ich bin skeptisch, was die Kosten angeht.']})))
       : p.includes('GESCHICHTEN') ? JSON.stringify({dossiers:[{id:'preise', titel:'Preiskampf', nrs:[1, 2, 3], stand:'Stand.', ausblick:'Weiter.'}, {titel:'Einzel', nrs:[4]}]})
       : p.includes('Rangliste') ? JSON.stringify({kategorien:['text', 'recherche', 'bild'].map(id => ({id, plaetze:[{name:'A'}, {name:'B'}]})), quellen:[{url:'https://lmarena.ai'}]})
       : p.includes('KOMMENDEN') ? JSON.stringify({termine:[{datum:'2026-12-20', titel:'Start X', art:'Start'}, {datum:'2026-11-01', titel:'Vorbei'}]})
       : JSON.stringify({posts:[{titel:'Post', text:'Hook\n\n' + 'Text '.repeat(40), flovo:'Flovo grinst'}]});
     return {ok:true, json:async () => ({stop_reason:'end_turn', content:[{type:'text', text}]})}; };
-  const kurz = await x.kurzErklaerungen(liste, {post, jetzt, vorherDaten:{'https://n.de/0':{was:'alt', am:'2026-12-10T00:00:00Z'}}});
-  assert.equal(Object.keys(kurz).length, 9); assert.equal(kurz['https://n.de/0'].was, 'alt');
+  const kurz = await x.kurzErklaerungen(liste, {post, jetzt, vorherDaten:{'https://n.de/0':{was:'alt', meinungen:['Eine alte Meinung zum Thema.'], am:'2026-12-10T00:00:00Z'}}});
+  assert.equal(Object.keys(kurz).length, 9); assert.equal(kurz['https://n.de/0'].was, 'alt'); assert.equal(kurz['https://n.de/1'].meinungen.length, 3);
   const d = await x.themenDossiers(liste, {post, jetzt, vorherDaten:null});
   assert.equal(d.dossiers.length, 1); assert.equal(d.dossiers[0].zeitstrahl.length, 3);
   const r = await x.modellRangliste({post, jetzt, vorherDaten:{erstellt:'2026-12-01T00:00:00Z', kategorien:[{id:'text', plaetze:[{name:'B'}, {name:'A'}]}]}});

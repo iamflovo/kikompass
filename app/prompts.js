@@ -84,21 +84,22 @@ const REZEPTE = {
   leads:{icon:'🤝', label:'Kontakte gewinnen', o:{format:'post', formel:'kunde', ziel:'kontakte', laenge:'mittel', hook:'gestaendnis', cta:'kontakt'}},
 };
 const OPT_DEFAULT = {format:'post', formel:'auto', ziel:'expertise', ton:'profil', laenge:'mittel', gruppe:'profil', hook:'auto', cta:'frage',
-  profil:true, quelle:true, varianten:false, hooksAlt:true, kommentar:true, interview:false, kurzprompt:false, erlebnis:'', meinung:''};
+  profil:true, quelle:true, varianten:false, hooksAlt:true, kommentar:true, interview:false, kurzprompt:false, erlebnis:'', meinung:'', staerke:'klar', meinungFragen:false};
 // ---------------------------------------------------------------------
 // Kategorien und Themenwelt
 // ---------------------------------------------------------------------
 const KATS = [
-  ['tipp', 'Empfohlen'], ['heute', 'Heute & neu'], ['news', 'KI-News'], ['vertrieb', 'Vertrieb & Handel'], ['claude', 'Claude & Skills'], ['tools', 'Agenten & Tools'],
+  ['tipp', 'Empfohlen'], ['heute', 'Heute & neu'], ['news', 'KI-News'], ['alltag', 'Allgemein & Alltag'], ['vertrieb', 'Vertrieb & Handel'], ['claude', 'Claude & Skills'], ['tools', 'Agenten & Tools'],
   ['regeln', 'Regeln & Recht'], ['praxis', 'KI in der Praxis'], ['ecom', 'E-Commerce'], ['erp', 'ERP & Prozesse'], ['rad', 'Fahrrad & E-Bike'],
   ['karriere', 'Karriere & Team'], ['meinung', 'Meinung & Thesen'], ['anlass', 'Anlässe'], ['serie', 'Serien'], ['merk', 'Gemerkt'], ['alle', 'Alle'],
 ];
 const KAT_LABEL = Object.fromEntries(KATS);
-const KAT_STIL = {tipp:['⭐', '#ffb347'], heute:['⚡', '#ffd24a'], news:['📡', '#7fe3ff'], vertrieb:['🤝', '#3ddc97'], claude:['✳️', '#ff9a5c'], tools:['🤖', '#b98cff'], regeln:['⚖️', '#b6c3cf'],
+const KAT_STIL = {tipp:['⭐', '#ffb347'], alltag:['☕', '#ffc98a'], heute:['⚡', '#ffd24a'], news:['📡', '#7fe3ff'], vertrieb:['🤝', '#3ddc97'], claude:['✳️', '#ff9a5c'], tools:['🤖', '#b98cff'], regeln:['⚖️', '#b6c3cf'],
   praxis:['💡', '#ffe066'], ecom:['🛒', '#5ee0ff'], erp:['🧩', '#8f9dff'], rad:['🚲', '#4fe0a0'], karriere:['🌱', '#9cf29a'], meinung:['🔥', '#ff6b8f'],
   anlass:['📅', '#ffb15c'], serie:['🧵', '#c79bff'], merk:['★', '#ffd24a'], alle:['∑', '#e6dcea'], eigen:['✍️', '#ffffff']};
 const stil = k => KAT_STIL[k] || KAT_STIL.eigen;
 const WELT = {
+  alltag:['Was ich in meinen ersten Wochen als E-Commerce-Verantwortlicher gelernt habe', 'Vom Laden an den Schreibtisch: was ich aus dem Verkauf mitnehme', 'Mein Wochenrückblick: drei Dinge, die gut liefen, eins, das nicht lief', 'Ein Fehler, den ich diese Woche gemacht habe', 'Was gute Kundenberatung mit gutem Marketing gemeinsam hat', 'Warum ich jeden Tag 20 Minuten lerne', 'Wie ich meine Woche plane', 'Das beste Feedback, das ich je bekommen habe', 'Was ich am Mittelstand mag', 'Teamarbeit zwischen Laden und Online', 'Weiterbildung neben dem Job: lohnt sich das?', 'Was mich an meinem Job gerade begeistert', 'Ein Werkzeug, ohne das ich nicht mehr arbeiten will', 'Hinter den Kulissen unseres Onlineshops', 'Warum kleine Verbesserungen mehr bringen als große Projekte', 'Was ich von Kollegen gelernt habe', 'Mein Arbeitsplatz und meine Routine', 'Motivation an grauen Wintertagen im Fahrradhandel', 'Netzwerken auf LinkedIn: meine ehrliche Bilanz', 'Danke an …: wer mich beruflich geprägt hat'],
   praxis:['Wie ich KI jeden Morgen für meine Planung nutze', 'Die 3 Prompts, die ich jede Woche benutze', 'Was ich gelernt habe, als mir KI einen Fehler eingebaut hat', 'KI-Notizen aus Meetings: Fluch oder Segen?', 'Wie ich mit KI E-Mails in der Hälfte der Zeit schreibe', 'KI als Sparringspartner vor wichtigen Entscheidungen', 'Warum ich KI-Ergebnisse immer gegenprüfe', 'Meine KI-Werkzeuge im Alltag: was bleibt, was fliegt', 'Wie man Kolleginnen und Kollegen die Angst vor KI nimmt', 'KI im Mittelstand: klein anfangen statt großes Projekt', 'Die eine Aufgabe, die ich nie wieder ohne KI mache', 'KI-Agenten im Alltag: wo sie heute schon helfen', 'Wie ich KI für Recherche nutze, ohne Quellen zu verlieren', 'KI und Excel: meine besten Abkürzungen', 'Was ein guter Prompt wirklich braucht', 'Ein Jahr KI im Job: meine ehrliche Bilanz'],
   vertrieb:['Wie KI die Vorbereitung auf Kundentermine verändert', 'Persönlicher Vertrieb im Zeitalter von KI-Einkaufsagenten', 'Warum gute Beratung im Laden wichtiger wird, nicht unwichtiger', 'Angebote schneller schreiben mit KI, ohne Qualität zu verlieren', 'Anfragen in Minuten statt Tagen beantworten', 'KI im CRM: was wirklich Zeit spart', 'Einwände im Verkaufsgespräch mit KI trainieren', 'Firmenkunden für Dienstrad-Leasing gewinnen', 'Nachfassen ohne zu nerven: wie KI dabei hilft', 'Was Kunden vor dem Kauf schon von ChatGPT wissen', 'Vertriebszahlen verstehen, ohne Excel-Profi zu sein', 'Der Verkäufer der Zukunft: Berater, Kurator, Vertrauensperson', 'Wie ich mich in 5 Minuten auf jedes Kundengespräch vorbereite', 'Warum Zuhören im Vertrieb nie automatisiert wird', 'Stammkunden mit KI besser verstehen', 'Preisdiskussionen gelassen führen'],
   ecom:['Produktdaten sind das neue Schaufenster', 'Wie KI-Assistenten Online-Shops lesen', 'llms.txt: der Wegweiser für ChatGPT und Co.', 'Produkttexte mit KI: schneller, aber bitte ohne Floskeln', 'Warum unvollständige Artikeldaten Umsatz kosten', 'Retouren senken mit besseren Produktinfos', 'Google-Bewertungen als Vertriebskanal', 'Shop-Suche, die Kundenfragen versteht', 'Agentic Commerce: wenn KI-Agenten einkaufen', 'Bilder, Daten, Texte: was ein Produkt für KI sichtbar macht', 'Probefahrt online buchen: der kurze Weg in den Laden', 'Was ich aus unseren Shop-Daten gelernt habe', 'Omnichannel ehrlich: wo Laden und Shop sich noch im Weg stehen', 'Chatbots im Shop: was Kunden wirklich wollen', 'Wie Kunden heute nach einem E-Bike suchen'],
@@ -265,7 +266,7 @@ const FOKUS = {
   claude:['✳️', 'Claude & Skills', /claude|anthropic|\bskills?\b|\bmcp\b|cowork/i],
 };
 const FOKUS_DEFAULT = ['ki', 'vertrieb', 'ecom', 'rad'];
-const KAT_FOKUS = {ecom:'ecom', rad:'rad', erp:'erp', vertrieb:'vertrieb', praxis:'ki', claude:'claude', tools:'ki', meinung:'ki', karriere:'ki', regeln:'ki', news:'ki'};
+const KAT_FOKUS = {alltag:'ki', ecom:'ecom', rad:'rad', erp:'erp', vertrieb:'vertrieb', praxis:'ki', claude:'claude', tools:'ki', meinung:'ki', karriere:'ki', regeln:'ki', news:'ki'};
 // Wie gut passt ein Text zu deinen Schwerpunkten? Mehrere Treffer zählen mehr (z. B. KI + Vertrieb).
 function passung(text, fokus = FOKUS_DEFAULT) {
   const treffer = Object.entries(FOKUS).filter(([id, [, , re]]) => re.test(text));
@@ -350,7 +351,7 @@ function newsThemen() {
     if (/^v?\d+(\.\d+)+\b/.test(xy)) xy = 'Neues Update ' + String(i.source || i.provider || '').replace(/ ?(Changelog|Release Notes?)/i, '') + ' ' + xy;
     const kontext = [i.summary ? kuerzen(i.summary, 400) : '', i.title_de ? 'Originaltitel: ' + i.title : ''].filter(Boolean).join(' ');
     const heikel = HEIKEL.test(xy + ' ' + i.title);
-    return {id:'n' + hashId(i.url || i.title), kats:newsKats(i), xy, kontext, update, heikel,
+    return {id:'n' + hashId(i.url || i.title), kats:newsKats(i), xy, kontext, update, heikel, meinungen:window.KIRA_EXTRA?.kurz?.[i.url]?.meinungen || [],
       quelle:{name:i.provider || i.source || '', datum:i.date || '', url:/^https:\/\//.test(i.url || '') ? i.url : ''}, datum:i.date, hot:!!i.hot, art:'news'};
   });
 }
@@ -383,7 +384,7 @@ function digestThemen() {
   const ideen = window.KIRA_DIGEST?.neu?.linkedin || [];
   return ideen.map(x => {
     const q = x.quelle;
-    return {id:'d-' + hashId(x.titel), kats:['heute', 'news'], xy:x.titel, art:'news', hot:true, ki:true, hook:x.hook, winkel:x.winkel, datum:q?.datum || new Date().toISOString().slice(0, 10),
+    return {id:'d-' + hashId(x.titel), kats:['heute', 'news'], xy:x.titel, art:'news', hot:true, ki:true, hook:x.hook, winkel:x.winkel, meinungen:Array.isArray(x.meinungen) ? x.meinungen : [], datum:q?.datum || new Date().toISOString().slice(0, 10),
       kontext:[q ? 'Die Meldung: ' + q.titel + (q.text ? '. ' + q.text.replace(/\.$/, '') : '') + '.' : '', 'Vorgeschlagener Einstieg (gern verbessern): „' + x.hook.replace(/[.!]$/, '') + '“', x.winkel ? '· Winkel: ' + x.winkel : ''].filter(Boolean).join(' '),
       quelle:{name:q?.anbieter || '', datum:q?.datum || '', url:/^https:\/\//.test(q?.url || '') ? q.url : ''}};
   });
@@ -419,10 +420,12 @@ function promptText(t, o = {}, p = profil()) {
   if (t.kontext) ctx.push('Worum es geht: ' + t.kontext);
   if (o.quelle && t.quelle?.name) ctx.push('Quelle: ' + [t.quelle.name, fmtDate(t.quelle.datum), t.quelle.url].filter(Boolean).join(', ') + '.');
   if (String(o.erlebnis).trim()) ctx.push('Mein eigenes Erlebnis dazu: ' + String(o.erlebnis).trim());
-  if (String(o.meinung).trim()) ctx.push('Meine Meinung dazu: ' + String(o.meinung).trim());
+  if (String(o.meinung).trim()) ctx.push('Meine Meinung dazu (darum dreht sich der Post): ' + String(o.meinung).trim());
+  else if (o.meinungFragen) ctx.push('Meine Meinung steht noch nicht fest: Schlag mir zuerst 3 klar unterschiedliche Haltungen vor (je 1 Satz, z. B. dafür, skeptisch, pragmatisch), frag mich, welche ich nehme, und schreib den Post erst danach.');
   if (ctx.length) z.push(...ctx, '');
   const textFormat = !['hooks', 'kommentare'].includes(o.format);
   z.push('So soll er aufgebaut sein:');
+  if (String(o.meinung).trim() && textFormat) z.push('- Haltung: Der Post vertritt meine Meinung von oben als roten Faden, begründet mit 2–3 Argumenten oder Beispielen, und nennt fair ein Gegenargument. ' + (STAERKEN[o.staerke] || STAERKEN.klar)[1]);
   if (textFormat) z.push('- Aufbau: ' + (FORMELN[o.formel] || FORMELN.auto).label + '. ' + (FORMELN[o.formel] || FORMELN.auto).text);
   for (const r of f.regeln) z.push('- ' + r);
   z.push('- Ziel: ' + ZIELE[o.ziel][1]);
@@ -461,6 +464,35 @@ function promptText(t, o = {}, p = profil()) {
   if (o.interview) z.push('', 'Wichtig: Schreib noch nicht sofort. Stell mir zuerst 3 kurze Fragen, die den Beitrag persönlicher und konkreter machen, und warte auf meine Antworten.');
   return z.join('\n');
 }
+// ---------------------------------------------------------------------
+// Deine Meinung: Haltungen zur Auswahl, bevor der Prompt gebaut wird
+// ---------------------------------------------------------------------
+const HALTUNGEN = [
+  {id:'pro', icon:'👍', label:'Dafür', text:'Ich finde das richtig und sinnvoll – und für Händler wie uns früher relevant, als viele denken.'},
+  {id:'pragmatisch', icon:'🛠️', label:'Pragmatisch', text:'Klingt gut, aber entscheidend ist, ob es im Alltag Zeit oder Geld spart. Erst testen, dann urteilen.'},
+  {id:'skeptisch', icon:'🤨', label:'Skeptisch', text:'Ich bin skeptisch: viel Versprechen, wenig Belege. Bevor ich mitmache, will ich echte Ergebnisse sehen.'},
+  {id:'warnung', icon:'⚠️', label:'Schattenseite', text:'Das hat eine Schattenseite, über die zu wenig gesprochen wird – Datenschutz, Abhängigkeit oder Kosten.'},
+  {id:'mensch', icon:'🤝', label:'Mensch zuerst', text:'Technik ist nur die halbe Miete: Am Ende entscheidet, ob Team und Kunden mitgehen.'},
+  {id:'kunde', icon:'🚲', label:'Kunden-Sicht', text:'Für unsere Kunden zählt am Ende nur eins: schneller, ehrlicher und besser beraten zu werden.'},
+  {id:'gegen', icon:'🔄', label:'Gegen den Strom', text:'Ich sehe das anders als die meisten: Der eigentliche Punkt wird gerade übersehen.'},
+];
+// Für allgemeine Themen ohne KI-Bezug passen andere Haltungen besser
+const HALTUNGEN_ALLTAG = [
+  {id:'lektion', icon:'💡', label:'Lektion', text:'Das Wichtigste, was ich daraus gelernt habe, hätte ich gern früher gewusst.'},
+  {id:'ehrlich', icon:'🙃', label:'Ehrlich', text:'Ehrlich gesagt läuft das bei mir nicht immer rund – und genau darüber sollte man öfter sprechen.'},
+  {id:'dank', icon:'🙏', label:'Dankbar', text:'Ich bin dankbar dafür, weil es mich beruflich weitergebracht hat.'},
+  {id:'mutmacher', icon:'🚀', label:'Mutmacher', text:'Fang einfach an: Perfekt muss es nicht sein, aber es muss losgehen.'},
+  {id:'gegen', icon:'🔄', label:'Gegen den Strom', text:'Ich sehe das anders als die meisten: Der eigentliche Punkt wird gerade übersehen.'},
+  {id:'mensch', icon:'🤝', label:'Mensch zuerst', text:'Am Ende machen Menschen den Unterschied, nicht Tools oder Titel.'},
+];
+const STAERKEN = {vorsichtig:['Vorsichtig', 'Formuliere die Haltung abwägend und offen, nicht belehrend.'], klar:['Klar', 'Vertritt die Haltung klar und begründet.'], zugespitzt:['Zugespitzt', 'Spitze die Haltung zu, damit sie zum Widerspruch einlädt – aber fair und ohne Clickbait.']};
+function haltungenFuer(t) {
+  if (!t) return [];
+  const eigene = (t.meinungen || []).filter(Boolean).slice(0, 3).map((text, i) => ({id:'k' + i, icon:['🎯', '⚖️', '💬'][i] || '🎯', label:['Passend', 'Abgewogen', 'Mutig'][i] || 'Passend', text, spezifisch:true}));
+  const allgemein = t.kats?.includes('alltag') || t.kats?.includes('karriere') ? HALTUNGEN_ALLTAG : HALTUNGEN;
+  return [...eigene, ...allgemein.filter(h => !eigene.some(e => e.text === h.text))].slice(0, eigene.length ? 7 : 7);
+}
+
 // Profi-Kette: fünf Schritte in einem Chat
 function kette(t, o = {}, p = profil()) {
   o = opt(o);
@@ -508,7 +540,7 @@ function build() {
   const st = {kat:'heute', merk:[], used:{}, wahl:null, fokus:FOKUS_DEFAULT, ...gespeichert, o:opt(gespeichert.o)};
   if (!Array.isArray(st.fokus) || !st.fokus.length) st.fokus = FOKUS_DEFAULT;
   if (!KAT_LABEL[st.kat]) st.kat = 'heute';
-  const save = () => store.set(KEY, {kat:st.kat, fokus:st.fokus, merk:st.merk.slice(-300), used:st.used, o:{...st.o, erlebnis:'', meinung:''}, wahl:st.wahl});
+  const save = () => store.set(KEY, {kat:st.kat, fokus:st.fokus, merk:st.merk.slice(-300), used:st.used, o:{...st.o, erlebnis:'', meinung:'', meinungFragen:false}, wahl:st.wahl});
   let suche = '', limit = 30, ai = null, themen = [], aktuell = null, gewaehlt = false;
 
   // Grundgerüst
@@ -593,6 +625,7 @@ function build() {
   // ----- Baukasten -----
   const bHead = el('div', null, 'lp-step'); bHead.append(el('b', '2'), el('span', 'Prompt bauen'));
   const thema = el('div', null, 'lp-thema');
+  const haltung = el('section', null, 'lp-haltung');
   const rezepte = el('div', null, 'lp-rezepte');
   const formate = el('div', null, 'lp-formate'); formate.setAttribute('role', 'group'); formate.setAttribute('aria-label', 'Format');
   const formelBox = el('div', null, 'lp-formel');
@@ -610,7 +643,7 @@ function build() {
   const ausgabe = el('div', null, 'lp-out'); ausgabe.hidden = true;
   const profi = el('details', null, 'lp-profi');
   dock.append(aktionen);
-  bau.append(bHead, thema, el('span', 'Schnellrezepte', 'lp-lbl'), rezepte, el('span', 'Format', 'lp-lbl'), formate, el('span', 'Aufbau', 'lp-lbl'), formelBox, fein, pHead, vorschau, voll, ausgabe, profi, dock);
+  bau.append(bHead, thema, haltung, el('span', 'Schnellrezepte', 'lp-lbl'), rezepte, el('span', 'Format', 'lp-lbl'), formate, el('span', 'Aufbau', 'lp-lbl'), formelBox, fein, pHead, vorschau, voll, ausgabe, profi, dock);
 
   fein.append(feinSum, felder, persoenlich, extras);
   let mix = '';
@@ -630,6 +663,7 @@ function build() {
       wechsel.addEventListener('click', () => liste.scrollIntoView({behavior:'smooth', block:'start'}));
       links.append(wechsel); thema.append(links);
     } else thema.append(el('p', 'Wähle links ein Thema oder tippe ein eigenes ein.', 'lab-hint'));
+    renderHaltung();
     // Rezepte
     rezepte.replaceChildren(...Object.entries(REZEPTE).map(([id, r]) => {
       const aktiv = Object.entries(r.o).every(([k, v]) => o[k] === v);
@@ -663,12 +697,10 @@ function build() {
     // Persönlich machen
     if (!persoenlich.dataset.built) {
       persoenlich.dataset.built = '1';
-      const sum = el('summary', 'Persönlich machen: dein Erlebnis und deine Meinung (optional)');
+      const sum = el('summary', 'Persönlich machen: dein Erlebnis (optional)');
       const e = el('textarea'); e.rows = 2; e.placeholder = 'Dein Erlebnis oder Beispiel, z. B. „Letzte Woche hat ein Kunde …“'; e.setAttribute('aria-label', 'Dein Erlebnis');
-      const m = el('textarea'); m.rows = 2; m.placeholder = 'Deine Meinung in einem Satz'; m.setAttribute('aria-label', 'Deine Meinung');
       e.addEventListener('input', () => { st.o.erlebnis = e.value; renderVorschau(); });
-      m.addEventListener('input', () => { st.o.meinung = m.value; renderVorschau(); });
-      persoenlich.append(sum, e, m);
+      persoenlich.append(sum, e);
     }
     // Extras
     extras.replaceChildren(
@@ -684,6 +716,46 @@ function build() {
     renderAktionen();
     renderProfi();
   }
+  // Schritt „Deine Meinung“: Haltung wählen, anpassen oder Claude Vorschläge machen lassen
+  let haltungThema = null, eigeneMeinung = '';
+  function renderHaltung() {
+    haltung.hidden = !aktuell;
+    if (!aktuell) return;
+    if (haltungThema !== aktuell) { haltungThema = aktuell; st.o.meinung = ''; st.o.meinungFragen = false; eigeneMeinung = ''; }
+    const optionen = haltungenFuer(aktuell);
+    const kopf = el('div', null, 'lp-h-kopf');
+    kopf.append(el('b', '💭 Deine Meinung'), el('small', aktuell.meinungen?.length ? 'Passend zum Thema vorgeschlagen – oder wähl eine Grundhaltung' : 'Wähl eine Haltung, pass sie an oder schreib deine eigene'));
+    const grid = el('div', null, 'lp-h-grid');
+    const gewaehlt = String(st.o.meinung || '');
+    for (const hl of optionen) {
+      const b = el('button', null, 'lp-h-opt' + (gewaehlt === hl.text ? ' on' : '') + (hl.spezifisch ? ' spez' : '')); b.type = 'button';
+      b.setAttribute('aria-pressed', String(gewaehlt === hl.text));
+      b.append(el('span', hl.icon + ' ' + hl.label, 'lp-h-label'), el('span', hl.text, 'lp-h-text'));
+      b.addEventListener('click', () => { st.o.meinungFragen = false; st.o.meinung = gewaehlt === hl.text ? '' : hl.text; renderHaltung(); renderVorschau(); });
+      grid.append(b);
+    }
+    const frag = el('button', null, 'lp-h-opt frag' + (st.o.meinungFragen ? ' on' : '')); frag.type = 'button';
+    frag.append(el('span', '🤔 Weiß noch nicht', 'lp-h-label'), el('span', 'Claude schlägt dir zuerst 3 Haltungen vor, du wählst im Chat.', 'lp-h-text'));
+    frag.addEventListener('click', () => { st.o.meinungFragen = !st.o.meinungFragen; if (st.o.meinungFragen) st.o.meinung = ''; renderHaltung(); renderVorschau(); });
+    grid.append(frag);
+    const feld = el('textarea', null, 'lp-h-feld'); feld.rows = 2;
+    feld.placeholder = 'Oder in deinen Worten: Was denkst du wirklich darüber? (Auswahl oben lässt sich hier auch anpassen)';
+    feld.setAttribute('aria-label', 'Deine Meinung in eigenen Worten');
+    feld.value = optionen.some(x => x.text === gewaehlt) ? '' : gewaehlt;
+    feld.addEventListener('input', () => { st.o.meinung = feld.value; st.o.meinungFragen = false; grid.querySelectorAll('.lp-h-opt').forEach(x => { x.classList.remove('on'); x.setAttribute('aria-pressed', 'false'); }); renderVorschau(); });
+    const anpassen = el('button', '✎ Gewählte Haltung anpassen', 'lp-link'); anpassen.type = 'button';
+    anpassen.hidden = !optionen.some(x => x.text === gewaehlt);
+    anpassen.addEventListener('click', () => { feld.value = gewaehlt; feld.focus(); grid.querySelectorAll('.lp-h-opt').forEach(x => x.classList.remove('on')); });
+    const staerke = el('div', null, 'lp-h-staerke');
+    staerke.hidden = !gewaehlt.trim();
+    staerke.append(el('small', 'Wie deutlich?'));
+    for (const [id, [label]] of Object.entries(STAERKEN)) {
+      const c = el('button', label, 'lp-chip' + ((st.o.staerke || 'klar') === id ? ' on' : '')); c.type = 'button';
+      c.addEventListener('click', () => { st.o.staerke = id; renderHaltung(); renderVorschau(); });
+      staerke.append(c);
+    }
+    haltung.replaceChildren(kopf, grid, feld, anpassen, staerke);
+  }
   function renderVorschau() {
     vorschau.replaceChildren(); voll.replaceChildren();
     if (!aktuell) return;
@@ -697,7 +769,8 @@ function build() {
     kopf.append(el('span', ini, 'lp-li-ava'), wer);
     const h = el('p', null, 'lp-first'); h.append(el('span', erste.slice(0, erste.length - aktuell.xy.length)), el('b', aktuell.xy));
     const fuss = el('div', null, 'lp-li-fuss');
-    for (const x of [FORMATE[st.o.format].icon + ' ' + FORMATE[st.o.format].label, (FORMELN[st.o.formel] || FORMELN.auto).label, text.length.toLocaleString('de-DE') + ' Zeichen']) fuss.append(el('span', x));
+    const meinungChip = String(st.o.meinung || '').trim() ? '💭 ' + kuerzen(st.o.meinung, 48) : st.o.meinungFragen ? '💭 Claude schlägt Haltungen vor' : '💭 Noch keine Meinung gewählt';
+    for (const x of [FORMATE[st.o.format].icon + ' ' + FORMATE[st.o.format].label, meinungChip, (FORMELN[st.o.formel] || FORMELN.auto).label, text.length.toLocaleString('de-DE') + ' Zeichen']) fuss.append(el('span', x));
     card.append(kopf, h, fuss);
     vorschau.append(card);
     if (rest.join('').trim()) {
@@ -939,7 +1012,8 @@ function build() {
     const karten = el('div', null, 'lp-ki-grid');
     for (const post of paket.posts) {
       const k = el('article', null, 'lp-ki-karte lp-paket-karte');
-      k.append(el('span', post.format === 'flovo' ? '🤖 mit Flovo-Bot' : post.format === 'karussell' ? '🎠 Karussell' : '📝 Text', 'lp-ki-winkel'), el('h4', post.titel));
+      k.append(el('span', (post.allgemein ? '☕ Allgemein · ' : '') + (post.format === 'flovo' ? '🤖 mit Flovo-Bot' : post.format === 'karussell' ? '🎠 Karussell' : '📝 Text'), 'lp-ki-winkel'), el('h4', post.titel));
+      if (post.meinung) k.append(el('p', '💭 Haltung: ' + post.meinung, 'lp-paket-meinung'));
       const pre = el('pre', post.text, 'lp-paket-text');
       k.append(pre);
       const aktionen = el('div', null, 'lp-ki-aktionen');
@@ -967,7 +1041,7 @@ function build() {
   document.addEventListener('kompass:feeds', refresh);
   document.addEventListener('kompass:skills', refresh);
   document.addEventListener('kompass:digest', refresh);
-  document.addEventListener('kompass:extras', renderPaket);
+  document.addEventListener('kompass:extras', () => { renderPaket(); refresh(); });
   document.addEventListener('kompass:page', e => { if (e.detail?.page === 'vertrieb') window.kompassRadar?.loadFeeds?.(); });
   if (location.hash === '#vertrieb') setTimeout(() => window.kompassRadar?.loadFeeds?.(), 800);
   window.addEventListener('storage', e => { if (e.key === 'kompass-linkedin-profil') renderVorschau(); });
