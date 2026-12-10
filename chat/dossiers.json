@@ -1,0 +1,383 @@
+{
+ "erstellt": "2026-12-10T07:05:00Z",
+ "dossiers": [
+  {
+   "id": "firmen-agenten-offen",
+   "icon": "🧩",
+   "titel": "Firmen-Agenten mischen Modelle verschiedener Anbieter",
+   "stand": "Google hat seinen Gemini-Agenten für Unternehmen am 9.12. weltweit freigeschaltet. Er nutzt neben eigenen Modellen auch Claude von Anthropic, OpenAI-Modelle sollen folgen, und wählt das Modell automatisch. Dazu kommen „Minis“ als spezialisierte KI-Teamkollegen. Gleichzeitig können Kunden mit Google AI Ultra Gemini 4 in fremden Coding-Agenten nutzen.",
+   "ausblick": "Einschätzung: Die Grenzen zwischen den Anbietern verschwimmen. Für Firmen wird wichtiger, welche Plattform Daten, Rechte und Kosten steuert, als welches Modell darunter läuft.",
+   "zeitstrahl": [
+    {
+     "datum": "2026-12-09",
+     "titel": "Google startet Gemini-Agenten mit OpenAI- und Anthropic-Modellen und führt KI-Teamkollegen namens \"Minis\" ein",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/google-startet-gemini-agenten-mit-openai-und-anthropic-modellen-und-fuehrt-ki-teamkollegen-namens-minis-ein/"
+    },
+    {
+     "datum": "2026-12-09",
+     "titel": "Google: Unternehmen weltweit erhalten Zugang zu „Gemini for business“",
+     "anbieter": "heise online",
+     "url": "https://www.heise.de/news/Google-Unternehmen-weltweit-erhalten-Zugang-zu-Gemini-for-business-11555400.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+    },
+    {
+     "datum": "2026-12-09",
+     "titel": "Google führt seinen Gemini-KI-Agenten für die Arbeit ein",
+     "anbieter": "The Verge",
+     "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+    },
+    {
+     "datum": "2026-12-10",
+     "titel": "Donnerstag: Nvidia-Nachmeldung zeigt Skandalfolgen, Rückkehr des Mikrofilms",
+     "anbieter": "heise online",
+     "url": "https://www.heise.de/news/Donnerstag-Nvidia-Nachmeldung-zeigt-Skandalfolgen-Rueckkehr-des-Mikrofilms-11555472.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+    },
+    {
+     "datum": "2026-12-09",
+     "titel": "Testen Sie deinen Google AI Ultra-Tarif mit berechtigten Programmier-Agenten",
+     "anbieter": "Google",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
+     "datum": "2026-12-09",
+     "titel": "Claude in Microsoft Copilot: Das ändert sich für Unternehmen",
+     "anbieter": "Apple, Meta & Microsoft",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTjdqeEFVdFVsa2lYM3lPcmFXcGdlZGgwWnpSckwtenhkVTAtWnp3VHQ4Z09NOTBoYWhLUFAwdWlPNW1ILXhYZ3VHakJocUZDWG8tN1Q3VFVzTWhoam5GdjA4MG5TWU1LVFl4cllnbGl4SG5fTFNaVkdiNllmR29qVmZ5U1FyempQZE82Q05LVk9DMGQwaWlfeXNjTDYxRjFiWkhYQnN4Q2tyUEtNd3Z1TlNOSXZGeTdsa0dBaVRSbw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "kryptografie-ki",
+   "titel": "Anthropic verbietet Claude das Knacken von Verschlüsselung",
+   "icon": "🔐",
+   "stand": "Anthropic untersagt Kunden, Claude zum Knacken von Verschlüsselung oder zum Entwickeln neuer Angriffe auf Kryptografie einzusetzen, und ergänzt Schutzmaßnahmen. Am 9.12. griffen zahlreiche Medien das Verbot auf, auch mit Blick auf die Anthropic-Aktie. Parallel ordnet The Verge ein, dass der Umstieg auf Post-Quanten-Kryptografie dringend, aber verwirrend ist.",
+   "ausblick": "Einschätzung: Die Diskussion über Grenzen für KI in der Sicherheitsforschung dürfte weitergehen. The Decoder berichtet, dass Mathematiker Levent Alpöge weitere KI-gestützte Beweise ankündigt, und warnt vor Einschränkungen in der Zahlentheorie.",
+   "zeitstrahl": [
+    {
+     "datum": "2026-12-09",
+     "titel": "Anthropic verbietet Kunden das Knacken von Verschlüsselung mit Claude",
+     "anbieter": "Anthropic",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb19Za0RaZEFUSXBDbzhIWXc0cG1aM0FrVUJ4VlZ4U3l4SXFzc2pnTEZvM21UckZEaTlla3l2VVpUR1ljRUQ4Z2VNdFRTMko3aUhlUlo4RTdDamJnQVZtRkJEY2VVOXpkQ2E5NHpleEc4dFRrRlU4MTlXNXZkcFlIVWpLSmNHR1dTVS1SQU11YkdfenVUTllLVzBfWExUT1NCeU8xNkFwMWo1QQ?oc=5"
+    },
+    {
+     "datum": "2026-12-09",
+     "titel": "Anthropic sperrt Claude für Forschung an Verschlüsselungsstandards",
+     "anbieter": "Anthropic",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb3R1bEVTNGtnWlZQVHJtRnFoRzVyei1WVUtSLW1sMnExYkE3Yk1HQ0xzSnZXOGhMQjUzZW9sZzNKb3FlWkNndzJXM3c5TWhlVzN6UlVmTUhkQ3FtZHJtWW90c19OWHlHb3B3cHZ1eHRBbVZGT3I4SnFicWJMai1wM3V1b3BOMFVZZ2F6dFJSSmpvalgzcWhDYll6NlAtUXM?oc=5"
+    },
+    {
+     "datum": "2026-12-09",
+     "titel": "Anthropic: Claude soll keine Verschlüsselung mehr knacken",
+     "anbieter": "Anthropic",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV1ZDTW0tS0xLVXNBZmFiMVJUWjNBMm1LdkR1c19hT3ZvVTVucjJ4WmNvYzh5bXpMSWI1WTZZdWkzN0hyTktSZHpjdEg5TG5aNUhlS2NsZVlxLUJKeXZJMklOM0dTUHlBelRyZExZS1pXeFJQa2hVWFh3WHFxRVNQOFFoREFaWkFSRW1BTjZfNkd6Yk84OGxmZEdYTGQwWXpWR3M4akw4TXF3bTBzRl9JWQ?oc=5"
+    },
+    {
+     "datum": "2026-12-09",
+     "titel": "Anthropic verbietet Claude das Knacken von Verschlüsselungen",
+     "anbieter": "Anthropic",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMGJhT0h4T1RISDNLREZJWklFM19CTkRPTHE4MWRHcXd2VS04RHVickNzbVZfaEdWbTlwSFlLV3lqUUdTRlpzcjY2eEVpZnBhN2hzUGo0ZlV2cVZ6V18yRElGb3k5NnIyRTFMN3dEQTh4b1p5TmNSRjRIV2lvN1lqbXpHZzViX1V4dTBkR3dB?oc=5"
+    },
+    {
+     "datum": "2026-12-09",
+     "titel": "Anthropic untersagt Claude den Einsatz zum Knacken von Verschlüsselung",
+     "anbieter": "Anthropic",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNckE5dndEbFRxdWpobHVwbzI2eDVpZlhRYkFWMHdMUXFrdUQyaXBMUUNwcGRNZjlMNkoxYVN6SVZRLUotQWZvc2x4bHZoTTBZQVlXV1hKbHFSVEV2YjQ1Q2ladWx5VEZ5emVKN0J1VGhrek9pckVncHlWUUhzQXVab0FFMzk4S0syOHdWcVJVTmRHX2I1M0lteWRVTU9jQlpTOHRLc1VJb1o?oc=5"
+    },
+    {
+     "datum": "2026-12-09",
+     "titel": "Anthropic verbietet Claude-Nutzung zum Knacken von Verschlüsselung",
+     "anbieter": "t3n",
+     "url": "https://t3n.de/news/anthropic-claude-verschluesselung-1777634"
+    },
+    {
+     "datum": "2026-12-09",
+     "titel": "KI und Verschlüsselung: Anthropic begrenzt Claude bei Kryptografie",
+     "anbieter": "Golem.de",
+     "url": "https://www.golem.de/news/ki-und-verschluesselung-anthropic-zieht-bei-claude-die-krypto-bremse-2612-216157.html"
+    },
+    {
+     "datum": "2026-12-09",
+     "titel": "Anthropic verbietet Einsatz von Claude zum Knacken von Verschlüsselung",
+     "anbieter": "Anthropic",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcTlxRUdUdXhJbmE3ZHlIdlJoYk5YX1pNWUZyWmRvcGlBeHctc1QyV2FuRE14M0E2aDdiNVpfTEdxdWJNbnBzTERKYWxRbmQyUFdUN1VKOEhlcDdXU0pQWTJldGNIY1pocDZwV0o1T2NMZDFxZUY4SWJ3Zm1MNGZHSTBBOXM4Y3FHQWZoeUwwcGV2RkZiNjVUS1AxVHBVb0NQWUhnRFMzc2RraWdlQUZONkg4bGM0amRWUGUwR3JzcHlRZkNBMzBSaQ?oc=5"
+    },
+    {
+     "datum": "2026-12-09",
+     "titel": "Anthropic verbietet Claude, gängige Verschlüsselung zu knacken",
+     "anbieter": "heise online",
+     "url": "https://www.heise.de/news/Anthropic-verbietet-Claude-gaengige-Verschluesselung-zu-knacken-11554085.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+    },
+    {
+     "datum": "2026-12-09",
+     "titel": "Anthropic verbietet Einsatz von Claude zum Knacken von Verschlüsselung",
+     "anbieter": "Anthropic",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNalA1LVRhQXVhSW9VM3AzZVZ6YUVDMExVeEtDUGFHR1BNY0dQbXNZRWpXdEdPSzZzbW1fSGFiRjMwMWoxSXpYYXFrajljZlhkUmRiZ3d5aVpUeTlrd1VwaVR3UnY2YWhJNl9fWVJXajA1V0lwNE0zNkxBOFZ3eEF6cHp2dm5XWDluR1F5RGp6SUZ2NXFKRDBwTERwRTZidGI5U2dxLWRTTko?oc=5"
+    },
+    {
+     "datum": "2026-12-09",
+     "titel": "Anthropic-Aktie: Claude darf keine neuen Kryptografie-Angriffe entwickeln",
+     "anbieter": "Anthropic",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWFY2aHNlMUZObEdiNEZmRUlDZlhxOXpGREtNQXU1RGtGNVdNOTdPVTNkaUZTcGNBSi1Vc1JzS0tjZDJwb3NLVDBMa0V0Z1pfN0NsVjlubGtta3JpN2pUeW5fN0pvU09hWWhmSjlFT2p1cU1pSHNyUThvdm1WV09qTmhuLU9OUEViS2dyakJTaVpmQWNTbVJlR0JSZlhGVVlmQ0lJV01jRQ?oc=5"
+    },
+    {
+     "datum": "2026-12-08",
+     "titel": "Anthropic zieht Krypto-Bremse bei Claude, eigener Forscher kündigt Mathe-Durchbrüche an",
+     "anbieter": "Anthropic",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPY3BYYlBGQThWMEdxdHd3aENyRTJ6cFNKVFdkYkxnNlNrVF9Zd1V3SVp5ck83Y1hTdnNoR1RXNXRtT1k0aG02MEFia0FBUDZpSjVsWGcwQXp0V2t4RW4zSDN2S0VEcGxVN21CY0UxNDA3YTdvOE1aM3Zja0doem11WFdyYWsyWHFhZFhYRzRWT2QySDJTS0ZqYnlsdGhjb1VicUtZd05maWRiUkJDbjlVOHpwczBjSmd2WHNDSzdmV2I4ZGVoaWxRcw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "nano-banana-3",
+   "titel": "Nano Banana 3: Googles neues Bildmodell",
+   "icon": "🖼️",
+   "stand": "Google bringt Nano Banana 3 seit dem 8.12. in Google Flow, die Gemini-App und die Google-Suche. Laut Google ist es das bisher präziseste Bildmodell, mit transparenten Hintergründen, gleichbleibenden Figuren, Style Packs und schrittweiser Bearbeitung über mehrere Dialogschritte.",
+   "ausblick": "Einschätzung: Mit Adobe- und Figma-Anbindung wird das Modell vermutlich in Design- und Werbe-Workflows häufiger auftauchen. Ob sich die Ebenen- und SVG-Funktionen im Alltag bewähren, bleibt abzuwarten.",
+   "zeitstrahl": [
+    {
+     "datum": "2026-12-09",
+     "titel": "Google integriert Photoshop-Funktionen in neuen KI-Bildmodellierer Nano Banana 3",
+     "anbieter": "heise online",
+     "url": "https://www.heise.de/news/Google-integriert-Photoshop-Funktionen-in-neuen-KI-Bildmodellierer-Nano-Banana-3-11554005.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+    },
+    {
+     "datum": "2026-12-08",
+     "titel": "Nano Banana 3 kommt in Google Flow",
+     "anbieter": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
+    },
+    {
+     "datum": "2026-12-08",
+     "titel": "Nano Banana 3 in Gemini: neue Bilderfahrung",
+     "anbieter": "Google",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+    },
+    {
+     "datum": "2026-12-08",
+     "titel": "Nano Banana 3: mehr Kontrolle über deine Bilder",
+     "anbieter": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+     "datum": "2026-12-08",
+     "titel": "Bilder in der Google-Suche mit Nano Banana 3 erstellen und bearbeiten",
+     "anbieter": "Google",
+     "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+    },
+    {
+     "datum": "2026-12-08",
+     "titel": "Google bringt Nano Banana 3: Vom Bildmodell zum KI-Photoshop-Ersatz",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/google-bringt-nano-banana-3-vom-bildmodell-zum-ki-photoshop-ersatz/"
+    },
+    {
+     "datum": "2026-12-08",
+     "titel": "Nano Banana 3: Was Googles neue Bild-KI besser als der Vorgänger machen soll",
+     "anbieter": "t3n",
+     "url": "https://t3n.de/news/google-nano-banana-3-vorgestellt-1777522"
+    },
+    {
+     "datum": "2026-12-08",
+     "titel": "Googles Nano Banana 3 kann sich an deinen eigenen Stil anpassen",
+     "anbieter": "The Verge",
+     "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+    },
+    {
+     "datum": "2026-12-08",
+     "titel": "Google stellt Bildmodell Nano Banana 3 mit Transparenz und Ebenen vor",
+     "anbieter": "Ars Technica",
+     "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/"
+    }
+   ]
+  },
+  {
+   "id": "meta-muse",
+   "titel": "Meta Muse: KI-Agent und günstigere Modelle kommen nach Deutschland",
+   "icon": "🛍️",
+   "stand": "Meta hat seinen persönlichen KI-Agenten Muse gestartet, der beim Online-Shopping helfen soll. Laut Meldungen ist Muse nun auch in Deutschland und in Europa verfügbar. Eine FAZ-Prüfung vergleicht Muse mit Dots und Grok Bot; Ergebnisse nennt die Überschrift nicht.",
+   "ausblick": "Einschätzung: Man wird vermutlich sehen, wie Muse im Shopping genutzt wird und wie die FAZ-Tests ausgehen. Für Händler ist wichtig, ob Muse Produkte direkt aus Shops empfiehlt oder kauft.",
+   "zeitstrahl": [
+    {
+     "datum": "2026-12-09",
+     "titel": "KI-Agenten von OpenAI, Meta und Elon Musk im Test: Was taugen Dots, Muse und Grok Bot?",
+     "anbieter": "xAI",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYUpaQkVPUHhzbThQOThwRTdrQ2FnY0Y4U1hWU3U2ODZJT2FCckFKR0hIZ3ppamRsNURZekZHVFMxSkoySEw3VFVLWGd5dWxId1dkSVp2ck1xSERoTHl3NU1GcmFIRnlIYVRqUXF4WGQ5Nk5XZmpLSWhYSGJ5S3pwZzJyV09KNGRiTlAyYk9mUUM4R3pFSEFuUFRaOU9lYlNvTGh0cWd4Qkw4dE05QWQ0TWtXMEYtTDBweTFDZTVXUjItX2VRNnVpazZDUWNoV1RKTERqTzZDT0pvNlpFVFpVNWhQSzRzajQ?oc=5"
+    },
+    {
+     "datum": "2026-12-09",
+     "titel": "Muse Ember 1.1: Meta senkt Token-Preise um 30 Prozent und verbessert Agenten-KI",
+     "anbieter": "Meta",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGp4dlVFQjdKeVhybk1McUtQT0EtTHdVbGdBYnNRZ00zVFFSQzhDX0MteFBRUVJlMnZIeXJsaXlpaVJFdUhfVXR3UGVlOHJaOWoyLWFwZWRCUGFvU2FtdGRLY3ByUmRKMmRuamlESWttTWFiOWlqWWlVX2o0dXNWRzdkOFcyTVEzYmlrWk1VMy1odk1Yb3ZQc3RiYTJvNkVwTGFXcUh0SnQ?oc=5"
+    },
+    {
+     "datum": "2026-12-09",
+     "titel": "Muse Ember 1.1 vs. DeepSeek V4.1 Pro: Eine Seite ist leer",
+     "anbieter": "DeepSeek",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Wd3lEbHduWTVJSTc2M2xiN2NDTkd4ajB2RzFLR0NQaGJxY0NEVVpKRmU3Z2pmOWxLVkQ5Z0F2Rnd3WUpXX0ZqRkdRTlJwRU44UXlDMGJucTZGRGM0eFhPNGxfYjdwczVEMlZnelNqZUVLRmlISDFHTw?oc=5"
+    },
+    {
+     "datum": "2026-12-08",
+     "titel": "Meta startet Muse: KI-Agent hilft beim Online-Shopping",
+     "anbieter": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVDdDd0xmdmpxWUpVejRVVnpyWGg3Y3ZnRW5EVk5vMTFSLWdWQkZOLXJocHJRSGN6ZWxSei14SlVjYXVCcXIxSEFsREtGcjZvb1NndGZsVnkzdWV6NWczTHR1a2staDhFcy1JNTJCYzhocktHa1d5dWZ3TFhpZUJNc2hRbVdIdXdZWkRsd3dxbDVDMmwtaVlQMDBFcmZDV25yZ1NuWWZ0UXlOc2JmVzFnck11dmxYcERRc2JBNndvR01SQ050?oc=5"
+    },
+    {
+     "datum": "2026-12-08",
+     "titel": "Meta Muse: Persönlicher KI-Agent startet nun auch in Deutschland",
+     "anbieter": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeHJPdWNTZ01JUmZKOHZ6ZXBtSmVjMG51Y0ttZm5ZVDd5RXJRYzJjcVVJblVtS2VPbzVqZ2gtZHlQY0hwU2x6dTJmaFlFQ28xN0dSRFRKTE1LemExX1dncDQ4OFk0Z09RcmhXX2pCem9Xakc2YjJhXzJVNkJvSTBaWG12MURPZEhx?oc=5"
+    },
+    {
+     "datum": "2026-12-08",
+     "titel": "Muse: Meta-KI-Agent startet in Europa",
+     "anbieter": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JMXN1bDlvd3d6b3FJRTlxTVJRLXVGMkx6b2EzQllyeUdUeGloZ2ZrVEo5dVZwbmRSUXpqX21WZHFSQjJJb05iQS00OXpPTU9SVndnaXFQdHFGRkdqUnpKam8zektNSVVmY2dOMEE5OWRtREtzOElZcg?oc=5"
+    },
+    {
+     "datum": "2026-12-08",
+     "titel": "Metas KI-Agent Muse ist in Deutschland angekommen",
+     "anbieter": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQU194UFBUS244eFZCTmMxa2F3ZEVDY0piWWhjSldPRkpEd1ZKMElBRmhZQ3Z0VWU1alZNV3lyR1ZTN2tFeVZfZHVJaTc5ODF0YmZOaXRTcm1pZ0RxOHg0NERQeF9KdlZEcVhURzhLQmM5cjExWXB0Q2Nmd0hSdmMta05BZGlER2hWOThiMjNXR0g1d3ZpVkVMcU1GS015cmc2TVJrTGFFX1JfbVBJcE5qVVBBRlNsQkprbnFxa2thQ1BMZGVzRE05bG40QQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "ki-agenten-handel",
+   "titel": "KI-Agenten im Handel und Kundenservice",
+   "icon": "🤖",
+   "stand": "KI-Agenten rücken an Kasse und Service: Die European Payments Initiative tritt der Fido Alliance bei, um Zahlungen durch KI-Agenten mitzugestalten, auch für Wero. Dazu kommen Service-Agenten wie My AskAI und Microsofts Service Agent sowie ein KI-Kundenservice mit Salesforce und Telekom-Telefonie. Laut einer Meldung können Agenten dem Onlinehandel wettbewerbsrechtlich gefährlich werden.",
+   "ausblick": "Einschätzung: Sobald es Standards für agentisches Bezahlen gibt, müssen Shops ihren Checkout darauf vorbereiten. Bis dahin sind saubere Produktdaten die beste Vorbereitung.",
+   "zeitstrahl": [
+    {
+     "datum": "2026-12-09",
+     "titel": "KI-Shopping: Was Händler jetzt wissen sollten",
+     "anbieter": "Handel & E-Commerce",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS25sc0Q5aXczcE41bHljanpGajM2ejRyNEVxdmxuUjNRUHNIMng2LU82Vk10V3VlQUtfZHktX05LUEZjc1d6UUZZOHVqcDFLdVZpbFB3eFJCZi1pTWFiWXVHaTBsdHo2YVpDMU5BSXZpNi1nNlhYWmJmVDNvc0I5aUxBcmRIcGVOSVBpT3FJZ0Zyb1RYOHRBWnc2T3I2Ul9rSi1aZkl3?oc=5"
+    },
+    {
+     "datum": "2026-12-09",
+     "titel": "EPI tritt Fido Alliance bei und will agentisches Zahlen mitgestalten",
+     "anbieter": "heise online",
+     "url": "https://www.heise.de/news/EPI-tritt-Fido-Alliance-bei-und-will-agentisches-Zahlen-mitgestalten-11554996.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+    },
+    {
+     "datum": "2026-12-09",
+     "titel": "KI-gestützter Kundenservice mit Salesforce und Telekom-Telefonie",
+     "anbieter": "Marketing & Vertrieb",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYTdFcFVpR0tmUnJzVVZwQWNXR2h1UU0wLTZiY2lldEpLaHVVLVg3eUQ4QnFhMHp3ay1wV1RGdDQ3c011NWVzdm56Tm00U0xPa3BkTHZFa3VsYWZRZGY4WWU4bFhrLVJDanU1NmV5RjU4VXBqRFhwRllKWG55NEFib0lRVFpzdzB6UHQ4bmluZE9IanROQ1RVMw?oc=5"
+    },
+    {
+     "datum": "2026-12-08",
+     "titel": "Anthropic rät Unternehmen: Erst prüfen, ob einfacher Code statt eines KI-Agenten reicht",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/anthropic-raet-unternehmen-erst-pruefen-ob-einfacher-code-statt-eines-ki-agenten-reicht/"
+    },
+    {
+     "datum": "2026-12-08",
+     "titel": "Wettbewerbsrecht: KI-Agenten können Onlinehandel gefährlich werden",
+     "anbieter": "Handel & E-Commerce",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYlBPZ25udmZwQ0p5ZENJSHJBSVVvZy1FOWUzbjE2U0Rsa2FFZkx2TER0QjNTYVlNbV9iRTF5MjZsalZadEdmUWQ3RV9ZSW1hZ0dpZHVlVnBZdVRLOEdONGxnNEowMmVHNDl3TG5lbjRrSFh4YzU5a0EtVHJNd2J3eXlKVXNnU1FGSVFlZlFjaW1DZEhFY3dNSFZxYnhsZXBia1IyUDN0NG8zeUp5RF9kbHN6RDA4VzMwb1VESm1FYVhiZTVxUDM4ald3?oc=5"
+    },
+    {
+     "datum": "2026-12-08",
+     "titel": "My AskAI: KI-Kundenservice-Agent mit Übergabe an Supportmitarbeiter",
+     "anbieter": "Marketing & Vertrieb",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdHZXczQtMGY4MlBPal80aUV1QkI0Nktkb1dXWTJTSkYwT09pTUtabTBiUWw4bU1lSjlrclpyY3ZKRmdZa0VIb1dMQzhxeFNnN1ZMb1dvRThmLWdISndTdmNDb2JHdnZvMm0wM2dTQXhLRjRVTVdPSjVBS3E2eG9yakxlZkpYQmVObVhId2ZFX2lhVjJWZzNmdDVMSlY5NzhzeTJKM1Axc1RFQzRGUUpmMTVfUTN1bXlueks4VHNXR2l1dHZL?oc=5"
+    },
+    {
+     "datum": "2026-12-08",
+     "titel": "Microsoft Service Agent: Kundenservice-KI startet als Frontier-Vorschau",
+     "anbieter": "Marketing & Vertrieb",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSGF4SkRRNms1TWhPQ3FEb0U0NFJxS09iaHBUNng1OTNKdktpd0hGaFREbzZyZmRPR0FoQ1hQTUN5elhpSUZNcmRDVkNYbWlfbXBFSzEyZVpPRWI3RE5tUkJGVXVQRjF1cFRsUWV3OVBtVjJCTnptWkpjeFlDNXU1U0RmZEg1VFZEVm9VS2ZoR25OdnAxcjROLWFYTGR2Zw?oc=5"
+    },
+    {
+     "datum": "2026-12-08",
+     "titel": "KI-Agenten sollen Kontext teilen: Neuer Vorstoß von OpenAI, Microsoft und Co.",
+     "anbieter": "heise online",
+     "url": "https://www.heise.de/news/KI-Agenten-OpenAI-Nvidia-und-Microsoft-fordern-Standards-fuer-Datenaustausch-11553699.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+    }
+   ]
+  },
+  {
+   "id": "ki-assistenten-konsum",
+   "titel": "KI-Assistenten auf Handy und Plattform",
+   "icon": "📱",
+   "stand": "WhatsApp testet laut t3n ein lokales KI-Werkzeug, das Screenshots erkennt und zum Löschen vorschlägt, und bekommt laut einem Bericht womöglich ein weiteres KI-Symbol neben dem bunten Meta-AI-Kreis. Apple hält Siri AI in der EU zurück, Canva bündelt seine KI im Assistenten Cora.",
+   "ausblick": "Einschätzung: Ob und wann Apple seine KI-Funktionen in der EU öffnet, ist offen. Die WhatsApp-Automatik könnte Kundenkontakte im Handel direkt verändern, sobald Details bekannt sind.",
+   "zeitstrahl": [
+    {
+     "datum": "2026-12-09",
+     "titel": "KI und Datenschutz: Apple-Chef weist EU die Schuld an fehlender Siri AI zu",
+     "anbieter": "Golem.de",
+     "url": "https://www.golem.de/news/ki-und-datenschutz-apple-chef-weist-eu-schuld-an-fehlender-siri-ai-zu-2612-216159.html"
+    },
+    {
+     "datum": "2026-12-09",
+     "titel": "Nach dem bunten Kreis: Bald womöglich ein weiteres KI-Symbol in WhatsApp",
+     "anbieter": "Meta",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMG0wNTlqSTJna3pCTF9SYXFjbFN2NlRKQTRrWVRzT1ljUTJzS1Y0MWxDZzA1bm1NX1J3V2xGeE84b1FCR0dLSzhSSXhfcVR3M0pXS3BSdEM5cC02NHNiak9vaW9Zc0YzMG5NdkMxdk9oZkxuVnBlTHlreThCQjBOSE0tWE42c0k4bDNSMnZ3VVVORVlmVjY0dm9qZEtLb2ZEVmI4MWFoQ2t6LWpISzZqNURTek9lb2U4T1h3ZHdMQ0xSdzI0cmxzS0s2aXZJbm9ZRWxPVzAxYndzWURiRE9waTVZTU1lUHZwdkVzSQ?oc=5"
+    },
+    {
+     "datum": "2026-12-09",
+     "titel": "Mehr Speicherplatz: Whatsapp testet neues KI-Tool zum Löschen von Screenshots",
+     "anbieter": "t3n",
+     "url": "https://t3n.de/news/mehr-speicherplatz-whatsapp-ki-1777732"
+    },
+    {
+     "datum": "2026-12-08",
+     "titel": "Qwen soll in Apple Intelligence kommen: Leak deutet Anbindung an",
+     "anbieter": "Apple, Meta & Microsoft",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaWtWWnhfQk5qbHpnUDRjbkFVMEZoS0RmeF9ZamR5TDJaNFYzX25aME9hdkh1OENISDRWeF9vUENNWXJ5Q3h4MlhXdENMeWU2WFJNLTZFaFEtT1A1YVFCNTM5TnpHQ1pCSDJWQ09xbm1hanotQlpTX3ZtWGgxTVdhcWJZaU5PU1FVS2s5Uk9sb1VJLVo4UmdDU2JpM3JaVGR6VU5TRXFQek4?oc=5"
+    },
+    {
+     "datum": "2026-12-08",
+     "titel": "WhatsApp: Neue KI-Automatik startet in Deutschland",
+     "anbieter": "Meta",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOazJsME41SWdWTUxDVkQ2NUdITjQ5TzEyQ0FyZzhVQXNJdFd4R1k4V2h2ME1GMzdEa3ZXaHB3RjVfRmlvOUVTQ1RQREs3X05Xd0t2a2hfOGlQdHY0SGFwcEZ1UUY5LTY5Ykc3M29oWmlxeENGZ21FUkpLZUVCbF93WlBaMmhFSEl6N3VZaThFRk9GM1lSZF9DVlc3SExWQkJQdG1ZZS1IVGt3TEFJVkN2YkJ2a2JGdDNIcUpUVjdWc1NlNDJKTWVTd09CT3g4V0JFbE9YSzJB?oc=5"
+    },
+    {
+     "datum": "2026-12-08",
+     "titel": "Canva bündelt Gestaltungs-KI im Assistenten Cora",
+     "anbieter": "heise online",
+     "url": "https://www.heise.de/news/Canva-buendelt-Gestaltungs-KI-im-Assistenten-Cora-11552851.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+    },
+    {
+     "datum": "2026-12-08",
+     "titel": "„Frag Maps” im Test: Fiktive Preise und Schleimerei in Googles Kartendienst",
+     "anbieter": "t3n",
+     "url": "https://t3n.de/news/frag-maps-im-test-fiktive-preise-und-schleimerei-in-googles-kartendienst-1777275"
+    },
+    {
+     "datum": "2026-12-08",
+     "titel": "Cora: Canvas’ neuer KI-Agent soll mehr Nutzer:innen ins Abo holen",
+     "anbieter": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DRm94VTdsaEFnOWx2Nk11T3lqNjZtckpvYmo0VjQ2T0Y1RjFLODBmN3A5S2F1MERodmZVNFJmTlpGZ1pxMVJEYlN2U2czMDBFVUxjV2dvd3lwUWJQRThIN3gxX28?oc=5"
+    },
+    {
+     "datum": "2026-12-08",
+     "titel": "Canva: Neuer KI-Agent Cora kann die ganze Plattform gestalten",
+     "anbieter": "The Verge",
+     "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+    },
+    {
+     "datum": "2026-12-08",
+     "titel": "Meta Muse: Persönlicher KI-Agent startet nun auch in Deutschland",
+     "anbieter": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeHJPdWNTZ01JUmZKOHZ6ZXBtSmVjMG51Y0ttZm5ZVDd5RXJRYzJjcVVJblVtS2VPbzVqZ2gtZHlQY0hwU2x6dTJmaFlFQ28xN0dSRFRKTE1LemExX1dncDQ4OFk0Z09RcmhXX2pCem9Xakc2YjJhXzJVNkJvSTBaWG12MURPZEhx?oc=5"
+    },
+    {
+     "datum": "2026-12-08",
+     "titel": "Meta startet Muse: KI-Agent hilft beim Online-Shopping",
+     "anbieter": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVDdDd0xmdmpxWUpVejRVVnpyWGg3Y3ZnRW5EVk5vMTFSLWdWQkZOLXJocHJRSGN6ZWxSei14SlVjYXVCcXIxSEFsREtGcjZvb1NndGZsVnkzdWV6NWczTHR1a2staDhFcy1JNTJCYzhocktHa1d5dWZ3TFhpZUJNc2hRbVdIdXdZWkRsd3dxbDVDMmwtaVlQMDBFcmZDV25yZ1NuWWZ0UXlOc2JmVzFnck11dmxYcERRc2JBNndvR01SQ050?oc=5"
+    },
+    {
+     "datum": "2026-12-08",
+     "titel": "Muse: Meta-KI-Agent startet in Europa",
+     "anbieter": "Google News",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JMXN1bDlvd3d6b3FJRTlxTVJRLXVGMkx6b2EzQllyeUdUeGloZ2ZrVEo5dVZwbmRSUXpqX21WZHFSQjJJb05iQS00OXpPTU9SVndnaXFQdHFGRkdqUnpKam8zektNSVVmY2dOMEE5OWRtREtzOElZcg?oc=5"
+    }
+   ]
+  }
+ ]
+}

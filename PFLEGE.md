@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Einträge, die älter als 30 Tage sind, werden zusammengefasst.
 
+## 2026-12-10
+**Geprüft:** Workflow-Läufe (10 grün), 33 Tests, Build mit Rohdaten vom Zweig `daten` plus chat/, Startseite, alle 10 Radar-Tabs, alle Unterseiten, LinkedIn („Post bauen“, „Deine Meinung“, „Mit Flovo-Bot“ nennt Skill flovo-bot), Begriffe (neue Einträge gefunden), Suche – bei 390 × 844 und 1280 × 800. Keine Seitenfehler, keine Schleifen (Mutationen in 3 s Ruhe unauffällig), kein waagrechtes Überlaufen. Einzige Konsolenmeldung: Google Fonts im Test absichtlich blockiert.
+**Nicht geprüft:** Quellen der neuen Meldungen direkt (WebFetch ohne Freigabe); Fakten nur aus Feed-Texten und mehreren Suchtreffern.
+
+**Behoben:** nichts nötig.
+
+**Next Level (vorgeschlagen):** „Fristen-Wecker“: Termine der Art „Frist“ aus dem Ausblick (z. B. Meta Graph API 21.1., Dependabot 1.2.) mit einem Tipp als Kalender-Datei (.ics) speichern oder in den LinkedIn-Kalender übernehmen, mit Erinnerung 7 Tage vorher.
+
 ## 2026-12-09
 **Geprüft:** Workflow-Läufe (15 grün) und Build-Log, 33 Tests, Build, alle Seiten und Radar-Tabs bei 390 × 844 und 1280 × 800 mit Beispieldaten (keine Fehler, keine Schleifen, kein Überlaufen), Klickwege (Kompass, Heiß-Karte, Neu-in-KIRA, Alle News, Suche, Begriffe-Dialog, LinkedIn „Post bauen“/„Mit Flovo-Bot“ nennt Skill flovo-bot).
 **Nicht geprüft:** Inhalte der Live-JSONs (WebFetch wieder ohne Freigabe). Laut Build-Log: 21/23 Live-Feeds, 12/13 Markt-Feeds, 9/9 Skill-Sammlungen.

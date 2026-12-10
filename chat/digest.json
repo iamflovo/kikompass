@@ -1,0 +1,242 @@
+{
+ "erstellt": "2026-12-10T07:05:00Z",
+ "tage": 7,
+ "anzahl": 80,
+ "satz": "Die großen Anbieter öffnen ihre Firmen-Agenten füreinander: Googles Gemini-Agent ist weltweit verfügbar und nutzt auch Claude, während Nano Banana 3 Bildbearbeitung in Suche, Gemini und Flow bringt.",
+ "kacheln": [
+  {
+   "icon": "🤖",
+   "thema": "Agenten & Werkzeuge",
+   "punkte": [
+    "Google schaltet seinen Gemini-Agenten für Unternehmen am 9.12. weltweit frei; er wählt automatisch zwischen eigenen Modellen und Claude, OpenAI-Modelle sollen folgen.",
+    "Google kündigt „Minis“ an: spezialisierte KI-Teamkollegen, die laut The Decoder mit eigener Firmen-E-Mail arbeiten sollen.",
+    "Anthropic führt am 9.12. Freigaberegeln für eigene Tools in Claude Managed Agents ein: „auto“ oder „always_ask“."
+   ]
+  },
+  {
+   "icon": "🖼️",
+   "thema": "Modelle & Bilder",
+   "punkte": [
+    "Google bringt am 8.12. Nano Banana 3 in Gemini, Google Flow und die Suche, mit transparenten Hintergründen und konsistenten Figuren.",
+    "OpenAI zeigt ein internes Modell, das technische Entwürfe wie Fahrradrahmen mit mehr Rechenzeit fast doppelt so gut optimiert.",
+    "Epoch AI: Gemini 4 Carbon schafft nach acht Übungsrunden rund 80 % des menschlichen Lerngewinns in einem Brettspiel."
+   ]
+  },
+  {
+   "icon": "⚖️",
+   "thema": "Recht & Sicherheit",
+   "punkte": [
+    "Anthropic untersagt laut mehreren Berichten vom 9.12., Claude zum Knacken von Verschlüsselung einzusetzen.",
+    "Microsoft fordert staatliche Prüfungen für Spitzen-KI und Pflichten für Cloud-Anbieter; Selbstregulierung reiche nicht.",
+    "Laut The Decoder ist OpenAIs Text-Wasserzeichen im Alltag kaum brauchbar: 20 % gelöschte Wörter drücken die Erkennung auf 47 %."
+   ]
+  },
+  {
+   "icon": "🛒",
+   "thema": "Handel & Marketing",
+   "punkte": [
+    "Google Analytics: Der Gemini-Assistent Ask Advisor sucht Gründe für Zahlenänderungen, vorerst als Beta nur für englischsprachige Properties (8.12.).",
+    "Die European Payments Initiative tritt der Fido Alliance bei und will Zahlungen durch KI-Agenten mitgestalten, auch für Wero.",
+    "Satya Nadella rät Firmen, KI nach Kosten und nachweisbaren Ergebnissen auszuwählen, nicht nach dem stärksten Modell."
+   ]
+  },
+  {
+   "icon": "📊",
+   "thema": "Markt & Zahlen",
+   "punkte": [
+    "OpenAI veröffentlicht am 9.12. Schätzungen zu Strom, Wasser und Emissionen pro ChatGPT- und Codex-Anfrage.",
+    "Die CIA teilt laut Washington Post erstmals geheime Erkenntnisse zu Chinas KI-Forschung mit OpenAI, Anthropic und Google.",
+    "Openrouter meldet für 2026 einen enormen Anstieg der verarbeiteten Tokens auf seiner Plattform."
+   ]
+  }
+ ],
+ "fazit": "Für Shop und Marketing heißt das: Freisteller und gleichbleibende Produkte werden Standard in Werkzeugen, die ihr schon habt, also diese Woche ein paar Produktfotos mit Nano Banana 3 testen und gegen das Original prüfen. Und bei jedem Agenten gilt die Regel, die Google und Anthropic jetzt einbauen: Entwurf ja, Versand oder Änderung erst nach Freigabe.",
+ "heiss": [
+  {
+   "titel": "Google startet Gemini-Agenten mit OpenAI- und Anthropic-Modellen und führt KI-Teamkollegen namens \"Minis\" ein",
+   "anbieter": "The Decoder",
+   "datum": "2026-12-09",
+   "url": "https://the-decoder.de/google-startet-gemini-agenten-mit-openai-und-anthropic-modellen-und-fuehrt-ki-teamkollegen-namens-minis-ein/",
+   "text": "Google schaltet seinen Gemini-Agenten für Unternehmen weltweit frei und lässt ihn neben eigenen Modellen auch Claude von Anthropic und künftig OpenAI-Modelle nutzen. Der Agent wählt das passende Modell automatisch und arbeitet mehrstufig in der Cloud, auch bei geschlossenem Laptop. Neue spezialisierte \"Minis\" sollen als KI-Teamkollegen mit eigener Firmen-E-Mail agieren.",
+   "warum": "Google macht seinen Firmen-Agenten herstellerübergreifend: Man muss sich nicht mehr für ein Modell entscheiden, der Agent wählt selbst.",
+   "typ": "Agent"
+  },
+  {
+   "titel": "Nano Banana 3: mehr Kontrolle über deine Bilder",
+   "anbieter": "Google",
+   "datum": "2026-12-08",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "text": "Nano Banana 3 ist laut Google das bisher präziseste Bildmodell. Es unterstützt transparente Hintergründe, konsistente Figuren und dauerhafte Änderungen über mehrere Dialogschritte hinweg.",
+   "warum": "Freisteller und gleichbleibende Produkte in einem Werkzeug, das in Suche und Gemini steckt: Das senkt den Aufwand für Produktbilder deutlich.",
+   "typ": "Modell"
+  },
+  {
+   "titel": "Claude Managed Agents: Berechtigungsregeln für eigene Tools",
+   "anbieter": "Anthropic",
+   "datum": "2026-12-09",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09",
+   "text": "Für eigene Tools in Claude Managed Agents gibt es jetzt Berechtigungsrichtlinien: Mit auto prüft der Server jeden Aufruf, mit always_ask gibst du jeden selbst frei, und deine Anwendung führt nur erlaubte Aufrufe aus. Außerdem lässt sich die IP-Allowlist deiner Claude Console oder Claude Enterprise Organisation mit der Admin API lesen und ersetzen, das ist noch Beta.",
+   "warum": "Wer Agenten an eigene Systeme hängt, braucht klare Freigaben. Anthropic liefert dafür jetzt Stellschrauben.",
+   "typ": "Agent"
+  },
+  {
+   "titel": "OpenAI: Internes KI-Modell löst Ingenieuraufgaben mit mehr Rechenzeit deutlich besser",
+   "anbieter": "The Decoder",
+   "datum": "2026-12-09",
+   "url": "https://the-decoder.de/openai-internes-ki-modell-loest-ingenieuraufgaben-mit-mehr-rechenzeit-deutlich-besser/",
+   "text": "OpenAI hat ein internes KI-Modell mit Simulationsaufgaben aus Strömungsmechanik, Strukturmechanik und Robotik trainiert, um technische Entwürfe eigenständig zu optimieren. Bei ungesehenen Aufgaben – etwa Luftwiderstand, Fahrradrahmen und Roboterhände – verdoppelte sich die Leistung mit mehr Rechenzeit nahezu. OpenAI sieht darin die Grundlage für neue Fähigkeiten der nächsten Modellgeneration.",
+   "warum": "Mehr Rechenzeit verbessert technische Entwürfe stark, ausdrücklich auch bei Fahrradrahmen. Das betrifft künftig auch Hersteller.",
+   "typ": "Modell"
+  },
+  {
+   "titel": "Koordinierte Reaktion auf kritische Sicherheitslücken",
+   "anbieter": "OpenAI",
+   "datum": "2026-12-08",
+   "url": "https://openai.com/index/vulnerability-response-with-ai",
+   "text": "OpenAI nutzt Codex, um die Reaktion auf kritische Sicherheitslücken zu koordinieren und Risiken über Softwareprodukte hinweg zu bewerten. Außerdem werden Abwehrmaßnahmen getestet, bevor Patches verfügbar sind.",
+   "warum": "OpenAI setzt Codex in der Abwehr von Sicherheitslücken ein. Agenten werden damit auch zum Werkzeug für Sicherheitsteams.",
+   "typ": "Agent"
+  },
+  {
+   "titel": "US-Geheimdienst versorgt KI-Konzerne erstmals mit streng geheimen Informationen",
+   "anbieter": "The Decoder",
+   "datum": "2026-12-09",
+   "url": "https://the-decoder.de/us-geheimdienst-versorgt-ki-konzerne-erstmals-mit-streng-geheimen-informationen/",
+   "text": "Die CIA teilt laut Washington Post streng geheime Erkenntnisse über Chinas KI-Forschung mit führenden US-Unternehmen wie OpenAI, Anthropic und Google. Dafür wurde eigens eine neue Einheit gegründet. Der Kurswechsel bricht mit der langjährigen Regel, keine Spionageergebnisse an Privatfirmen weiterzugeben – und signalisiert, dass Washington den KI-Wettbewerb mit Peking nun auch geheimdienstlich führt.",
+   "warum": "Der KI-Wettlauf mit China wird jetzt auch geheimdienstlich geführt. Das zeigt, wie politisch KI geworden ist.",
+   "typ": "Politik & Regulierung"
+  },
+  {
+   "titel": "KI-Modelle lernen erstmals substanziell durch eigenes Üben und kommen fast an menschliche Lernkurve heran",
+   "anbieter": "The Decoder",
+   "datum": "2026-12-09",
+   "url": "https://the-decoder.de/ki-modelle-lernen-erstmals-substanziell-durch-eigenes-ueben-und-kommen-fast-an-menschliche-lernkurve-heran/",
+   "text": "Laut Epoch AI verbessern sich KI-Modelle erstmals deutlich durch eigenes Üben. Gemini 4 Carbon erzielte im Brettspiel Earthborne Rangers nach acht Übungsrunden 7,2 zusätzliche Ziele, das entspricht 80 Prozent des menschlichen Lerngewinns. Der Test misst allerdings eher gesammeltes Faktenwissen als echtes Spielgeschick.",
+   "warum": "Modelle, die durch Üben besser werden, könnten Aufgaben im Betrieb mit der Zeit selbst verfeinern.",
+   "typ": "Modell"
+  }
+ ],
+ "kompass": {
+  "Agenten": 32,
+  "Modelle": 20,
+  "Regeln": 26,
+  "Business": 22,
+  "satz": "KI-Agenten werden diese Woche offener und kontrollierbarer: Google mischt Modelle verschiedener Anbieter, Anthropic baut Freigaberegeln, und die Politik schaut genauer hin.",
+  "achsen": {
+   "Agenten": "Google bringt den Gemini-Agenten weltweit und kündigt „Minis“ an, Anthropic ergänzt Freigaberegeln für Managed Agents.",
+   "Modelle": "Google startet das Bildmodell Nano Banana 3, OpenAI zeigt ein internes Ingenieurs-Modell.",
+   "Regeln": "Anthropic untersagt Claude das Knacken von Verschlüsselung, Microsoft fordert staatliche Prüfpflichten für Spitzen-KI.",
+   "Business": "Google Analytics bekommt Ask Advisor, EPI will Zahlungen durch Agenten mitgestalten, Nadella fordert messbaren Nutzen."
+  }
+ },
+ "neu": {
+  "begriffe": [
+   {
+    "begriff": "Modell-Routing",
+    "erklaerung": "Ein System entscheidet für jede Aufgabe selbst, welches KI-Modell sie bearbeitet. Einfache Fragen gehen an ein günstiges Modell, schwierige an ein starkes.",
+    "beispiel": "Eine Kundenfrage nach Öffnungszeiten beantwortet ein kleines Modell, eine Beratung zur Rahmenhöhe ein großes."
+   },
+   {
+    "begriff": "Freisteller",
+    "erklaerung": "Ein Bild, bei dem das Motiv ohne Hintergrund gespeichert ist, also mit transparentem Hintergrund. Neue Bildmodelle wie Nano Banana 3 können das direkt erzeugen.",
+    "beispiel": "Das neue E-MTB wird freigestellt und dann für Shop, Instagram und Newsletter vor verschiedene Hintergründe gesetzt."
+   },
+   {
+    "begriff": "Agentisches Bezahlen",
+    "erklaerung": "Ein KI-Agent bezahlt im Auftrag eines Menschen, etwa nach einer Freigabe per Fingerabdruck. Zahlungsanbieter wie EPI mit Wero arbeiten an Standards dafür.",
+    "beispiel": "Ein Kunde lässt seinen Assistenten einen Fahrradhelm bestellen, und der Agent zahlt im Shop nach seiner Freigabe."
+   }
+  ],
+  "modelle": [
+   {
+    "name": "Nano Banana 3",
+    "anbieter": "Google",
+    "wofuer": "Bildmodell für Erstellen und Bearbeiten in Gemini, Flow und Suche, mit transparenten Hintergründen und gleichbleibenden Figuren.",
+    "quelle": {
+     "titel": "Nano Banana 3: mehr Kontrolle über deine Bilder",
+     "anbieter": "Google",
+     "datum": "2026-12-08",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+     "text": "Nano Banana 3 ist laut Google das bisher präziseste Bildmodell. Es unterstützt transparente Hintergründe, konsistente Figuren und dauerhafte Änderungen über mehrere Dialogschritte hinweg."
+    }
+   },
+   {
+    "name": "Amazon Ergo",
+    "anbieter": "Amazon",
+    "wofuer": "Offenes Großmodell von AWS, günstig per API in Bedrock; laut Überschrift nun das beste westliche Open-Weight-Modell.",
+    "quelle": {
+     "titel": "Amazon Ergo gilt jetzt als bestes westliches Open-Weight-Modell",
+     "anbieter": "Weitere Anbieter",
+     "datum": "2026-12-09",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdENhc0lmazVsX09rNng5b2p5akFBNkpJWndUeVBOTlJkSFdicm1sNFc5Zm5jTUlpTDc0Y3Jwek5jbkVyRDNkcjFBTEtfNkNLbTJRSFdvWndrbWlmMHVNVWZUZXhqbkRNX1RDOGhLSVFsQTBtYWg2cDRnWkNpbFVYbEd2ZVZZdw?oc=5",
+     "text": "Laut Überschrift ist Amazon Ergo nun das beste westliche Open-Weight-Modell."
+    }
+   },
+   {
+    "name": "Gemini 4 Live",
+    "anbieter": "Google",
+    "wofuer": "Sprachmodell für Echtzeit-Gespräche und Live-Übersetzung, hier im Vergleich mit dem lokal laufenden Magenta RealTime 3.",
+    "quelle": {
+     "titel": "Magenta RealTime 3 vs. Gemini 4 Live: Lokale Gewichte gegen Cloud-Sprach-API",
+     "anbieter": "Google",
+     "datum": "2026-12-09",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9LQnhGd2NVUUp4RDRkOUdjYU5hTDlXMWx1Ti1mTHVScFVBQjJ6b1hOQjFCclFPdmxFSFNSZWdCdXhaeW5sSUN4aWpJWXpkWVRJR0JIdG4xUTZkSXdCUDdFaU82UGxvaExkNVVCR1dueEZpY1NBbWxnUw?oc=5",
+     "text": "Laut Überschrift vergleicht OrcaRouter Magenta RealTime 3, dessen Gewichte lokal laufen, mit Gemini 4 Live, einer Sprach-API aus der Cloud."
+    }
+   }
+  ],
+  "linkedin": [
+   {
+    "titel": "Google lässt Claude in den eigenen Agenten",
+    "hook": "Ich hätte nie gedacht, dass Google freiwillig Claude in seinen eigenen Firmen-Agenten holt. Jetzt ist es passiert.",
+    "winkel": "These",
+    "quelle": {
+     "titel": "Google startet Gemini-Agenten mit OpenAI- und Anthropic-Modellen und führt KI-Teamkollegen namens \"Minis\" ein",
+     "anbieter": "The Decoder",
+     "datum": "2026-12-09",
+     "url": "https://the-decoder.de/google-startet-gemini-agenten-mit-openai-und-anthropic-modellen-und-fuehrt-ki-teamkollegen-namens-minis-ein/",
+     "text": "Google schaltet seinen Gemini-Agenten für Unternehmen weltweit frei und lässt ihn neben eigenen Modellen auch Claude von Anthropic und künftig OpenAI-Modelle nutzen. Der Agent wählt das passende Modell automatisch und arbeitet mehrstufig in der Cloud, auch bei geschlossenem Laptop. Neue spezialisierte \"Minis\" sollen als KI-Teamkollegen mit eigener Firmen-E-Mail agieren."
+    },
+    "meinungen": [
+     "Ich finde das richtig: Für Firmen zählt das beste Ergebnis, nicht die Marke des Modells.",
+     "Ich sehe es pragmatisch: Wer Workspace nutzt, kann jetzt testen, ohne das Werkzeug zu wechseln.",
+     "Ich bin skeptisch: Wenn der Agent selbst das Modell wählt, weiß ich nicht mehr, wo meine Daten landen."
+    ]
+   },
+   {
+    "titel": "Nicht die stärkste KI gewinnt",
+    "hook": "Ich achte bei KI-Tools inzwischen weniger auf Benchmarks und mehr auf eine Frage: Was bringt es uns konkret?",
+    "winkel": "News einordnen",
+    "quelle": {
+     "titel": "Satya Nadella: Nicht die stärkste KI zählt, sondern ihr wirtschaftlicher Nutzen",
+     "anbieter": "Golem.de",
+     "datum": "2026-12-09",
+     "url": "https://www.golem.de/news/satya-nadella-nicht-die-staerkste-ki-zaehlt-sondern-ihr-wirtschaftlicher-nutzen-2612-216169.html",
+     "text": "Microsoft-Chef Satya Nadella fordert Unternehmen auf, KI-Systeme stärker nach Kosten und nachweisbaren Ergebnissen auszuwählen."
+    },
+    "meinungen": [
+     "Ich stimme Nadella zu: Ohne messbaren Nutzen ist jede KI ein teures Spielzeug.",
+     "Ich messe pragmatisch: eine Aufgabe, vorher und nachher, Zeit und Qualität.",
+     "Ich finde es bequem, dass das ausgerechnet der Chef eines KI-Anbieters sagt, der gerade teure Lizenzen verkauft."
+    ]
+   },
+   {
+    "titel": "Wenn der Agent an der Kasse steht",
+    "hook": "Ich frage mich, wie unser Checkout aussehen muss, wenn bald KI-Agenten statt Menschen bezahlen.",
+    "winkel": "Frage ans Netzwerk",
+    "quelle": {
+     "titel": "EPI tritt Fido Alliance bei und will agentisches Zahlen mitgestalten",
+     "anbieter": "heise online",
+     "datum": "2026-12-09",
+     "url": "https://www.heise.de/news/EPI-tritt-Fido-Alliance-bei-und-will-agentisches-Zahlen-mitgestalten-11554996.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+     "text": "Die European Payments Initiative (EPI) tritt der Fido Alliance bei, um Spezifikationen für Zahlungen durch KI-Agenten mitzugestalten – auch für Wero."
+    },
+    "meinungen": [
+     "Ich finde gut, dass mit EPI und Wero ein europäischer Anbieter mitredet.",
+     "Ich warte pragmatisch auf den Standard und kümmere mich bis dahin um saubere Produktdaten.",
+     "Ich bezweifle, dass Kundschaft einem Agenten so bald ihr Geld anvertraut."
+    ]
+   }
+  ]
+ }
+}

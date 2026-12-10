@@ -553,5 +553,200 @@
   ],
   "am": "2026-12-09T21:02:07Z",
   "von": "chat"
+ },
+ "https://www.heise.de/news/Intelligente-Switches-HPE-CX-7300-mit-eingebauter-KI-11555211.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "HPE bringt Netzwerk-Switches der Serie CX 7300 mit einem eingebauten kleinen Sprachmodell, das Fehler und Auffälligkeiten direkt im Netz erkennen soll.",
+  "warum": "KI wandert in immer mehr Geräte, auch in die Netzwerktechnik von Firmen.",
+  "fuerDich": "Für euch erst relevant, wenn die IT Netzwerktechnik erneuert. Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, wenn Netzwerkfehler früher auffallen, bevor der Shop lahmt.",
+   "Spannend für die IT, für mich im Alltag aber kein Thema.",
+   "KI in jedem Switch klingt mir eher nach Marketing als nach echtem Nutzen."
+  ],
+  "am": "2026-12-10T07:00:00Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/tests/Der-c-t-Adventskalender-24-handverlesene-Geschenketipps-und-was-zu-gewinnen-11531524.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag_plus.beitrag_plus": {
+  "was": "heise stellt im c’t-Adventskalender 24 Geschenktipps vor und verlost Preise. Ein KI-Bezug ist im Text nicht erkennbar.",
+  "warum": "Eher Unterhaltung als KI-Nachricht.",
+  "fuerDich": "Nichts zu tun, höchstens Inspiration für eigene Adventsaktionen im Shop.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Adventskalender sind ein bewährtes Format, auch für unseren Shop.",
+   "Nett zum Durchklicken, für die Arbeit ohne Wert.",
+   "Gehört eigentlich nicht ins KI-Radar."
+  ],
+  "am": "2026-12-10T07:00:00Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/Donnerstag-Nvidia-Nachmeldung-zeigt-Skandalfolgen-Rueckkehr-des-Mikrofilms-11555472.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "heise fasst den Tag zusammen: Nvidia-Ermittlungen und Klagen, Kodak und Mikrofilm, dazu kurz „Gemini for Business“ und KI als Planeten-Sucher.",
+  "warum": "Der Überblick zeigt, wie stark Nvidia und Googles Business-Agent gerade die Schlagzeilen bestimmen.",
+  "fuerDich": "Lesenswert ist vor allem der Teil zu „Gemini for Business“, falls ihr Google Workspace nutzt.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gute Kurzübersicht für den Morgen.",
+   "Ich lese nur den Gemini-Teil, der Rest ist für uns Nebensache.",
+   "Zu viele Themen in einer Meldung, da geht das Wichtige unter."
+  ],
+  "am": "2026-12-10T07:00:00Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/mehr-als-1-000-tote-in-reichweite-der-kameras-wie-die-ki-ueberwachung-an-der-us-grenze-versagt-1777691": {
+  "was": "t3n berichtet, dass KI-Überwachungstürme an der Grenze zwischen USA und Mexiko schnelle Hilfe versprachen, in ihrer Reichweite aber über 1.000 Menschen starben.",
+  "warum": "Ein Beispiel dafür, dass KI-Systeme versprochene Wirkung im Alltag oft nicht liefern.",
+  "fuerDich": "Kein direkter Bezug zum Handel, aber eine gute Erinnerung: Bei jedem KI-Projekt messen, ob es wirklich wirkt.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Wichtig, dass solche Fälle öffentlich werden.",
+   "Für uns heißt das: KI-Versprechen immer an echten Ergebnissen messen.",
+   "Hier wurde Technik als Lösung verkauft, obwohl das Problem menschlich ist."
+  ],
+  "am": "2026-12-10T07:00:00Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/fit-ins-neue-jahr-mit-diesen-smartwatches-trackst-du-deine-sportlichen-fortschritte-1777623": {
+  "was": "t3n stellt Smartwatches vor, mit denen man sportliche Fortschritte verfolgt, auch günstige Modelle. Ein KI-Bezug wird nicht genannt.",
+  "warum": "Eher ein Kaufratgeber als eine KI-Nachricht.",
+  "fuerDich": "Nur interessant als Idee für Zubehör oder Content rund um Training mit dem E-Bike.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Fitness-Tracking passt gut zu Rad-Kundschaft.",
+   "Als Content-Idee okay, für KI-Arbeit irrelevant.",
+   "Gehört nicht ins KI-Radar."
+  ],
+  "am": "2026-12-10T07:00:00Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/anzeige-lokales-ki-labor-fuer-cybersecurity-aufbauen-2612-216103.html": {
+  "was": "Golem bewirbt einen Online-Workshop, wie man ein lokales KI-Labor für Cybersecurity mit Ollama und Open WebUI aufbaut. Es ist eine Anzeige.",
+  "warum": "Lokale KI-Modelle werden für Firmen einfacher einzurichten.",
+  "fuerDich": "Nur wenn ihr lokale Modelle selbst testen wollt. Werbung, also kritisch lesen.",
+  "quelle": "bericht",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Lokale KI ist für Datenschutz spannend.",
+   "Ollama und Open WebUI kann man sich auch kostenlos selbst anschauen.",
+   "Eine Anzeige ist keine News."
+  ],
+  "am": "2026-12-10T07:00:00Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/milliarden-vermoegen-vorhanden-jahresgehalt-von-nvidia-chef-jensen-huang-sinkt-auf-einen-us-dollar-2612-216202.html": {
+  "was": "Laut Golem sinkt das Jahresgehalt von Nvidia-Chef Jensen Huang auf einen US-Dollar. Sein Vermögen wird auf 111 Milliarden Dollar geschätzt.",
+  "warum": "Symbolpolitik an der Spitze des wichtigsten KI-Chip-Herstellers.",
+  "fuerDich": "Für eure Arbeit ohne Bedeutung.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ein netter Symbolschritt.",
+   "Interessiert mich nur am Rande.",
+   "Bei 111 Milliarden Vermögen ist ein Dollar Gehalt reine PR."
+  ],
+  "am": "2026-12-10T07:00:00Z",
+  "von": "chat"
+ },
+ "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/": {
+  "was": "Google lässt Kunden mit dem Tarif Google AI Ultra Gemini 4 in mehreren Programmier-Agenten nutzen, etwa Amp, Vercel FX, OpenCode und Pi.",
+  "warum": "Abo-Tarife werden zur Eintrittskarte für fremde Agenten-Werkzeuge.",
+  "fuerDich": "Nur relevant, wenn ihr AI Ultra habt und selbst mit Coding-Agenten arbeitet, etwa am ERP.",
+  "quelle": "offiziell",
+  "relevanz": 2,
+  "bereich": "ERP",
+  "meinungen": [
+   "Gut, wenn ein Abo in mehreren Tools gilt.",
+   "Ich würde erst prüfen, ob wir Ultra überhaupt brauchen.",
+   "Das bindet Entwickler noch stärker an Googles Abo."
+  ],
+  "am": "2026-12-10T07:00:00Z",
+  "von": "chat"
+ },
+ "https://openai.com/index/how-much-water-and-electricity-does-ai-use": {
+  "was": "OpenAI veröffentlicht Schätzungen, wie viel Energie, Wasser und Emissionen eine ChatGPT- oder Codex-Anfrage verursacht, samt Methoden und Grenzen.",
+  "warum": "Der Strom- und Wasserverbrauch von KI ist ein Dauerthema, auch bei Kundschaft mit Nachhaltigkeitsfokus.",
+  "fuerDich": "Gut als Grundlage, falls ihr im Team oder in Posts über den Fußabdruck von KI sprecht. Zahlen direkt bei OpenAI nachlesen.",
+  "quelle": "offiziell",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass OpenAI hier Zahlen offenlegt.",
+   "Ich nehme die Zahlen als grobe Orientierung, nicht als Wahrheit.",
+   "Selbstgemessene Werte eines Anbieters ersetzen keine unabhängige Prüfung."
+  ],
+  "am": "2026-12-10T07:00:00Z",
+  "von": "chat"
+ },
+ "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/": {
+  "was": "GitHub Copilot lässt in der Code-Prüfung jetzt per Repository-Einstellung festlegen, ab welchem Schweregrad Kommentare in Pull Requests erscheinen.",
+  "warum": "Weniger unwichtige Hinweise machen KI-Code-Prüfung alltagstauglicher.",
+  "fuerDich": "Hilfreich, falls am eigenen ERP Copilot-Reviews laufen: Nur wichtige Befunde anzeigen lassen.",
+  "quelle": "offiziell",
+  "relevanz": 2,
+  "bereich": "ERP",
+  "meinungen": [
+   "Endlich weniger Lärm in den Reviews.",
+   "Ich würde mit „mittel“ starten und nachjustieren.",
+   "Wer nur noch schwere Fehler sieht, übersieht vielleicht kleine Probleme."
+  ],
+  "am": "2026-12-10T07:00:00Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/Nachgereichte-Zahlen-Nvidia-zieht-den-Kopf-vorerst-aus-der-Schlinge-11555442.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Nvidia hat seinen Quartalsbericht laut heise kurz vor Fristende nachgereicht. Die Firma räumt Fehler ein, die bisherigen Zahlen sollen aber stimmen.",
+  "warum": "Nvidia liefert die Chips für fast alle großen KI-Modelle, Unruhe dort betrifft den ganzen Markt.",
+  "fuerDich": "Kein Handlungsbedarf für euch.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass die Zahlen bestätigt sind.",
+   "Für mich nur Hintergrundrauschen.",
+   "Fehler bei der Firma, an der die halbe KI-Welt hängt, sind kein gutes Zeichen."
+  ],
+  "am": "2026-12-10T07:00:00Z",
+  "von": "chat"
+ },
+ "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/": {
+  "was": "Laut Ars Technica zeigen entsiegelte Nachrichten die mutmaßliche Rolle von Alice Huang beim Schmuggel von Nvidia-Chips nach China.",
+  "warum": "Der Chip-Schmuggel nach China bleibt ein politisches Streitthema.",
+  "fuerDich": "Für euch ohne direkte Folgen.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass Exportregeln durchgesetzt werden.",
+   "Interessant, aber weit weg vom Radhandel.",
+   "Solange die Nachfrage so groß ist, wird weiter geschmuggelt."
+  ],
+  "am": "2026-12-10T07:00:00Z",
+  "von": "chat"
+ },
+ "https://openai.com/products/release-notes#CL-20261208-CHAT-654": {
+  "was": "In ChatGPT gibt es ein Plugin für Immobilienmakler: Es hilft bei Exposés und Marketingmaterial, beim Vergleich von Immobilien und bei Vertragsfristen.",
+  "warum": "OpenAI baut ChatGPT mit Branchen-Plugins zu fertigen Arbeitsplätzen für einzelne Berufe aus.",
+  "fuerDich": "Ein Muster für euch: Ein eigenes „Fahrradhändler-Paket“ aus Vorlagen und Projekten in ChatGPT oder Claude bauen.",
+  "quelle": "offiziell",
+  "relevanz": 2,
+  "bereich": "Vertrieb",
+  "meinungen": [
+   "Branchenlösungen senken die Einstiegshürde.",
+   "Ich schaue mir an, was davon wir mit eigenen Vorlagen nachbauen können.",
+   "Ein Plugin für Makler ersetzt keine Fachkenntnis."
+  ],
+  "am": "2026-12-10T07:00:00Z",
+  "von": "chat"
  }
 }

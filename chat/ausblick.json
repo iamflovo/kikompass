@@ -1,0 +1,89 @@
+{
+ "erstellt": "2026-12-10T07:05:00Z",
+ "termine": [
+  {
+   "datum": "2026-12",
+   "titel": "Prognosemärkte: neue Modelle von Meta, OpenAI, Google",
+   "text": "Ein Prognosemarkt sieht für Meta „Muse Spark“ (1.4+) um den 15.12. und für OpenAI „GPT Luna“ (6.1+) um den 20.12. als wahrscheinlichste Termine; Gemini „Krypton“ liegt bei etwa 13.12. Das sind Markteinschätzungen, keine Ankündigungen der Hersteller.",
+   "art": "Gerücht",
+   "url": "https://releaseoracle.xyz/"
+  },
+  {
+   "datum": "2027-01",
+   "titel": "Anthropic: nächstes Großmodell frühestens ab Januar im Training",
+   "text": "Anthropic hat das Pretraining seines nächsten Modells von November auf frühestens Januar 2027 verschoben. Name und Starttermin sind nicht bekannt. Ein Release in den nächsten 90 Tagen ist daher unsicher. Plane nicht auf ein neues Claude-Flaggschiff im Q1.",
+   "art": "Gerücht",
+   "url": "https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers"
+  },
+  {
+   "datum": "2027-01",
+   "titel": "Mistral Crashtral: offene Gewichte angekündigt",
+   "text": "Laut The Decoder sollen die Gewichte des Physik-Modells Crashtral ab Januar 2027 auf Hugging Face erscheinen. Stellantis testet es bereits.",
+   "art": "Start",
+   "url": "https://the-decoder.de/mistral-stellt-physik-ki-crashtral-fuer-schnellere-crashtests-vor/"
+  },
+  {
+   "datum": "2027-01",
+   "titel": "AWS Quick: Sheets und Slides für KI-Agenten",
+   "text": "Laut The Decoder folgen im Januar 2027 Quick Sheets und Quick Slides, nachdem Quick Docs im Dezember als Vorschau startet.",
+   "art": "Start",
+   "url": "https://the-decoder.de/quick-docs-sheets-und-slides-aws-startet-buero-anwendungen-fuer-ki-agenten/"
+  },
+  {
+   "datum": "2027-01-04",
+   "titel": "WhatsApp: Frist für KI-Assistenten-Anbieter (Twin)",
+   "text": "Meta hat dem KI-Startup Twin bis zum 4. Januar 2027 Zeit gegeben, außerhalb von EWR, Brasilien und Türkei keine freien WhatsApp-Nachrichten mehr zu senden.",
+   "art": "Frist",
+   "url": "https://chatmaxima.com/blog/whatsapp-ai-chatbot-ban-twin/"
+  },
+  {
+   "datum": "2027-01-05",
+   "titel": "Zapier MCP für Grok Bot: Gratisphase endet",
+   "text": "Bis zum 5. Januar 2027 verzichtet Zapier auf Gebühren für MCP-Aufrufe aus Grok Bot. Danach fallen wieder normale Kosten an.",
+   "art": "Frist",
+   "url": "https://zapier.com/blog/grok-bot/"
+  },
+  {
+   "datum": "2027-01-13",
+   "titel": "ChatGPT Dots: kostenloser Enterprise-Test endet",
+   "text": "Enterprise-Kunden können die Hintergrund-Agenten „Dots“ bis zum 13. Januar 2027 kostenlos testen. In Plus, Pro und Business sind sie seit 2.12. auch in Europa verfügbar.",
+   "art": "Frist",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+  },
+  {
+   "datum": "2027-01-21",
+   "titel": "Meta: Graph API v21.0 wird abgeschaltet",
+   "text": "Meta entfernt Graph API v21.0 am 21. Januar 2027 und v22.0 am 20. Mai 2027. Das betrifft Anbindungen, die den Produktkatalog mit Meta synchronisieren.",
+   "art": "Frist",
+   "url": "https://ppc.land/metas-api-v27-may-add-catalog-products-to-new-ads-by-default/"
+  },
+  {
+   "datum": "2027-01-27",
+   "titel": "Savant E-Commerce Berlin",
+   "text": "Die Konferenz findet am 27.01.2027 in Berlin statt. Themen sind unter anderem Plattformgeschäft, KI, Customer Experience und Retail Media. Ein guter Einstieg für Impulse zu KI im Shop.",
+   "art": "Event",
+   "url": "https://www.doofinder.com/de/blog/e-commerce-messen-2027"
+  },
+  {
+   "datum": "2027-02-01",
+   "titel": "GitHub: Dependabot braucht Docker 23+",
+   "text": "Ab 1. Februar 2027 brauchen Dependabot-Updates auf selbst gehosteten Runnern mit Docker mindestens Docker Engine 23.0.0.",
+   "art": "Frist",
+   "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/"
+  },
+  {
+   "datum": "2027-02-17",
+   "titel": "E-Commerce Berlin Expo (17.–18.02.)",
+   "text": "Kompakte E-Commerce-Messe mit starkem Tech-Anbieter-Fokus, Eintritt frei. Ein Tag reicht für einen Marktüberblick zu KI-Tools für Shop, Marketing und Service. Die Messe läuft am 17. und 18. Februar.",
+   "art": "Event",
+   "url": "https://www.etailment.de/termine"
+  },
+  {
+   "datum": "2027-03",
+   "titel": "Google: KI-Checkout (UCP) in Kanada/Australien, Deutschland offen",
+   "text": "Google will UCP-Funktionen „early next year“ nach Australien und Kanada bringen. Der Checkout ist bisher nur für ausgewählte Händler verfügbar. Für Deutschland habe ich keinen Termin gefunden.",
+   "art": "Start",
+   "url": "https://www.cyberdunes.com/blog/news/google-agentic-checkout-universal-cart/"
+  }
+ ]
+}

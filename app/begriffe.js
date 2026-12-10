@@ -430,7 +430,17 @@ const begriffe = [
    erklaerung:'Die erste Zeile eines Social-Media-Beitrags. Auf LinkedIn sind auf dem Handy nur etwa 140 Zeichen sichtbar, bevor „… mehr anzeigen“ kommt. Der Hook entscheidet, ob jemand weiterliest.',
    beispiel:'Schwach: „Heute möchten wir Ihnen unser Dienstrad-Angebot vorstellen.“ Stark: „Ein Benefit, den Mitarbeitende jeden Morgen nutzen: das Dienstrad.“',
    prompt:'Schreibe zehn Hook-Varianten (höchstens 140 Zeichen) für einen LinkedIn-Post eines Fahrradfachhändlers zum Thema [Thema]. Zielgruppe: [Zielgruppe]. Je drei sachlich, neugierig und persönlich, eine mit Zahl. Kein Clickbait, keine erfundenen Fakten.',
-   verwandt:['Social Media','Storytelling','Call to Action']}
+   verwandt:['Social Media','Storytelling','Call to Action']},
+  {name:'Modell-Routing', alias:'Automatische Modellwahl', bereich:'KI & Automatisierung',
+   erklaerung:'Ein System entscheidet für jede Aufgabe selbst, welches KI-Modell sie bearbeitet: einfache Fragen an ein günstiges, schnelles Modell, schwierige an ein starkes. Googles Gemini-Agent für Firmen wählt so seit Dezember 2026 zwischen Gemini und Claude.',
+   beispiel:'Die Frage „Wann habt ihr samstags offen?“ beantwortet ein kleines Modell in Sekunden, die Beratung „Welche Rahmenhöhe bei 1,82 m und Schrittlänge 86 cm?“ geht an ein starkes Modell.',
+   prompt:'Wir nutzen KI für diese Aufgaben im Fahrradhandel: [Liste, z. B. Produkttexte, Kundenanfragen vorsortieren, ERP-Auswertungen, Social-Media-Posts]. Ordne jede Aufgabe einer Stufe zu (klein/günstig, mittel, stark/teuer), begründe kurz und nenne, woran wir merken, dass eine Aufgabe eine Stufe höher muss.',
+   verwandt:['KI-Agent','Token','Prompt Caching']},
+  {name:'Freisteller', alias:'Bild mit transparentem Hintergrund', bereich:'E-Commerce & Shop',
+   erklaerung:'Ein Produktbild, bei dem das Motiv ohne Hintergrund gespeichert ist (meist als PNG). So lässt es sich auf jeden Hintergrund setzen. Neue Bildmodelle wie Nano Banana 3 erzeugen transparente Hintergründe direkt.',
+   beispiel:'Das neue E-MTB wird einmal freigestellt und dann für Shop (weißer Hintergrund), Instagram (Trail-Szene) und Newsletter (Winterlook) genutzt, ohne neues Fotoshooting.',
+   prompt:'Ich habe ein Produktfoto von [Rad/Zubehör]. Beschreibe Schritt für Schritt, wie ich es mit einem KI-Bildwerkzeug freistelle, und nenne 5 Prüfpunkte, damit Farbe, Logos und Details exakt dem Original entsprechen. Schlage danach 3 Hintergrund-Szenen für Shop, Instagram und Newsletter vor.',
+   verwandt:['Produktdaten / PIM','Social Media','KI-Kennzeichnung']}
 ];
 
 // Mehr Möglichkeiten und zusätzliche Prompts für Begriffe, die im Betrieb besonders oft vorkommen.

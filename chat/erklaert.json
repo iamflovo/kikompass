@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-09T21:03:01Z",
+ "erstellt": "2026-12-10T07:00:00Z",
  "news": {
   "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09": {
    "titel": "Claude Managed Agents: Berechtigungsregeln für eigene Tools",
@@ -251,6 +251,66 @@
     }
    ],
    "erstellt": "2026-12-09T21:03:01Z",
+   "von": "chat"
+  },
+  "amazon-ergo": {
+   "name": "Amazon Ergo",
+   "anbieter": "Amazon (AWS)",
+   "kurz": "Ergo ist das erste Modell von AWS mit offenen Gewichten, vorgestellt am 1.12. auf der re:Invent, und laut Berichten günstig per API nutzbar.",
+   "was": "Ergo ist ein großes Sprachmodell mit 1,1 Billionen Parametern. Man kann es in Amazon Bedrock per API nutzen oder die Gewichte von Hugging Face laden und selbst betreiben. Die eigene Lizenz von Amazon erlaubt kommerzielle Nutzung. Laut einer Überschrift vom 9.12. gilt Ergo inzwischen als bestes westliches Open-Weight-Modell.",
+   "staerken": [
+    "Günstig: in Bedrock 1 Dollar je Million Eingabe- und 3 Dollar je Million Ausgabe-Tokens, laut AWS kein Einführungspreis",
+    "Offene Gewichte, also auch selbst betreibbar",
+    "Kommerzielle Nutzung erlaubt"
+   ],
+   "grenzen": [
+    "Mit 1,1 Billionen Parametern viel zu groß für den eigenen Bürorechner",
+    "Eigene Amazon-Lizenz statt Standardlizenz, vor Einsatz lesen",
+    "Wie gut es Deutsch kann, ist nicht belegt"
+   ],
+   "wofuer": [
+    "Massenaufgaben per API, etwa Produkttexte oder Anfragen vorsortieren",
+    "Vergleichstest gegen das bisher genutzte Modell"
+   ],
+   "zugang": "Amazon Bedrock (Preise in Dollar) oder Gewichte auf Hugging Face.",
+   "vergleich": "Im Preis deutlich unter großen Bezahlmodellen wie Gemini 4 Carbon (ab 1.12. 4 Dollar je Million Eingabe-Tokens). Gegenüber Qwen 4 der Vorteil eines westlichen Anbieters, aber nicht lokal auf normaler Hardware nutzbar.",
+   "quellen": [
+    {
+     "titel": "TechCrunch: Amazon releases its first open-weight model Ergo",
+     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    }
+   ],
+   "erstellt": "2026-12-10T07:00:00Z",
+   "von": "chat"
+  },
+  "gemini-4-live": {
+   "name": "Gemini 4 Live",
+   "anbieter": "Google",
+   "kurz": "Gemini 4 Live ist Googles Sprachmodell für Echtzeit-Gespräche: Es antwortet laut Google in 0,39 Sekunden und übersetzt mit Live Translate in über 70 Sprachen.",
+   "was": "Gemini 4 Live ist die Sprachversion von Gemini für Gespräche in Echtzeit. Google hat die Zeit bis zur ersten gesprochenen Antwort von über einer Sekunde auf 0,39 Sekunden gesenkt. Gemini 4 Live Translate übersetzt Gespräche in über 70 Sprachen, in der Google-Übersetzer-App mit beliebigen Kopfhörern und in Google Meet.",
+   "staerken": [
+    "Sehr schnelle Antworten, fühlt sich wie ein echtes Gespräch an",
+    "Live-Übersetzung in über 70 Sprachen",
+    "In Apps, die viele schon nutzen: Übersetzer, Meet, Gemini-App"
+   ],
+   "grenzen": [
+    "Läuft in der Cloud, Gespräche gehen also an Google",
+    "Fachbegriffe aus dem Radhandel müssen erst getestet werden",
+    "Meet-Übersetzung nur für berechtigte Abos"
+   ],
+   "wofuer": [
+    "Beratung im Laden oder am Telefon mit Kundschaft, die kaum Deutsch spricht",
+    "Gespräche mit ausländischen Lieferanten in Meet"
+   ],
+   "zugang": "Google-Übersetzer-App (Android, iOS), Google Meet für berechtigte Abos, Gemini-App (Rollout läuft).",
+   "vergleich": "Laut einem Vergleich von OrcaRouter steht es gegen Magenta RealTime 3, dessen Gewichte lokal laufen. Gemini 4 Live ist bequemer, die lokale Variante datensparsamer.",
+   "quellen": [
+    {
+     "titel": "Google Blog: Gemini 4 Live und Live Translate",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    }
+   ],
+   "erstellt": "2026-12-10T07:00:00Z",
    "von": "chat"
   }
  }

@@ -457,6 +457,11 @@ const THEMEN = [
     'Ich bin kein Entwickler. Trotzdem nutzt mein Team jetzt ein Tool, das ich gebaut habe.',
     ['Das Tool: {tool}', 'Aufwand und Hürden: {dauer}', 'Für mich zeigt das: Die Grenze zwischen Fachabteilung und IT verschwimmt. Verantwortung für Qualität bleibt trotzdem.'],
     'Hast du schon etwas mit KI gebaut?', ['KI', 'NoCode', 'Innovation']),
+  T('to-modellwahl', 'tools', 'Welches KI-Modell wofür?', 'Nicht das stärkste Modell gewinnt, sondern das passende: deine Aufteilung nach Aufgabe und Kosten.', 'these', ['liste', 'test'],
+    [['aufteilung', 'Welches Modell nutzt du wofür?', 'z. B. kleines Modell für Produkttexte, starkes für ERP-Auswertungen'], ['kriterium', 'Woran entscheidest du?', 'z. B. Qualität bei drei Testaufgaben, dann Preis']],
+    'Ich nutze nicht mehr das stärkste KI-Modell für alles. Und die Ergebnisse sind trotzdem besser.',
+    ['Meine Aufteilung: {aufteilung}', 'Mein Kriterium: {kriterium}', 'Für mich zählt am Ende, was eine Aufgabe wirklich braucht, nicht, welches Modell gerade den Benchmark anführt.'],
+    'Ein Modell für alles oder das passende für jede Aufgabe?', ['KI', 'KITools', 'Effizienz']),
 ];
 
 // Anlässe im Jahr (Monat 1–12). Fragen sind für alle Anlässe gleich.
