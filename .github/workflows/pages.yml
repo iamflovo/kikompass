@@ -47,7 +47,8 @@ jobs:
             [ -f stimme.onnx.json ] || curl -sSfL "$V.onnx.json" -o stimme.onnx.json
             cd "$GITHUB_WORKSPACE"
             python3 -m piper -m /tmp/stimme/stimme.onnx -f /tmp/briefing.wav --sentence-silence 0.35 < dist/site/briefing.txt
-            ffmpeg -loglevel error -y -i /tmp/briefing.wav -ac 1 -ar 22050 -c:a libmp3lame -b:a 48k dist/site/radar-briefing.mp3
+            pip install -q lameenc
+            python3 -c "import wave,lameenc;w=wave.open('/tmp/briefing.wav');e=lameenc.Encoder();e.set_bit_rate(48);e.set_in_sample_rate(w.getframerate());e.set_channels(w.getnchannels());e.set_quality(2);open('dist/site/radar-briefing.mp3','wb').write(e.encode(w.readframes(w.getnframes()))+e.flush())"
             ls -la dist/site/radar-briefing.mp3
           fi
       # Rohdaten in den Zweig „daten“ legen, damit Claude sie im Chat aufbereiten kann (ohne API-Guthaben)
