@@ -1,0 +1,35 @@
+name: Stimmproben fürs Briefing
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Text holen
+        run: |
+          curl -sSfL https://iamflovo.github.io/kikompass/radar-digest.json -o /tmp/d.json
+          python3 -c "
+          import json;d=json.load(open('/tmp/d.json'))
+          t=['Dein Ka I Briefing.', d['satz']]+d['kacheln'][0]['punkte'][:2]+['Für dich: '+d.get('fazit','')]
+          open('/tmp/probe.txt','w').write('\n'.join(t))"
+          cat /tmp/probe.txt
+      - name: Stimmen installieren
+        run: |
+          pip install -q piper-tts lameenc
+          pip install -q chatterbox-tts || pip install -q git+https://github.com/resemble-ai/chatterbox.git
+          mkdir -p /tmp/stimme
+          V=https://huggingface.co/rhasspy/piper-voices/resolve/main/de/de_DE/thorsten/high/de_DE-thorsten-high
+          curl -sSfL "$V.onnx" -o /tmp/stimme/stimme.onnx; curl -sSfL "$V.onnx.json" -o /tmp/stimme/stimme.onnx.json
+      - name: Proben erzeugen
+        run: python3 scripts/stimmprobe.py /tmp/probe.txt
+      - name: Proben ablegen
+        run: |
+          git add app/stimmproben
+          git -c user.name=kira-bot -c user.email=kira-bot@users.noreply.github.com commit -qm "Stimmproben fürs Briefing"
+          git pull -q --rebase && git push -q
