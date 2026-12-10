@@ -1,7 +1,7 @@
 {
- "erstellt": "2026-12-10T18:50:00Z",
+ "erstellt": "2026-12-10T19:20:00Z",
  "tage": 7,
- "anzahl": 82,
+ "anzahl": 83,
  "satz": "Die großen Anbieter öffnen ihre Firmen-Agenten füreinander: Googles Gemini-Agent ist weltweit verfügbar und nutzt auch Claude, während Nano Banana 3 Bildbearbeitung in Suche, Gemini und Flow bringt.",
  "kacheln": [
   {
@@ -27,8 +27,8 @@
    "thema": "Recht & Sicherheit",
    "punkte": [
     "Anthropic untersagt laut mehreren Berichten vom 9.12., Claude zum Knacken von Verschlüsselung einzusetzen.",
-    "Microsoft fordert staatliche Prüfungen für Spitzen-KI und Pflichten für Cloud-Anbieter; Selbstregulierung reiche nicht.",
-    "Laut The Decoder ist OpenAIs Text-Wasserzeichen im Alltag kaum brauchbar: 20 % gelöschte Wörter drücken die Erkennung auf 47 %."
+    "Die EU-Kommission schlägt am 10.12. den European Product Act vor: Marktplätze sollen digitale Produktpässe vor dem Verkauf prüfen, Parlament und Rat beraten noch.",
+    "Das Londoner Berufungsgericht entscheidet am 10.12.: Die Gewichte von Stable Diffusion sind keine Kopie, Getty verliert gegen Stability AI."
    ]
   },
   {
@@ -37,7 +37,7 @@
    "punkte": [
     "Google Analytics: Der Gemini-Assistent Ask Advisor sucht Gründe für Zahlenänderungen, vorerst als Beta nur für englischsprachige Properties (8.12.).",
     "Die European Payments Initiative tritt der Fido Alliance bei und will Zahlungen durch KI-Agenten mitgestalten, auch für Wero.",
-    "Satya Nadella rät Firmen, KI nach Kosten und nachweisbaren Ergebnissen auszuwählen, nicht nach dem stärksten Modell."
+    "Google zeigt in der Search Console seit Dezember Klicks und Klickrate aus KI-Übersichten und KI-Modus, per API mit Daten ab 18. Mai 2026."
    ]
   },
   {
@@ -50,7 +50,7 @@
    ]
   }
  ],
- "fazit": "Für Shop und Marketing heißt das: Freisteller und gleichbleibende Produkte werden Standard in Werkzeugen, die ihr schon habt, also diese Woche ein paar Produktfotos mit Nano Banana 3 testen und gegen das Original prüfen. Und bei jedem Agenten gilt die Regel, die Google und Anthropic jetzt einbauen: Entwurf ja, Versand oder Änderung erst nach Freigabe.",
+ "fazit": "Für Shop und Marketing heißt das: Freisteller und gleichbleibende Produkte werden Standard in Werkzeugen, die ihr schon habt, also diese Woche ein paar Produktfotos mit Nano Banana 3 testen und gegen das Original prüfen. Und bei jedem Agenten gilt die Regel, die Google und Anthropic jetzt einbauen: Entwurf ja, Versand oder Änderung erst nach Freigabe. Neu seit heute: Die EU plant digitale Produktpässe als Pflicht für den Marktplatz-Verkauf, und die Search Console zeigt, ob Googles KI-Antworten Klicks bringen. Beides spricht dafür, den Artikelstamm jetzt sauber und vollständig zu machen.",
  "heiss": [
   {
    "titel": "Google startet Gemini-Agenten mit OpenAI- und Anthropic-Modellen und führt KI-Teamkollegen namens \"Minis\" ein",
@@ -107,34 +107,34 @@
    "typ": "Agent"
   },
   {
-   "titel": "US-Geheimdienst versorgt KI-Konzerne erstmals mit streng geheimen Informationen",
-   "anbieter": "The Decoder",
-   "datum": "2026-12-09",
-   "url": "https://the-decoder.de/us-geheimdienst-versorgt-ki-konzerne-erstmals-mit-streng-geheimen-informationen/",
-   "text": "Die CIA teilt laut Washington Post streng geheime Erkenntnisse über Chinas KI-Forschung mit führenden US-Unternehmen wie OpenAI, Anthropic und Google. Dafür wurde eigens eine neue Einheit gegründet. Der Kurswechsel bricht mit der langjährigen Regel, keine Spionageergebnisse an Privatfirmen weiterzugeben – und signalisiert, dass Washington den KI-Wettbewerb mit Peking nun auch geheimdienstlich führt.",
-   "warum": "Der KI-Wettlauf mit China wird jetzt auch geheimdienstlich geführt. Das zeigt, wie politisch KI geworden ist.",
-   "typ": "Politik & Regulierung"
+   "titel": "European Product Act: Marktplätze sollen Produkte vor dem Verkauf prüfen",
+   "anbieter": "EU-Kommission",
+   "datum": "2026-12-10",
+   "url": "https://euperspectives.eu/2026/12/eu-product-act-online-marketplaces-digital-checks-product-safety/",
+   "text": "Die EU-Kommission schlägt den European Product Act vor: Online-Marktplätze sollen vor dem Einstellen prüfen, ob ein Produkt einen digitalen Produktpass hat, und jedes Produkt braucht einen Verantwortlichen in der EU. Für Direktbestellungen aus Nicht-EU-Ländern ist eine neue Gebühr geplant. Parlament und Rat beraten noch.",
+   "warum": "Saubere, maschinenlesbare Produktdaten werden zur Voraussetzung, um online zu verkaufen.",
+   "typ": "Regeln"
   },
   {
-   "titel": "KI-Modelle lernen erstmals substanziell durch eigenes Üben und kommen fast an menschliche Lernkurve heran",
-   "anbieter": "The Decoder",
-   "datum": "2026-12-09",
-   "url": "https://the-decoder.de/ki-modelle-lernen-erstmals-substanziell-durch-eigenes-ueben-und-kommen-fast-an-menschliche-lernkurve-heran/",
-   "text": "Laut Epoch AI verbessern sich KI-Modelle erstmals deutlich durch eigenes Üben. Gemini 4 Carbon erzielte im Brettspiel Earthborne Rangers nach acht Übungsrunden 7,2 zusätzliche Ziele, das entspricht 80 Prozent des menschlichen Lerngewinns. Der Test misst allerdings eher gesammeltes Faktenwissen als echtes Spielgeschick.",
-   "warum": "Modelle, die durch Üben besser werden, könnten Aufgaben im Betrieb mit der Zeit selbst verfeinern.",
-   "typ": "Modell"
+   "titel": "SynthID Detector prüft jetzt auch C2PA-Herkunftsnachweise",
+   "anbieter": "Google",
+   "datum": "2026-12-10",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "text": "Googles SynthID Detector erkennt in Bildern, Videos und Audios neben Wasserzeichen von Google und Partnern wie OpenAI, Apple und HeyGen jetzt auch C2PA-Herkunftsnachweise. Die Verify AI API für Bilder ist über Google Cloud allgemein verfügbar.",
+   "warum": "Vor dem Posten lässt sich leichter prüfen, ob ein Bild als KI-generiert gekennzeichnet werden muss.",
+   "typ": "Produkt"
   }
  ],
  "kompass": {
-  "Agenten": 32,
-  "Modelle": 20,
-  "Regeln": 26,
+  "Agenten": 30,
+  "Modelle": 18,
+  "Regeln": 30,
   "Business": 22,
-  "satz": "KI-Agenten werden diese Woche offener und kontrollierbarer: Google mischt Modelle verschiedener Anbieter, Anthropic baut Freigaberegeln, und die Politik schaut genauer hin.",
+  "satz": "KI-Agenten werden offener und kontrollierbarer, und die Regeln für den Online-Handel ziehen an: Google mischt Modelle verschiedener Anbieter, die EU will Marktplätze schärfer prüfen.",
   "achsen": {
    "Agenten": "Google bringt den Gemini-Agenten weltweit und kündigt „Minis“ an, Anthropic ergänzt Freigaberegeln für Managed Agents.",
    "Modelle": "Google startet das Bildmodell Nano Banana 3, OpenAI zeigt ein internes Ingenieurs-Modell.",
-   "Regeln": "Anthropic untersagt Claude das Knacken von Verschlüsselung, Microsoft fordert staatliche Prüfpflichten für Spitzen-KI.",
+   "Regeln": "Die EU-Kommission will mit dem European Product Act Marktplätze zur Prüfung von Produktpässen verpflichten, Anthropic untersagt Claude das Knacken von Verschlüsselung.",
    "Business": "Google Analytics bekommt Ask Advisor, EPI will Zahlungen durch Agenten mitgestalten, Nadella fordert messbaren Nutzen."
   }
  },
@@ -151,14 +151,14 @@
     "beispiel": "Das neue E-MTB wird freigestellt und dann für Shop, Instagram und Newsletter vor verschiedene Hintergründe gesetzt."
    },
    {
-    "begriff": "Agentisches Bezahlen",
-    "erklaerung": "Ein KI-Agent bezahlt im Auftrag eines Menschen, etwa nach einer Freigabe per Fingerabdruck. Zahlungsanbieter wie EPI mit Wero arbeiten an Standards dafür.",
-    "beispiel": "Ein Kunde lässt seinen Assistenten einen Fahrradhelm bestellen, und der Agent zahlt im Shop nach seiner Freigabe."
-   },
-   {
     "begriff": "Impression Share",
     "erklaerung": "Wie oft deine Seite gezeigt wurde, im Verhältnis dazu, wie oft sie hätte erscheinen können. Die Search Console zeigt ihn jetzt auch für Googles KI-Antworten.",
     "beispiel": "Ihr seht, ob euer Ratgeber zu E-Bike-Akkus in KI-Antworten häufiger als Quelle auftaucht, nachdem ihr die FAQ mit klaren Zahlen überarbeitet habt."
+   },
+   {
+    "begriff": "Digitaler Produktpass",
+    "erklaerung": "Ein digitaler Steckbrief zu einem Produkt, meist per QR-Code: Hersteller, Material, Sicherheits- und Reparaturinfos. Laut dem Vorschlag zum European Product Act sollen Marktplätze ihn vor dem Verkauf prüfen.",
+    "beispiel": "Der QR-Code am E-Bike-Akku führt zu Kapazität, Hersteller, Lagerhinweisen und Infos zur Reparatur. Die Produktseite im Shop verlinkt direkt darauf."
    }
   ],
   "modelle": [

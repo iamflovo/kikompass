@@ -6,6 +6,7 @@ Neueste Einträge oben. Einträge, die älter als 30 Tage sind, werden zusammeng
 **Geprüft:** 33 Tests, Build mit Rohdaten vom Zweig `daten` plus chat/, Startseite, alle Radar-Ansichten und Bereiche (35 Klickziele), LinkedIn (Post bauen, Deine Meinung, Mit Flovo-Bot), Begriffe, Suche bei 390 × 844 und 1280 × 800. Keine Seitenfehler, keine Mutationen in 3 s Ruhe, kein waagrechtes Überlaufen. Einzige Konsolenmeldung: Google Fonts im Test blockiert.
 **Behoben:** nichts nötig.
 **Hinweis:** Das Artifact hatte die Search-Console-Meldung und den Begriff „Impression Share“ schon (eigene Fassung), dort nichts geändert.
+**Zweiter Abendlauf (19 Uhr, auf Florians Wunsch):** Feed-Abruf von 18:36 brachte 51 neue Meldungen, alle mit Kurz-Erklärung. 3 Meldungen (European Product Act, SynthID Detector mit C2PA, Getty gegen Stability AI), Begriffe „Digitaler Produktpass“ und „Content Credentials“, neues Dossier zu EU-Regeln. Gleicher Klick-Check, unauffällig. Artifact: dieselben Meldungen und Begriffe eingefügt, Syntax geprüft; die Ansicht bei 400 px im echten Viewer nicht geprüft (ganze Seite hätte geladen werden müssen). Quellenseiten von heise, t3n und Google-Blog lassen sich hier teils nicht öffnen (robots.txt oder Freigabe); aufgenommen wurde nur, was an der Quelle gelesen werden konnte.
 
 **Next Level (vorgeschlagen):** „KI-Sichtbarkeit“-Kachel im Briefing: Florian trägt einmal im Monat KI-Klicks und Impression Share aus der Search Console ein (nur lokal gespeichert), KIRA zeigt den Verlauf als Mini-Diagramm neben dem Kompass und erinnert am Monatsersten.
 

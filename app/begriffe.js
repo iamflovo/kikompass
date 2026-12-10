@@ -445,7 +445,17 @@ const begriffe = [
    erklaerung:'Wie oft deine Seite oder Anzeige tatsächlich gezeigt wurde, im Verhältnis dazu, wie oft sie hätte erscheinen können. Bekannt aus Google Ads, seit Dezember 2026 zeigt die Search Console ihn auch für KI-Übersichten und den KI-Modus.',
    beispiel:'Zum Thema „E-Bike Akku Reichweite“ taucht der Ratgeber in rund einem Viertel der KI-Antworten als Quelle auf. Nach einer überarbeiteten FAQ mit klaren Zahlen steigt der Anteil, ohne dass sich die Klassik-Rankings ändern.',
    prompt:'Hier sind Impressionen, Impression Share und Klicks aus der Search Console für diese Themen unseres Fahrrad-Shops: [Tabelle einfügen]. Finde die drei Themen mit dem größten Nachholbedarf, erkläre mögliche Gründe und schlage für jedes eine konkrete Änderung an Produkt- oder Ratgeberseite vor.',
-   verwandt:['GEO','CTR','SEO']}
+   verwandt:['GEO','CTR','SEO']},
+  {name:'Digitaler Produktpass', alias:'DPP, Digital Product Passport', bereich:'E-Commerce & Shop',
+   erklaerung:'Ein digitaler Steckbrief zu einem Produkt, meist per QR-Code erreichbar: Hersteller, Material, Sicherheits- und Reparaturinfos. Die EU will ihn schrittweise für viele Produktgruppen vorschreiben. Laut Vorschlag zum European Product Act (Dezember 2026) sollen Online-Marktplätze ihn vor dem Verkauf prüfen.',
+   beispiel:'Ein E-Bike-Akku trägt einen QR-Code. Kundschaft und Werkstatt sehen dort Kapazität, Hersteller, Hinweise zur sicheren Lagerung und wie der Akku repariert oder entsorgt wird. Im Shop verlinkt die Produktseite direkt auf diesen Pass.',
+   prompt:'Ich pflege den Artikelstamm eines Fahrrad- und E-Bike-Händlers. Erstelle mir eine Checkliste, welche Felder wir für [Produktgruppe, z. B. E-Bikes, Akkus, Helme] sammeln sollten, damit wir für digitale Produktpässe vorbereitet sind: Hersteller und EU-Verantwortlicher, Sicherheitsangaben, Materialien, Reparatur, Entsorgung. Markiere, was heute schon Pflicht ist und was noch geplant ist, und erfinde keine Fristen.',
+   verwandt:['Produktdaten / PIM','Agentic Commerce','KI-Kennzeichnung']},
+  {name:'Content Credentials', alias:'C2PA-Herkunftsnachweis', bereich:'KI & Automatisierung',
+   erklaerung:'Ein fälschungssicherer Herkunftsnachweis, der in Bild-, Video- oder Audiodateien steckt (Standard C2PA). Er zeigt, mit welchem Gerät oder Programm etwas erstellt und ob es mit KI bearbeitet wurde. Prüfwerkzeuge wie Googles SynthID Detector lesen ihn aus.',
+   beispiel:'Eine Agentur liefert Lifestyle-Bilder für die neue E-MTB-Kampagne. Vor dem Posten prüft ihr die Dateien: Der Nachweis zeigt „mit KI erzeugt“, also bekommt der Instagram-Post das KI-Label.',
+   prompt:'Wir posten für einen Fahrradhändler Bilder von Herstellern, Agenturen und eigenen Fotos auf Instagram und im Shop. Erkläre einfach, was Content Credentials (C2PA) sind, und erstelle einen kurzen Ablauf für das Team: Wann prüfen wir eine Datei, womit, und wann kennzeichnen wir einen Post als KI-generiert?',
+   verwandt:['KI-Kennzeichnung','Social Media','Freisteller']}
 ];
 
 // Mehr Möglichkeiten und zusätzliche Prompts für Begriffe, die im Betrieb besonders oft vorkommen.

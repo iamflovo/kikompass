@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-10T07:05:00Z",
+ "erstellt": "2026-12-10T19:25:00Z",
  "dossiers": [
   {
    "id": "firmen-agenten-offen",
@@ -8,6 +8,12 @@
    "stand": "Google hat seinen Gemini-Agenten für Unternehmen am 9.12. weltweit freigeschaltet. Er nutzt neben eigenen Modellen auch Claude von Anthropic, OpenAI-Modelle sollen folgen, und wählt das Modell automatisch. Dazu kommen „Minis“ als spezialisierte KI-Teamkollegen. Gleichzeitig können Kunden mit Google AI Ultra Gemini 4 in fremden Coding-Agenten nutzen.",
    "ausblick": "Einschätzung: Die Grenzen zwischen den Anbietern verschwimmen. Für Firmen wird wichtiger, welche Plattform Daten, Rechte und Kosten steuert, als welches Modell darunter läuft.",
    "zeitstrahl": [
+    {
+     "datum": "2026-12-10",
+     "titel": "Google Minis: KI-Helfer bekommen eigene E-Mail-Adressen",
+     "anbieter": "Golem.de",
+     "url": "https://www.golem.de/news/google-minis-ki-helfer-bekommen-eigene-e-mail-adressen-2612-216208.html"
+    },
     {
      "datum": "2026-12-09",
      "titel": "Google startet Gemini-Agenten mit OpenAI- und Anthropic-Modellen und führt KI-Teamkollegen namens \"Minis\" ein",
@@ -53,6 +59,12 @@
    "stand": "Anthropic untersagt Kunden, Claude zum Knacken von Verschlüsselung oder zum Entwickeln neuer Angriffe auf Kryptografie einzusetzen, und ergänzt Schutzmaßnahmen. Am 9.12. griffen zahlreiche Medien das Verbot auf, auch mit Blick auf die Anthropic-Aktie. Parallel ordnet The Verge ein, dass der Umstieg auf Post-Quanten-Kryptografie dringend, aber verwirrend ist.",
    "ausblick": "Einschätzung: Die Diskussion über Grenzen für KI in der Sicherheitsforschung dürfte weitergehen. The Decoder berichtet, dass Mathematiker Levent Alpöge weitere KI-gestützte Beweise ankündigt, und warnt vor Einschränkungen in der Zahlentheorie.",
    "zeitstrahl": [
+    {
+     "datum": "2026-12-10",
+     "titel": "Kryptographie für Normalien: Begriffe erklärt",
+     "anbieter": "The Verge",
+     "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai"
+    },
     {
      "datum": "2026-12-09",
      "titel": "Anthropic verbietet Kunden das Knacken von Verschlüsselung mit Claude",
@@ -249,6 +261,12 @@
    "ausblick": "Einschätzung: Sobald es Standards für agentisches Bezahlen gibt, müssen Shops ihren Checkout darauf vorbereiten. Bis dahin sind saubere Produktdaten die beste Vorbereitung.",
    "zeitstrahl": [
     {
+     "datum": "2026-12-10",
+     "titel": "ChatGPT Dots soll bald Anrufe übernehmen",
+     "anbieter": "t3n",
+     "url": "https://t3n.de/news/chatgpt-dots-anrufe-uebernehmen-1777884"
+    },
+    {
      "datum": "2026-12-09",
      "titel": "KI-Shopping: Was Händler jetzt wissen sollten",
      "anbieter": "Handel & E-Commerce",
@@ -376,6 +394,39 @@
      "titel": "Muse: Meta-KI-Agent startet in Europa",
      "anbieter": "Google News",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JMXN1bDlvd3d6b3FJRTlxTVJRLXVGMkx6b2EzQllyeUdUeGloZ2ZrVEo5dVZwbmRSUXpqX21WZHFSQjJJb05iQS00OXpPTU9SVndnaXFQdHFGRkdqUnpKam8zektNSVVmY2dOMEE5OWRtREtzOElZcg?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "eu-produktregeln-onlinehandel",
+   "icon": "🇪🇺",
+   "titel": "EU-Regeln für Online-Handel und KI-Inhalte",
+   "stand": "Die EU-Kommission hat am 10.12. den European Product Act vorgeschlagen: Marktplätze sollen digitale Produktpässe vor dem Verkauf prüfen, jedes Produkt braucht einen Verantwortlichen in der EU. Parallel werden KI-Inhalte leichter erkennbar: Googles SynthID Detector liest jetzt auch C2PA-Herkunftsnachweise, und Hugging Face schlägt einheitliche Prüfberichte für das EU AI Office vor.",
+   "ausblick": "Einschätzung: Bis der Product Act gilt, dürfte es dauern, weil Parlament und Rat erst beraten. Wer Produktdaten und KI-Kennzeichnung jetzt sauber aufsetzt, hat später weniger Aufwand.",
+   "zeitstrahl": [
+    {
+     "datum": "2026-12-10",
+     "titel": "European Product Act: Marktplätze sollen Produkte vor dem Verkauf prüfen",
+     "anbieter": "EU-Kommission",
+     "url": "https://euperspectives.eu/2026/12/eu-product-act-online-marketplaces-digital-checks-product-safety/"
+    },
+    {
+     "datum": "2026-12-10",
+     "titel": "Produktpass und Plattform-Checks: EU will Online-Handel schärfer prüfen",
+     "anbieter": "heise online",
+     "url": "https://www.heise.de/news/Produktpass-und-Plattform-Checks-EU-will-Online-Handel-schaerfer-pruefen-11556708.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+    },
+    {
+     "datum": "2026-12-10",
+     "titel": "SynthID Detector prüft jetzt auch C2PA-Herkunftsnachweise",
+     "anbieter": "Google",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+    },
+    {
+     "datum": "2026-12-10",
+     "titel": "Offene Berichte für die Manipulations-Tests des EU AI Office",
+     "anbieter": "Hugging Face",
+     "url": "https://huggingface.co/blog/evaleval-eu-ai-office"
     }
    ]
   }

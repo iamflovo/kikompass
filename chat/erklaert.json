@@ -220,6 +220,113 @@
    ],
    "erstellt": "2026-12-09T21:03:01Z",
    "von": "chat"
+  },
+  "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms": {
+   "titel": "Search Console zeigt Klicks aus KI-Übersichten und KI-Modus",
+   "kurz": "Google macht messbar, ob seine KI-Antworten Besucher auf Websites schicken, in der Search Console und per API.",
+   "worum": "Seit 1. Dezember zeigen die Berichte zur KI-Leistung in der Search Console neben Impressionen auch Klicks und durchschnittliche Klickrate aus KI-Übersichten (AI Overviews) und KI-Modus. Im Insights-Bericht gibt es eine Karte „Generative AI features“: Ähnliche Suchanfragen werden zu Gruppen zusammengefasst, mit Impressionen und Impression Share. Der Impression Share erscheint nur als Spanne in fünf Stufen und nur für Gruppen mit mehr als 100 Impressionen, einzelne Suchanfragen zeigt Google aus Datenschutzgründen nicht. Seit 9. Dezember liefert die Search Console API die KI-Zahlen über den Parameter scope=generativeAi, mit Daten ab 18. Mai 2026, aufteilbar etwa nach Seite und Land.",
+   "hintergrund": "Mit KI-Übersichten und KI-Modus beantwortet Google viele Fragen direkt in der Suche. Website-Betreiber konnten bisher kaum erkennen, ob sie dort als Quelle auftauchen und ob daraus Besuche werden. Google ergänzt die Berichte schrittweise, die neue Karte und die Marken-Gruppen rollen erst nach und nach aus.",
+   "wichtig": "Erstmals lässt sich die Wirkung von GEO, also der Optimierung für KI-Antworten, mit Googles eigenen Zahlen messen. Für die API gilt: keine Durchschnittsposition und keine einzelnen Suchanfragen; ohne KI-Impressionen im Zeitraum kommen keine Zeilen zurück.",
+   "fuerDich": [
+    "In der Search Console nach der Karte „Generative AI features“ im Insights-Bericht schauen; sie kommt schrittweise.",
+    "Monatlich KI-Klicks und Impression Share für E-Bike-Kategorien und Ratgeberseiten notieren und vergleichen.",
+    "Wenn ein Dashboard die Search Console anzapft: den neuen scope generativeAi ergänzen, um KI-Traffic getrennt auszuweisen.",
+    "Instagram- und YouTube-Profile in der Search Console verifizieren, damit sie in der Marken-Gruppe mitgezählt werden."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Impression Share",
+     "erklaerung": "Wie oft deine Seite gezeigt wurde, im Verhältnis dazu, wie oft sie hätte erscheinen können."
+    },
+    {
+     "begriff": "KI-Übersicht (AI Overview)",
+     "erklaerung": "Die KI-Zusammenfassung oben in den Google-Suchergebnissen, mit Links zu Quellen."
+    },
+    {
+     "begriff": "API",
+     "erklaerung": "Eine Schnittstelle, über die Programme Daten automatisch abrufen, etwa für ein Dashboard."
+    }
+   ],
+   "offen": "Google nennt keine Länder- oder Spracheinschränkungen, die Karte im Insights-Bericht erscheint aber zuerst nur für einen Teil der Properties. Ob die Zahlen für deutschsprachige Shops schon aussagekräftig sind, zeigt erst ein Blick in die eigene Search Console.",
+   "quellen": [
+    {
+     "titel": "Google Search Central: Generative AI performance data and platform properties in the Search Console API (9.12.2026)",
+     "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms"
+    },
+    {
+     "titel": "Google Search Central: Deeper insights into your Search generative AI and property group performance (1.12.2026)",
+     "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
+    },
+    {
+     "titel": "Google Search Central: How to be heard within the AI search conversation (1.12.2026)",
+     "url": "https://developers.google.com/search/blog/2026/12/the-ai-search-conversation"
+    }
+   ],
+   "erstellt": "2026-12-10T19:20:00Z"
+  },
+  "https://euperspectives.eu/2026/12/eu-product-act-online-marketplaces-digital-checks-product-safety/": {
+   "titel": "European Product Act: Marktplätze sollen Produkte vor dem Verkauf prüfen",
+   "kurz": "Die EU-Kommission will Produktsicherheit im Online-Handel schärfer durchsetzen, mit digitalem Produktpass und Prüfpflichten für Marktplätze.",
+   "worum": "Die EU-Kommission hat am 10. Dezember 2026 den European Product Act vorgeschlagen. Er bündelt die Regeln aus neun EU-Produktgesetzen, weitere sollen 2027 folgen. Online-Marktplätze sollen vor dem Einstellen prüfen, ob ein Produkt einen digitalen Produktpass beziehungsweise einen Verantwortlichkeitsnachweis hat, und Angebote mit ungültigem Pass entfernen. Jedes in der EU verkaufte Produkt braucht einen Verantwortlichen mit Sitz in der EU. Für Waren, die Kundschaft direkt aus Nicht-EU-Ländern bestellt, ist eine neue Gebühr für die Marktüberwachung geplant, die Höhe ist noch offen. Reparatur, Aufarbeitung und Wiederverkauf sollen einfacher werden. Laut heise erfasst das Gesetz auch Software und KI.",
+   "hintergrund": "Laut Kommission kamen im Vorjahr 78 Prozent der online verkauften, als unsicher erkannten Produkte von außerhalb der EU. 2025 kamen 5,9 Milliarden Kleinsendungen in die EU. Händlerverbände fordern seit Langem gleiche Pflichten für Plattformen und Direktimporte.",
+   "wichtig": "Es ist ein Vorschlag, kein geltendes Recht: Parlament und Rat beraten jetzt, Fristen gibt es noch nicht. Die Richtung ist aber klar: Wer online verkauft, braucht vollständige, maschinenlesbare Produktdaten mit Hersteller- und Sicherheitsangaben.",
+   "fuerDich": [
+    "Im Artikelstamm prüfen, ob Hersteller, EU-Verantwortlicher und Sicherheitshinweise je Artikel sauber gepflegt sind.",
+    "Falls ihr über Marktplätze verkauft: dort auf neue Pflichtfelder achten, sobald das Gesetz konkret wird.",
+    "Für günstiges Zubehör aus Fernost kann sich der Preisabstand verringern, wenn Gebühr und Prüfpflichten kommen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Digitaler Produktpass",
+     "erklaerung": "Ein digitaler Steckbrief zu einem Produkt mit Hersteller-, Material-, Sicherheits- und Reparaturinfos, meist per QR-Code."
+    },
+    {
+     "begriff": "Online-Marktplatz",
+     "erklaerung": "Eine Plattform, auf der viele Händler verkaufen, etwa Amazon oder eBay."
+    }
+   ],
+   "offen": "Wann die Regeln gelten, wie hoch die Gebühr wird und welche Produktgruppen zuerst einen Pass brauchen, ist noch offen. Den Kommissionstext selbst habe ich nicht geöffnet; die Angaben stammen aus einem Erklärartikel, der sich auf die Kommission beruft, und aus der heise-Meldung.",
+   "quellen": [
+    {
+     "titel": "EU Perspectives: Check before sale: EU tightens safety rules for online shopping (10.12.2026)",
+     "url": "https://euperspectives.eu/2026/12/eu-product-act-online-marketplaces-digital-checks-product-safety/"
+    },
+    {
+     "titel": "heise: Produktpass und Plattform-Checks: EU will Online-Handel schärfer prüfen",
+     "url": "https://www.heise.de/news/Produktpass-und-Plattform-Checks-EU-will-Online-Handel-schaerfer-pruefen-11556708.html"
+    }
+   ],
+   "erstellt": "2026-12-10T19:25:00Z"
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/": {
+   "titel": "SynthID Detector prüft jetzt auch C2PA-Herkunftsnachweise",
+   "kurz": "Googles Prüfwerkzeug erkennt KI-Inhalte jetzt über Wasserzeichen und Herkunftsnachweise, und Firmen bekommen eine API dafür.",
+   "worum": "Seit 10. Dezember 2026 prüft Googles SynthID Detector hochgeladene Bilder, Videos und Audios nicht nur auf unsichtbare SynthID-Wasserzeichen, sondern auch auf C2PA-Herkunftsnachweise (Content Credentials). Erkannt werden auch Wasserzeichen von Partnern wie OpenAI, NVIDIA, Apple, Kakao und neu HeyGen. Außerdem ist die Verify AI API für Bilder über Google Cloud allgemein verfügbar.",
+   "hintergrund": "Wasserzeichen und Herkunftsnachweise sind zwei Wege, KI-Inhalte zu erkennen: Das Wasserzeichen steckt unsichtbar im Bild, der C2PA-Nachweis als signierte Zusatzinfo in der Datei. Plattformen wie Instagram setzen zunehmend auf solche Signale für ihre KI-Labels.",
+   "wichtig": "Ein fehlender Nachweis beweist nicht, dass ein Inhalt echt ist: Nachweise können beim Bearbeiten oder Speichern verloren gehen. Das Werkzeug hilft also, ersetzt aber keine eigene Prüfung.",
+   "fuerDich": [
+    "Bilder von Agenturen, Herstellern oder Creatorn vor dem Posten im SynthID Detector prüfen.",
+    "Im Team festlegen: Wird ein KI-Nachweis gefunden, bekommt der Post das KI-Label.",
+    "Eigene KI-Bilder möglichst mit Werkzeugen erstellen, die Herkunftsnachweise mitschreiben."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Content Credentials (C2PA)",
+     "erklaerung": "Ein signierter Herkunftsnachweis in einer Datei, der zeigt, wie sie erstellt und bearbeitet wurde."
+    },
+    {
+     "begriff": "SynthID",
+     "erklaerung": "Googles unsichtbares Wasserzeichen für KI-erzeugte Bilder, Videos, Audios und Texte."
+    }
+   ],
+   "offen": "Preise für die Verify AI API und Regionen nennt Google im Blogbeitrag nicht.",
+   "quellen": [
+    {
+     "titel": "Google: New updates to SynthID Detector (10.12.2026)",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+    }
+   ],
+   "erstellt": "2026-12-10T19:25:00Z"
   }
  },
  "modelle": {
