@@ -28,10 +28,13 @@ def chatterbox(name, referenz=None):
     for s in saetze:
         w = m.generate(s, language_id='de', audio_prompt_path=referenz, exaggeration=0.45, cfg_weight=0.5)
         teile += [w, torch.zeros(1, int(m.sr * 0.3))]
-    ta.save(f'/tmp/{name}.wav', torch.cat(teile, dim=1), m.sr)
+    print(name, 'gerechnet in', round(time.time() - t), 's', flush=True)
+    ta.save(f'/tmp/{name}.wav', torch.cat(teile, dim=1).clamp(-1, 1), m.sr, encoding='PCM_S', bits_per_sample=16)
     dauer = mp3(f'/tmp/{name}.wav', name); zeiten[name] = {'sekunden_audio': round(dauer), 'sekunden_rechnen': round(time.time() - t)}
 
-for name, fn in [('a-piper-thorsten', lambda: piper('a-piper-thorsten', '/tmp/stimme/stimme.onnx')),
+ALT = os.path.exists(f'{OUT}/a-piper-thorsten.mp3')
+if ALT: subprocess.run(['python3','-m','piper','-m','/tmp/stimme/stimme.onnx','-f','/tmp/a-piper-thorsten.wav'], input=TEXT.encode(), check=True)
+for name, fn in [] if False else [('a-piper-thorsten', lambda: piper('a-piper-thorsten', '/tmp/stimme/stimme.onnx')),
                  ('b-chatterbox', lambda: chatterbox('b-chatterbox')),
                  ('c-chatterbox-thorsten', lambda: chatterbox('c-chatterbox-thorsten', '/tmp/a-piper-thorsten.wav'))]:
     try:
