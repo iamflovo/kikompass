@@ -43,6 +43,8 @@ function stripQuery(value) {
 self.addEventListener('fetch', event => {
   const {request} = event;
   if (request.method !== 'GET' || new URL(request.url).origin !== location.origin) return;
+  // Audio nicht über den Service Worker: iPhones brauchen dafür Teilabrufe (Range), sonst bleibt der Player stumm
+  if (/\.mp3$/.test(new URL(request.url).pathname) || request.headers.has('range')) return;
   // Seiten, Skripte und Feed-Daten: immer erst frisch laden, offline aus dem Cache.
   event.respondWith(networkFirst(request));
 });

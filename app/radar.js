@@ -214,7 +214,6 @@ function renderUebersicht() {
   const head = element('div',null,'uv-head');
   const hoeren = element('button','▶︎ Anhören','uv-play'); hoeren.type = 'button'; hoeren.id = 'uv-play';
   hoeren.addEventListener('click',()=>briefingVorlesen(hoeren));
-  if (!('speechSynthesis' in window)) hoeren.hidden = true;
   head.append(element('span','⚡ Dein Briefing','uv-kicker'),hoeren,element('span','⏱ '+Math.max(1,Math.round(worte/190))+' Min. · '+uebersicht.anzahl+' Meldungen · '+vorZeit(uebersicht.erstellt),'uv-pill'));
   const parts = [head];
   if (uebersicht.satz) parts.push(element('p',uebersicht.satz,'uv-satz'));
@@ -659,8 +658,35 @@ function briefingText() {
 }
 // Satz für Satz statt alles auf einmal, und kein cancel() direkt vor dem Start: Handy-Browser verschlucken das sonst lautlos.
 let sprechLauf = 0, aktuellerSatz = null; // aktuellerSatz festhalten, sonst räumt der Browser ihn mitten im Vorlesen weg
+// Erst die fertige Sprachdatei (radar-briefing.mp3, beim Build mit einer Open-Source-Stimme erzeugt):
+// spielt auf jedem Handy zuverlässig, auch im Stummmodus und mit gesperrtem Bildschirm.
+// Nur wenn es keine passende Datei gibt, liest die Sprachausgabe des Geräts vor.
+let briefingAudio = null, audioInfo = null;
+fetch('radar-briefing.json',{cache:'no-store',signal:AbortSignal.timeout(8000)}).then(r=>r.ok?r.json():null).then(d=>{ audioInfo = d; }).catch(()=>{});
+function briefingAbspielen(knopf) {
+  const passt = audioInfo?.erstellt && uebersicht?.erstellt && audioInfo.erstellt === uebersicht.erstellt;
+  if (!passt) return false;
+  let hinweis = document.getElementById('uv-ton');
+  if (!hinweis) { hinweis = element('p',null,'uv-ton'); hinweis.id = 'uv-ton'; hinweis.setAttribute('role','status'); knopf.parentElement.after(hinweis); }
+  const zeige = t => { hinweis.textContent = t; hinweis.hidden = !t; };
+  if (!briefingAudio) {
+    briefingAudio = new Audio('radar-briefing.mp3?v=' + encodeURIComponent(audioInfo.erstellt));
+    briefingAudio.preload = 'auto';
+    const zeit = s => Math.floor(s/60) + ':' + String(Math.floor(s%60)).padStart(2,'0');
+    briefingAudio.addEventListener('timeupdate',()=>{ if (!briefingAudio.paused && isFinite(briefingAudio.duration)) zeige('🔊 ' + zeit(briefingAudio.currentTime) + ' / ' + zeit(briefingAudio.duration)); });
+    briefingAudio.addEventListener('ended',()=>{ knopf.textContent = '▶︎ Anhören'; zeige(''); briefingAudio.currentTime = 0; });
+    briefingAudio.addEventListener('error',()=>{ knopf.textContent = '▶︎ Anhören'; audioInfo = null; briefingAudio = null; zeige('Die Sprachdatei lädt nicht – ich nehme die Stimme deines Geräts.'); briefingVorlesen(knopf); });
+  }
+  if (!briefingAudio.paused) { briefingAudio.pause(); knopf.textContent = '▶︎ Weiter'; return true; }
+  knopf.textContent = '⏸ Pause'; zeige('Lädt …');
+  briefingAudio.play().catch(()=>{ knopf.textContent = '▶︎ Anhören'; zeige('Abspielen blockiert – bitte noch einmal tippen.'); });
+  if ('mediaSession' in navigator) try { navigator.mediaSession.metadata = new MediaMetadata({title:'KI-Briefing', artist:'KIRA'}); } catch {}
+  return true;
+}
 function briefingVorlesen(knopf) {
+  if (!vorlesen && briefingAbspielen(knopf)) return;
   const synth = window.speechSynthesis;
+  if (!synth) { knopf.textContent = '▶︎ Anhören'; return; }
   let hinweis = document.getElementById('uv-ton');
   if (!hinweis) { hinweis = element('p',null,'uv-ton'); hinweis.id = 'uv-ton'; hinweis.setAttribute('role','status'); knopf.parentElement.after(hinweis); }
   const zeige = t => { hinweis.textContent = t; hinweis.hidden = !t; };

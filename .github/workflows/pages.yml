@@ -30,6 +30,26 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
           # Kein ANTHROPIC_API_KEY mehr: Claude bereitet die Daten täglich im Chat auf (Ordner chat/), das spart API-Kosten.
+      - uses: actions/cache@v4
+        with:
+          path: /tmp/stimme
+          key: piper-de-thorsten-high
+      # Briefing als Sprachdatei (kostenlose Open-Source-Stimme Piper, läuft auf dem GitHub-Rechner) – zuverlässiger als die Handy-Sprachausgabe
+      - name: Briefing vorlesen lassen
+        continue-on-error: true
+        run: |
+          node scripts/briefing-text.mjs
+          if [ -s dist/site/briefing.txt ]; then
+            pip install -q piper-tts
+            mkdir -p /tmp/stimme && cd /tmp/stimme
+            V=https://huggingface.co/rhasspy/piper-voices/resolve/main/de/de_DE/thorsten/high/de_DE-thorsten-high
+            [ -f stimme.onnx ] || curl -sSfL "$V.onnx" -o stimme.onnx
+            [ -f stimme.onnx.json ] || curl -sSfL "$V.onnx.json" -o stimme.onnx.json
+            cd "$GITHUB_WORKSPACE"
+            python3 -m piper -m /tmp/stimme/stimme.onnx -f /tmp/briefing.wav --sentence-silence 0.35 < dist/site/briefing.txt
+            ffmpeg -loglevel error -y -i /tmp/briefing.wav -ac 1 -ar 22050 -c:a libmp3lame -b:a 48k dist/site/radar-briefing.mp3
+            ls -la dist/site/radar-briefing.mp3
+          fi
       # Rohdaten in den Zweig „daten“ legen, damit Claude sie im Chat aufbereiten kann (ohne API-Guthaben)
       - name: Daten für die Chat-Aufbereitung sichern
         if: github.event_name != 'pull_request'
