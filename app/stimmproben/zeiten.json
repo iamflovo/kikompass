@@ -1,12 +1,14 @@
 {
  "a-piper-thorsten": {
   "sekunden_audio": 62,
-  "sekunden_rechnen": 11
+  "sekunden_rechnen": 18
  },
  "b-chatterbox": {
-  "fehler": "Error('unknown format: 3')"
+  "sekunden_audio": 61,
+  "sekunden_rechnen": 592
  },
  "c-chatterbox-thorsten": {
-  "fehler": "Error('unknown format: 3')"
+  "sekunden_audio": 79,
+  "sekunden_rechnen": 804
  }
 }
