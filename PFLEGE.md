@@ -2,6 +2,13 @@
 
 Neueste Einträge oben. Einträge, die älter als 30 Tage sind, werden zusammengefasst.
 
+## 2026-12-10 (Abendlauf)
+**Geprüft:** 33 Tests, Build mit Rohdaten vom Zweig `daten` plus chat/, Startseite, alle Radar-Ansichten und Bereiche (35 Klickziele), LinkedIn (Post bauen, Deine Meinung, Mit Flovo-Bot), Begriffe, Suche bei 390 × 844 und 1280 × 800. Keine Seitenfehler, keine Mutationen in 3 s Ruhe, kein waagrechtes Überlaufen. Einzige Konsolenmeldung: Google Fonts im Test blockiert.
+**Behoben:** nichts nötig.
+**Hinweis:** Das Artifact hatte die Search-Console-Meldung und den Begriff „Impression Share“ schon (eigene Fassung), dort nichts geändert.
+
+**Next Level (vorgeschlagen):** „KI-Sichtbarkeit“-Kachel im Briefing: Florian trägt einmal im Monat KI-Klicks und Impression Share aus der Search Console ein (nur lokal gespeichert), KIRA zeigt den Verlauf als Mini-Diagramm neben dem Kompass und erinnert am Monatsersten.
+
 ## 2026-12-10
 **Geprüft:** Workflow-Läufe (10 grün), 33 Tests, Build mit Rohdaten vom Zweig `daten` plus chat/, Startseite, alle 10 Radar-Tabs, alle Unterseiten, LinkedIn („Post bauen“, „Deine Meinung“, „Mit Flovo-Bot“ nennt Skill flovo-bot), Begriffe (neue Einträge gefunden), Suche – bei 390 × 844 und 1280 × 800. Keine Seitenfehler, keine Schleifen (Mutationen in 3 s Ruhe unauffällig), kein waagrechtes Überlaufen. Einzige Konsolenmeldung: Google Fonts im Test absichtlich blockiert.
 **Nicht geprüft:** Quellen der neuen Meldungen direkt (WebFetch ohne Freigabe); Fakten nur aus Feed-Texten und mehreren Suchtreffern.

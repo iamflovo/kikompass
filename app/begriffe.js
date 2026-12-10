@@ -440,7 +440,12 @@ const begriffe = [
    erklaerung:'Ein Produktbild, bei dem das Motiv ohne Hintergrund gespeichert ist (meist als PNG). So lässt es sich auf jeden Hintergrund setzen. Neue Bildmodelle wie Nano Banana 3 erzeugen transparente Hintergründe direkt.',
    beispiel:'Das neue E-MTB wird einmal freigestellt und dann für Shop (weißer Hintergrund), Instagram (Trail-Szene) und Newsletter (Winterlook) genutzt, ohne neues Fotoshooting.',
    prompt:'Ich habe ein Produktfoto von [Rad/Zubehör]. Beschreibe Schritt für Schritt, wie ich es mit einem KI-Bildwerkzeug freistelle, und nenne 5 Prüfpunkte, damit Farbe, Logos und Details exakt dem Original entsprechen. Schlage danach 3 Hintergrund-Szenen für Shop, Instagram und Newsletter vor.',
-   verwandt:['Produktdaten / PIM','Social Media','KI-Kennzeichnung']}
+   verwandt:['Produktdaten / PIM','Social Media','KI-Kennzeichnung']},
+  {name:'Impression Share', alias:'Anteil an Einblendungen', bereich:'E-Commerce & Shop',
+   erklaerung:'Wie oft deine Seite oder Anzeige tatsächlich gezeigt wurde, im Verhältnis dazu, wie oft sie hätte erscheinen können. Bekannt aus Google Ads, seit Dezember 2026 zeigt die Search Console ihn auch für KI-Übersichten und den KI-Modus.',
+   beispiel:'Zum Thema „E-Bike Akku Reichweite“ taucht der Ratgeber in rund einem Viertel der KI-Antworten als Quelle auf. Nach einer überarbeiteten FAQ mit klaren Zahlen steigt der Anteil, ohne dass sich die Klassik-Rankings ändern.',
+   prompt:'Hier sind Impressionen, Impression Share und Klicks aus der Search Console für diese Themen unseres Fahrrad-Shops: [Tabelle einfügen]. Finde die drei Themen mit dem größten Nachholbedarf, erkläre mögliche Gründe und schlage für jedes eine konkrete Änderung an Produkt- oder Ratgeberseite vor.',
+   verwandt:['GEO','CTR','SEO']}
 ];
 
 // Mehr Möglichkeiten und zusätzliche Prompts für Begriffe, die im Betrieb besonders oft vorkommen.

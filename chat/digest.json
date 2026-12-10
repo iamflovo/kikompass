@@ -1,7 +1,7 @@
 {
- "erstellt": "2026-12-10T07:05:00Z",
+ "erstellt": "2026-12-10T18:50:00Z",
  "tage": 7,
- "anzahl": 80,
+ "anzahl": 82,
  "satz": "Die großen Anbieter öffnen ihre Firmen-Agenten füreinander: Googles Gemini-Agent ist weltweit verfügbar und nutzt auch Claude, während Nano Banana 3 Bildbearbeitung in Suche, Gemini und Flow bringt.",
  "kacheln": [
   {
@@ -60,6 +60,15 @@
    "text": "Google schaltet seinen Gemini-Agenten für Unternehmen weltweit frei und lässt ihn neben eigenen Modellen auch Claude von Anthropic und künftig OpenAI-Modelle nutzen. Der Agent wählt das passende Modell automatisch und arbeitet mehrstufig in der Cloud, auch bei geschlossenem Laptop. Neue spezialisierte \"Minis\" sollen als KI-Teamkollegen mit eigener Firmen-E-Mail agieren.",
    "warum": "Google macht seinen Firmen-Agenten herstellerübergreifend: Man muss sich nicht mehr für ein Modell entscheiden, der Agent wählt selbst.",
    "typ": "Agent"
+  },
+  {
+   "titel": "Search Console zeigt Klicks aus KI-Übersichten und KI-Modus",
+   "anbieter": "Google",
+   "datum": "2026-12-09",
+   "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
+   "text": "Google zeigt in der Search Console jetzt Klicks und Klickrate aus KI-Übersichten und KI-Modus sowie einen Impression Share für Themengruppen. Seit 9. Dezember gibt es die KI-Zahlen auch über die API, mit Daten ab 18. Mai 2026.",
+   "warum": "Zum ersten Mal lässt sich messen, ob Googles KI-Antworten Besucher in den Shop schicken.",
+   "typ": "Handel"
   },
   {
    "titel": "Nano Banana 3: mehr Kontrolle über deine Bilder",
@@ -145,6 +154,11 @@
     "begriff": "Agentisches Bezahlen",
     "erklaerung": "Ein KI-Agent bezahlt im Auftrag eines Menschen, etwa nach einer Freigabe per Fingerabdruck. Zahlungsanbieter wie EPI mit Wero arbeiten an Standards dafür.",
     "beispiel": "Ein Kunde lässt seinen Assistenten einen Fahrradhelm bestellen, und der Agent zahlt im Shop nach seiner Freigabe."
+   },
+   {
+    "begriff": "Impression Share",
+    "erklaerung": "Wie oft deine Seite gezeigt wurde, im Verhältnis dazu, wie oft sie hätte erscheinen können. Die Search Console zeigt ihn jetzt auch für Googles KI-Antworten.",
+    "beispiel": "Ihr seht, ob euer Ratgeber zu E-Bike-Akkus in KI-Antworten häufiger als Quelle auftaucht, nachdem ihr die FAQ mit klaren Zahlen überarbeitet habt."
    }
   ],
   "modelle": [

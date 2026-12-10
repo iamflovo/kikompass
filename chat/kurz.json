@@ -748,5 +748,110 @@
   ],
   "am": "2026-12-10T07:00:00Z",
   "von": "chat"
+ },
+ "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/": {
+  "was": "In der GitHub-Copilot-App lassen sich jetzt auch Word-, Excel- und PowerPoint-Dateien erstellen und bearbeiten.",
+  "warum": "Programmier-Assistenten wachsen zu allgemeinen Arbeits-Apps, die auch Büro-Dokumente erledigen.",
+  "fuerDich": "Für dich nur am Rand wichtig: Wer im Team schon Copilot nutzt, kann dort auch schnell eine Tabelle oder Folie anlegen.",
+  "quelle": "offiziell",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Praktisch, wenn Code und Doku an einem Ort entstehen.",
+   "Ich teste es, bevor ich dafür ein weiteres Werkzeug einführe.",
+   "Noch eine App, die alles können will, macht es nicht übersichtlicher."
+  ],
+  "am": "2026-12-10T18:45:00Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/bmw-designworks-ki-rollstuhl-soll-treppen-ueberwinden-koennen-2612-216200.html": {
+  "was": "Pixelwerks plant mit BMW Designworks einen elektrischen Rollstuhl mit KI-Navigation, teilautonomer Steuerung und Treppenfunktion.",
+  "warum": "KI wandert in Fahrzeuge für Mobilität im Alltag, auch jenseits von Autos.",
+  "fuerDich": "Spannend als Blick in die Zukunft der Mikromobilität, für deinen Shop aktuell ohne direkte Folgen.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gute Idee: KI hilft hier ganz konkret Menschen im Alltag.",
+   "Ich warte ab, bis es mehr als eine Ankündigung ist.",
+   "Ohne Preis und Zulassung ist das erst einmal nur ein Konzept."
+  ],
+  "am": "2026-12-10T18:45:00Z",
+  "von": "chat"
+ },
+ "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace": {
+  "was": "Google bringt einen Gemini-Agenten in Gmail, Drive, Docs, Sheets und Kalender, dem man ein Ziel statt einzelner Befehle gibt, dazu kleine Rollen-Agenten namens Minis.",
+  "warum": "Büro-Agenten, die selbst Schritte planen und vor dem Versand fragen, werden zum Standard in Firmen-Software.",
+  "fuerDich": "Ihr nutzt kein Google Workspace, aber das Prinzip „Agent schreibt Entwürfe, Mensch gibt frei“ passt genau zu deinem geplanten Postfach-Agenten.",
+  "quelle": "offiziell",
+  "relevanz": 4,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ziel statt Einzelschritte spart im Alltag richtig Zeit.",
+   "Ich übernehme die Freigabe-Regel, egal welches Werkzeug wir am Ende nutzen.",
+   "Solange Datenspeicherort und Compliance erst 2027 kommen, ist das für EU-Firmen zu früh."
+  ],
+  "am": "2026-12-10T18:45:00Z",
+  "von": "chat"
+ },
+ "https://borncity.com/news/microsoft-copilot-claude-wird-ab-9-dezember-fuer-eu-firmen-aktiviert/": {
+  "was": "Laut Berichten und einer Admin-Mitteilung sind Claude-Modelle in Microsoft 365 Copilot seit 9. Dezember auch für Firmen in EU und UK standardmäßig aktiv, innerhalb der EU-Datengrenze.",
+  "warum": "Firmen bekommen in Copilot automatisch ein zweites Modell, ohne dass jemand aktiv zugestimmt hat.",
+  "fuerDich": "Falls ihr Copilot nutzt: im Admin-Center prüfen, ob Claude für alle oder nur für eine Testgruppe an sein soll.",
+  "quelle": "bericht",
+  "relevanz": 3,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, wenn man je nach Aufgabe das bessere Modell nutzen kann.",
+   "Ich lasse es erst für eine kleine Testgruppe an.",
+   "Standardmäßig an statt aktiv freigeben ist beim Datenschutz der falsche Weg."
+  ],
+  "am": "2026-12-10T18:45:00Z",
+  "von": "chat"
+ },
+ "https://claude.com/changelog": {
+  "was": "Anthropic verbietet in seiner Nutzungsrichtlinie, Claude zum Entwickeln neuer Wege zum Brechen verbreiteter Verschlüsselung einzusetzen; Verschlüsselung einbauen und Krypto-Fehler beheben bleibt erlaubt.",
+  "warum": "KI-Anbieter ziehen bei besonders gefährlichen Fähigkeiten klarere Grenzen.",
+  "fuerDich": "Für deine Arbeit ändert sich nichts: Shop, Marketing und ERP-Themen sind nicht betroffen.",
+  "quelle": "offiziell",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Richtige Grenze, Verschlüsselung schützt auch unsere Kundendaten.",
+   "Ich nehme es zur Kenntnis, für uns ändert sich nichts.",
+   "Filter treffen manchmal auch harmlose Anfragen, das muss man beobachten."
+  ],
+  "am": "2026-12-10T18:45:00Z",
+  "von": "chat"
+ },
+ "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights": {
+  "was": "Die Google Search Console zeigt jetzt Klicks und Klickrate aus KI-Übersichten und KI-Modus sowie den Impression Share für Gruppen von Suchanfragen.",
+  "warum": "Zum ersten Mal ist messbar, ob Googles KI-Antworten Besucher auf eine Website schicken.",
+  "fuerDich": "Schau, ob die neue Karte in eurer Search Console schon da ist, und vergleiche E-Bike-Kategorien mit Ratgeberseiten.",
+  "quelle": "offiziell",
+  "relevanz": 5,
+  "bereich": "Shop",
+  "meinungen": [
+   "Endlich Zahlen statt Rätselraten beim Thema KI-Suche.",
+   "Ich lege mir eine monatliche Notiz an und schaue auf die Entwicklung.",
+   "Ohne einzelne Suchanfragen bleibt der Bericht ziemlich grob."
+  ],
+  "am": "2026-12-10T18:45:00Z",
+  "von": "chat"
+ },
+ "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms": {
+  "was": "Über die Search Console API lassen sich Klicks, Impressionen und Klickrate aus Googles KI-Funktionen jetzt abrufen, mit Daten ab 18. Mai 2026.",
+  "warum": "Damit kann KI-Traffic in eigene Dashboards und Berichte fließen.",
+  "fuerDich": "Wenn ihr Search-Console-Daten automatisch auswertet, kannst du KI-Traffic jetzt getrennt ausweisen.",
+  "quelle": "offiziell",
+  "relevanz": 4,
+  "bereich": "Shop",
+  "meinungen": [
+   "Super für ein ehrliches Shop-Reporting.",
+   "Ich ergänze es erst, wenn die Weboberfläche Zahlen zeigt.",
+   "Ohne Position und Suchbegriffe fehlt die halbe Wahrheit."
+  ],
+  "am": "2026-12-10T18:45:00Z",
+  "von": "chat"
  }
 }
