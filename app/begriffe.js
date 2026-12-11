@@ -455,7 +455,17 @@ const begriffe = [
    erklaerung:'Ein fälschungssicherer Herkunftsnachweis, der in Bild-, Video- oder Audiodateien steckt (Standard C2PA). Er zeigt, mit welchem Gerät oder Programm etwas erstellt und ob es mit KI bearbeitet wurde. Prüfwerkzeuge wie Googles SynthID Detector lesen ihn aus.',
    beispiel:'Eine Agentur liefert Lifestyle-Bilder für die neue E-MTB-Kampagne. Vor dem Posten prüft ihr die Dateien: Der Nachweis zeigt „mit KI erzeugt“, also bekommt der Instagram-Post das KI-Label.',
    prompt:'Wir posten für einen Fahrradhändler Bilder von Herstellern, Agenturen und eigenen Fotos auf Instagram und im Shop. Erkläre einfach, was Content Credentials (C2PA) sind, und erstelle einen kurzen Ablauf für das Team: Wann prüfen wir eine Datei, womit, und wann kennzeichnen wir einen Post als KI-generiert?',
-   verwandt:['KI-Kennzeichnung','Social Media','Freisteller']}
+   verwandt:['KI-Kennzeichnung','Social Media','Freisteller']},
+  {name:'Proaktiver Agent', alias:'Proactive Agent', bereich:'KI & Automatisierung',
+   erklaerung:'Eine KI, die nicht auf deine Frage wartet, sondern selbst Postfach, Kalender oder Chats beobachtet und sich meldet, wenn etwas zu tun ist. Beispiele sind Claude Duet von Anthropic und ChatGPT Dots. Weil sie viele Daten sieht, braucht sie klare Regeln, was sie lesen und allein tun darf.',
+   beispiel:'Der Agent sieht morgens eine Reklamation zu einem E-Bike-Akku im Service-Postfach, schlägt eine Antwort vor und bietet zwei freie Werkstatttermine aus dem Kalender an. Abschicken tust du selbst.',
+   prompt:'Wir sind ein Fahrrad- und E-Bike-Händler mit Onlineshop und Werkstatt und überlegen, einen proaktiven KI-Agenten für Postfach und Kalender einzusetzen. Erstelle eine einfache Regel-Liste: Welche Postfächer und Ordner darf der Agent lesen, was darf er nur vorschlagen, was darf er nie allein tun? Berücksichtige Datenschutz (DSGVO) und Kundendaten. Antworte als Tabelle mit Erlaubt, Nur Vorschlag, Verboten.',
+   verwandt:['KI-Agent','Content Credentials']},
+  {name:'Transkription', alias:'Speech-to-Text', bereich:'KI & Automatisierung',
+   erklaerung:'Gesprochene Sprache wird automatisch in Text umgewandelt. Die Wortfehlerrate zeigt, wie viele Wörter falsch erkannt werden, gute Modelle liegen bei 2 bis 3 Prozent. Viele Modelle lassen sich mit eigenen Fachbegriffen füttern, damit sie Markennamen richtig schreiben.',
+   beispiel:'Ihr dreht ein Reel zum neuen Lastenrad. Die KI schreibt die Untertitel automatisch, vorher gebt ihr Begriffe wie Mittelmotor, Nabenschaltung und den Modellnamen mit, damit sie korrekt erscheinen.',
+   prompt:'Hier ist die automatische Transkription eines Produktvideos über ein E-Bike: [Text einfügen]. Korrigiere Fachbegriffe aus dem Fahrradbereich und Modellnamen, kürze die Sätze auf maximal 42 Zeichen pro Untertitelzeile und markiere Stellen, bei denen du unsicher bist. Keine Inhalte hinzuerfinden.',
+   verwandt:['Social Media','Content Credentials']}
 ];
 
 // Mehr Möglichkeiten und zusätzliche Prompts für Begriffe, die im Betrieb besonders oft vorkommen.

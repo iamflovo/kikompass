@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-10T07:00:00Z",
+ "erstellt": "2026-12-11T06:50:19.601Z",
  "news": {
   "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09": {
    "titel": "Claude Managed Agents: Berechtigungsregeln für eigene Tools",
@@ -327,6 +327,103 @@
     }
    ],
    "erstellt": "2026-12-10T19:25:00Z"
+  },
+  "https://the-decoder.de/gemini-transcribe-1-und-transcribe-live-1-google-macht-seine-spracherkennungs-modelle-besser-und-guenstiger/": {
+   "titel": "Gemini Transcribe 1: bessere und günstigere Spracherkennung",
+   "kurz": "Google hat zwei neue Modelle für Spracherkennung veröffentlicht: Gemini Transcribe 1 für Aufnahmen und Gemini Transcribe Live 1 für Echtzeit. Laut The Decoder sind sie genauer, schneller und bis zu 36 Prozent günstiger als die Vorgänger.",
+   "worum": "Spracherkennung wandelt Gesprochenes in Text um. Google bietet dafür jetzt zwei Modelle an: eines für fertige Aufnahmen und eines, das live mitschreibt. Laut The Decoder sinkt die Wortfehlerrate auf 2,58 Prozent, die Live-Variante landet im Streaming-Vergleich von Artificial Analysis auf Platz drei. Laut The Verge lassen sich die Modelle direkt in der Gemini-App nutzen, man kann ihnen bis zu 1.000 eigene Fachbegriffe mitgeben.",
+   "hintergrund": "Transkription ist eine der ältesten KI-Anwendungen, wurde aber lange von Spezialanbietern dominiert. Google bündelt sie jetzt in der Gemini-Familie und senkt den Preis. Das macht Untertitel, Protokolle und Sprachnotizen für viele kleine Anwendungen bezahlbar.",
+   "wichtig": "Gute, günstige Spracherkennung ist die Grundlage für Sprachassistenten, Telefon-Bots und automatische Untertitel. Mit eigenen Fachbegriffen erkennt das Modell auch Wörter wie Mittelmotor oder Federgabel zuverlässiger.",
+   "fuerDich": [
+    "Reels und Produktvideos automatisch untertiteln lassen, Fachbegriffe wie Modellnamen vorher als Liste mitgeben.",
+    "Sprachnotizen aus Werkstatt oder Messe schnell in Text verwandeln.",
+    "Kundengespräche nur nach Datenschutzprüfung und mit Einwilligung transkribieren."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Wortfehlerrate",
+     "erklaerung": "Anteil der Wörter, die bei der Spracherkennung falsch, fehlend oder zu viel sind. 2,58 Prozent heißt: etwa 2 bis 3 Fehler auf 100 Wörter."
+    },
+    {
+     "begriff": "Streaming-Transkription",
+     "erklaerung": "Text entsteht schon während gesprochen wird, nicht erst nach Ende der Aufnahme."
+    }
+   ],
+   "offen": "Konkrete Preise in Euro und die Verfügbarkeit der App-Funktion in Deutschland waren in den gelesenen Berichten nicht genannt.",
+   "quellen": [
+    {
+     "titel": "The Decoder: Gemini Transcribe 1 und Transcribe Live 1",
+     "url": "https://the-decoder.de/gemini-transcribe-1-und-transcribe-live-1-google-macht-seine-spracherkennungs-modelle-besser-und-guenstiger/"
+    },
+    {
+     "titel": "The Verge: Googles neue Gemini-Transkriptionsmodelle",
+     "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+    },
+    {
+     "titel": "Google Blog: Gemini Transcribe 1",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    }
+   ],
+   "erstellt": "2026-12-11T06:50:19.601Z"
+  },
+  "https://the-decoder.de/claude-duet-startet-offiziell-anthropics-neuer-arbeitsagent-soll-e-mails-kalender-und-chats-eigenstaendig-im-blick-behalten/": {
+   "titel": "Claude Duet startet offiziell, aber nicht in der EU",
+   "kurz": "Anthropic hat die Warteliste für Claude Duet aufgehoben. Der Arbeitsagent startet laut The Decoder in über 150 Ländern, Nutzer im Europäischen Wirtschaftsraum, in Großbritannien und der Schweiz gehen vorerst leer aus.",
+   "worum": "Claude Duet ist ein proaktiver Agent: Er behält E-Mails, Kalender und Chats im Blick und meldet sich von selbst, statt auf eine Frage zu warten. Anthropic hatte Duet im Oktober 2026 als Vorschau für Pro- und Max-Abos angekündigt. Jetzt ist die Warteliste weg, der Start umfasst laut The Decoder mehr als 150 Länder, aber nicht den EWR.",
+   "hintergrund": "Mit ChatGPT Dots und Meta Muse gibt es ähnliche Hintergrund-Agenten. Die Anbieter wetteifern darum, wer zum digitalen Assistenten im Büro wird. In Europa starten solche Dienste oft später, weil sie viele persönliche Daten verarbeiten.",
+   "wichtig": "Agenten, die selbstständig Postfach und Kalender lesen, ändern, wie Büroarbeit läuft. Gleichzeitig stellen sie neue Fragen: Wer sieht welche Mails, was darf der Agent allein tun?",
+   "fuerDich": [
+    "In Deutschland vorerst nicht nutzbar, also kein Handlungsdruck.",
+    "Gute Zeit, intern festzulegen, welche Postfächer und Kalender eine KI künftig sehen darf.",
+    "Alternativ ChatGPT Dots beobachten, das laut früheren Meldungen in Europa schon verfügbar ist."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Proaktiver Agent",
+     "erklaerung": "Eine KI, die selbst beobachtet und sich meldet, wenn etwas zu tun ist, statt nur auf Fragen zu antworten."
+    }
+   ],
+   "offen": "Wann und ob Duet in die EU kommt, ist nicht bekannt.",
+   "quellen": [
+    {
+     "titel": "The Decoder: Claude Duet startet offiziell",
+     "url": "https://the-decoder.de/claude-duet-startet-offiziell-anthropics-neuer-arbeitsagent-soll-e-mails-kalender-und-chats-eigenstaendig-im-blick-behalten/"
+    },
+    {
+     "titel": "9to5Mac: Anthropic takes on ChatGPT Dots and Meta Muse with Claude Duet",
+     "url": "https://9to5mac.com/2026/10/21/anthropic-takes-on-chatgpt-dots-and-meta-muse-with-claude-duet/"
+    }
+   ],
+   "erstellt": "2026-12-11T06:50:19.601Z"
+  },
+  "https://the-decoder.de/uk-gericht-urteilt-ki-modellgewichte-sind-keine-rechtswidrige-kopie/": {
+   "titel": "UK-Urteil: Modellgewichte sind keine rechtswidrige Kopie",
+   "kurz": "Getty Images hat die Berufung gegen Stability AI in London verloren. Das Gericht urteilte einstimmig: Die Gewichte von Stable Diffusion enthalten keine Kopien der Trainingsbilder.",
+   "worum": "Getty warf Stability AI vor, mit Millionen Getty-Bildern trainiert zu haben, und argumentierte, das fertige Modell sei selbst eine rechtswidrige Kopie. Das Berufungsgericht in London sah das anders: Ein Modell, das aus Bildern gelernt hat, enthält diese Bilder nicht. Was keine Kopie enthält, kann keine rechtswidrige Kopie sein.",
+   "hintergrund": "Weltweit laufen viele Urheberrechtsklagen gegen KI-Anbieter. Das Urteil gilt nur in Großbritannien. In der EU und den USA können Gerichte anders entscheiden.",
+   "wichtig": "Das Urteil stärkt Anbieter von Bild-KI. Es klärt aber nicht, ob ein einzelnes erzeugtes Bild fremde Rechte verletzt.",
+   "fuerDich": [
+    "Für Werbebilder gilt weiter: keine KI-Bilder, die echte Marken, Produkte anderer oder Personen nachbilden.",
+    "KI-Bilder im Shop oder auf Instagram kennzeichnen, das verlangt Meta ohnehin."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Modellgewichte",
+     "erklaerung": "Die Zahlen, die ein KI-Modell beim Training gelernt hat. Sie bestimmen, was das Modell erzeugt."
+    }
+   ],
+   "offen": "Ob Getty weiter vor den Supreme Court zieht, war nicht bekannt.",
+   "quellen": [
+    {
+     "titel": "The Decoder: UK-Gericht urteilt",
+     "url": "https://the-decoder.de/uk-gericht-urteilt-ki-modellgewichte-sind-keine-rechtswidrige-kopie/"
+    },
+    {
+     "titel": "Crypto Briefing: Getty Images loses UK appeal",
+     "url": "https://cryptobriefing.com/getty-images-loses-uk-appeal-stability-ai/"
+    }
+   ],
+   "erstellt": "2026-12-11T06:50:19.601Z"
   }
  },
  "modelle": {
@@ -419,6 +516,41 @@
    ],
    "erstellt": "2026-12-10T07:00:00Z",
    "von": "chat"
+  },
+  "gemini-transcribe-1": {
+   "name": "Gemini Transcribe 1",
+   "anbieter": "Google",
+   "kurz": "Googles neues Modell für Spracherkennung, dazu die Live-Variante Gemini Transcribe Live 1. Laut The Decoder genauer und bis zu 36 Prozent günstiger als die Vorgänger.",
+   "was": "Gemini Transcribe 1 wandelt Audioaufnahmen in Text um, Gemini Transcribe Live 1 schreibt in Echtzeit mit. Laut The Decoder liegt die Wortfehlerrate bei 2,58 Prozent, die Live-Variante erreicht Platz drei im Streaming-Ranking von Artificial Analysis. Laut The Verge lassen sich die Modelle in der Gemini-App nutzen und mit bis zu 1.000 eigenen Begriffen anpassen.",
+   "staerken": [
+    "Niedrige Wortfehlerrate laut Bericht 2,58 Prozent",
+    "Bis zu 1.000 eigene Fachbegriffe angebbar",
+    "Günstiger als die Vorgänger, laut The Decoder bis zu 36 Prozent",
+    "Live-Variante für Echtzeit"
+   ],
+   "grenzen": [
+    "Läuft in der Google-Cloud, Audio geht an Google",
+    "Preise in Euro und EU-Verfügbarkeit nicht belegt",
+    "Gespräche mit Kunden brauchen Einwilligung"
+   ],
+   "wofuer": [
+    "Untertitel für Reels und Produktvideos",
+    "Sprachnotizen aus Werkstatt und Messe",
+    "Protokolle interner Meetings"
+   ],
+   "zugang": "Gemini-App laut The Verge; für Entwickler über Googles KI-Plattform.",
+   "vergleich": "Laut The Decoder liegt die Live-Variante im Streaming-Ranking von Artificial Analysis auf Platz drei. Ein eigener Vergleich mit Whisper oder Spezialanbietern lag nicht vor.",
+   "quellen": [
+    {
+     "titel": "The Decoder",
+     "url": "https://the-decoder.de/gemini-transcribe-1-und-transcribe-live-1-google-macht-seine-spracherkennungs-modelle-besser-und-guenstiger/"
+    },
+    {
+     "titel": "The Verge",
+     "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+    }
+   ],
+   "erstellt": "2026-12-11T06:50:19.601Z"
   }
  }
 }

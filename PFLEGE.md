@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Einträge, die älter als 30 Tage sind, werden zusammengefasst.
 
+## 2026-12-11
+**Geprüft:** Workflow-Läufe (zuletzt alle grün), 33 Tests, Build mit Rohdaten vom Zweig `daten` plus chat/, Startseite, alle 11 Radar-Ansichten, alle Bereiche mit Unterseiten (43 Klickziele), LinkedIn (Post bauen → Thema „Claude Duet“ → Deine Meinung → Mit Flovo-Bot), Begriffe, Suche („Duet“ findet Meldung und neuen Begriff) bei 390 × 844 und 1280 × 800. Keine Seitenfehler, 0 Mutationen in 3 s Ruhe, kein waagrechtes Überlaufen.
+**Behoben:** nichts nötig.
+**Inhalt:** 17 Kurz-Erklärungen, Briefing neu (8 heiß), 3 ausführliche Erklärungen und Steckbrief Gemini Transcribe 1, 6 Dossiers (neu: Rechenzentren, Black Forest Labs, Spracherkennung), Freitags-Paket KW 50. 4 Meldungen (Claude Duet, Gemini Transcribe 1, Edits Plus, Chrome-Skills), Begriffe „Proaktiver Agent“ und „Transkription“. Artifact: dieselben Einträge, Syntax geprüft, bei 400 px ohne neue Fehler.
+**Nicht geprüft:** Quellenseiten selbst (WebFetch wieder ohne Freigabe); Fakten aus Feed-Texten mehrerer Quellen, im Text als „laut …“ gekennzeichnet. Für Flung 8B, Edits Plus, Chrome-Skills und A2UI deshalb keine ausführliche Erklärung.
+
+**Next Level (vorgeschlagen):** „Agenten-Ampel“ im Bereich Betrieb: Florian legt einmal fest, was KI-Agenten bei ekone dürfen (je Postfach, Kalender, Shop-Backend, ERP: grün = darf handeln, gelb = nur Vorschlag, rot = tabu; nur lokal gespeichert). Neue Agenten-Meldungen im Radar zeigen dann, welche Ampel sie berühren, und ein fertiger Prompt prüft ein neues Tool gegen die eigenen Regeln.
+
 ## 2026-12-10 (Abendlauf)
 **Geprüft:** 33 Tests, Build mit Rohdaten vom Zweig `daten` plus chat/, Startseite, alle Radar-Ansichten und Bereiche (35 Klickziele), LinkedIn (Post bauen, Deine Meinung, Mit Flovo-Bot), Begriffe, Suche bei 390 × 844 und 1280 × 800. Keine Seitenfehler, keine Mutationen in 3 s Ruhe, kein waagrechtes Überlaufen. Einzige Konsolenmeldung: Google Fonts im Test blockiert.
 **Behoben:** nichts nötig.

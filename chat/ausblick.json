@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-10T07:05:00Z",
+ "erstellt": "2026-12-11T06:51:14.795Z",
  "termine": [
   {
    "datum": "2026-12",
@@ -84,6 +84,13 @@
    "text": "Google will UCP-Funktionen „early next year“ nach Australien und Kanada bringen. Der Checkout ist bisher nur für ausgewählte Händler verfügbar. Für Deutschland habe ich keinen Termin gefunden.",
    "art": "Start",
    "url": "https://www.cyberdunes.com/blog/news/google-agentic-checkout-universal-cart/"
+  },
+  {
+   "datum": "2027-03-15",
+   "titel": "Chrome: Warnseite bei alten Zertifikaten",
+   "text": "Ab 15. März 2027 vertraut Chrome keinen Zertifikatsketten mit ECDSA-P-256-Schlüsseln mehr und zeigt eine Warnseite. Beim Hoster prüfen lassen, ob das Shop-Zertifikat betroffen ist.",
+   "art": "Frist",
+   "url": "https://the-decoder.de/google-gibt-websites-neue-frist-wer-verschluesselung-nicht-umstellt-wird-im-browser-blockiert/"
   }
  ]
 }

@@ -1648,5 +1648,260 @@
   ],
   "am": "2026-12-10T19:10:00Z",
   "von": "chat"
+ },
+ "https://www.heise.de/news/Nach-Anhoerung-Abgeordnete-beider-Parteien-wollen-Nvidia-Chef-Huang-loswerden-11556990.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Nach einer nicht öffentlichen Anhörung im US-Kongress fordern laut heise Abgeordnete beider Parteien den Abgang von Nvidia-Chef Jensen Huang.",
+  "warum": "Nvidia liefert die Chips für fast alle großen KI-Anbieter, Ärger in Washington kann Lieferungen und Preise beeinflussen.",
+  "fuerDich": "Für euren Alltag ändert sich nichts direkt, es ist Hintergrund zum KI-Chipmarkt.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass die Politik bei so einer Schlüsselfirma genau hinschaut.",
+   "Ich beobachte das nur, für unseren Shop zählt es nicht direkt.",
+   "Mir ist das zu viel Politik-Theater um eine Person."
+  ],
+  "am": "2026-12-11T06:48:50.599Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/tests/Terminator-im-Heimkinotest-I-ll-be-back-in-4K-und-Atmos-11551342.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag_plus.beitrag_plus": {
+  "was": "heise testet die 4K-Fassung des ersten Terminator-Films mit erstmals deutschem Atmos-Ton.",
+  "warum": "Ein Heimkino-Test, KI kommt nur als Filmthema vor.",
+  "fuerDich": "Für deine Arbeit nicht relevant.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Schöner Klassiker, passt zur KI-Debatte.",
+   "Nett für den Feierabend, mehr nicht.",
+   "Das gehört eigentlich nicht in einen KI-Feed."
+  ],
+  "am": "2026-12-11T06:48:50.599Z",
+  "von": "chat"
+ },
+ "https://platform.claude.com/docs/en/release-notes/overview#2026-12-10": {
+  "was": "Anthropic: Claude-Enterprise-Organisationen können Projekt-Tags jetzt über die Admin-API verwalten, damit lassen sich Nutzung und Kosten zuordnen.",
+  "warum": "Wer Claude im Team nutzt, sieht so genauer, welches Projekt wie viel kostet.",
+  "fuerDich": "Nur wichtig, falls ihr Claude Enterprise einsetzt: Tags pro Bereich (Shop, Marketing) machen Kosten sichtbar.",
+  "quelle": "offiziell",
+  "relevanz": 2,
+  "bereich": "ERP",
+  "meinungen": [
+   "Kostentransparenz pro Projekt ist genau richtig.",
+   "Ich nutze das erst, wenn wir ein Team-Abo haben.",
+   "Noch eine Verwaltungsebene, die jemand pflegen muss."
+  ],
+  "am": "2026-12-11T06:48:50.599Z",
+  "von": "chat"
+ },
+ "https://code.claude.com/docs/en/changelog#2-1-345": {
+  "was": "Claude Code 2.1.345: Abgebrochene oder fehlgeschlagene Workflows lassen sich mit p in /workflows fortsetzen, fertige Agenten laufen nicht erneut.",
+  "warum": "Lange Agenten-Aufgaben müssen nach einem Abbruch nicht mehr ganz von vorn starten.",
+  "fuerDich": "Für dich nur relevant, wenn du Claude Code für KIRA oder Shop-Skripte nutzt.",
+  "quelle": "offiziell",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Spart Zeit und Kosten bei langen Läufen.",
+   "Kleine Verbesserung, nehme ich gern mit.",
+   "Für Nicht-Entwickler kaum spürbar."
+  ],
+  "am": "2026-12-11T06:48:50.599Z",
+  "von": "chat"
+ },
+ "https://openai.com/policies/au-privacy-information": {
+  "was": "OpenAI veröffentlicht zusätzliche Datenschutzinformationen für Nutzer in Australien.",
+  "warum": "Zeigt, dass OpenAI seine Datenschutzhinweise je Land anpasst.",
+  "fuerDich": "Für euch nicht direkt relevant, für die EU gelten eigene Hinweise.",
+  "quelle": "offiziell",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Mehr Transparenz ist immer gut.",
+   "Betrifft uns in Deutschland nicht.",
+   "Länder-Flickenteppich macht es unübersichtlich."
+  ],
+  "am": "2026-12-11T06:48:50.599Z",
+  "von": "chat"
+ },
+ "https://openai.com/index/reconstructing-molecular-structures-with-ai": {
+  "was": "OpenAI und Ligo Biosciences haben CryoAnalysisBench gebaut, einen Test mit 100 Aufgaben aus der Kryo-Elektronenmikroskopie für KI-Modelle.",
+  "warum": "Forschung: KI soll Molekülstrukturen auswerten, bei einfacheren Fällen traf sie die Ergebnisse von Fachleuten.",
+  "fuerDich": "Für deine Arbeit nicht relevant, eher ein Blick auf KI in der Wissenschaft.",
+  "quelle": "offiziell",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Spannend, was KI in der Forschung leisten kann.",
+   "Interessant, aber weit weg vom Handel.",
+   "Bei einfachen Fällen gut, die schweren bleiben offen."
+  ],
+  "am": "2026-12-11T06:48:50.599Z",
+  "von": "chat"
+ },
+ "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/": {
+  "was": "GitHub hat Issue-Status und Repository-Boards in der öffentlichen Vorschau nach Nutzerfeedback verbessert.",
+  "warum": "Aufgaben in GitHub lassen sich besser auf Boards verfolgen.",
+  "fuerDich": "Nur relevant, falls ihr Aufgaben in GitHub plant, etwa für KIRA.",
+  "quelle": "offiziell",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass GitHub auf Feedback hört.",
+   "Für unser kleines Projekt reicht das Bisherige.",
+   "Noch eine Vorschau-Funktion, die sich ändern kann."
+  ],
+  "am": "2026-12-11T06:48:50.599Z",
+  "von": "chat"
+ },
+ "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/": {
+  "was": "GitHub Copilot bietet in CLI, App und SDK programmgesteuerte Tool-Aufrufe als öffentliche Vorschau an.",
+  "warum": "Agenten können Werkzeuge per Code statt einzeln aufrufen, das soll schneller und günstiger sein.",
+  "fuerDich": "Technisch, für dich nur relevant, wenn du eigene Copilot-Automationen baust.",
+  "quelle": "offiziell",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Agenten werden effizienter, gut so.",
+   "Ich warte, bis es aus der Vorschau raus ist.",
+   "Für Nicht-Entwickler kaum greifbar."
+  ],
+  "am": "2026-12-11T06:48:50.599Z",
+  "von": "chat"
+ },
+ "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/": {
+  "was": "GitHub: Issue-Artefakte sind allgemein verfügbar, Agenten-Ergebnisse und Kontext lassen sich direkt an ein Issue hängen.",
+  "warum": "Ergebnisse von KI-Agenten landen nachvollziehbar dort, wo die Aufgabe beschrieben ist.",
+  "fuerDich": "Nur relevant, falls ihr mit GitHub-Issues arbeitet.",
+  "quelle": "offiziell",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Nachvollziehbarkeit bei Agenten ist wichtig.",
+   "Praktisch, aber nichts für den Alltag im Laden.",
+   "Noch mehr Dateien in jedem Ticket."
+  ],
+  "am": "2026-12-11T06:48:50.599Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/gemini-transcribe-1-und-transcribe-live-1-google-macht-seine-spracherkennungs-modelle-besser-und-guenstiger/": {
+  "was": "Google bringt Gemini Transcribe 1 und Transcribe Live 1: laut The Decoder genauer, schneller und bis zu 36 Prozent günstiger als die Vorgänger.",
+  "warum": "Sprache-zu-Text wird billiger und besser, die Live-Variante liegt laut Artificial Analysis auf Platz drei.",
+  "fuerDich": "Interessant für Telefonnotizen, Beratungsgespräche oder Videountertitel für Social Media.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Günstige, gute Transkription öffnet viele kleine Anwendungen.",
+   "Ich teste es mit einem Werkstatt-Telefonat ohne Kundendaten.",
+   "Bei Gesprächen mit Kunden muss der Datenschutz zuerst geklärt sein."
+  ],
+  "am": "2026-12-11T06:48:50.599Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/claude-duet-startet-offiziell-anthropics-neuer-arbeitsagent-soll-e-mails-kalender-und-chats-eigenstaendig-im-blick-behalten/": {
+  "was": "Anthropic hebt die Warteliste für den Arbeitsagenten Claude Duet auf und startet in über 150 Ländern, laut The Decoder aber nicht im EWR, in Großbritannien und der Schweiz.",
+  "warum": "Duet soll E-Mails, Kalender und Chats selbstständig im Blick behalten und sich von sich aus melden.",
+  "fuerDich": "In Deutschland vorerst nicht nutzbar, aber ein Blick darauf, wohin Büro-Assistenten gehen.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Vertrieb",
+  "meinungen": [
+   "Proaktive Agenten sind der nächste große Schritt.",
+   "Ich warte, bis Duet in der EU startet, und plane dann einen Test.",
+   "Ein Agent, der ständig mein Postfach liest, braucht klare Grenzen."
+  ],
+  "am": "2026-12-11T06:48:50.599Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/black-forest-labs-uebertraegt-sein-flux-verfahren-auf-text-und-zeigt-erstes-sprachmodell/": {
+  "was": "Black Forest Labs zeigt mit Flung 8B sein erstes Sprachmodell, das Text wie ein Bildgenerator aus Rauschen formt.",
+  "warum": "Neuer Bauplan für Sprachmodelle aus Deutschland, erzeugt bis zu 6,5 Token pro Durchlauf.",
+  "fuerDich": "Noch Forschung, für euren Alltag erst später interessant.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Stark, dass so ein Ansatz aus Freiburg kommt.",
+   "Ich beobachte, ob daraus ein nutzbares Produkt wird.",
+   "Bis das mit den großen Modellen mithält, dauert es."
+  ],
+  "am": "2026-12-11T06:48:50.599Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/kodak-bringt-mikrofilm-zurueck-1778142": {
+  "was": "Kodak will laut t3n ab 2027 wieder Mikrofilm produzieren, als analoge Langzeitsicherung gegen Hacker und KI-Fälschungen.",
+  "warum": "Daten auf Mikrofilm sollen bis zu 500 Jahre halten.",
+  "fuerDich": "Für euch kein Thema, eher Kuriosität.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Analog als Backup hat Charme.",
+   "Für uns reicht ein gutes digitales Backup.",
+   "Klingt mehr nach Marketing als nach Lösung."
+  ],
+  "am": "2026-12-11T06:48:50.599Z",
+  "von": "chat"
+ },
+ "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants": {
+  "was": "Apples Smart Display HomeView kann mit Softwareversion 27.3 laut The Verge mit KI-Assistenten wie ChatGPT und Claude chatten.",
+  "warum": "KI-Assistenten ziehen auf weitere Geräte im Haushalt ein.",
+  "fuerDich": "Kein direkter Bezug zu eurem Shop.",
+  "quelle": "bericht",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "KI im Wohnzimmer wird normal.",
+   "Nett, aber kein Thema für uns.",
+   "Noch ein Gerät, das mithört."
+  ],
+  "am": "2026-12-11T06:48:50.599Z",
+  "von": "chat"
+ },
+ "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing": {
+  "was": "Nvidia-Chef Jensen Huang kündigt an, Nvidia werde das Eigentum an KI-Systemen behalten, die an regionale Cloud-Anbieter gehen, um Chip-Schmuggel zu bremsen.",
+  "warum": "Nvidia reagiert auf Druck aus dem US-Kongress.",
+  "fuerDich": "Für euch nur Hintergrund zum Chipmarkt.",
+  "quelle": "bericht",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Sinnvoller Schritt gegen Schmuggel.",
+   "Beobachten, mehr nicht.",
+   "Nvidia bekommt damit noch mehr Kontrolle."
+  ],
+  "am": "2026-12-11T06:48:50.599Z",
+  "von": "chat"
+ },
+ "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model": {
+  "was": "Googles neue Transkriptionsmodelle Gemini Transcribe 1 und Transcribe Live 1 sind laut The Verge direkt in der Gemini-App nutzbar.",
+  "warum": "Wer Gemini nutzt, kann Audio ohne Zusatz-Tool verschriften lassen.",
+  "fuerDich": "Praktisch für Notizen aus Meetings oder Ideen für Reels per Sprache.",
+  "quelle": "bericht",
+  "relevanz": 3,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Sehr praktisch, gleich in der App.",
+   "Ich teste es mit einer Sprachnotiz.",
+   "Keine Kundengespräche hochladen ohne Datenschutzprüfung."
+  ],
+  "am": "2026-12-11T06:48:50.599Z",
+  "von": "chat"
+ },
+ "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/": {
+  "was": "Amazon will laut Ars Technica 2027 mobile KI-Geräte bringen, Panos Panay deutet Datenbrillen an.",
+  "warum": "Ein weiterer großer Anbieter setzt auf KI-Brillen und ähnliche Geräte.",
+  "fuerDich": "Für euch erst einmal Beobachtung.",
+  "quelle": "bericht",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "KI-Brillen kommen, das zeigt jeder Anbieter.",
+   "Abwarten, was 2027 wirklich erscheint.",
+   "Ankündigungen ohne Produkt sind billig."
+  ],
+  "am": "2026-12-11T06:48:50.599Z",
+  "von": "chat"
  }
 }

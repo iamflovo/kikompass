@@ -1,254 +1,237 @@
 {
- "erstellt": "2026-12-10T19:20:00Z",
+ "erstellt": "2026-12-11T06:49:34.975Z",
  "tage": 7,
- "anzahl": 83,
- "satz": "Die großen Anbieter öffnen ihre Firmen-Agenten füreinander: Googles Gemini-Agent ist weltweit verfügbar und nutzt auch Claude, während Nano Banana 3 Bildbearbeitung in Suche, Gemini und Flow bringt.",
+ "anzahl": 80,
+ "satz": "KI-Agenten werden zu Kollegen, die sich selbst melden: Anthropic startet Claude Duet (noch nicht in der EU), Google baut Skills in Chrome aus, und Sprache-zu-Text wird mit Gemini Transcribe günstiger.",
  "kacheln": [
   {
    "icon": "🤖",
-   "thema": "Agenten & Werkzeuge",
+   "thema": "Agenten & Assistenten",
    "punkte": [
-    "Google schaltet seinen Gemini-Agenten für Unternehmen am 9.12. weltweit frei; er wählt automatisch zwischen eigenen Modellen und Claude, OpenAI-Modelle sollen folgen.",
-    "Google kündigt „Minis“ an: spezialisierte KI-Teamkollegen, die laut The Decoder mit eigener Firmen-E-Mail arbeiten sollen.",
-    "Anthropic führt am 9.12. Freigaberegeln für eigene Tools in Claude Managed Agents ein: „auto“ oder „always_ask“."
+    "Anthropic hebt laut The Decoder am 10.12. die Warteliste für Claude Duet auf und startet in über 150 Ländern, der EWR, Großbritannien und die Schweiz bleiben vorerst außen vor.",
+    "Google lässt Gemini in Chrome jetzt Skills per Chat anlegen, eigene Dateien einbinden und den passenden Skill selbst wählen.",
+    "Mit A2UI baut ein Google-Agent laut heise kleine Formulare direkt im Chat, statt alles einzeln abzufragen."
    ]
   },
   {
-   "icon": "🖼️",
-   "thema": "Modelle & Bilder",
+   "icon": "🎙️",
+   "thema": "Modelle",
    "punkte": [
-    "Google bringt am 8.12. Nano Banana 3 in Gemini, Google Flow und die Suche, mit transparenten Hintergründen und konsistenten Figuren.",
-    "OpenAI zeigt ein internes Modell, das technische Entwürfe wie Fahrradrahmen mit mehr Rechenzeit fast doppelt so gut optimiert.",
-    "Epoch AI: Gemini 4 Carbon schafft nach acht Übungsrunden rund 80 % des menschlichen Lerngewinns in einem Brettspiel."
+    "Google bringt Gemini Transcribe 1 und Transcribe Live 1, laut The Decoder bis zu 36 Prozent günstiger, die Wortfehlerrate sinkt auf 2,58 Prozent.",
+    "Black Forest Labs zeigt mit Flung 8B ein Sprachmodell, das Text wie ein Bild aus Rauschen formt.",
+    "Anthropic beschreibt in einer Studie, dass problematisches Verhalten schon im Pretraining entsteht."
    ]
   },
   {
    "icon": "⚖️",
-   "thema": "Recht & Sicherheit",
+   "thema": "Regeln & Recht",
    "punkte": [
-    "Anthropic untersagt laut mehreren Berichten vom 9.12., Claude zum Knacken von Verschlüsselung einzusetzen.",
-    "Die EU-Kommission schlägt am 10.12. den European Product Act vor: Marktplätze sollen digitale Produktpässe vor dem Verkauf prüfen, Parlament und Rat beraten noch.",
-    "Das Londoner Berufungsgericht entscheidet am 10.12.: Die Gewichte von Stable Diffusion sind keine Kopie, Getty verliert gegen Stability AI."
+    "Die EU-Kommission schlägt den European Product Act vor: Marktplätze sollen digitale Produktpässe vor dem Einstellen prüfen.",
+    "Getty verliert in London die Berufung gegen Stability AI: Modellgewichte gelten nicht als Kopie der Trainingsbilder.",
+    "Die Bundesregierung will laut heise vollautomatische Bescheide per KI in Massenverfahren erlauben."
    ]
   },
   {
-   "icon": "🛒",
-   "thema": "Handel & Marketing",
+   "icon": "📱",
+   "thema": "Social Media & Marketing",
    "punkte": [
-    "Google Analytics: Der Gemini-Assistent Ask Advisor sucht Gründe für Zahlenänderungen, vorerst als Beta nur für englischsprachige Properties (8.12.).",
-    "Die European Payments Initiative tritt der Fido Alliance bei und will Zahlungen durch KI-Agenten mitgestalten, auch für Wero.",
-    "Google zeigt in der Search Console seit Dezember Klicks und Klickrate aus KI-Übersichten und KI-Modus, per API mit Daten ab 18. Mai 2026."
+    "Meta startet laut t3n das Abo Edits Plus für 4,99 US-Dollar mit mehr Speicher und höheren KI-Limits.",
+    "Google SynthID Detector prüft jetzt auch C2PA-Herkunftsnachweise und startet die Verify AI API.",
+    "Search Live liefert in Sprachgesprächen jetzt auch visuelle Antworten."
    ]
   },
   {
-   "icon": "📊",
-   "thema": "Markt & Zahlen",
+   "icon": "💶",
+   "thema": "Business & Infrastruktur",
    "punkte": [
-    "OpenAI veröffentlicht am 9.12. Schätzungen zu Strom, Wasser und Emissionen pro ChatGPT- und Codex-Anfrage.",
-    "Die CIA teilt laut Washington Post erstmals geheime Erkenntnisse zu Chinas KI-Forschung mit OpenAI, Anthropic und Google.",
-    "Openrouter meldet für 2026 einen enormen Anstieg der verarbeiteten Tokens auf seiner Plattform."
+    "Nscale pausiert laut heise und Golem den Bau eines US-Rechenzentrums, erster Mieter wäre Anthropic gewesen.",
+    "Black Forest Labs kauft laut t3n das Zürcher Robotik-Start-up Mimic für einen dreistelligen Millionenbetrag.",
+    "Das Münchner Start-up Brinell Compute plant laut Golem eine 1-Gigawatt-KI-Fabrik in Bulgarien für 25 Milliarden Euro."
    ]
   }
  ],
- "fazit": "Für Shop und Marketing heißt das: Freisteller und gleichbleibende Produkte werden Standard in Werkzeugen, die ihr schon habt, also diese Woche ein paar Produktfotos mit Nano Banana 3 testen und gegen das Original prüfen. Und bei jedem Agenten gilt die Regel, die Google und Anthropic jetzt einbauen: Entwurf ja, Versand oder Änderung erst nach Freigabe. Neu seit heute: Die EU plant digitale Produktpässe als Pflicht für den Marktplatz-Verkauf, und die Search Console zeigt, ob Googles KI-Antworten Klicks bringen. Beides spricht dafür, den Artikelstamm jetzt sauber und vollständig zu machen.",
+ "fazit": "Für den Onlineshop zählen diese Woche zwei Dinge: saubere Produktdaten, weil die EU Marktplätze zur Prüfung von Produktpässen verpflichten will, und günstige Sprach-KI, mit der sich Reels untertiteln oder Werkstatt-Notizen schneller festhalten lassen. Proaktive Büro-Agenten wie Claude Duet kommen, starten in Deutschland aber später. Bis dahin lohnt es sich, Postfach- und Kalender-Regeln für KI intern zu klären.",
  "heiss": [
   {
-   "titel": "Google startet Gemini-Agenten mit OpenAI- und Anthropic-Modellen und führt KI-Teamkollegen namens \"Minis\" ein",
+   "titel": "Claude Duet startet offiziell, aber nicht in der EU",
    "anbieter": "The Decoder",
-   "datum": "2026-12-09",
-   "url": "https://the-decoder.de/google-startet-gemini-agenten-mit-openai-und-anthropic-modellen-und-fuehrt-ki-teamkollegen-namens-minis-ein/",
-   "text": "Google schaltet seinen Gemini-Agenten für Unternehmen weltweit frei und lässt ihn neben eigenen Modellen auch Claude von Anthropic und künftig OpenAI-Modelle nutzen. Der Agent wählt das passende Modell automatisch und arbeitet mehrstufig in der Cloud, auch bei geschlossenem Laptop. Neue spezialisierte \"Minis\" sollen als KI-Teamkollegen mit eigener Firmen-E-Mail agieren.",
-   "warum": "Google macht seinen Firmen-Agenten herstellerübergreifend: Man muss sich nicht mehr für ein Modell entscheiden, der Agent wählt selbst.",
+   "datum": "2026-12-10",
+   "url": "https://the-decoder.de/claude-duet-startet-offiziell-anthropics-neuer-arbeitsagent-soll-e-mails-kalender-und-chats-eigenstaendig-im-blick-behalten/",
+   "text": "Anthropic öffnet den proaktiven Arbeitsagenten Claude Duet für alle und startet in über 150 Ländern. Er soll E-Mails, Kalender und Chats im Blick behalten. Laut The Decoder bleiben EWR, Großbritannien und Schweiz vorerst außen vor.",
+   "warum": "Zeigt, wohin Büro-Agenten gehen, ist aber in Deutschland vorerst nicht nutzbar.",
    "typ": "Agent"
   },
   {
-   "titel": "Search Console zeigt Klicks aus KI-Übersichten und KI-Modus",
-   "anbieter": "Google",
-   "datum": "2026-12-09",
-   "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
-   "text": "Google zeigt in der Search Console jetzt Klicks und Klickrate aus KI-Übersichten und KI-Modus sowie einen Impression Share für Themengruppen. Seit 9. Dezember gibt es die KI-Zahlen auch über die API, mit Daten ab 18. Mai 2026.",
-   "warum": "Zum ersten Mal lässt sich messen, ob Googles KI-Antworten Besucher in den Shop schicken.",
-   "typ": "Handel"
-  },
-  {
-   "titel": "Nano Banana 3: mehr Kontrolle über deine Bilder",
-   "anbieter": "Google",
-   "datum": "2026-12-08",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-   "text": "Nano Banana 3 ist laut Google das bisher präziseste Bildmodell. Es unterstützt transparente Hintergründe, konsistente Figuren und dauerhafte Änderungen über mehrere Dialogschritte hinweg.",
-   "warum": "Freisteller und gleichbleibende Produkte in einem Werkzeug, das in Suche und Gemini steckt: Das senkt den Aufwand für Produktbilder deutlich.",
-   "typ": "Modell"
-  },
-  {
-   "titel": "Claude Managed Agents: Berechtigungsregeln für eigene Tools",
-   "anbieter": "Anthropic",
-   "datum": "2026-12-09",
-   "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09",
-   "text": "Für eigene Tools in Claude Managed Agents gibt es jetzt Berechtigungsrichtlinien: Mit auto prüft der Server jeden Aufruf, mit always_ask gibst du jeden selbst frei, und deine Anwendung führt nur erlaubte Aufrufe aus. Außerdem lässt sich die IP-Allowlist deiner Claude Console oder Claude Enterprise Organisation mit der Admin API lesen und ersetzen, das ist noch Beta.",
-   "warum": "Wer Agenten an eigene Systeme hängt, braucht klare Freigaben. Anthropic liefert dafür jetzt Stellschrauben.",
-   "typ": "Agent"
-  },
-  {
-   "titel": "OpenAI: Internes KI-Modell löst Ingenieuraufgaben mit mehr Rechenzeit deutlich besser",
+   "titel": "Gemini Transcribe 1: bessere und günstigere Spracherkennung",
    "anbieter": "The Decoder",
-   "datum": "2026-12-09",
-   "url": "https://the-decoder.de/openai-internes-ki-modell-loest-ingenieuraufgaben-mit-mehr-rechenzeit-deutlich-besser/",
-   "text": "OpenAI hat ein internes KI-Modell mit Simulationsaufgaben aus Strömungsmechanik, Strukturmechanik und Robotik trainiert, um technische Entwürfe eigenständig zu optimieren. Bei ungesehenen Aufgaben – etwa Luftwiderstand, Fahrradrahmen und Roboterhände – verdoppelte sich die Leistung mit mehr Rechenzeit nahezu. OpenAI sieht darin die Grundlage für neue Fähigkeiten der nächsten Modellgeneration.",
-   "warum": "Mehr Rechenzeit verbessert technische Entwürfe stark, ausdrücklich auch bei Fahrradrahmen. Das betrifft künftig auch Hersteller.",
+   "datum": "2026-12-10",
+   "url": "https://the-decoder.de/gemini-transcribe-1-und-transcribe-live-1-google-macht-seine-spracherkennungs-modelle-besser-und-guenstiger/",
+   "text": "Google veröffentlicht Gemini Transcribe 1 und Transcribe Live 1. Laut The Decoder sind sie genauer, schneller und bis zu 36 Prozent günstiger. Die Wortfehlerrate liegt bei 2,58 Prozent, nutzbar auch direkt in der Gemini-App.",
+   "warum": "Untertitel für Reels und Gesprächsnotizen werden billiger und genauer.",
    "typ": "Modell"
-  },
-  {
-   "titel": "Koordinierte Reaktion auf kritische Sicherheitslücken",
-   "anbieter": "OpenAI",
-   "datum": "2026-12-08",
-   "url": "https://openai.com/index/vulnerability-response-with-ai",
-   "text": "OpenAI nutzt Codex, um die Reaktion auf kritische Sicherheitslücken zu koordinieren und Risiken über Softwareprodukte hinweg zu bewerten. Außerdem werden Abwehrmaßnahmen getestet, bevor Patches verfügbar sind.",
-   "warum": "OpenAI setzt Codex in der Abwehr von Sicherheitslücken ein. Agenten werden damit auch zum Werkzeug für Sicherheitsteams.",
-   "typ": "Agent"
   },
   {
    "titel": "European Product Act: Marktplätze sollen Produkte vor dem Verkauf prüfen",
    "anbieter": "EU-Kommission",
    "datum": "2026-12-10",
    "url": "https://euperspectives.eu/2026/12/eu-product-act-online-marketplaces-digital-checks-product-safety/",
-   "text": "Die EU-Kommission schlägt den European Product Act vor: Online-Marktplätze sollen vor dem Einstellen prüfen, ob ein Produkt einen digitalen Produktpass hat, und jedes Produkt braucht einen Verantwortlichen in der EU. Für Direktbestellungen aus Nicht-EU-Ländern ist eine neue Gebühr geplant. Parlament und Rat beraten noch.",
-   "warum": "Saubere, maschinenlesbare Produktdaten werden zur Voraussetzung, um online zu verkaufen.",
+   "text": "Die EU-Kommission bündelt neun Produktgesetze. Marktplätze sollen vor dem Einstellen prüfen, ob ein digitaler Produktpass vorliegt, und Angebote mit ungültigem Pass entfernen. Noch ist es ein Vorschlag.",
+   "warum": "Wer über Marktplätze verkauft, braucht saubere, maschinenlesbare Produktdaten.",
    "typ": "Regeln"
   },
   {
-   "titel": "SynthID Detector prüft jetzt auch C2PA-Herkunftsnachweise",
+   "titel": "Edits Plus: Meta verlangt Geld für mehr KI im Video-Editor",
+   "anbieter": "t3n",
+   "datum": "2026-12-10",
+   "url": "https://t3n.de/news/edits-plus-meta-bezahlabo-1778135",
+   "text": "Meta startet das im September angekündigte Abo Edits Plus. Laut t3n kostet es 4,99 US-Dollar und bietet mehr Speicher und höhere KI-Nutzungslimits.",
+   "warum": "Wer Reels mit Edits schneidet, stößt künftig früher an KI-Grenzen.",
+   "typ": "Produkt"
+  },
+  {
+   "titel": "Gemini in Chrome: eigene Skills per Chat bauen",
    "anbieter": "Google",
    "datum": "2026-12-10",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-   "text": "Googles SynthID Detector erkennt in Bildern, Videos und Audios neben Wasserzeichen von Google und Partnern wie OpenAI, Apple und HeyGen jetzt auch C2PA-Herkunftsnachweise. Die Verify AI API für Bilder ist über Google Cloud allgemein verfügbar.",
-   "warum": "Vor dem Posten lässt sich leichter prüfen, ob ein Bild als KI-generiert gekennzeichnet werden muss.",
-   "typ": "Produkt"
+   "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+   "text": "Gemini in Chrome kann jetzt per Chat Skills anlegen, eigene Dateien nutzen und den passenden Skill selbst anwenden.",
+   "warum": "Wiederkehrende Browser-Aufgaben, etwa Preisvergleiche, lassen sich als Skill speichern.",
+   "typ": "Agent"
+  },
+  {
+   "titel": "A2UI: Google-Agenten bauen Formulare im Chat",
+   "anbieter": "heise online",
+   "datum": "2026-12-10",
+   "url": "https://www.heise.de/news/Formulare-statt-langer-Frage-Antwort-Runden-Google-laesst-KI-Agenten-UIs-bauen-11555828.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "text": "Mit A2UI erstellen KI-Agenten laut heise interaktive Oberflächen direkt im Chatverlauf, statt alle Details in Textform abzufragen.",
+   "warum": "Für Beratungs-Chatbots im Shop könnte das die Bedienung deutlich einfacher machen.",
+   "typ": "Agent"
+  },
+  {
+   "titel": "UK-Urteil: Modellgewichte sind keine rechtswidrige Kopie",
+   "anbieter": "The Decoder",
+   "datum": "2026-12-10",
+   "url": "https://the-decoder.de/uk-gericht-urteilt-ki-modellgewichte-sind-keine-rechtswidrige-kopie/",
+   "text": "Getty Images verliert die Berufung gegen Stability AI. Das Gericht urteilte einstimmig: Modellgewichte enthalten keine Kopien des Trainingsmaterials.",
+   "warum": "Stärkt Bild-KI-Anbieter, ändert aber nichts an euren Pflichten bei Werbebildern.",
+   "typ": "Regeln"
+  },
+  {
+   "titel": "Flung 8B: Black Forest Labs zeigt erstes Sprachmodell",
+   "anbieter": "The Decoder",
+   "datum": "2026-12-10",
+   "url": "https://the-decoder.de/black-forest-labs-uebertraegt-sein-flux-verfahren-auf-text-und-zeigt-erstes-sprachmodell/",
+   "text": "Das Freiburger Unternehmen formt Text wie einen Bildgenerator aus Rauschen und erzeugt bis zu 6,5 Token pro Durchlauf. Langfristig sollen Text und Bild in einem Modell landen.",
+   "warum": "Ein neuer Bauplan für Sprach-KI aus Deutschland, noch Forschung.",
+   "typ": "Modell"
   }
  ],
  "kompass": {
-  "Agenten": 30,
-  "Modelle": 18,
-  "Regeln": 30,
-  "Business": 22,
-  "satz": "KI-Agenten werden offener und kontrollierbarer, und die Regeln für den Online-Handel ziehen an: Google mischt Modelle verschiedener Anbieter, die EU will Marktplätze schärfer prüfen.",
+  "Agenten": 31,
+  "Modelle": 22,
+  "Regeln": 26,
+  "Business": 21,
+  "satz": "Agenten bleiben vorn, Modelle legen zu: Claude Duet und Chrome-Skills zeigen proaktive Helfer, Gemini Transcribe und Flung 8B bringen neue Modelle, die EU zieht beim Online-Handel an.",
   "achsen": {
-   "Agenten": "Google bringt den Gemini-Agenten weltweit und kündigt „Minis“ an, Anthropic ergänzt Freigaberegeln für Managed Agents.",
-   "Modelle": "Google startet das Bildmodell Nano Banana 3, OpenAI zeigt ein internes Ingenieurs-Modell.",
-   "Regeln": "Die EU-Kommission will mit dem European Product Act Marktplätze zur Prüfung von Produktpässen verpflichten, Anthropic untersagt Claude das Knacken von Verschlüsselung.",
-   "Business": "Google Analytics bekommt Ask Advisor, EPI will Zahlungen durch Agenten mitgestalten, Nadella fordert messbaren Nutzen."
+   "Agenten": "Anthropic startet Claude Duet außerhalb Europas, Google erweitert Gemini in Chrome um eigene Skills.",
+   "Modelle": "Google bringt Gemini Transcribe 1, Black Forest Labs zeigt das Sprachmodell Flung 8B.",
+   "Regeln": "Die EU-Kommission will mit dem European Product Act Marktplätze verpflichten, ein Londoner Gericht entscheidet für Stability AI.",
+   "Business": "Nscale pausiert den Rechenzentrumsbau für Anthropic, Black Forest Labs kauft Mimic Robotics, Meta startet Edits Plus."
   }
  },
  "neu": {
   "begriffe": [
    {
-    "begriff": "Modell-Routing",
-    "erklaerung": "Ein System entscheidet für jede Aufgabe selbst, welches KI-Modell sie bearbeitet. Einfache Fragen gehen an ein günstiges Modell, schwierige an ein starkes.",
-    "beispiel": "Eine Kundenfrage nach Öffnungszeiten beantwortet ein kleines Modell, eine Beratung zur Rahmenhöhe ein großes."
+    "begriff": "Proaktiver Agent",
+    "erklaerung": "Eine KI, die nicht auf deine Frage wartet, sondern selbst Postfach, Kalender oder Chats beobachtet und sich meldet, wenn etwas zu tun ist.",
+    "beispiel": "Der Agent sieht eine Reklamation zu einem E-Bike-Akku im Postfach und schlägt dir eine Antwort und einen Werkstatttermin vor."
    },
    {
-    "begriff": "Freisteller",
-    "erklaerung": "Ein Bild, bei dem das Motiv ohne Hintergrund gespeichert ist, also mit transparentem Hintergrund. Neue Bildmodelle wie Nano Banana 3 können das direkt erzeugen.",
-    "beispiel": "Das neue E-MTB wird freigestellt und dann für Shop, Instagram und Newsletter vor verschiedene Hintergründe gesetzt."
+    "begriff": "Transkription",
+    "erklaerung": "Gesprochene Sprache wird automatisch in Text umgewandelt (Speech-to-Text). Die Wortfehlerrate zeigt, wie viele Wörter falsch erkannt werden.",
+    "beispiel": "Die Sprachnotiz aus der Werkstatt zum Service-Fall wird automatisch als Text ins Ticket übernommen."
    },
    {
-    "begriff": "Impression Share",
-    "erklaerung": "Wie oft deine Seite gezeigt wurde, im Verhältnis dazu, wie oft sie hätte erscheinen können. Die Search Console zeigt ihn jetzt auch für Googles KI-Antworten.",
-    "beispiel": "Ihr seht, ob euer Ratgeber zu E-Bike-Akkus in KI-Antworten häufiger als Quelle auftaucht, nachdem ihr die FAQ mit klaren Zahlen überarbeitet habt."
-   },
-   {
-    "begriff": "Digitaler Produktpass",
-    "erklaerung": "Ein digitaler Steckbrief zu einem Produkt, meist per QR-Code: Hersteller, Material, Sicherheits- und Reparaturinfos. Laut dem Vorschlag zum European Product Act sollen Marktplätze ihn vor dem Verkauf prüfen.",
-    "beispiel": "Der QR-Code am E-Bike-Akku führt zu Kapazität, Hersteller, Lagerhinweisen und Infos zur Reparatur. Die Produktseite im Shop verlinkt direkt darauf."
+    "begriff": "Generative Oberfläche",
+    "erklaerung": "Statt nur Text zu schreiben, baut die KI passende Bedienelemente wie Formulare, Auswahllisten oder Knöpfe direkt in den Chat.",
+    "beispiel": "Der Shop-Chatbot zeigt bei „Welches E-Bike passt zu mir?“ ein kleines Formular mit Körpergröße, Strecke und Budget."
    }
   ],
   "modelle": [
    {
-    "name": "Nano Banana 3",
+    "name": "Gemini Transcribe 1",
     "anbieter": "Google",
-    "wofuer": "Bildmodell für Erstellen und Bearbeiten in Gemini, Flow und Suche, mit transparenten Hintergründen und gleichbleibenden Figuren.",
+    "wofuer": "Audio und Gespräche genau und günstig in Text umwandeln, auch live.",
     "quelle": {
-     "titel": "Nano Banana 3: mehr Kontrolle über deine Bilder",
-     "anbieter": "Google",
-     "datum": "2026-12-08",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-     "text": "Nano Banana 3 ist laut Google das bisher präziseste Bildmodell. Es unterstützt transparente Hintergründe, konsistente Figuren und dauerhafte Änderungen über mehrere Dialogschritte hinweg."
+     "titel": "Gemini Transcribe 1 und Transcribe Live 1: Google macht seine Spracherkennungs-Modelle besser und günstiger",
+     "anbieter": "The Decoder",
+     "datum": "2026-12-10",
+     "url": "https://the-decoder.de/gemini-transcribe-1-und-transcribe-live-1-google-macht-seine-spracherkennungs-modelle-besser-und-guenstiger/",
+     "text": "Google veröffentlicht Gemini Transcribe 1 und Gemini Transcribe Live 1, zwei Text-zu-Sprache-Modelle, die genauer, schneller und bis zu 36 Prozent günstiger sind als die Vorgänger. Im Streaming-Ranking von Artificial Analysis erreicht die Live-Variante Platz drei, die Wortfehlerrate sinkt auf 2,58 Prozent. Der Artikel Gemini Transcribe 1 und Transcribe Live 1: Google macht seine Spracherkennungs-Modelle besser und …"
     }
    },
    {
-    "name": "Amazon Ergo",
-    "anbieter": "Amazon",
-    "wofuer": "Offenes Großmodell von AWS, günstig per API in Bedrock; laut Überschrift nun das beste westliche Open-Weight-Modell.",
+    "name": "Flung 8B",
+    "anbieter": "Black Forest Labs",
+    "wofuer": "Forschungsmodell, das Text wie ein Bildgenerator aus Rauschen erzeugt.",
     "quelle": {
-     "titel": "Amazon Ergo gilt jetzt als bestes westliches Open-Weight-Modell",
-     "anbieter": "Weitere Anbieter",
-     "datum": "2026-12-09",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdENhc0lmazVsX09rNng5b2p5akFBNkpJWndUeVBOTlJkSFdicm1sNFc5Zm5jTUlpTDc0Y3Jwek5jbkVyRDNkcjFBTEtfNkNLbTJRSFdvWndrbWlmMHVNVWZUZXhqbkRNX1RDOGhLSVFsQTBtYWg2cDRnWkNpbFVYbEd2ZVZZdw?oc=5",
-     "text": "Laut Überschrift ist Amazon Ergo nun das beste westliche Open-Weight-Modell."
-    }
-   },
-   {
-    "name": "Gemini 4 Live",
-    "anbieter": "Google",
-    "wofuer": "Sprachmodell für Echtzeit-Gespräche und Live-Übersetzung, hier im Vergleich mit dem lokal laufenden Magenta RealTime 3.",
-    "quelle": {
-     "titel": "Magenta RealTime 3 vs. Gemini 4 Live: Lokale Gewichte gegen Cloud-Sprach-API",
-     "anbieter": "Google",
-     "datum": "2026-12-09",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9LQnhGd2NVUUp4RDRkOUdjYU5hTDlXMWx1Ti1mTHVScFVBQjJ6b1hOQjFCclFPdmxFSFNSZWdCdXhaeW5sSUN4aWpJWXpkWVRJR0JIdG4xUTZkSXdCUDdFaU82UGxvaExkNVVCR1dueEZpY1NBbWxnUw?oc=5",
-     "text": "Laut Überschrift vergleicht OrcaRouter Magenta RealTime 3, dessen Gewichte lokal laufen, mit Gemini 4 Live, einer Sprach-API aus der Cloud."
+     "titel": "Black Forest Labs überträgt sein Flux-Verfahren auf Text und zeigt erstes Sprachmodell",
+     "anbieter": "The Decoder",
+     "datum": "2026-12-10",
+     "url": "https://the-decoder.de/black-forest-labs-uebertraegt-sein-flux-verfahren-auf-text-und-zeigt-erstes-sprachmodell/",
+     "text": "Black Forest Labs veröffentlicht mit Flung 8B sein erstes Sprachmodell, aufgebaut wie ein Bildgenerator, der Text aus Rauschen formt, statt Wort für Wort zu schreiben. Das Freiburger Unternehmen erzeugt bis zu 6,5 Token pro Durchlauf und verliert dabei weniger Qualität als vergleichbare Diffusionsmodelle. Langfristig soll der Ansatz Text und Bild in einem Modell vereinen."
     }
    }
   ],
   "linkedin": [
    {
-    "titel": "Google lässt Claude in den eigenen Agenten",
-    "hook": "Ich hätte nie gedacht, dass Google freiwillig Claude in seinen eigenen Firmen-Agenten holt. Jetzt ist es passiert.",
+    "titel": "Der beste Büro-Agent kommt nicht nach Europa",
+    "hook": "Anthropic startet seinen Büro-Agenten in über 150 Ländern. Deutschland ist nicht dabei.",
     "winkel": "These",
     "quelle": {
-     "titel": "Google startet Gemini-Agenten mit OpenAI- und Anthropic-Modellen und führt KI-Teamkollegen namens \"Minis\" ein",
+     "titel": "Claude Duet startet offiziell: Anthropics neuer Arbeitsagent soll E-Mails, Kalender und Chats eigenständig im Blick behalten",
      "anbieter": "The Decoder",
-     "datum": "2026-12-09",
-     "url": "https://the-decoder.de/google-startet-gemini-agenten-mit-openai-und-anthropic-modellen-und-fuehrt-ki-teamkollegen-namens-minis-ein/",
-     "text": "Google schaltet seinen Gemini-Agenten für Unternehmen weltweit frei und lässt ihn neben eigenen Modellen auch Claude von Anthropic und künftig OpenAI-Modelle nutzen. Der Agent wählt das passende Modell automatisch und arbeitet mehrstufig in der Cloud, auch bei geschlossenem Laptop. Neue spezialisierte \"Minis\" sollen als KI-Teamkollegen mit eigener Firmen-E-Mail agieren."
+     "datum": "2026-12-10",
+     "url": "https://the-decoder.de/claude-duet-startet-offiziell-anthropics-neuer-arbeitsagent-soll-e-mails-kalender-und-chats-eigenstaendig-im-blick-behalten/",
+     "text": "Anthropic hebt die Warteliste für seinen proaktiven KI-Arbeitsagenten Claude Duet auf und startet in mehr als 150 Ländern. 000 Schnittstellen zu. Nutzer im Europäischen Wirtschaftsraum, in Großbritannien und der Schweiz gehen allerdings vorerst leer aus."
     },
     "meinungen": [
-     "Ich finde das richtig: Für Firmen zählt das beste Ergebnis, nicht die Marke des Modells.",
-     "Ich sehe es pragmatisch: Wer Workspace nutzt, kann jetzt testen, ohne das Werkzeug zu wechseln.",
-     "Ich bin skeptisch: Wenn der Agent selbst das Modell wählt, weiß ich nicht mehr, wo meine Daten landen."
+     "Ich finde es richtig, dass Anbieter in Europa erst die Regeln klären, bevor ein Agent mein Postfach liest.",
+     "Ich nutze die Zeit und kläre schon jetzt, welche Mails eine KI bei uns überhaupt sehen darf.",
+     "Ich ärgere mich, dass europäische Firmen bei Agenten wieder Monate hinterherhinken."
     ]
    },
    {
-    "titel": "Nicht die stärkste KI gewinnt",
-    "hook": "Ich achte bei KI-Tools inzwischen weniger auf Benchmarks und mehr auf eine Frage: Was bringt es uns konkret?",
-    "winkel": "News einordnen",
+    "titel": "Produktdaten werden Pflicht, nicht Kür",
+    "hook": "Die EU will, dass Marktplätze Produkte vor dem Verkauf prüfen. Wer schlechte Daten hat, fliegt raus.",
+    "winkel": "Praxis",
     "quelle": {
-     "titel": "Satya Nadella: Nicht die stärkste KI zählt, sondern ihr wirtschaftlicher Nutzen",
-     "anbieter": "Golem.de",
-     "datum": "2026-12-09",
-     "url": "https://www.golem.de/news/satya-nadella-nicht-die-staerkste-ki-zaehlt-sondern-ihr-wirtschaftlicher-nutzen-2612-216169.html",
-     "text": "Microsoft-Chef Satya Nadella fordert Unternehmen auf, KI-Systeme stärker nach Kosten und nachweisbaren Ergebnissen auszuwählen."
+     "titel": "European Product Act: Marktplätze sollen Produkte vor dem Verkauf prüfen",
+     "anbieter": "EU-Kommission",
+     "datum": "2026-12-10",
+     "url": "https://euperspectives.eu/2026/12/eu-product-act-online-marketplaces-digital-checks-product-safety/",
+     "text": "Die EU-Kommission hat den European Product Act vorgeschlagen. Er bündelt die Regeln aus neun Produktgesetzen. Online-Marktplätze sollen vor dem Einstellen prüfen, ob ein Produkt einen digitalen Produktpass beziehungsweise einen Verantwortlichkeitsnachweis hat, und Angebote mit ungültigem Pass entfernen. Jedes in der EU verkaufte Produkt braucht einen Verantwortlichen mit Sitz in der EU."
     },
     "meinungen": [
-     "Ich stimme Nadella zu: Ohne messbaren Nutzen ist jede KI ein teures Spielzeug.",
-     "Ich messe pragmatisch: eine Aufgabe, vorher und nachher, Zeit und Qualität.",
-     "Ich finde es bequem, dass das ausgerechnet der Chef eines KI-Anbieters sagt, der gerade teure Lizenzen verkauft."
+     "Ich finde das gut: Saubere Produktdaten schützen ehrliche Händler vor Billig-Konkurrenz.",
+     "Ich sehe es pragmatisch: Wir prüfen unseren Artikelstamm jetzt, dann sind wir vorbereitet.",
+     "Ich fürchte noch mehr Bürokratie für kleine Händler, die eh schon viel pflegen."
     ]
    },
    {
-    "titel": "Wenn der Agent an der Kasse steht",
-    "hook": "Ich frage mich, wie unser Checkout aussehen muss, wenn bald KI-Agenten statt Menschen bezahlen.",
-    "winkel": "Frage ans Netzwerk",
+    "titel": "KI im Video-Editor kostet jetzt extra",
+    "hook": "Meta verlangt jetzt Geld für mehr KI in Edits. Die Gratisphase für Creator-Tools geht zu Ende.",
+    "winkel": "Frage",
     "quelle": {
-     "titel": "EPI tritt Fido Alliance bei und will agentisches Zahlen mitgestalten",
-     "anbieter": "heise online",
-     "datum": "2026-12-09",
-     "url": "https://www.heise.de/news/EPI-tritt-Fido-Alliance-bei-und-will-agentisches-Zahlen-mitgestalten-11554996.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-     "text": "Die European Payments Initiative (EPI) tritt der Fido Alliance bei, um Spezifikationen für Zahlungen durch KI-Agenten mitzugestalten – auch für Wero."
+     "titel": "Edits Plus: Meta startet Bezahlabo für seine Videobearbeitungs-App",
+     "anbieter": "t3n",
+     "datum": "2026-12-10",
+     "url": "https://t3n.de/news/edits-plus-meta-bezahlabo-1778135",
+     "text": "Meta hat den Start des im September 2026 angekündigten Bezahlabos für seine Videobearbeitungs-App Edits bekannt gegeben. Edits Plus soll 4,99 US-Dollar kosten und Nutzer:innen mehr Speicher sowie höhere KI-Nutzungslimits bieten."
     },
     "meinungen": [
-     "Ich finde gut, dass mit EPI und Wero ein europäischer Anbieter mitredet.",
-     "Ich warte pragmatisch auf den Standard und kümmere mich bis dahin um saubere Produktdaten.",
-     "Ich bezweifle, dass Kundschaft einem Agenten so bald ihr Geld anvertraut."
+     "Ich finde es fair, gute Werkzeuge kosten Geld.",
+     "Ich teste erst, ob die Gratis-Limits für unsere Reels reichen.",
+     "Ich sehe das kritisch: Erst abhängig machen, dann kassieren."
     ]
    }
   ]
