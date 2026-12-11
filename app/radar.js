@@ -705,7 +705,7 @@ function audioFreischalten() {
 }
 function audioFreigeben() { try { stilleTon?.pause(); } catch {} }
 // Alle Sätze sofort beim Antippen in die Warteschlange legen: iPhones erlauben das Vorlesen nur direkt nach dem Tippen.
-let sprechLauf = 0, warteschlange = [];
+let sprechLauf = 0, warteschlange = [], iphoneStumm = false;
 // Siri-Stimmen gibt Apple für Webseiten nicht frei. Umweg: Kurzbefehl „KIRA vorlesen“ mit der Aktion „Text sprechen“.
 function perSiri() {
   const text = briefingText().join('\n');
@@ -714,7 +714,7 @@ function perSiri() {
 }
 function briefingVorlesen(knopf, nurIphone = false) {
   if (!nurIphone && !vorlesen && stimmeWahl().modus === 'siri') { perSiri(); return; }
-  if (!nurIphone && !vorlesen && stimmeWahl().modus !== 'iphone' && briefingAbspielen(knopf)) return;
+  if (!nurIphone && !vorlesen && (stimmeWahl().modus !== 'iphone' || iphoneStumm) && briefingAbspielen(knopf)) return;
   const synth = window.speechSynthesis;
   let hinweis = document.getElementById('uv-ton');
   if (!hinweis) { hinweis = element('p',null,'uv-ton'); hinweis.id = 'uv-ton'; hinweis.setAttribute('role','status'); knopf.parentElement.after(hinweis); }
@@ -726,7 +726,7 @@ function briefingVorlesen(knopf, nurIphone = false) {
   const saetze = briefingText(); if (!saetze.length) return;
   const lauf = ++sprechLauf;
   vorlesen = true; knopf.textContent = '■ Stopp';
-  audioFreischalten();
+  try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch {}
   if (synth.speaking || synth.pending) synth.cancel();
   const stimme = gewaehlteStimme();
   let gestartet = false;
@@ -742,7 +742,33 @@ function briefingVorlesen(knopf, nurIphone = false) {
   if (synth.paused) synth.resume();
   zeige('Vorlesen startet …');
   // Nur Hinweis, nicht abbrechen: Premium-Stimmen brauchen beim ersten Mal ein paar Sekunden
-  setTimeout(() => { if (lauf === sprechLauf && !gestartet) zeige('Noch kein Ton? Lautstärke prüfen. Kommt weiter nichts, unter „⚙︎ Stimme“ eine andere Stimme wählen.'); }, 6000);
+  setTimeout(() => { if (lauf === sprechLauf && !gestartet) { iphoneStumm = true; synth.cancel(); ende(alsApp()
+    ? 'Die iPhone-Stimme bleibt in der Homebildschirm-App stumm (iOS-Fehler). Ich spiele stattdessen die KIRA-Sprachdatei ab – oder wähle unter „⚙︎ Stimme“ die Siri-Stimme über Kurzbefehle.'
+    : 'Die Stimme bleibt stumm. Ich spiele stattdessen die KIRA-Sprachdatei ab.'); briefingAbspielen(knopf); } }, 5000);
+}
+// Probe mit Rückmeldung: zeigt, ob die Stimme startet, einen Fehler meldet oder stumm bleibt
+const alsApp = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+function stimmProbe(v, status) {
+  const synth = window.speechSynthesis;
+  const zeige = (t, ton = '') => { status.hidden = false; status.className = 'stimm-status ' + ton; status.textContent = t; };
+  let fertig = false;
+  const wasWar = [];
+  const u = new SpeechSynthesisUtterance('Hallo Flovo, so klinge ich in deinem KI-Briefing.');
+  u.voice = v; u.lang = v.lang;
+  u.onstart = () => { wasWar.push('start'); zeige('🔊 ' + v.name + ' spricht …', 'ok'); };
+  u.onend = () => { fertig = true; wasWar.push('ende'); zeige(wasWar.includes('start') ? '✓ ' + v.name + ' hat gesprochen. Kein Ton gehört? Lautstärke und Stummschalter prüfen.' : '⚠️ ' + v.name + ' meldet „fertig“, ohne zu sprechen.', wasWar.includes('start') ? 'ok' : 'warn'); };
+  u.onerror = e => { fertig = true; wasWar.push('fehler:' + e.error); zeige('⚠️ Fehler beim Vorlesen: ' + (e.error || 'unbekannt') + '.', 'warn'); };
+  // Kein cancel() direkt vor speak(): iPhones verschlucken die Ansage sonst
+  if (synth.speaking || synth.pending) synth.cancel();
+  synth.speak(u);
+  zeige('Starte ' + v.name + ' …');
+  setTimeout(() => {
+    if (fertig || wasWar.includes('start')) return;
+    zeige('⚠️ ' + v.name + ' bleibt stumm, ohne Fehlermeldung. ' + (alsApp()
+      ? 'Das ist ein bekannter Fehler von iOS: In Web-Apps vom Homebildschirm liest Safari oft gar nicht vor. Nimm die KIRA-Sprachdatei oder die Siri-Stimme über Kurzbefehle – oder öffne KIRA einmal in Safari und probiere dort.'
+      : 'Prüfe Lautstärke und Stummschalter. Hilft das nicht, nimm die KIRA-Sprachdatei oder die Siri-Stimme über Kurzbefehle.') +
+      ' (Diagnose: ' + [alsApp() ? 'Homebildschirm-App' : 'Browser', 'Stimmen ' + deutscheStimmen().length, 'speaking ' + synth.speaking, 'pending ' + synth.pending].join(', ') + ')', 'warn');
+  }, 4000);
 }
 // Auswahl-Dialog für die Stimme
 function stimmeDialog(knopf) {
@@ -769,12 +795,13 @@ function stimmeDialog(knopf) {
     const stimmen = deutscheStimmen().sort((a, b) => stimmGuete(b) - stimmGuete(a) || a.name.localeCompare(b.name));
     for (const v of stimmen) opt(v.name, (stimmGuete(v) >= 3 ? '⭐ hohe Qualität · ' : '') + v.lang + (v.localService ? ' · auf dem Gerät' : ' · online'),
       aktiv.modus === 'iphone' && aktiv.uri === v.voiceURI, ()=>speichereStimme({modus:'iphone', uri:v.voiceURI}),
-      ()=>{ audioFreischalten(); synth.cancel(); const u = new SpeechSynthesisUtterance('Hallo Flovo, so klinge ich in deinem KI-Briefing.'); u.voice = v; u.lang = v.lang; synth.speak(u); });
+      ()=>stimmProbe(v, status));
     if (!stimmen.length) liste.append(element('p','Dein Gerät meldet gerade keine deutschen Stimmen. Öffne KIRA einmal neu oder lade eine Stimme herunter (siehe unten).','erkl-hinweis'));
   };
+  const status = element('p','','stimm-status'); status.setAttribute('role','status'); status.hidden = true;
   zeichne();
   synth?.addEventListener?.('voiceschanged', zeichne, {once:true});
-  teile.push(liste);
+  teile.push(status, liste);
   const tipp = element('details',null,'stimm-tipp');
   tipp.append(element('summary','So holst du dir die beste iPhone-Stimme'));
   const ol = element('ol');

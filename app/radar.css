@@ -2196,3 +2196,7 @@ html.st-offen{overflow:hidden}
 .stimm-wahl small{font-size:.76rem;color:#cdbdc4}
 .stimm-tipp summary{cursor:pointer;font-weight:700;color:#ffb3c4}
 .stimm-tipp ol{margin:8px 0 0;padding-left:20px;display:grid;gap:4px;font-size:.88rem;line-height:1.45}
+
+.stimm-status{margin:10px 0 0;padding:10px 12px;border-radius:12px;background:#ffffff10;font-size:.88rem;line-height:1.45}
+.stimm-status.ok{background:#35d0a022;color:#bff5df}
+.stimm-status.warn{background:#ffb23f22;color:#ffe2b0}
