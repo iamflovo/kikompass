@@ -706,7 +706,14 @@ function audioFreischalten() {
 function audioFreigeben() { try { stilleTon?.pause(); } catch {} }
 // Alle Sätze sofort beim Antippen in die Warteschlange legen: iPhones erlauben das Vorlesen nur direkt nach dem Tippen.
 let sprechLauf = 0, warteschlange = [];
+// Siri-Stimmen gibt Apple für Webseiten nicht frei. Umweg: Kurzbefehl „KIRA vorlesen“ mit der Aktion „Text sprechen“.
+function perSiri() {
+  const text = briefingText().join('\n');
+  if (!text) return;
+  location.href = 'shortcuts://run-shortcut?name=' + encodeURIComponent('KIRA vorlesen') + '&input=text&text=' + encodeURIComponent(text);
+}
 function briefingVorlesen(knopf, nurIphone = false) {
+  if (!nurIphone && !vorlesen && stimmeWahl().modus === 'siri') { perSiri(); return; }
   if (!nurIphone && !vorlesen && stimmeWahl().modus !== 'iphone' && briefingAbspielen(knopf)) return;
   const synth = window.speechSynthesis;
   let hinweis = document.getElementById('uv-ton');
@@ -757,7 +764,8 @@ function stimmeDialog(knopf) {
       if (probe) { const p = element('button','▶︎ Probe','lab-btn ghost'); p.type = 'button'; p.addEventListener('click',probe); z.append(p); }
       liste.append(z);
     };
-    opt('KIRA-Sprachdatei', 'Fertige Aufnahme, spielt auch im Stummmodus', aktiv.modus !== 'iphone', ()=>speichereStimme({modus:'datei'}));
+    opt('KIRA-Sprachdatei', 'Fertige Aufnahme, spielt auch im Stummmodus', !aktiv.modus || aktiv.modus === 'datei', ()=>speichereStimme({modus:'datei'}));
+    opt('Siri-Stimme (über Kurzbefehle)', 'z. B. Siri Stimme 1 – braucht einmal den Kurzbefehl „KIRA vorlesen“ (Anleitung unten)', aktiv.modus === 'siri', ()=>speichereStimme({modus:'siri'}), ()=>perSiri());
     const stimmen = deutscheStimmen().sort((a, b) => stimmGuete(b) - stimmGuete(a) || a.name.localeCompare(b.name));
     for (const v of stimmen) opt(v.name, (stimmGuete(v) >= 3 ? '⭐ hohe Qualität · ' : '') + v.lang + (v.localService ? ' · auf dem Gerät' : ' · online'),
       aktiv.modus === 'iphone' && aktiv.uri === v.voiceURI, ()=>speichereStimme({modus:'iphone', uri:v.voiceURI}),
@@ -773,6 +781,12 @@ function stimmeDialog(knopf) {
   for (const s of ['Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → Deutsch.', 'Eine Stimme mit „Premium“ oder „Erweitert“ laden, z. B. Anna oder Helena (ca. 100–400 MB, im WLAN).', 'KIRA ganz schließen und neu öffnen, dann hier die Stimme auswählen und „Probe“ tippen.', 'Kein Ton? Lautstärke hochdrehen; mit Kopfhörern testen.']) ol.append(element('li',s));
   tipp.append(ol);
   teile.push(tipp);
+  const siri = element('details',null,'stimm-tipp');
+  siri.append(element('summary','Siri-Stimme einrichten (einmalig, 1 Minute)'));
+  const ol2 = element('ol');
+  for (const s of ['App „Kurzbefehle“ öffnen → „+“ → Aktion „Text sprechen“ hinzufügen.', 'In der Aktion bei „Text“ die Variable „Kurzbefehleingabe“ wählen.', 'Auf den Pfeil der Aktion tippen → Sprache Deutsch → Stimme „Siri Stimme 1“ (Tempo nach Geschmack).', 'Oben den Namen exakt „KIRA vorlesen“ geben und fertig.', 'Zurück in KIRA: hier „Siri-Stimme“ wählen. „▶︎ Anhören“ öffnet dann kurz Kurzbefehle und liest das Briefing mit Siri vor.']) ol2.append(element('li',s));
+  siri.append(ol2);
+  teile.push(siri);
   zeigeDialog(...teile);
 }
 const formatDatum = d => d.length===7 ? new Intl.DateTimeFormat('de-DE',{month:'long',year:'numeric'}).format(new Date(d+'-01')) : formatDate(d);
