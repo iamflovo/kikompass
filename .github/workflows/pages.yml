@@ -50,12 +50,18 @@ jobs:
             pip install -q lameenc
             python3 -c "import wave,lameenc;w=wave.open('/tmp/briefing.wav');e=lameenc.Encoder();e.set_bit_rate(48);e.set_in_sample_rate(w.getframerate());e.set_channels(w.getnchannels());e.set_quality(2);open('dist/site/radar-briefing.mp3','wb').write(e.encode(w.readframes(w.getnframes()))+e.flush())"
             ls -la dist/site/radar-briefing.mp3
+            # Gibt es schon die natürliche Stimme (Chatterbox) für genau dieses Briefing, nimm die
+            if git fetch -q origin +stimme:refs/remotes/origin/stimme 2>/dev/null; then
+              if [ "$(git show origin/stimme:hash.txt)" = "$(sha256sum dist/site/briefing.txt | cut -c1-16)" ]; then
+                git show origin/stimme:radar-briefing-natur.mp3 > dist/site/radar-briefing.mp3 && echo "Natürliche Stimme übernommen"
+              fi
+            fi
           fi
       # Rohdaten in den Zweig „daten“ legen, damit Claude sie im Chat aufbereiten kann (ohne API-Guthaben)
       - name: Daten für die Chat-Aufbereitung sichern
         if: github.event_name != 'pull_request'
         run: |
-          mkdir -p /tmp/daten && cp dist/site/radar-*.json /tmp/daten/ 2>/dev/null || true
+          mkdir -p /tmp/daten && cp dist/site/radar-*.json dist/site/briefing.txt /tmp/daten/ 2>/dev/null || true
           cd /tmp/daten && git init -q -b daten && git add -A
           git -c user.name=kira-bot -c user.email=kira-bot@users.noreply.github.com commit -qm "Daten $(date -u +%FT%TZ)"
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" daten

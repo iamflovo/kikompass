@@ -1,0 +1,58 @@
+name: Natürliche Briefing-Stimme
+# Nach jeder Veröffentlichung: Hat sich das Briefing geändert, liest Chatterbox es neu ein (dauert ca. 45 Minuten),
+# legt die Datei im Zweig „stimme“ ab und veröffentlicht die App erneut. Bis dahin spielt die schnelle Piper-Stimme.
+on:
+  workflow_run:
+    workflows: ['App auf GitHub Pages veröffentlichen']
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: stimme
+  cancel-in-progress: true
+jobs:
+  stimme:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - name: Briefing-Text holen und prüfen
+        id: pruef
+        run: |
+          git fetch -q origin +daten:refs/remotes/origin/daten
+          git show origin/daten:briefing.txt > /tmp/briefing.txt 2>/dev/null || { echo "neu=nein" >> $GITHUB_OUTPUT; exit 0; }
+          git show origin/daten:radar-briefing.json > /tmp/briefing.json
+          HASH=$(sha256sum /tmp/briefing.txt | cut -c1-16)
+          ALT=$(git fetch -q origin +stimme:refs/remotes/origin/stimme 2>/dev/null && git show origin/stimme:hash.txt 2>/dev/null || echo none)
+          echo "hash=$HASH" >> $GITHUB_OUTPUT
+          if [ "$HASH" = "$ALT" ]; then echo "neu=nein" >> $GITHUB_OUTPUT; echo "Stimme ist aktuell"; else echo "neu=ja" >> $GITHUB_OUTPUT; fi
+      - uses: actions/setup-python@v5
+        if: steps.pruef.outputs.neu == 'ja'
+        with:
+          python-version: '3.11'
+      - uses: actions/cache@v4
+        if: steps.pruef.outputs.neu == 'ja'
+        with:
+          path: ~/.cache/huggingface
+          key: chatterbox-multilingual-v1
+      - name: Chatterbox installieren
+        if: steps.pruef.outputs.neu == 'ja'
+        run: pip install -q chatterbox-tts lameenc
+      - name: Briefing einsprechen
+        if: steps.pruef.outputs.neu == 'ja'
+        run: python3 scripts/stimme-natur.py /tmp/briefing.txt /tmp/radar-briefing-natur.mp3
+      - name: Ablegen und App neu veröffentlichen
+        if: steps.pruef.outputs.neu == 'ja'
+        run: |
+          mkdir -p /tmp/stimme && cd /tmp/stimme
+          cp /tmp/radar-briefing-natur.mp3 . && cp /tmp/briefing.json radar-briefing-natur.json && echo -n "${{ steps.pruef.outputs.hash }}" > hash.txt
+          git init -q -b stimme && git add -A
+          git -c user.name=kira-bot -c user.email=kira-bot@users.noreply.github.com commit -qm "Stimme $(date -u +%FT%TZ)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" stimme
+          cd "$GITHUB_WORKSPACE"
+          gh workflow run pages.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}
