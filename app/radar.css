@@ -2185,3 +2185,14 @@ html.st-offen{overflow:hidden}
 .st-btn{min-height:46px;padding:0 18px;border-radius:99px;border:0;background:#ff2e57;color:#fff;font:800 .95rem 'DM Sans',sans-serif;cursor:pointer}
 .st-btn.ghost{background:#ffffff1f;border:1px solid #ffffff38}
 .st-inhalt > .st-btn{align-self:flex-start}
+
+/* Stimme wählen */
+.uv-stimme{margin-left:6px;background:#ffffff12;border-color:#ffffff33}
+.stimm-liste{display:grid;gap:8px;margin:12px 0}
+.stimm-opt{display:flex;align-items:center;gap:8px;padding:6px;border-radius:14px;border:1px solid #ffffff1c;background:#ffffff08}
+.stimm-opt.on{border-color:#ff6b8f;background:#ff6b8f22}
+.stimm-wahl{flex:1;display:grid;gap:2px;text-align:left;padding:6px 8px;border:0;background:none;color:#f4ecef;font:inherit;cursor:pointer}
+.stimm-wahl b{font-size:.95rem}
+.stimm-wahl small{font-size:.76rem;color:#cdbdc4}
+.stimm-tipp summary{cursor:pointer;font-weight:700;color:#ffb3c4}
+.stimm-tipp ol{margin:8px 0 0;padding-left:20px;display:grid;gap:4px;font-size:.88rem;line-height:1.45}

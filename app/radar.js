@@ -214,7 +214,8 @@ function renderUebersicht() {
   const head = element('div',null,'uv-head');
   const hoeren = element('button','▶︎ Anhören','uv-play'); hoeren.type = 'button'; hoeren.id = 'uv-play';
   hoeren.addEventListener('click',()=>briefingVorlesen(hoeren));
-  head.append(element('span','⚡ Dein Briefing','uv-kicker'),hoeren,element('span','⏱ '+Math.max(1,Math.round(worte/190))+' Min. · '+uebersicht.anzahl+' Meldungen · '+vorZeit(uebersicht.erstellt),'uv-pill'));
+  const stimmeBtn = element('button','⚙︎ Stimme','uv-play uv-stimme'); stimmeBtn.type = 'button'; stimmeBtn.addEventListener('click',()=>stimmeDialog(hoeren));
+  head.append(element('span','⚡ Dein Briefing','uv-kicker'),hoeren,stimmeBtn,element('span','⏱ '+Math.max(1,Math.round(worte/190))+' Min. · '+uebersicht.anzahl+' Meldungen · '+vorZeit(uebersicht.erstellt),'uv-pill'));
   const parts = [head];
   if (uebersicht.satz) parts.push(element('p',uebersicht.satz,'uv-satz'));
   const deck = element('div',null,'uv-deck'), dots = element('div',null,'uv-dots');
@@ -657,7 +658,6 @@ function briefingText() {
   return t.map(s=>String(s).replace(/https?:\/\/\S+/g,'').trim()).filter(Boolean);
 }
 // Satz für Satz statt alles auf einmal, und kein cancel() direkt vor dem Start: Handy-Browser verschlucken das sonst lautlos.
-let sprechLauf = 0, aktuellerSatz = null; // aktuellerSatz festhalten, sonst räumt der Browser ihn mitten im Vorlesen weg
 // Erst die fertige Sprachdatei (radar-briefing.mp3, beim Build mit einer Open-Source-Stimme erzeugt):
 // spielt auf jedem Handy zuverlässig, auch im Stummmodus und mit gesperrtem Bildschirm.
 // Nur wenn es keine passende Datei gibt, liest die Sprachausgabe des Geräts vor.
@@ -683,43 +683,97 @@ function briefingAbspielen(knopf) {
   if ('mediaSession' in navigator) try { navigator.mediaSession.metadata = new MediaMetadata({title:'KI-Briefing', artist:'KIRA'}); } catch {}
   return true;
 }
-function briefingVorlesen(knopf) {
-  if (!vorlesen && briefingAbspielen(knopf)) return;
+// ===== Stimme wählen: Sprachdatei von KIRA oder die Stimme des iPhones (z. B. „Anna (Premium)“) =====
+const STIMME_KEY = 'kira-stimme';
+const stimmeWahl = () => { try { return JSON.parse(localStorage.getItem(STIMME_KEY) || '{}'); } catch { return {}; } };
+const speichereStimme = w => { try { localStorage.setItem(STIMME_KEY, JSON.stringify(w)); } catch {} };
+const deutscheStimmen = () => (window.speechSynthesis?.getVoices() || []).filter(v => /^de/i.test(v.lang));
+const stimmGuete = v => (/premium/i.test(v.name) ? 4 : /enhanced|erweitert|verbessert|neural/i.test(v.name) ? 3 : 0) + (v.localService ? 1 : 0);
+function gewaehlteStimme() {
+  const w = stimmeWahl(), alle = deutscheStimmen();
+  return alle.find(v => v.voiceURI === w.uri) || alle.sort((a, b) => stimmGuete(b) - stimmGuete(a))[0] || null;
+}
+// iPhone: Ohne diesen Kniff schweigt die Sprachausgabe, wenn der Stummschalter an ist
+let stilleTon = null;
+function audioFreischalten() {
+  try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch {}
+  try {
+    stilleTon ??= Object.assign(new Audio('stille.mp3'), {loop:true, volume:0.01});
+    stilleTon.setAttribute('playsinline', '');
+    stilleTon.play().catch(() => {});
+  } catch {}
+}
+function audioFreigeben() { try { stilleTon?.pause(); } catch {} }
+// Alle Sätze sofort beim Antippen in die Warteschlange legen: iPhones erlauben das Vorlesen nur direkt nach dem Tippen.
+let sprechLauf = 0, warteschlange = [];
+function briefingVorlesen(knopf, nurIphone = false) {
+  if (!nurIphone && !vorlesen && stimmeWahl().modus !== 'iphone' && briefingAbspielen(knopf)) return;
   const synth = window.speechSynthesis;
-  if (!synth) { knopf.textContent = '▶︎ Anhören'; return; }
   let hinweis = document.getElementById('uv-ton');
   if (!hinweis) { hinweis = element('p',null,'uv-ton'); hinweis.id = 'uv-ton'; hinweis.setAttribute('role','status'); knopf.parentElement.after(hinweis); }
   const zeige = t => { hinweis.textContent = t; hinweis.hidden = !t; };
-  const ende = (t = '') => { sprechLauf++; vorlesen = false; aktuellerSatz = null; knopf.textContent = '▶︎ Anhören'; zeige(t); };
-  if (vorlesen) { ende(); synth.cancel(); return; }
+  const ende = (t = '') => { sprechLauf++; vorlesen = false; warteschlange = []; knopf.textContent = '▶︎ Anhören'; zeige(t); audioFreigeben(); };
+  if (!synth) { zeige('Dein Browser hat keine Sprachausgabe.'); return; }
+  if (vorlesen) { synth.cancel(); ende(); return; }
+  if (briefingAudio && !briefingAudio.paused) briefingAudio.pause();
   const saetze = briefingText(); if (!saetze.length) return;
   const lauf = ++sprechLauf;
-  vorlesen = true; knopf.textContent = '■ Stopp'; zeige('Vorlesen startet …');
-  try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch {}
-  const gut = v => (v.localService ? 2 : 0) + (/premium|enhanced|neural|anna|helena/i.test(v.name) ? 1 : 0);
-  const stimme = synth.getVoices().filter(v=>/^de/i.test(v.lang)).sort((x,y)=>gut(y)-gut(x))[0];
-  const sprich = (i, mitStimme) => {
-    if (lauf !== sprechLauf) return;
-    if (i >= saetze.length) { ende(); return; }
-    const u = aktuellerSatz = new SpeechSynthesisUtterance(saetze[i]);
-    u.lang = 'de-DE'; u.rate = 1.04; if (mitStimme && stimme) u.voice = stimme;
-    const gilt = () => lauf === sprechLauf && aktuellerSatz === u;
-    // Startet nichts, einmal mit der Standardstimme versuchen, danach ehrlich Bescheid sagen
-    const klemmt = () => {
-      if (!gilt()) return;
-      clearTimeout(wache); aktuellerSatz = null;
-      synth.cancel();
-      if (mitStimme) setTimeout(()=>sprich(i,false),150);
-      else ende('Dein Browser liest gerade nicht vor. Prüfe, ob in den Handy-Einstellungen eine deutsche Stimme installiert ist, oder öffne KIRA in Safari bzw. Chrome.');
+  vorlesen = true; knopf.textContent = '■ Stopp';
+  audioFreischalten();
+  if (synth.speaking || synth.pending) synth.cancel();
+  const stimme = gewaehlteStimme();
+  let gestartet = false;
+  warteschlange = saetze.map((s, i) => {
+    const u = new SpeechSynthesisUtterance(s);
+    u.lang = stimme?.lang || 'de-DE'; if (stimme) u.voice = stimme; u.rate = 1;
+    u.onstart = () => { if (lauf !== sprechLauf) return; gestartet = true; zeige('🔊 ' + (stimme ? stimme.name : 'Gerätestimme') + ' · Satz ' + (i + 1) + ' von ' + saetze.length); };
+    if (i === saetze.length - 1) u.onend = () => { if (lauf === sprechLauf) ende(); };
+    u.onerror = e => { if (lauf === sprechLauf && !['interrupted', 'canceled'].includes(e.error)) ende('Vorlesen abgebrochen (' + (e.error || 'Fehler') + ').'); };
+    return u;
+  });
+  for (const u of warteschlange) synth.speak(u);
+  if (synth.paused) synth.resume();
+  zeige('Vorlesen startet …');
+  // Nur Hinweis, nicht abbrechen: Premium-Stimmen brauchen beim ersten Mal ein paar Sekunden
+  setTimeout(() => { if (lauf === sprechLauf && !gestartet) zeige('Noch kein Ton? Lautstärke prüfen. Kommt weiter nichts, unter „⚙︎ Stimme“ eine andere Stimme wählen.'); }, 6000);
+}
+// Auswahl-Dialog für die Stimme
+function stimmeDialog(knopf) {
+  const synth = window.speechSynthesis;
+  const w = stimmeWahl();
+  const teile = [dialogKopf('Briefing anhören','⚙︎ Stimme wählen')];
+  const info = element('p','„KIRA-Sprachdatei“ spielt immer, klingt aber etwas technisch. Die iPhone-Stimmen klingen am natürlichsten – am besten eine mit „Premium“ oder „Erweitert“.','begriff-lead');
+  teile.push(info);
+  const liste = element('div',null,'stimm-liste');
+  const zeichne = () => {
+    const aktiv = stimmeWahl();
+    liste.replaceChildren();
+    const opt = (titel, text, gewaehlt, waehlen, probe) => {
+      const z = element('div',null,'stimm-opt' + (gewaehlt ? ' on' : ''));
+      const b = element('button',null,'stimm-wahl'); b.type = 'button'; b.setAttribute('aria-pressed', String(gewaehlt));
+      b.append(element('b',(gewaehlt ? '✓ ' : '') + titel), element('small',text));
+      b.addEventListener('click',()=>{ waehlen(); zeichne(); });
+      z.append(b);
+      if (probe) { const p = element('button','▶︎ Probe','lab-btn ghost'); p.type = 'button'; p.addEventListener('click',probe); z.append(p); }
+      liste.append(z);
     };
-    const wache = setTimeout(klemmt,3000);
-    u.onstart = () => { if (gilt()) { clearTimeout(wache); zeige('Kein Ton? Stummschalter ausschalten und Lautstärke hochdrehen.'); } };
-    u.onend = () => { if (gilt()) { clearTimeout(wache); sprich(i+1,mitStimme); } };
-    u.onerror = klemmt;
-    synth.speak(u);
-    if (synth.paused) synth.resume();
+    opt('KIRA-Sprachdatei', 'Fertige Aufnahme, spielt auch im Stummmodus', aktiv.modus !== 'iphone', ()=>speichereStimme({modus:'datei'}));
+    const stimmen = deutscheStimmen().sort((a, b) => stimmGuete(b) - stimmGuete(a) || a.name.localeCompare(b.name));
+    for (const v of stimmen) opt(v.name, (stimmGuete(v) >= 3 ? '⭐ hohe Qualität · ' : '') + v.lang + (v.localService ? ' · auf dem Gerät' : ' · online'),
+      aktiv.modus === 'iphone' && aktiv.uri === v.voiceURI, ()=>speichereStimme({modus:'iphone', uri:v.voiceURI}),
+      ()=>{ audioFreischalten(); synth.cancel(); const u = new SpeechSynthesisUtterance('Hallo Flovo, so klinge ich in deinem KI-Briefing.'); u.voice = v; u.lang = v.lang; synth.speak(u); });
+    if (!stimmen.length) liste.append(element('p','Dein Gerät meldet gerade keine deutschen Stimmen. Öffne KIRA einmal neu oder lade eine Stimme herunter (siehe unten).','erkl-hinweis'));
   };
-  if (synth.speaking || synth.pending) { synth.cancel(); setTimeout(()=>sprich(0,true),150); } else sprich(0,true);
+  zeichne();
+  synth?.addEventListener?.('voiceschanged', zeichne, {once:true});
+  teile.push(liste);
+  const tipp = element('details',null,'stimm-tipp');
+  tipp.append(element('summary','So holst du dir die beste iPhone-Stimme'));
+  const ol = element('ol');
+  for (const s of ['Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → Deutsch.', 'Eine Stimme mit „Premium“ oder „Erweitert“ laden, z. B. Anna oder Helena (ca. 100–400 MB, im WLAN).', 'KIRA ganz schließen und neu öffnen, dann hier die Stimme auswählen und „Probe“ tippen.', 'Kein Ton? Lautstärke hochdrehen; mit Kopfhörern testen.']) ol.append(element('li',s));
+  tipp.append(ol);
+  teile.push(tipp);
+  zeigeDialog(...teile);
 }
 const formatDatum = d => d.length===7 ? new Intl.DateTimeFormat('de-DE',{month:'long',year:'numeric'}).format(new Date(d+'-01')) : formatDate(d);
 
