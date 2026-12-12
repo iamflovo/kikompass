@@ -1,10 +1,10 @@
 {
- "erstellt": "2026-12-11T06:51:14.795Z",
+ "erstellt": "2026-12-12T06:52:52.000Z",
  "termine": [
   {
    "datum": "2026-12",
-   "titel": "Prognosemärkte: neue Modelle von Meta, OpenAI, Google",
-   "text": "Ein Prognosemarkt sieht für Meta „Muse Spark“ (1.4+) um den 15.12. und für OpenAI „GPT Luna“ (6.1+) um den 20.12. als wahrscheinlichste Termine; Gemini „Krypton“ liegt bei etwa 13.12. Das sind Markteinschätzungen, keine Ankündigungen der Hersteller.",
+   "titel": "Prognosemärkte: neue Modelle von Meta und Google",
+   "text": "Ein Prognosemarkt sah für Gemini „Krypton“ etwa den 13.12. und für Meta „Muse Spark“ etwa den 15.12. als wahrscheinlichste Termine. OpenAI hat inzwischen GPT-6.3 Astra gebracht. Das sind Markteinschätzungen, keine Ankündigungen der Hersteller.",
    "art": "Gerücht",
    "url": "https://releaseoracle.xyz/"
   },
@@ -42,6 +42,13 @@
    "text": "Bis zum 5. Januar 2027 verzichtet Zapier auf Gebühren für MCP-Aufrufe aus Grok Bot. Danach fallen wieder normale Kosten an.",
    "art": "Frist",
    "url": "https://zapier.com/blog/grok-bot/"
+  },
+  {
+   "datum": "2027-01-06",
+   "titel": "CES 2027 in Las Vegas (6.–9.1.)",
+   "text": "Die Technikmesse CES läuft vom 6. bis 9. Januar 2027, KI und vernetzte Mobilität sind Schwerpunkte. Erfahrungsgemäß zeigen dort auch E-Bike- und Mobilitätsanbieter Neuheiten.",
+   "art": "Event",
+   "url": "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio"
   },
   {
    "datum": "2027-01-13",

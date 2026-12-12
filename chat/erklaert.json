@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-11T06:50:19.601Z",
+ "erstellt": "2026-12-12T06:52:26.000Z",
  "news": {
   "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09": {
    "titel": "Claude Managed Agents: Berechtigungsregeln für eigene Tools",
@@ -424,6 +424,103 @@
     }
    ],
    "erstellt": "2026-12-11T06:50:19.601Z"
+  },
+  "https://openai.com/index/introducing-gpt-6-3-astra": {
+   "titel": "GPT-6.3 Astra: OpenAI-Modell versteht Ton und Video direkt",
+   "kurz": "OpenAI hat am 11.12. GPT-6.3 Astra vorgestellt. Es verarbeitet erstmals Ton und Video direkt und kann im neuen Persistent-Modus sehr lange selbstständig arbeiten. Der API-Preis bleibt laut VentureBeat gleich.",
+   "worum": "GPT-6.3 Astra ist OpenAIs neues Flaggschiff, nur 24 Tage nach GPT-6.2 Astra. Laut VentureBeat hört und sieht es Ton und Video direkt, statt erst ein Transkript zu erstellen. Bei einem Test mit stundenlangen Videos (LVBench) erreicht es 90,6 Prozent bei rund 0,26 Dollar pro Antwort, das Vorgängermodell 89,5 Prozent bei 5,11 Dollar. Im Persistent-Modus in Codex und der Responses API arbeitet es laut Bericht stundenlang, teils über 24 Stunden, an einer Aufgabe.",
+   "hintergrund": "Laut VentureBeat und AdSimple wird es in ChatGPT und Codex für Plus, Pro, Business, Enterprise und Edu ausgerollt und ist in der API als gpt-6.3-astra verfügbar. Der Preis bleibt bei 8 Dollar je Million Eingabe- und 40 Dollar je Million Ausgabe-Tokens. In OpenAIs eigenen Benchmarks liegt es laut VentureBeat in 7 von 9 Tests vorn, beim Artificial Analysis Index liegt Claude Fable 5.2 knapp davor.",
+   "wichtig": "Video wird für KI so normal wie Text. Für Händler heißt das: Produkt-, Werkstatt- und Schulungsvideos lassen sich künftig direkt zusammenfassen, durchsuchen und auswerten.",
+   "fuerDich": [
+    "Ein Produktvideo testweise auswerten lassen: Welche Fragen beantwortet es, welche fehlen im Text?",
+    "Ab Plus-Tarif verfügbar, vorher prüfen, ob es im eigenen Business-Konto schon aufgetaucht ist.",
+    "Videos mit Kunden oder Mitarbeitenden nur nach Datenschutzprüfung hochladen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Persistenter Modus",
+     "erklaerung": "Arbeitsmodus, in dem die KI eine große Aufgabe über Stunden selbstständig bearbeitet."
+    },
+    {
+     "begriff": "Natives Video-Verständnis",
+     "erklaerung": "Die KI verarbeitet Bild und Ton direkt, nicht nur ein Transkript."
+    }
+   ],
+   "offen": "Wann alle Business-Konten in Europa Zugriff haben und wie stark die Nutzungslimits sind, war nicht belegt. Laut VentureBeat macht das Modell in manchen Tests eher trotz Warnungen weiter.",
+   "quellen": [
+    {
+     "titel": "OpenAI: Introducing GPT-6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    },
+    {
+     "titel": "VentureBeat: OpenAI launches GPT-6.3 Astra",
+     "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+    },
+    {
+     "titel": "The Decoder: OpenAI startet GPT-6.3 Astra",
+     "url": "https://the-decoder.de/openai-startet-gpt-6-3-astra-mit-staerkeren-multimedia-faehigkeiten/"
+    },
+    {
+     "titel": "The Verge: GPT-6.3 Astra versteht Video und Audio",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+    }
+   ],
+   "erstellt": "2026-12-12T06:52:26.000Z"
+  },
+  "https://the-decoder.de/ki-bildgenerator-midjourney-meldet-sich-mit-grossem-v9-update-zurueck/": {
+   "titel": "Midjourney V9: bessere Schrift, Thinking-Modus und 4K",
+   "kurz": "Midjourney hat V9 veröffentlicht und stellt laut The Decoder alle Nutzer auf das neue Modell um. Neu sind bessere Schrift im Bild, ein Thinking-Modus, ein 4K-Upscaler und eine Live-Vorschau.",
+   "worum": "V9 ist ein neues Basismodell. Laut AlphaSignal erschien es am 9.12., laut The Decoder werden nun alle Nutzer umgestellt. Es versteht längere Prompts (laut AlphaSignal rund 1.024 Tokens), erzeugt Typografie und Diagramme, zeigt schon beim Tippen eine Live-Vorschau und bringt einen Thinking-Modus für komplexe Bilder. Ein Bearbeitungsmodell hält Gesichter über mehrere Bilder gleich.",
+   "hintergrund": "Midjourney war lange Marktführer bei Stilbildern, zuletzt holten Google mit Nano Banana und andere Anbieter auf, vor allem bei Schrift und gezielter Bearbeitung. V9 gibt es laut AlphaSignal nur im Abo über Web und Discord, ohne offene API.",
+   "wichtig": "Lesbare Schrift und konsistente Gesichter machen Midjourney für Werbemotive brauchbarer. Laut Vorab-Berichten kostet V9 mehr Rechenzeit, der Thinking-Modus deutlich mehr.",
+   "fuerDich": [
+    "Für Moodboards und Kampagnenmotive mit Nano Banana 3 vergleichen.",
+    "Echte Produktbilder weiter fotografieren, KI für Szenen und Hintergründe nutzen.",
+    "KI-Bilder auf Instagram kennzeichnen, Meta drosselt sonst die Reichweite."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Upscaler",
+     "erklaerung": "Werkzeug, das ein Bild auf eine höhere Auflösung hochrechnet, etwa auf 4K."
+    }
+   ],
+   "offen": "Konkrete Preise in Euro und der Aufpreis für den Thinking-Modus waren nicht offiziell belegt.",
+   "quellen": [
+    {
+     "titel": "The Decoder: Midjourney V9",
+     "url": "https://the-decoder.de/ki-bildgenerator-midjourney-meldet-sich-mit-grossem-v9-update-zurueck/"
+    },
+    {
+     "titel": "AlphaSignal: Midjourney V9 ships",
+     "url": "https://alphasignal.ai/news/midjourney-v9-ships-4k-upscaling-live-previews-and-thinking-mode"
+    }
+   ],
+   "erstellt": "2026-12-12T06:52:26.000Z"
+  },
+  "https://openai.com/products/release-notes#CL-20261210-CHAT-657": {
+   "titel": "ChatGPT verkauft Produkte mit eigenen KI-Bildern",
+   "kurz": "In ChatGPT lassen sich selbst erstellte Bilder jetzt direkt als Geschenkartikel bestellen. Das steht in OpenAIs Versionshinweisen vom 10.12.",
+   "worum": "Unter einem mit ChatGPT erstellten Bild erscheint auf dem Handy eine Einkaufstasche, im Web ein Knopf „Shop“. Darüber bestellt man individuelle Geschenke mit dem eigenen Design.",
+   "hintergrund": "OpenAI baut ChatGPT seit Monaten zur Einkaufsplattform aus, mit Produktsuche, Sofortkauf und virtueller Anprobe. Mit dem Merch-Verkauf verdient ChatGPT nun auch an Bildern, die Nutzer selbst erzeugen.",
+   "wichtig": "Kaufen wandert in den KI-Chat. Welche Produkte, Partner und Länder dabei sind, nennen die Versionshinweise nicht.",
+   "fuerDich": [
+    "Beobachten, wie Produkte in ChatGPT auftauchen, und eure Produktdaten sauber halten.",
+    "Idee für Aktionen: Kunden gestalten ein Motiv rund ums Rad, ihr bietet das passende Produkt an."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Print on Demand",
+     "erklaerung": "Ein Produkt wird erst nach der Bestellung mit dem gewünschten Motiv bedruckt."
+    }
+   ],
+   "offen": "Ob die Funktion in Deutschland verfügbar ist und welche Druckpartner dahinterstehen, war nicht belegt.",
+   "quellen": [
+    {
+     "titel": "OpenAI Release Notes 10.12.2026",
+     "url": "https://openai.com/products/release-notes#CL-20261210-CHAT-657"
+    }
+   ],
+   "erstellt": "2026-12-12T06:52:26.000Z"
   }
  },
  "modelle": {
@@ -551,6 +648,77 @@
     }
    ],
    "erstellt": "2026-12-11T06:50:19.601Z"
+  },
+  "gpt-6.3-astra": {
+   "name": "GPT-6.3 Astra",
+   "anbieter": "OpenAI",
+   "kurz": "OpenAIs neues Flaggschiffmodell vom 11.12.2026. Versteht laut OpenAI erstmals Ton und Video direkt und kann im Persistent-Modus stundenlang selbst arbeiten.",
+   "was": "Ein großes Sprachmodell für schwierige Aufgaben wie Analyse, Programmieren und lange Recherchen. Laut VentureBeat verarbeitet es Audio und Video direkt, ist rund 25 Prozent schneller als GPT-6.2 Astra und erreicht bei stundenlangen Videos 90,6 Prozent im LVBench zu einem Bruchteil der Kosten des Vorgängers.",
+   "staerken": [
+    "Versteht Ton und Video direkt",
+    "Persistent-Modus für lange Aufgaben in Codex und API",
+    "Gleicher API-Preis wie der Vorgänger: 8 / 40 Dollar je Million Tokens",
+    "Führt laut OpenAI 7 von 9 Benchmarks"
+   ],
+   "grenzen": [
+    "Laut VentureBeat in manchen Tests eher bereit, trotz Warnungen weiterzumachen",
+    "Pro-Modus und Ultrafast-Tarif laut AdSimple nicht unterstützt",
+    "Preise in Euro und Limits je Tarif nicht belegt",
+    "Daten gehen an OpenAI, Datenschutz prüfen"
+   ],
+   "wofuer": [
+    "Produkt- und Schulungsvideos zusammenfassen",
+    "Lange Auswertungen, etwa Verkaufsdaten",
+    "Komplexe Texte und Konzepte"
+   ],
+   "zugang": "ChatGPT und Codex ab Plus, auch Business, Enterprise und Edu; API als gpt-6.3-astra.",
+   "vergleich": "Laut VentureBeat liegt es in OpenAIs Tabellen bei Terminal-Bench vor Claude Fable 5.2, beim Artificial Analysis Index liegt Fable 5.2 knapp vorn.",
+   "quellen": [
+    {
+     "titel": "OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    },
+    {
+     "titel": "VentureBeat",
+     "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+    }
+   ],
+   "erstellt": "2026-12-12T06:52:26.000Z"
+  },
+  "midjourney-v9": {
+   "name": "Midjourney V9",
+   "anbieter": "Midjourney",
+   "kurz": "Neues Bildmodell von Midjourney, laut AlphaSignal seit 9.12.2026, laut The Decoder jetzt für alle Nutzer Standard.",
+   "was": "Erzeugt Bilder aus Text, versteht längere Prompts, kann Schrift und Diagramme darstellen und zeigt beim Tippen eine Live-Vorschau. Dazu kommen ein Thinking-Modus, ein 4K-Upscaler und ein Bearbeitungsmodell für gleichbleibende Gesichter.",
+   "staerken": [
+    "Bessere Schrift im Bild",
+    "Live-Vorschau beim Prompten",
+    "4K-Upscaler",
+    "Konsistente Gesichter über mehrere Bilder"
+   ],
+   "grenzen": [
+    "Nur im Abo, keine offene API laut AlphaSignal",
+    "Thinking-Modus laut Vorab-Berichten deutlich teurer",
+    "Preise in Euro nicht offiziell belegt"
+   ],
+   "wofuer": [
+    "Kampagnenmotive und Moodboards",
+    "Banner mit Text",
+    "Szenen und Hintergründe für Social Media"
+   ],
+   "zugang": "Midjourney-Abo über Web und Discord.",
+   "vergleich": "Direkter Vergleich mit Nano Banana 3 lag nicht vor. heise sieht bei Nano Banana 3 Stärken im gezielten Bearbeiten.",
+   "quellen": [
+    {
+     "titel": "The Decoder",
+     "url": "https://the-decoder.de/ki-bildgenerator-midjourney-meldet-sich-mit-grossem-v9-update-zurueck/"
+    },
+    {
+     "titel": "AlphaSignal",
+     "url": "https://alphasignal.ai/news/midjourney-v9-ships-4k-upscaling-live-previews-and-thinking-mode"
+    }
+   ],
+   "erstellt": "2026-12-12T06:52:26.000Z"
   }
  }
 }

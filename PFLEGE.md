@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Einträge, die älter als 30 Tage sind, werden zusammengefasst.
 
+## 2026-12-12
+**Geprüft:** Workflow-Läufe (letzte 10 grün), 33 Tests, Build mit Rohdaten vom Zweig `daten` plus chat/, Startseite, alle 10 Radar-Ansichten, alle Bereiche mit Unterseiten (29 Klickziele je Größe), LinkedIn (Post bauen → Deine Meinung → Mit Flovo-Bot), Begriffe („Persistent“ findet den neuen Begriff), Suche („Astra“, 11 Treffer) bei 390 × 844 und 1280 × 800. Keine Seitenfehler, keine Mutationen in 3 s Ruhe, kein waagrechtes Überlaufen. Einzige Konsolenmeldung: Google Fonts im Test blockiert.
+**Behoben:** nichts nötig.
+**Inhalt:** 42 Kurz-Erklärungen, Briefing neu (8 heiß), 3 ausführliche Erklärungen (GPT-6.3 Astra, Midjourney V9, ChatGPT-Merch) und Steckbriefe GPT-6.3 Astra und Midjourney V9, 6 Dossiers (neu: OpenAI-Astra-Tempo, Bild-KI, KI-Sicherheit), Ausblick mit CES 2027. 4 Meldungen (GPT-6.3 Astra, Midjourney V9, ChatGPT-Merch, OpenAI-Verbrauchsdaten), Begriffe „Multimodale KI“ und „Persistenter Modus“, LinkedIn-Thema „KI schaut jetzt Videos“. Artifact: dieselben Einträge eingefügt; Ansicht bei 400 px nicht geprüft (Seite hier nicht lokal verfügbar), Einträge haben dieselbe Syntax wie in der App, die `node --check` besteht.
+**Nicht geprüft:** Quellenseiten von OpenAI und The Decoder (Abruf ohne Freigabe); Fakten aus VentureBeat, AlphaSignal, AdSimple und Feed-Texten, im Text als „laut …“ gekennzeichnet. Für Verbrauchsdaten, Model 7, Diktier-Apps und Flung 8B deshalb keine ausführliche Erklärung.
+
+**Next Level (vorgeschlagen):** „Was kostet mich das?“-Rechner im Bereich Werkzeuge: Florian wählt eine typische Aufgabe (z. B. 100 Produkttexte, 10 Produktvideos zusammenfassen), KIRA schätzt mit den hinterlegten Modellpreisen die Kosten in Euro je Modell und den Stromverbrauch (OpenAI-Angabe 0,33 Wh je Anfrage) und empfiehlt das günstigste passende Modell.
+
 ## 2026-12-11
 **Geprüft:** Workflow-Läufe (zuletzt alle grün), 33 Tests, Build mit Rohdaten vom Zweig `daten` plus chat/, Startseite, alle 11 Radar-Ansichten, alle Bereiche mit Unterseiten (43 Klickziele), LinkedIn (Post bauen → Thema „Claude Duet“ → Deine Meinung → Mit Flovo-Bot), Begriffe, Suche („Duet“ findet Meldung und neuen Begriff) bei 390 × 844 und 1280 × 800. Keine Seitenfehler, 0 Mutationen in 3 s Ruhe, kein waagrechtes Überlaufen.
 **Behoben:** nichts nötig.

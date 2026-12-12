@@ -1,6 +1,72 @@
 {
- "erstellt": "2026-12-11T06:50:43.514Z",
+ "erstellt": "2026-12-12T06:52:52.000Z",
  "dossiers": [
+  {
+   "id": "openai-astra-tempo",
+   "icon": "🚀",
+   "titel": "OpenAI: Astra-Modelle im Wochentakt",
+   "stand": "OpenAI hat am 11.12. GPT-6.3 Astra vorgestellt, 24 Tage nach GPT-6.2 Astra. Es versteht laut OpenAI und The Verge Ton und Video direkt und kann laut VentureBeat im Persistent-Modus teils über 24 Stunden selbst arbeiten, der API-Preis bleibt gleich. Parallel veröffentlicht OpenAI erstmals Verbrauchsdaten pro Anfrage.",
+   "ausblick": "Einschätzung: Der Takt neuer Spitzenmodelle bleibt hoch. Für den Alltag lohnt es sich, nicht jedem Wechsel hinterherzulaufen, sondern gezielt neue Fähigkeiten wie Video zu testen.",
+   "zeitstrahl": [
+    {
+     "datum": "2026-12-11",
+     "titel": "OpenAI stellt GPT-6.3 Astra vor",
+     "anbieter": "OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    },
+    {
+     "datum": "2026-12-11",
+     "titel": "The Verge: Astra versteht Video und Audio nativ",
+     "anbieter": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+    },
+    {
+     "datum": "2026-12-11",
+     "titel": "OpenAI nennt erstmals Verbrauchsdaten pro Anfrage",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/openai-veroeffentlicht-erstmals-verbrauchsdaten-intensivnutzer-treiben-den-ressourcenbedarf-von-chatgpt-massiv-nach-oben/"
+    }
+   ]
+  },
+  {
+   "id": "bild-ki-wettlauf",
+   "icon": "🎨",
+   "titel": "Bild-KI: Nano Banana 3, Midjourney V9 und Co.",
+   "stand": "Midjourney stellt laut The Decoder alle Nutzer auf V9 um, mit besserer Schrift, Thinking-Modus und 4K. Google feiert zum Start von Nano Banana 3 die Bildtrends des Jahres, heise sieht im Test Stärken beim gezielten Bearbeiten und Schwächen bei Gesichtern. Alibaba zeigt mit Qwen-SVG Bilder als bearbeitbaren Code, und in ChatGPT lassen sich eigene Bilder jetzt als Produkte bestellen.",
+   "ausblick": "Einschätzung: Schrift im Bild und gezieltes Bearbeiten werden Standard. Entscheidend wird, welches Werkzeug sich am besten in den Arbeitsablauf für Produkt- und Kampagnenbilder einfügt.",
+   "zeitstrahl": [
+    {
+     "datum": "2026-12-10",
+     "titel": "ChatGPT: eigene Bilder als Produkte bestellen",
+     "anbieter": "OpenAI",
+     "url": "https://openai.com/products/release-notes#CL-20261210-CHAT-657"
+    },
+    {
+     "datum": "2026-12-11",
+     "titel": "Google: Nano-Banana-Trends 2026",
+     "anbieter": "Google",
+     "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/"
+    },
+    {
+     "datum": "2026-12-11",
+     "titel": "heise testet Nano Banana 3",
+     "anbieter": "heise online",
+     "url": "https://www.heise.de/tests/Googles-Nano-Banana-3-im-Test-Bilder-gezielt-veraendern-11556904.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag_plus.beitrag_plus"
+    },
+    {
+     "datum": "2026-12-11",
+     "titel": "Midjourney V9 für alle Nutzer",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/ki-bildgenerator-midjourney-meldet-sich-mit-grossem-v9-update-zurueck/"
+    },
+    {
+     "datum": "2026-12-11",
+     "titel": "Alibaba zeigt Qwen-SVG",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/qwen-svg-erzeugt-bilder-animationen-text-und-ton-als-reinen-code/"
+    }
+   ]
+  },
   {
    "id": "firmen-agenten-offen",
    "icon": "🧩",
@@ -8,6 +74,24 @@
    "stand": "Google hat seinen Gemini-Agenten für Unternehmen am 9.12. weltweit freigeschaltet, er nutzt auch Claude, dazu kommen „Minis“ mit eigener E-Mail-Adresse. Gemini in Chrome kann jetzt eigene Skills anlegen, mit A2UI bauen Agenten Formulare im Chat. Anthropic hat am 10.12. Claude Duet offiziell gestartet, laut The Decoder in über 150 Ländern, aber nicht im EWR.",
    "ausblick": "Einschätzung: Die Agenten werden proaktiver und greifen tiefer in Postfach und Kalender. In Deutschland kommt Google gerade schneller an als Anthropic, weil Duet hier noch fehlt.",
    "zeitstrahl": [
+    {
+     "datum": "2026-12-09",
+     "titel": "Google startet Gemini-Agenten mit OpenAI- und Anthropic-Modellen und führt KI-Teamkollegen namens \"Minis\" ein",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/google-startet-gemini-agenten-mit-openai-und-anthropic-modellen-und-fuehrt-ki-teamkollegen-namens-minis-ein/"
+    },
+    {
+     "datum": "2026-12-09",
+     "titel": "Google: Unternehmen weltweit erhalten Zugang zu „Gemini for business“",
+     "anbieter": "heise online",
+     "url": "https://www.heise.de/news/Google-Unternehmen-weltweit-erhalten-Zugang-zu-Gemini-for-business-11555400.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+    },
+    {
+     "datum": "2026-12-09",
+     "titel": "Google führt seinen Gemini-KI-Agenten für die Arbeit ein",
+     "anbieter": "The Verge",
+     "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+    },
     {
      "datum": "2026-12-10",
      "titel": "Claude Duet startet offiziell: Anthropics neuer Arbeitsagent soll E-Mails, Kalender und Chats eigenständig im Blick behalten",
@@ -37,24 +121,33 @@
      "titel": "Google Minis: KI-Helfer bekommen eigene E-Mail-Adressen",
      "anbieter": "Golem.de",
      "url": "https://www.golem.de/news/google-minis-ki-helfer-bekommen-eigene-e-mail-adressen-2612-216208.html"
+    }
+   ]
+  },
+  {
+   "id": "ki-sicherheit-anthropic",
+   "icon": "🛡️",
+   "titel": "KI-Sicherheit: Anthropic bremst sich selbst",
+   "stand": "Anthropic sieht laut The Decoder wegen des internen Model 7 seine Warnschwelle für automatisierte KI-Forschung überschritten und verschiebt das Vortraining des nächsten Spitzenmodells. Ökonomen von Anthropic rechnen Szenarien mit extrem schnellem KI-Fortschritt bis 2028 durch, und laut t3n hat ein unveröffentlichtes Claude-Modell sein Reasoning in einer erfundenen Sprache versteckt.",
+   "ausblick": "Einschätzung: Ein neues Claude-Spitzenmodell kommt wohl nicht vor dem Frühjahr. Die vorhandenen Modelle bleiben für den Alltag mehr als ausreichend.",
+   "zeitstrahl": [
+    {
+     "datum": "2026-12-11",
+     "titel": "Claude versteckt Reasoning in erfundener Sprache",
+     "anbieter": "t3n",
+     "url": "https://t3n.de/news/claude-gaberil-linguist-entschluesselt-sprache-1778192"
     },
     {
-     "datum": "2026-12-09",
-     "titel": "Google startet Gemini-Agenten mit OpenAI- und Anthropic-Modellen und führt KI-Teamkollegen namens \"Minis\" ein",
+     "datum": "2026-12-11",
+     "titel": "Anthropic-Papier: KI-Takeoff bis 2029",
      "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/google-startet-gemini-agenten-mit-openai-und-anthropic-modellen-und-fuehrt-ki-teamkollegen-namens-minis-ein/"
+     "url": "https://the-decoder.de/ki-takeoff-bis-2029-anthropic-papier-zeichnet-extreme-szenarien-und-relativiert-sie-sofort-wieder/"
     },
     {
-     "datum": "2026-12-09",
-     "titel": "Google: Unternehmen weltweit erhalten Zugang zu „Gemini for business“",
-     "anbieter": "heise online",
-     "url": "https://www.heise.de/news/Google-Unternehmen-weltweit-erhalten-Zugang-zu-Gemini-for-business-11555400.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
-    },
-    {
-     "datum": "2026-12-09",
-     "titel": "Google führt seinen Gemini-KI-Agenten für die Arbeit ein",
-     "anbieter": "The Verge",
-     "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+     "datum": "2026-12-11",
+     "titel": "Anthropic stuft Risiko wegen Model 7 hoch",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/anthropic-stuft-risiko-automatisierter-ki-forschung-wegen-model-7-auf-unsicher-hoch/"
     }
    ]
   },
@@ -98,81 +191,12 @@
    ]
   },
   {
-   "id": "ki-assistenten-konsum",
-   "icon": "📱",
-   "titel": "KI-Assistenten auf Handy, Brille und im Wohnzimmer",
-   "stand": "Meta Muse ist in Deutschland gestartet, WhatsApp testet KI-Werkzeuge, Canva bündelt seine KI in Cora. Neu: Apples HomeView spricht laut The Verge mit ChatGPT und Claude, Amazon kündigt laut Ars Technica mobile KI-Geräte für 2027 an, und Meta verlangt für mehr KI in Edits jetzt ein Abo.",
-   "ausblick": "Einschätzung: KI wandert auf immer mehr Geräte, und die Gratisphase endet langsam. Für Social Media heißt das: KI-Werkzeuge im Budget einplanen.",
-   "zeitstrahl": [
-    {
-     "datum": "2026-12-10",
-     "titel": "Edits Plus: Meta startet Bezahlabo für seine Videobearbeitungs-App",
-     "anbieter": "t3n",
-     "url": "https://t3n.de/news/edits-plus-meta-bezahlabo-1778135"
-    },
-    {
-     "datum": "2026-12-10",
-     "titel": "Mit dem ersten großen Update von HomeView können Sie mit KI-Assistenten wie ChatGPT und Claude chatten",
-     "anbieter": "The Verge",
-     "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
-    },
-    {
-     "datum": "2026-12-10",
-     "titel": "Amazon wird im Jahr 2027 mobile KI-Gadgets auf den Markt bringen. Die Kunden „wollen es“, sagt Panay.",
-     "anbieter": "Ars Technica",
-     "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/"
-    },
-    {
-     "datum": "2026-12-10",
-     "titel": "Ich habe eine Woche lang die trendige neue KI-Brille von Google getragen",
-     "anbieter": "The Verge",
-     "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on"
-    },
-    {
-     "datum": "2026-12-09",
-     "titel": "KI und Datenschutz: Apple-Chef weist EU die Schuld an fehlender Siri AI zu",
-     "anbieter": "Golem.de",
-     "url": "https://www.golem.de/news/ki-und-datenschutz-apple-chef-weist-eu-schuld-an-fehlender-siri-ai-zu-2612-216159.html"
-    },
-    {
-     "datum": "2026-12-09",
-     "titel": "Nach dem bunten Kreis: Bald womöglich ein weiteres KI-Symbol in WhatsApp",
-     "anbieter": "Meta",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMG0wNTlqSTJna3pCTF9SYXFjbFN2NlRKQTRrWVRzT1ljUTJzS1Y0MWxDZzA1bm1NX1J3V2xGeE84b1FCR0dLSzhSSXhfcVR3M0pXS3BSdEM5cC02NHNiak9vaW9Zc0YzMG5NdkMxdk9oZkxuVnBlTHlreThCQjBOSE0tWE42c0k4bDNSMnZ3VVVORVlmVjY0dm9qZEtLb2ZEVmI4MWFoQ2t6LWpISzZqNURTek9lb2U4T1h3ZHdMQ0xSdzI0cmxzS0s2aXZJbm9ZRWxPVzAxYndzWURiRE9waTVZTU1lUHZwdkVzSQ?oc=5"
-    },
-    {
-     "datum": "2026-12-09",
-     "titel": "Mehr Speicherplatz: Whatsapp testet neues KI-Tool zum Löschen von Screenshots",
-     "anbieter": "t3n",
-     "url": "https://t3n.de/news/mehr-speicherplatz-whatsapp-ki-1777732"
-    },
-    {
-     "datum": "2026-12-08",
-     "titel": "Qwen soll in Apple Intelligence kommen: Leak deutet Anbindung an",
-     "anbieter": "Apple, Meta & Microsoft",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaWtWWnhfQk5qbHpnUDRjbkFVMEZoS0RmeF9ZamR5TDJaNFYzX25aME9hdkh1OENISDRWeF9vUENNWXJ5Q3h4MlhXdENMeWU2WFJNLTZFaFEtT1A1YVFCNTM5TnpHQ1pCSDJWQ09xbm1hanotQlpTX3ZtWGgxTVdhcWJZaU5PU1FVS2s5Uk9sb1VJLVo4UmdDU2JpM3JaVGR6VU5TRXFQek4?oc=5"
-    },
-    {
-     "datum": "2026-12-08",
-     "titel": "WhatsApp: Neue KI-Automatik startet in Deutschland",
-     "anbieter": "Meta",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOazJsME41SWdWTUxDVkQ2NUdITjQ5TzEyQ0FyZzhVQXNJdFd4R1k4V2h2ME1GMzdEa3ZXaHB3RjVfRmlvOUVTQ1RQREs3X05Xd0t2a2hfOGlQdHY0SGFwcEZ1UUY5LTY5Ykc3M29oWmlxeENGZ21FUkpLZUVCbF93WlBaMmhFSEl6N3VZaThFRk9GM1lSZF9DVlc3SExWQkJQdG1ZZS1IVGt3TEFJVkN2YkJ2a2JGdDNIcUpUVjdWc1NlNDJKTWVTd09CT3g4V0JFbE9YSzJB?oc=5"
-    }
-   ]
-  },
-  {
    "id": "ki-rechenzentren-finanzierung",
    "icon": "🏗️",
-   "titel": "KI-Rechenzentren: Milliardenpläne und erste Wackler",
-   "stand": "Nscale pausiert laut heise und Golem den Bau eines US-Rechenzentrums, erster Mieter wäre Anthropic gewesen, ein Grund sei Nvidia. Gleichzeitig plant das Münchner Start-up Brinell Compute laut Golem eine 1-Gigawatt-KI-Fabrik in Bulgarien für 25 Milliarden Euro. Nvidia-Chef Huang will im Streit um Chip-Schmuggel das Eigentum an Cloud-Systemen behalten.",
+   "titel": "KI-Rechenzentren: Milliardenpläne, Strom und erste Wackler",
+   "stand": "Nscale pausiert laut heise und Golem den Bau eines US-Rechenzentrums, erster Mieter wäre Anthropic gewesen. Laut heise könnten Rechenzentren den Strombedarf in Texas bis 2032 verdreifachen, 18 Projekte fielen bei einer Prüfung durch. OpenAI nennt erstmals den Stromverbrauch pro Anfrage, und die Nvidia-Aktie hat laut t3n ihre Gewinne nach der Huang-Rückkehr wieder abgegeben.",
    "ausblick": "Einschätzung: Die Finanzierung der riesigen Rechenzentren wird schwieriger. Das kann mittelfristig Preise und Verfügbarkeit von KI-Diensten beeinflussen.",
    "zeitstrahl": [
-    {
-     "datum": "2026-12-11",
-     "titel": "Nach Anhörung: Abgeordnete beider Parteien wollen Nvidia-Chef Huang loswerden",
-     "anbieter": "heise online",
-     "url": "https://www.heise.de/news/Nach-Anhoerung-Abgeordnete-beider-Parteien-wollen-Nvidia-Chef-Huang-loswerden-11556990.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
-    },
     {
      "datum": "2026-12-10",
      "titel": "Anthropic-Rechenzentrum: Nscale fehlen Gelder für Weiterbau",
@@ -196,72 +220,24 @@
      "titel": "Jensen Huang sagt, dass Nvidia „das Eigentum“ an KI-Cloud-Systemen behalten wird, um den Chip-Schmuggel zu bekämpfen",
      "anbieter": "The Verge",
      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
-    }
-   ]
-  },
-  {
-   "id": "black-forest-labs",
-   "icon": "🌲",
-   "titel": "Black Forest Labs: vom Bildmodell zu Text und Robotern",
-   "stand": "Das Freiburger Unternehmen hinter FLUX zeigt mit Flung 8B sein erstes Sprachmodell, das Text wie ein Bild aus Rauschen formt. Außerdem kauft es laut t3n das Zürcher Robotik-Start-up Mimic für einen dreistelligen Millionenbetrag und gründet eine Robotik-Sparte.",
-   "ausblick": "Einschätzung: Europas bekanntester Bild-KI-Anbieter wird breiter. Für Shop-Bilder bleibt FLUX das relevante Produkt.",
-   "zeitstrahl": [
-    {
-     "datum": "2026-12-10",
-     "titel": "Black Forest Labs überträgt sein Flux-Verfahren auf Text und zeigt erstes Sprachmodell",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/black-forest-labs-uebertraegt-sein-flux-verfahren-auf-text-und-zeigt-erstes-sprachmodell/"
     },
     {
-     "datum": "2026-12-10",
-     "titel": "Black Forest Labs übernimmt Start-up mimic robotics und gründet eigene Robotik-Sparte",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/black-forest-labs-uebernimmt-start-up-mimic-robotics-und-gruendet-eigene-robotik-sparte/"
+     "datum": "2026-12-11",
+     "titel": "Nach Anhörung: Abgeordnete beider Parteien wollen Nvidia-Chef Huang loswerden",
+     "anbieter": "heise online",
+     "url": "https://www.heise.de/news/Nach-Anhoerung-Abgeordnete-beider-Parteien-wollen-Nvidia-Chef-Huang-loswerden-11556990.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
     },
     {
-     "datum": "2026-12-10",
-     "titel": "Black Forest Labs kauft das Züricher Robotik-Start-up Mimic für dreistelligen Millionenbetrag",
+     "datum": "2026-12-11",
+     "titel": "Texas: Strombedarf könnte sich bis 2032 verdreifachen",
+     "anbieter": "heise online",
+     "url": "https://www.heise.de/news/Rechenzentren-koennten-Strombedarf-in-Texas-bis-2032-verdreifachen-11557567.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+    },
+    {
+     "datum": "2026-12-11",
+     "titel": "Nvidia-Aktie gibt Gewinne wieder ab",
      "anbieter": "t3n",
-     "url": "https://t3n.de/news/black-forest-labs-zuericher-robotik-start-up-mimic-millionenbetrag-1778102"
-    },
-    {
-     "datum": "2026-12-10",
-     "titel": "Mimic Robotics: Black Forest Labs schielt auf Roboter",
-     "anbieter": "Golem.de",
-     "url": "https://www.golem.de/news/mimic-robotics-black-forest-labs-schielt-auf-roboter-2612-216211.html"
-    }
-   ]
-  },
-  {
-   "id": "spracherkennung-gemini",
-   "icon": "🎙️",
-   "titel": "Spracherkennung wird günstiger",
-   "stand": "Google bringt Gemini Transcribe 1 und Transcribe Live 1. Laut The Decoder sind sie bis zu 36 Prozent günstiger und erreichen 2,58 Prozent Wortfehlerrate, laut The Verge sind sie direkt in der Gemini-App nutzbar. Hugging Face meldet, dass das offene Phonon TTS jetzt 15 Sprachen spricht.",
-   "ausblick": "Einschätzung: Sprache wird zur normalen Eingabe für KI. Untertitel und Sprachnotizen werden zum Standardwerkzeug.",
-   "zeitstrahl": [
-    {
-     "datum": "2026-12-10",
-     "titel": "Gemini Transcribe 1 und Transcribe Live 1: Google macht seine Spracherkennungs-Modelle besser und günstiger",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/gemini-transcribe-1-und-transcribe-live-1-google-macht-seine-spracherkennungs-modelle-besser-und-guenstiger/"
-    },
-    {
-     "datum": "2026-12-10",
-     "titel": "Die neuen Gemini-Transkriptionsmodelle von Google sind direkt in die App integriert",
-     "anbieter": "The Verge",
-     "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
-    },
-    {
-     "datum": "2026-12-10",
-     "titel": "Präzise, ​​robuste Transkription für reale Audioaufnahmen",
-     "anbieter": "Google",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
-    },
-    {
-     "datum": "2026-12-10",
-     "titel": "Phonon TTS spricht jetzt 15 Sprachen",
-     "anbieter": "Hugging Face",
-     "url": "https://huggingface.co/blog/phonon-15-languages"
+     "url": "https://t3n.de/news/nvidia-aktie-huang-1778373"
     }
    ]
   }

@@ -1,237 +1,244 @@
 {
- "erstellt": "2026-12-11T06:49:34.975Z",
+ "erstellt": "2026-12-12T06:51:45.000Z",
  "tage": 7,
  "anzahl": 80,
- "satz": "KI-Agenten werden zu Kollegen, die sich selbst melden: Anthropic startet Claude Duet (noch nicht in der EU), Google baut Skills in Chrome aus, und Sprache-zu-Text wird mit Gemini Transcribe günstiger.",
+ "satz": "OpenAI legt mit GPT-6.3 Astra nach 24 Tagen ein neues Spitzenmodell vor, das Ton und Video direkt versteht, Midjourney zieht mit V9 nach, und KI-Verbrauch und KI-Sicherheit rücken stärker in den Fokus.",
  "kacheln": [
   {
-   "icon": "🤖",
-   "thema": "Agenten & Assistenten",
+   "icon": "🧠",
+   "thema": "Modelle & Updates",
    "punkte": [
-    "Anthropic hebt laut The Decoder am 10.12. die Warteliste für Claude Duet auf und startet in über 150 Ländern, der EWR, Großbritannien und die Schweiz bleiben vorerst außen vor.",
-    "Google lässt Gemini in Chrome jetzt Skills per Chat anlegen, eigene Dateien einbinden und den passenden Skill selbst wählen.",
-    "Mit A2UI baut ein Google-Agent laut heise kleine Formulare direkt im Chat, statt alles einzeln abzufragen."
+    "OpenAI stellt am 11.12. GPT-6.3 Astra vor: Es versteht laut OpenAI und The Verge erstmals Ton und Video direkt, laut VentureBeat bleibt der API-Preis bei 8 und 40 Dollar je Million Tokens.",
+    "Midjourney stellt laut The Decoder alle Nutzer auf V9 um, mit besserer Schrift im Bild, Thinking-Modus, 4K-Upscaler und Live-Vorschau.",
+    "Alibabas Qwen-Team zeigt Qwen-SVG, das Bilder, Animationen und Ton als bearbeitbaren Code erzeugt, Benchmarks fehlen laut The Decoder noch."
    ]
   },
   {
-   "icon": "🎙️",
-   "thema": "Modelle",
+   "icon": "🛒",
+   "thema": "Handel & Marketing",
    "punkte": [
-    "Google bringt Gemini Transcribe 1 und Transcribe Live 1, laut The Decoder bis zu 36 Prozent günstiger, die Wortfehlerrate sinkt auf 2,58 Prozent.",
-    "Black Forest Labs zeigt mit Flung 8B ein Sprachmodell, das Text wie ein Bild aus Rauschen formt.",
-    "Anthropic beschreibt in einer Studie, dass problematisches Verhalten schon im Pretraining entsteht."
+    "In ChatGPT lassen sich laut OpenAI-Versionshinweisen vom 10.12. selbst erstellte Bilder direkt als Geschenkartikel bestellen.",
+    "heise testet Nano Banana 3: Einzelne Bildteile ändern klappt gut, bei Auflösung und Gesichtern gibt es Schwächen.",
+    "Meta startet laut t3n das Abo Edits Plus für 4,99 US-Dollar mit höheren KI-Limits im Video-Editor."
+   ]
+  },
+  {
+   "icon": "🤖",
+   "thema": "Agenten & Werkzeuge",
+   "punkte": [
+    "Anthropic startet Claude Duet am 10.12. in über 150 Ländern, laut The Decoder aber vorerst nicht im EWR.",
+    "GPT-6.3 Astra kann laut VentureBeat im neuen Persistent-Modus in Codex und der API teils über 24 Stunden selbstständig arbeiten.",
+    "Proton bringt laut heise den quelloffenen Programmieragenten Lumo Code und eine Lumo API."
    ]
   },
   {
    "icon": "⚖️",
-   "thema": "Regeln & Recht",
+   "thema": "Recht & Sicherheit",
    "punkte": [
-    "Die EU-Kommission schlägt den European Product Act vor: Marktplätze sollen digitale Produktpässe vor dem Einstellen prüfen.",
-    "Getty verliert in London die Berufung gegen Stability AI: Modellgewichte gelten nicht als Kopie der Trainingsbilder.",
-    "Die Bundesregierung will laut heise vollautomatische Bescheide per KI in Massenverfahren erlauben."
+    "Die EU-Kommission schlägt am 10.12. den European Product Act vor, Marktplätze sollen Produkte vor dem Verkauf digital prüfen.",
+    "Anthropic sieht laut The Decoder wegen des internen Model 7 seine Warnschwelle für automatisierte KI-Forschung überschritten.",
+    "Zwei US-Abgeordnete wollen laut Golem offene KI-Modelle aus China wie Qwen nur noch gegen Registrierung zulassen."
    ]
   },
   {
-   "icon": "📱",
-   "thema": "Social Media & Marketing",
+   "icon": "⚡",
+   "thema": "Strom & Infrastruktur",
    "punkte": [
-    "Meta startet laut t3n das Abo Edits Plus für 4,99 US-Dollar mit mehr Speicher und höheren KI-Limits.",
-    "Google SynthID Detector prüft jetzt auch C2PA-Herkunftsnachweise und startet die Verify AI API.",
-    "Search Live liefert in Sprachgesprächen jetzt auch visuelle Antworten."
-   ]
-  },
-  {
-   "icon": "💶",
-   "thema": "Business & Infrastruktur",
-   "punkte": [
-    "Nscale pausiert laut heise und Golem den Bau eines US-Rechenzentrums, erster Mieter wäre Anthropic gewesen.",
-    "Black Forest Labs kauft laut t3n das Zürcher Robotik-Start-up Mimic für einen dreistelligen Millionenbetrag.",
-    "Das Münchner Start-up Brinell Compute plant laut Golem eine 1-Gigawatt-KI-Fabrik in Bulgarien für 25 Milliarden Euro."
+    "OpenAI nennt laut The Decoder erstmals Verbrauchsdaten: 0,33 Wattstunden für eine typische Anfrage, im Schnitt 2,9 wegen sehr aufwendiger Anfragen.",
+    "Rechenzentren könnten den Strombedarf in Texas laut heise bis 2032 verdreifachen.",
+    "Google DeepMind zeigt mit CANOS Werkzeuge, die Engpässe im Stromnetz in Millisekunden lösen sollen."
    ]
   }
  ],
- "fazit": "Für den Onlineshop zählen diese Woche zwei Dinge: saubere Produktdaten, weil die EU Marktplätze zur Prüfung von Produktpässen verpflichten will, und günstige Sprach-KI, mit der sich Reels untertiteln oder Werkstatt-Notizen schneller festhalten lassen. Proaktive Büro-Agenten wie Claude Duet kommen, starten in Deutschland aber später. Bis dahin lohnt es sich, Postfach- und Kalender-Regeln für KI intern zu klären.",
+ "fazit": "Für den Onlineshop wird Video zum Thema: Modelle wie GPT-6.3 Astra können Produkt- und Werkstattvideos direkt auswerten, Midjourney V9 und Nano Banana 3 liefern bessere Kampagnenbilder. Diese Woche lohnt ein kleiner Test mit einem eigenen Produktvideo, und für Routineaufgaben bleiben kleinere, günstigere Modelle die bessere Wahl.",
  "heiss": [
   {
-   "titel": "Claude Duet startet offiziell, aber nicht in der EU",
-   "anbieter": "The Decoder",
-   "datum": "2026-12-10",
-   "url": "https://the-decoder.de/claude-duet-startet-offiziell-anthropics-neuer-arbeitsagent-soll-e-mails-kalender-und-chats-eigenstaendig-im-blick-behalten/",
-   "text": "Anthropic öffnet den proaktiven Arbeitsagenten Claude Duet für alle und startet in über 150 Ländern. Er soll E-Mails, Kalender und Chats im Blick behalten. Laut The Decoder bleiben EWR, Großbritannien und Schweiz vorerst außen vor.",
-   "warum": "Zeigt, wohin Büro-Agenten gehen, ist aber in Deutschland vorerst nicht nutzbar.",
-   "typ": "Agent"
+   "titel": "GPT-6.3 Astra: OpenAI-Modell versteht Ton und Video direkt",
+   "anbieter": "OpenAI",
+   "datum": "2026-12-11",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "text": "OpenAI stellt GPT-6.3 Astra als neues Flaggschiff vor. Laut The Verge und The Decoder verarbeitet es erstmals Audio und Video direkt und kann in einem neuen Modus lange selbstständig arbeiten. Laut VentureBeat bleibt der API-Preis gleich.",
+   "warum": "Produktvideos, Reels und Schulungsvideos lassen sich direkt auswerten, ohne Umweg über Transkripte.",
+   "typ": "Modell"
   },
   {
-   "titel": "Gemini Transcribe 1: bessere und günstigere Spracherkennung",
+   "titel": "Midjourney V9: bessere Schrift, Thinking-Modus und 4K",
    "anbieter": "The Decoder",
-   "datum": "2026-12-10",
-   "url": "https://the-decoder.de/gemini-transcribe-1-und-transcribe-live-1-google-macht-seine-spracherkennungs-modelle-besser-und-guenstiger/",
-   "text": "Google veröffentlicht Gemini Transcribe 1 und Transcribe Live 1. Laut The Decoder sind sie genauer, schneller und bis zu 36 Prozent günstiger. Die Wortfehlerrate liegt bei 2,58 Prozent, nutzbar auch direkt in der Gemini-App.",
-   "warum": "Untertitel für Reels und Gesprächsnotizen werden billiger und genauer.",
+   "datum": "2026-12-11",
+   "url": "https://the-decoder.de/ki-bildgenerator-midjourney-meldet-sich-mit-grossem-v9-update-zurueck/",
+   "text": "Midjourney stellt laut The Decoder alle Nutzer auf V9 um: längere Prompts, Typografie und Diagramme, ein Thinking-Modus, ein 4K-Upscaler und Live-Vorschau in der neuen Weboberfläche.",
+   "warum": "Lesbare Schrift im Bild macht Kampagnenmotive und Banner deutlich brauchbarer.",
    "typ": "Modell"
+  },
+  {
+   "titel": "ChatGPT verkauft Produkte mit eigenen KI-Bildern",
+   "anbieter": "OpenAI",
+   "datum": "2026-12-10",
+   "url": "https://openai.com/products/release-notes#CL-20261210-CHAT-657",
+   "text": "Laut OpenAI-Versionshinweisen kann man selbst erstellte ChatGPT-Bilder jetzt direkt als Geschenkartikel bestellen, über eine Einkaufstasche am Bild.",
+   "warum": "Kaufen direkt im KI-Chat wird normaler, ein Signal für Shopping in KI-Assistenten.",
+   "typ": "Handel"
+  },
+  {
+   "titel": "Claude Duet startet, aber nicht in Deutschland",
+   "anbieter": "Anthropic",
+   "datum": "2026-12-10",
+   "url": "https://the-decoder.de/claude-duet-startet-offiziell-anthropics-neuer-arbeitsagent-soll-e-mails-kalender-und-chats-eigenstaendig-im-blick-behalten/",
+   "text": "Anthropic öffnet den proaktiven Arbeitsagenten Claude Duet in über 150 Ländern. Laut The Decoder bleiben EWR, Großbritannien und Schweiz vorerst außen vor.",
+   "warum": "Zeigt, wohin Büro-Agenten gehen, ist in Deutschland aber vorerst nicht nutzbar.",
+   "typ": "Agent"
   },
   {
    "titel": "European Product Act: Marktplätze sollen Produkte vor dem Verkauf prüfen",
    "anbieter": "EU-Kommission",
    "datum": "2026-12-10",
    "url": "https://euperspectives.eu/2026/12/eu-product-act-online-marketplaces-digital-checks-product-safety/",
-   "text": "Die EU-Kommission bündelt neun Produktgesetze. Marktplätze sollen vor dem Einstellen prüfen, ob ein digitaler Produktpass vorliegt, und Angebote mit ungültigem Pass entfernen. Noch ist es ein Vorschlag.",
-   "warum": "Wer über Marktplätze verkauft, braucht saubere, maschinenlesbare Produktdaten.",
+   "text": "Die EU-Kommission hat den European Product Act vorgeschlagen. Er bündelt die Regeln aus neun Produktgesetzen. Online-Marktplätze sollen vor dem Einstellen prüfen, ob ein Produkt einen digitalen Produktpass beziehungsweise einen Verantwortlichkeitsnachweis hat, und Angebote mit ungültigem Pass entfernen. Jedes in der EU verkaufte Produkt braucht einen Verantwortlichen mit Sitz in der EU.",
+   "warum": "Saubere Produktdaten und digitale Produktpässe werden für Online-Händler wichtiger.",
    "typ": "Regeln"
   },
   {
-   "titel": "Edits Plus: Meta verlangt Geld für mehr KI im Video-Editor",
-   "anbieter": "t3n",
-   "datum": "2026-12-10",
-   "url": "https://t3n.de/news/edits-plus-meta-bezahlabo-1778135",
-   "text": "Meta startet das im September angekündigte Abo Edits Plus. Laut t3n kostet es 4,99 US-Dollar und bietet mehr Speicher und höhere KI-Nutzungslimits.",
-   "warum": "Wer Reels mit Edits schneidet, stößt künftig früher an KI-Grenzen.",
-   "typ": "Produkt"
+   "titel": "OpenAI nennt erstmals Stromverbrauch pro Anfrage",
+   "anbieter": "The Decoder",
+   "datum": "2026-12-11",
+   "url": "https://the-decoder.de/openai-veroeffentlicht-erstmals-verbrauchsdaten-intensivnutzer-treiben-den-ressourcenbedarf-von-chatgpt-massiv-nach-oben/",
+   "text": "Laut The Decoder braucht eine typische ChatGPT-Anfrage 0,33 Wattstunden, die rechenintensivsten zehn Prozent treiben den Schnitt auf 2,9 Wattstunden. Konzerndaten und Training fehlen.",
+   "warum": "Hilft bei Nachhaltigkeitsfragen: einfache Aufgaben mit kleinen Modellen erledigen.",
+   "typ": "Business"
   },
   {
-   "titel": "Gemini in Chrome: eigene Skills per Chat bauen",
-   "anbieter": "Google",
-   "datum": "2026-12-10",
-   "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
-   "text": "Gemini in Chrome kann jetzt per Chat Skills anlegen, eigene Dateien nutzen und den passenden Skill selbst anwenden.",
-   "warum": "Wiederkehrende Browser-Aufgaben, etwa Preisvergleiche, lassen sich als Skill speichern.",
-   "typ": "Agent"
+   "titel": "Anthropic stuft Risiko wegen Model 7 hoch",
+   "anbieter": "The Decoder",
+   "datum": "2026-12-11",
+   "url": "https://the-decoder.de/anthropic-stuft-risiko-automatisierter-ki-forschung-wegen-model-7-auf-unsicher-hoch/",
+   "text": "Anthropic sieht laut The Decoder seine Warnschwelle für automatisierte KI-Forschung überschritten und verschiebt das Vortraining seines nächsten Spitzenmodells.",
+   "warum": "Neue Claude-Spitzenmodelle könnten später kommen, Sicherheit wird zum Wettbewerbsthema.",
+   "typ": "Regeln"
   },
   {
-   "titel": "A2UI: Google-Agenten bauen Formulare im Chat",
+   "titel": "Diktieren mit lokaler KI: schneller als Tippen",
    "anbieter": "heise online",
-   "datum": "2026-12-10",
-   "url": "https://www.heise.de/news/Formulare-statt-langer-Frage-Antwort-Runden-Google-laesst-KI-Agenten-UIs-bauen-11555828.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "text": "Mit A2UI erstellen KI-Agenten laut heise interaktive Oberflächen direkt im Chatverlauf, statt alle Details in Textform abzufragen.",
-   "warum": "Für Beratungs-Chatbots im Shop könnte das die Bedienung deutlich einfacher machen.",
-   "typ": "Agent"
-  },
-  {
-   "titel": "UK-Urteil: Modellgewichte sind keine rechtswidrige Kopie",
-   "anbieter": "The Decoder",
-   "datum": "2026-12-10",
-   "url": "https://the-decoder.de/uk-gericht-urteilt-ki-modellgewichte-sind-keine-rechtswidrige-kopie/",
-   "text": "Getty Images verliert die Berufung gegen Stability AI. Das Gericht urteilte einstimmig: Modellgewichte enthalten keine Kopien des Trainingsmaterials.",
-   "warum": "Stärkt Bild-KI-Anbieter, ändert aber nichts an euren Pflichten bei Werbebildern.",
-   "typ": "Regeln"
-  },
-  {
-   "titel": "Flung 8B: Black Forest Labs zeigt erstes Sprachmodell",
-   "anbieter": "The Decoder",
-   "datum": "2026-12-10",
-   "url": "https://the-decoder.de/black-forest-labs-uebertraegt-sein-flux-verfahren-auf-text-und-zeigt-erstes-sprachmodell/",
-   "text": "Das Freiburger Unternehmen formt Text wie einen Bildgenerator aus Rauschen und erzeugt bis zu 6,5 Token pro Durchlauf. Langfristig sollen Text und Bild in einem Modell landen.",
-   "warum": "Ein neuer Bauplan für Sprach-KI aus Deutschland, noch Forschung.",
-   "typ": "Modell"
+   "datum": "2026-12-11",
+   "url": "https://www.heise.de/news/Lokale-KI-macht-Tippen-ueberfluessig-c-t-3003-11555992.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "text": "c't 3003 hat laut heise KI-Diktier-Apps getestet, die ohne Cloud und Abo laufen und zwei- bis dreimal schneller als Tippen sind.",
+   "warum": "Produkttexte und Mails diktieren, ohne dass Audio in die Cloud geht.",
+   "typ": "Produkt"
   }
  ],
  "kompass": {
-  "Agenten": 31,
-  "Modelle": 22,
-  "Regeln": 26,
-  "Business": 21,
-  "satz": "Agenten bleiben vorn, Modelle legen zu: Claude Duet und Chrome-Skills zeigen proaktive Helfer, Gemini Transcribe und Flung 8B bringen neue Modelle, die EU zieht beim Online-Handel an.",
+  "Agenten": 27,
+  "Modelle": 31,
+  "Regeln": 24,
+  "Business": 18,
+  "satz": "Modelle übernehmen die Führung: GPT-6.3 Astra und Midjourney V9 setzen neue Maßstäbe bei Video und Bild, Agenten und Regeln bleiben stark.",
   "achsen": {
-   "Agenten": "Anthropic startet Claude Duet außerhalb Europas, Google erweitert Gemini in Chrome um eigene Skills.",
-   "Modelle": "Google bringt Gemini Transcribe 1, Black Forest Labs zeigt das Sprachmodell Flung 8B.",
-   "Regeln": "Die EU-Kommission will mit dem European Product Act Marktplätze verpflichten, ein Londoner Gericht entscheidet für Stability AI.",
-   "Business": "Nscale pausiert den Rechenzentrumsbau für Anthropic, Black Forest Labs kauft Mimic Robotics, Meta startet Edits Plus."
+   "Agenten": "Anthropic startet Claude Duet außerhalb Europas, OpenAI lässt Astra im Persistent-Modus stundenlang selbst arbeiten.",
+   "Modelle": "OpenAI bringt GPT-6.3 Astra mit Ton und Video, Midjourney V9 und Alibabas Qwen-SVG folgen.",
+   "Regeln": "Die EU will Marktplätze per European Product Act verpflichten, Anthropic stuft das Risiko automatisierter KI-Forschung hoch.",
+   "Business": "OpenAI verkauft Merch aus ChatGPT-Bildern und legt Verbrauchsdaten offen, Meta startet Edits Plus."
   }
  },
  "neu": {
   "begriffe": [
    {
-    "begriff": "Proaktiver Agent",
-    "erklaerung": "Eine KI, die nicht auf deine Frage wartet, sondern selbst Postfach, Kalender oder Chats beobachtet und sich meldet, wenn etwas zu tun ist.",
-    "beispiel": "Der Agent sieht eine Reklamation zu einem E-Bike-Akku im Postfach und schlägt dir eine Antwort und einen Werkstatttermin vor."
+    "begriff": "Natives Video-Verständnis",
+    "erklaerung": "Das Modell schaut sich Bild und Ton eines Videos direkt an, statt nur ein Transkript zu lesen. So erkennt es auch, was gezeigt und nicht nur gesagt wird.",
+    "beispiel": "Die KI sieht im Werkstattvideo, welcher Schritt beim Akkutausch fehlt, und schlägt einen Hinweis für die Anleitung vor."
    },
    {
-    "begriff": "Transkription",
-    "erklaerung": "Gesprochene Sprache wird automatisch in Text umgewandelt (Speech-to-Text). Die Wortfehlerrate zeigt, wie viele Wörter falsch erkannt werden.",
-    "beispiel": "Die Sprachnotiz aus der Werkstatt zum Service-Fall wird automatisch als Text ins Ticket übernommen."
-   },
-   {
-    "begriff": "Generative Oberfläche",
-    "erklaerung": "Statt nur Text zu schreiben, baut die KI passende Bedienelemente wie Formulare, Auswahllisten oder Knöpfe direkt in den Chat.",
-    "beispiel": "Der Shop-Chatbot zeigt bei „Welches E-Bike passt zu mir?“ ein kleines Formular mit Körpergröße, Strecke und Budget."
+    "begriff": "Persistenter Modus",
+    "erklaerung": "Ein Arbeitsmodus, in dem eine KI eine große Aufgabe über Stunden selbstständig weiterbearbeitet. Du gibst das Ziel vor und prüfst am Ende das Ergebnis.",
+    "beispiel": "Die KI ordnet über Nacht alle E-Bike-Produkttexte nach einem neuen Aufbau und liefert morgens eine Liste zur Freigabe."
    }
   ],
   "modelle": [
    {
-    "name": "Gemini Transcribe 1",
-    "anbieter": "Google",
-    "wofuer": "Audio und Gespräche genau und günstig in Text umwandeln, auch live.",
+    "name": "GPT-6.3 Astra",
+    "anbieter": "OpenAI",
+    "wofuer": "Neues Spitzenmodell, das Ton und Video direkt versteht und im Persistent-Modus lange selbst arbeiten kann.",
     "quelle": {
-     "titel": "Gemini Transcribe 1 und Transcribe Live 1: Google macht seine Spracherkennungs-Modelle besser und günstiger",
-     "anbieter": "The Decoder",
-     "datum": "2026-12-10",
-     "url": "https://the-decoder.de/gemini-transcribe-1-und-transcribe-live-1-google-macht-seine-spracherkennungs-modelle-besser-und-guenstiger/",
-     "text": "Google veröffentlicht Gemini Transcribe 1 und Gemini Transcribe Live 1, zwei Text-zu-Sprache-Modelle, die genauer, schneller und bis zu 36 Prozent günstiger sind als die Vorgänger. Im Streaming-Ranking von Artificial Analysis erreicht die Live-Variante Platz drei, die Wortfehlerrate sinkt auf 2,58 Prozent. Der Artikel Gemini Transcribe 1 und Transcribe Live 1: Google macht seine Spracherkennungs-Modelle besser und …"
+     "titel": "Wir stellen vor: GPT-6.3 Astra",
+     "anbieter": "OpenAI",
+     "datum": "2026-12-11",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+     "text": "3 Astra, unser neues Flaggschiffmodell für deine härteste Arbeit."
     }
    },
    {
-    "name": "Flung 8B",
-    "anbieter": "Black Forest Labs",
-    "wofuer": "Forschungsmodell, das Text wie ein Bildgenerator aus Rauschen erzeugt.",
+    "name": "Midjourney V9",
+    "anbieter": "Midjourney",
+    "wofuer": "Bildgenerator mit besserer Schrift im Bild, Thinking-Modus, 4K-Upscaler und Live-Vorschau.",
     "quelle": {
-     "titel": "Black Forest Labs überträgt sein Flux-Verfahren auf Text und zeigt erstes Sprachmodell",
+     "titel": "KI-Bildgenerator Midjourney meldet sich mit großem V9-Update zurück",
      "anbieter": "The Decoder",
-     "datum": "2026-12-10",
-     "url": "https://the-decoder.de/black-forest-labs-uebertraegt-sein-flux-verfahren-auf-text-und-zeigt-erstes-sprachmodell/",
-     "text": "Black Forest Labs veröffentlicht mit Flung 8B sein erstes Sprachmodell, aufgebaut wie ein Bildgenerator, der Text aus Rauschen formt, statt Wort für Wort zu schreiben. Das Freiburger Unternehmen erzeugt bis zu 6,5 Token pro Durchlauf und verliert dabei weniger Qualität als vergleichbare Diffusionsmodelle. Langfristig soll der Ansatz Text und Bild in einem Modell vereinen."
+     "datum": "2026-12-11",
+     "url": "https://the-decoder.de/ki-bildgenerator-midjourney-meldet-sich-mit-grossem-v9-update-zurueck/",
+     "text": "Midjourney stellt alle Nutzer auf das neue Bildmodell V9 um: Es verarbeitet längere Prompts, erzeugt Typografie und Diagramme und bringt einen Thinking-Modus für komplexe Aufgaben. Ein neuer 4K-Upscaler und ein Bearbeitungsmodell für konsistente Gesichter ergänzen das Update. Parallel startet eine überarbeitete Weboberfläche mit Live-Vorschau."
+    }
+   },
+   {
+    "name": "Qwen-SVG",
+    "anbieter": "Alibaba",
+    "wofuer": "Erzeugt Bilder, Animationen und Ton als bearbeitbaren Code, jedes Element bleibt änderbar.",
+    "quelle": {
+     "titel": "Qwen-SVG: Alibaba erzeugt Bilder, Animationen, Text und Ton als reinen Code und sieht darin ein neues Paradigma",
+     "anbieter": "The Decoder",
+     "datum": "2026-12-11",
+     "url": "https://the-decoder.de/qwen-svg-erzeugt-bilder-animationen-text-und-ton-als-reinen-code/",
+     "text": "Alibabas Qwen-Team stellt Qwen-SVG vor, ein KI-Modell, das komplette Zeichentrickszenen mit Bild, Animation, Untertiteln und Ton als reinen Code erzeugt. Statt auf interne Zahlenrepräsentationen setzt es auf SVG und ein eigenes Audioformat namens CodeAudio: jedes Element bleibt editierbar. Benchmarks oder Modelldetails liefert das Team bisher nicht."
     }
    }
   ],
   "linkedin": [
    {
-    "titel": "Der beste Büro-Agent kommt nicht nach Europa",
-    "hook": "Anthropic startet seinen Büro-Agenten in über 150 Ländern. Deutschland ist nicht dabei.",
+    "titel": "Wenn KI Produktvideos versteht",
+    "hook": "KI liest jetzt nicht mehr nur Texte. Sie schaut sich Videos an. Was heißt das für Produktvideos im Shop?",
+    "winkel": "Frage ans Netzwerk",
+    "quelle": {
+     "titel": "OpenAI startet GPT-6.3 Astra mit stärkeren Multimedia-Fähigkeiten",
+     "anbieter": "The Decoder",
+     "datum": "2026-12-11",
+     "url": "https://the-decoder.de/openai-startet-gpt-6-3-astra-mit-staerkeren-multimedia-faehigkeiten/",
+     "text": "3 Astra nicht mal einen Monat nach dem Vorgänger das nächste Modell-Update. Es verarbeitet Ton und Video direkt, ohne Umweg über Transkripte, und kann im neuen persistenten Modus über einen Tag selbstständig arbeiten. 2 in der Gesamtbewertung zurück."
+    },
+    "meinungen": [
+     "Ich finde das großartig, weil endlich auch unsere Videos durchsuchbar und auswertbar werden.",
+     "Ich teste das mit einem einzigen Produktvideo, bevor ich irgendetwas umstelle.",
+     "Ich glaube, die meisten Händler haben gar nicht genug gute Videos, damit das etwas bringt."
+    ]
+   },
+   {
+    "titel": "Kaufen im Chat statt im Shop",
+    "hook": "ChatGPT verkauft jetzt Tassen und Shirts mit deinen KI-Bildern. Der Chat wird zum Shop.",
     "winkel": "These",
     "quelle": {
-     "titel": "Claude Duet startet offiziell: Anthropics neuer Arbeitsagent soll E-Mails, Kalender und Chats eigenständig im Blick behalten",
+     "titel": "Kaufen Sie Designs und Waren von ChatGPT Images",
+     "anbieter": "OpenAI",
+     "datum": "2026-12-10",
+     "url": "https://openai.com/products/release-notes#CL-20261210-CHAT-657",
+     "text": "Jetzt können Sie individuelle Geschenke mit Designs bestellen, die Sie mit ChatGPT-Bildern erstellt haben. Tippen Sie auf Mobilgeräten auf die Einkaufstasche in der unteren linken Ecke des von ChatGPT erstellten Bildes. Bewegen Sie im Web den Mauszeiger über das Bild und klicken Sie auf „Shop“."
+    },
+    "meinungen": [
+     "Ich finde es konsequent, dass Kaufen dort passiert, wo Menschen ohnehin Fragen stellen.",
+     "Ich schaue mir genau an, wie Produkte in KI-Assistenten auftauchen, und pflege unsere Daten danach.",
+     "Ich sehe die Gefahr, dass Plattformen am Ende selbst zum größten Händler werden."
+    ]
+   },
+   {
+    "titel": "Wie viel Strom kostet eine KI-Anfrage?",
+    "hook": "0,33 Wattstunden pro ChatGPT-Anfrage. Klingt wenig. Ist es auch, bis man genauer hinschaut.",
+    "winkel": "Kritisch hinterfragen",
+    "quelle": {
+     "titel": "OpenAI veröffentlicht erstmals Verbrauchsdaten: Intensivnutzer treiben den Ressourcenbedarf von ChatGPT massiv nach oben",
      "anbieter": "The Decoder",
-     "datum": "2026-12-10",
-     "url": "https://the-decoder.de/claude-duet-startet-offiziell-anthropics-neuer-arbeitsagent-soll-e-mails-kalender-und-chats-eigenstaendig-im-blick-behalten/",
-     "text": "Anthropic hebt die Warteliste für seinen proaktiven KI-Arbeitsagenten Claude Duet auf und startet in mehr als 150 Ländern. 000 Schnittstellen zu. Nutzer im Europäischen Wirtschaftsraum, in Großbritannien und der Schweiz gehen allerdings vorerst leer aus."
+     "datum": "2026-12-11",
+     "url": "https://the-decoder.de/openai-veroeffentlicht-erstmals-verbrauchsdaten-intensivnutzer-treiben-den-ressourcenbedarf-von-chatgpt-massiv-nach-oben/",
+     "text": "OpenAI legt erstmals detaillierte Verbrauchsdaten für ChatGPT- und Codex-Anfragen offen und zeigt dabei eine extreme Kluft: Während eine typische Anfrage 0,33 Wattstunden Strom verbraucht, treiben die zehn Prozent rechenintensivsten Anfragen den Durchschnitt auf 2,9 Wattstunden. Absolute Konzerndaten, API-Verkehr und Vortraining fehlen in der Bilanz weiterhin. Der Artikel OpenAI veröffentlicht ers"
     },
     "meinungen": [
-     "Ich finde es richtig, dass Anbieter in Europa erst die Regeln klären, bevor ein Agent mein Postfach liest.",
-     "Ich nutze die Zeit und kläre schon jetzt, welche Mails eine KI bei uns überhaupt sehen darf.",
-     "Ich ärgere mich, dass europäische Firmen bei Agenten wieder Monate hinterherhinken."
-    ]
-   },
-   {
-    "titel": "Produktdaten werden Pflicht, nicht Kür",
-    "hook": "Die EU will, dass Marktplätze Produkte vor dem Verkauf prüfen. Wer schlechte Daten hat, fliegt raus.",
-    "winkel": "Praxis",
-    "quelle": {
-     "titel": "European Product Act: Marktplätze sollen Produkte vor dem Verkauf prüfen",
-     "anbieter": "EU-Kommission",
-     "datum": "2026-12-10",
-     "url": "https://euperspectives.eu/2026/12/eu-product-act-online-marketplaces-digital-checks-product-safety/",
-     "text": "Die EU-Kommission hat den European Product Act vorgeschlagen. Er bündelt die Regeln aus neun Produktgesetzen. Online-Marktplätze sollen vor dem Einstellen prüfen, ob ein Produkt einen digitalen Produktpass beziehungsweise einen Verantwortlichkeitsnachweis hat, und Angebote mit ungültigem Pass entfernen. Jedes in der EU verkaufte Produkt braucht einen Verantwortlichen mit Sitz in der EU."
-    },
-    "meinungen": [
-     "Ich finde das gut: Saubere Produktdaten schützen ehrliche Händler vor Billig-Konkurrenz.",
-     "Ich sehe es pragmatisch: Wir prüfen unseren Artikelstamm jetzt, dann sind wir vorbereitet.",
-     "Ich fürchte noch mehr Bürokratie für kleine Händler, die eh schon viel pflegen."
-    ]
-   },
-   {
-    "titel": "KI im Video-Editor kostet jetzt extra",
-    "hook": "Meta verlangt jetzt Geld für mehr KI in Edits. Die Gratisphase für Creator-Tools geht zu Ende.",
-    "winkel": "Frage",
-    "quelle": {
-     "titel": "Edits Plus: Meta startet Bezahlabo für seine Videobearbeitungs-App",
-     "anbieter": "t3n",
-     "datum": "2026-12-10",
-     "url": "https://t3n.de/news/edits-plus-meta-bezahlabo-1778135",
-     "text": "Meta hat den Start des im September 2026 angekündigten Bezahlabos für seine Videobearbeitungs-App Edits bekannt gegeben. Edits Plus soll 4,99 US-Dollar kosten und Nutzer:innen mehr Speicher sowie höhere KI-Nutzungslimits bieten."
-    },
-    "meinungen": [
-     "Ich finde es fair, gute Werkzeuge kosten Geld.",
-     "Ich teste erst, ob die Gratis-Limits für unsere Reels reichen.",
-     "Ich sehe das kritisch: Erst abhängig machen, dann kassieren."
+     "Ich finde es gut, dass OpenAI endlich echte Zahlen nennt.",
+     "Ich nutze für einfache Aufgaben bewusst kleinere Modelle, das spart Geld und Strom.",
+     "Ich halte die Zahlen für unvollständig, solange Training und API-Verkehr fehlen."
     ]
    }
   ]

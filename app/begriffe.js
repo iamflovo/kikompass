@@ -465,7 +465,17 @@ const begriffe = [
    erklaerung:'Gesprochene Sprache wird automatisch in Text umgewandelt. Die Wortfehlerrate zeigt, wie viele Wörter falsch erkannt werden, gute Modelle liegen bei 2 bis 3 Prozent. Viele Modelle lassen sich mit eigenen Fachbegriffen füttern, damit sie Markennamen richtig schreiben.',
    beispiel:'Ihr dreht ein Reel zum neuen Lastenrad. Die KI schreibt die Untertitel automatisch, vorher gebt ihr Begriffe wie Mittelmotor, Nabenschaltung und den Modellnamen mit, damit sie korrekt erscheinen.',
    prompt:'Hier ist die automatische Transkription eines Produktvideos über ein E-Bike: [Text einfügen]. Korrigiere Fachbegriffe aus dem Fahrradbereich und Modellnamen, kürze die Sätze auf maximal 42 Zeichen pro Untertitelzeile und markiere Stellen, bei denen du unsicher bist. Keine Inhalte hinzuerfinden.',
-   verwandt:['Social Media','Content Credentials']}
+   verwandt:['Social Media','Content Credentials']},
+  {name:'Multimodale KI', alias:'Natives Audio- und Video-Verständnis', bereich:'KI & Automatisierung',
+   erklaerung:'Eine KI, die nicht nur Text versteht, sondern auch Bilder, Ton und Video direkt verarbeitet. Neue Modelle wie GPT-6.3 Astra schauen sich ein Video selbst an, statt nur ein Transkript zu lesen, und erkennen so auch, was gezeigt und nicht nur gesagt wird.',
+   beispiel:'Ihr ladet ein Werkstattvideo zum Akkutausch hoch. Die KI fasst die Schritte zusammen, merkt, dass das Abklemmen des Ladegeräts nur gezeigt, aber nicht erklärt wird, und schlägt dafür einen Hinweis für die Anleitung vor.',
+   prompt:'Hier ist ein Produktvideo zu unserem E-Bike [Modell]. Fasse in 5 Punkten zusammen, was gezeigt wird, nenne 3 Kundenfragen, die das Video nicht beantwortet, und schlage eine Bildunterschrift für Instagram mit höchstens 150 Zeichen vor. Erfinde keine technischen Daten, markiere Unsicheres.',
+   verwandt:['Transkription','Social Media','KI-Agent']},
+  {name:'Persistenter Modus', alias:'Persistent Mode, Langzeit-Agent', bereich:'KI & Automatisierung',
+   erklaerung:'Ein Arbeitsmodus, in dem eine KI eine große Aufgabe über viele Stunden selbstständig weiterbearbeitet, statt nach einer Antwort aufzuhören. Du gibst Ziel und Regeln vor und prüfst am Ende das Ergebnis. OpenAI bietet so einen Modus für GPT-6.3 Astra in Codex und der API an.',
+   beispiel:'Die KI vereinheitlicht über Nacht alle Produkttexte der E-Bike-Kategorie nach eurem neuen Aufbau und legt morgens eine Liste mit Änderungen zur Freigabe vor, statt sie direkt im Shop zu veröffentlichen.',
+   prompt:'Du arbeitest als Langzeit-Agent an unseren Produkttexten. Ziel: [z. B. alle E-Bike-Texte nach Aufbau Nutzen – Technik – Service umschreiben]. Regeln: keine technischen Daten erfinden, Preise nicht ändern, nichts veröffentlichen, nur Vorschläge in eine Tabelle schreiben (alter Text, neuer Text, Grund). Melde dich, wenn Angaben fehlen.',
+   verwandt:['KI-Agent','Proaktiver Agent','Prompt']}
 ];
 
 // Mehr Möglichkeiten und zusätzliche Prompts für Begriffe, die im Betrieb besonders oft vorkommen.
