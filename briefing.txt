@@ -1,0 +1,33 @@
+Dein Ka I-Briefing vom Samstag, 12. Dezember.
+Der Kompass zeigt diese Woche auf Modelle und Chips. Modelle übernehmen die Führung: GPT-6.3 Astra und Midjourney V9 setzen neue Maßstäbe bei Video und Bild, Agenten und Regeln bleiben stark.
+OpenAI legt mit GPT-6.3 Astra nach 24 Tagen ein neues Spitzenmodell vor, das Ton und Video direkt versteht, Midjourney zieht mit V9 nach, und Ka I-Verbrauch und Ka I-Sicherheit rücken stärker in den Fokus.
+Modelle und Updates.
+OpenAI stellt am 11.12. GPT-6.3 Astra vor: Es versteht laut OpenAI und The Verge erstmals Ton und Video direkt, laut VentureBeat bleibt der API-Preis bei 8 und 40 Dollar je Million Tokens.
+Midjourney stellt laut The Decoder alle Nutzer auf V9 um, mit besserer Schrift im Bild, Thinking-Modus, 4K-Upscaler und Live-Vorschau.
+Alibabas Qwen-Team zeigt Qwen-SVG, das Bilder, Animationen und Ton als bearbeitbaren Code erzeugt, Benchmarks fehlen laut The Decoder noch.
+Handel und Marketing.
+In ChatGPT lassen sich laut OpenAI-Versionshinweisen vom 10.12. selbst erstellte Bilder direkt als Geschenkartikel bestellen.
+heise testet Nano Banana 3: Einzelne Bildteile ändern klappt gut, bei Auflösung und Gesichtern gibt es Schwächen.
+Meta startet laut t3n das Abo Edits Plus für 4,99 US-Dollar mit höheren Ka I-Limits im Video-Editor.
+Agenten und Werkzeuge.
+Anthropic startet Claude Duet am 10.12. in über 150 Ländern, laut The Decoder aber vorerst nicht im EWR.
+GPT-6.3 Astra kann laut VentureBeat im neuen Persistent-Modus in Codex und der API teils über 24 Stunden selbstständig arbeiten.
+Proton bringt laut heise den quelloffenen Programmieragenten Lumo Code und eine Lumo API.
+Recht und Sicherheit.
+Die EU-Kommission schlägt am 10.12. den European Product Act vor, Marktplätze sollen Produkte vor dem Verkauf digital prüfen.
+Anthropic sieht laut The Decoder wegen des internen Model 7 seine Warnschwelle für automatisierte Ka I-Forschung überschritten.
+Zwei US-Abgeordnete wollen laut Golem offene Ka I-Modelle aus China wie Qwen nur noch gegen Registrierung zulassen.
+Strom und Infrastruktur.
+OpenAI nennt laut The Decoder erstmals Verbrauchsdaten: 0,33 Wattstunden für eine typische Anfrage, im Schnitt 2,9 wegen sehr aufwendiger Anfragen.
+Rechenzentren könnten den Strombedarf in Texas laut heise bis 2032 verdreifachen.
+Google DeepMind zeigt mit CANOS Werkzeuge, die Engpässe im Stromnetz in Millisekunden lösen sollen.
+Heiß gerade.
+GPT-6.3 Astra: OpenAI-Modell versteht Ton und Video direkt. Produktvideos, Reels und Schulungsvideos lassen sich direkt auswerten, ohne Umweg über Transkripte.
+Midjourney V9: bessere Schrift, Thinking-Modus und 4K. Lesbare Schrift im Bild macht Kampagnenmotive und Banner deutlich brauchbarer.
+ChatGPT verkauft Produkte mit eigenen Ka I-Bildern. Kaufen direkt im Ka I-Chat wird normaler, ein Signal für Shopping in Ka I-Assistenten.
+Claude Duet startet, aber nicht in Deutschland. Zeigt, wohin Büro-Agenten gehen, ist in Deutschland aber vorerst nicht nutzbar.
+Was als Nächstes kommt.
+Dezember: Prognosemärkte: neue Modelle von Meta und Google.
+Januar: Anthropic: nächstes Großmodell frühestens ab Januar im Training.
+Für dich: Für den Onlineshop wird Video zum Thema: Modelle wie GPT-6.3 Astra können Produkt- und Werkstattvideos direkt auswerten, Midjourney V9 und Nano Banana 3 liefern bessere Kampagnenbilder. Diese Woche lohnt ein kleiner Test mit einem eigenen Produktvideo, und für Routineaufgaben bleiben kleinere, günstigere Modelle die bessere Wahl.
+Das war dein Briefing. Bis morgen!
