@@ -1,12 +1,12 @@
 {
- "erstellt": "2026-12-12T06:52:52.000Z",
+ "erstellt": "2026-12-13T06:58:28.000Z",
  "termine": [
   {
-   "datum": "2026-12",
-   "titel": "Prognosemärkte: neue Modelle von Meta und Google",
-   "text": "Ein Prognosemarkt sah für Gemini „Krypton“ etwa den 13.12. und für Meta „Muse Spark“ etwa den 15.12. als wahrscheinlichste Termine. OpenAI hat inzwischen GPT-6.3 Astra gebracht. Das sind Markteinschätzungen, keine Ankündigungen der Hersteller.",
-   "art": "Gerücht",
-   "url": "https://releaseoracle.xyz/"
+   "datum": "2026-12-21",
+   "titel": "Anthropic kommt in den Nasdaq-100",
+   "text": "Laut Nasdaq-Mitteilung vom 3.12. wird Anthropic vor Börsenöffnung am 21. Dezember in den Nasdaq-100 aufgenommen. Indexfonds müssen dann Anteile kaufen.",
+   "art": "Event",
+   "url": "https://finviz.com/news/430081/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution"
   },
   {
    "datum": "2027-01",

@@ -475,7 +475,17 @@ const begriffe = [
    erklaerung:'Ein Arbeitsmodus, in dem eine KI eine große Aufgabe über viele Stunden selbstständig weiterbearbeitet, statt nach einer Antwort aufzuhören. Du gibst Ziel und Regeln vor und prüfst am Ende das Ergebnis. OpenAI bietet so einen Modus für GPT-6.3 Astra in Codex und der API an.',
    beispiel:'Die KI vereinheitlicht über Nacht alle Produkttexte der E-Bike-Kategorie nach eurem neuen Aufbau und legt morgens eine Liste mit Änderungen zur Freigabe vor, statt sie direkt im Shop zu veröffentlichen.',
    prompt:'Du arbeitest als Langzeit-Agent an unseren Produkttexten. Ziel: [z. B. alle E-Bike-Texte nach Aufbau Nutzen – Technik – Service umschreiben]. Regeln: keine technischen Daten erfinden, Preise nicht ändern, nichts veröffentlichen, nur Vorschläge in eine Tabelle schreiben (alter Text, neuer Text, Grund). Melde dich, wenn Angaben fehlen.',
-   verwandt:['KI-Agent','Proaktiver Agent','Prompt']}
+   verwandt:['KI-Agent','Proaktiver Agent','Prompt']},
+  {name:'Human Handoff', alias:'Übergabe an Menschen', bereich:'KI & Automatisierung',
+   erklaerung:'Ein KI-Agent oder Chatbot gibt ein Gespräch bewusst an einen Menschen ab, etwa bei Beschwerden, Reklamationen oder wenn er unsicher ist. Gute Agenten erkennen solche Fälle selbst und übergeben den bisherigen Verlauf gleich mit. Amazon SES bietet das zum Beispiel für KI-Antworten auf E-Mails an.',
+   beispiel:'Der Mail-Agent beantwortet die Frage nach dem Liefertermin für ein bestelltes E-Bike selbst, leitet aber die Reklamation eines knackenden Tretlagers sofort mit dem ganzen Verlauf an die Werkstattleitung weiter.',
+   prompt:'Du bist der E-Mail-Assistent eines Fahrrad- und E-Bike-Händlers mit Werkstatt. Beantworte nur diese Anfragen selbst: [z. B. Lieferstatus, Öffnungszeiten, freie Werkstatttermine]. Bei Reklamationen, Unfällen, Preisverhandlungen, verärgerten Kunden oder wenn du unsicher bist, antworte nicht, sondern schreibe „ÜBERGABE“ und fasse den Fall in zwei Sätzen für einen Mitarbeiter zusammen. Erfinde keine Termine oder Preise.',
+   verwandt:['KI-Agent','Chatbot','Proaktiver Agent']},
+  {name:'Kosten pro Aufgabe', alias:'Cost per Task', bereich:'KI & Automatisierung',
+   erklaerung:'Was es insgesamt kostet, bis eine KI eine Aufgabe wirklich erledigt hat, statt nur der Preis je Million Tokens. Ein teureres Modell kann günstiger sein, wenn es weniger Anläufe, Korrekturen und Rechenschritte braucht. OpenAI wirbt bei GPT-6.3 Astra genau mit dieser Kennzahl, laut heise relativieren externe Zahlen den Vorteil.',
+   beispiel:'Für 100 E-Bike-Produkttexte vergleichst du zwei Modelle: Das günstige braucht pro Text drei Anläufe und viel Nacharbeit, das teurere liefert meist im ersten Versuch. Am Ende ist das teurere Modell pro fertigem Text billiger.',
+   prompt:'Hilf mir, zwei KI-Modelle für eine Aufgabe zu vergleichen: [Aufgabe, z. B. 100 Produkttexte für E-Bikes]. Ich gebe dir pro Modell: Preis je Million Eingabe- und Ausgabe-Tokens, durchschnittliche Länge von Prompt und Antwort, Zahl der Anläufe bis zum brauchbaren Ergebnis und Minuten Nacharbeit (Stundensatz [X] Euro). Rechne die Gesamtkosten pro fertigem Text aus und zeig den Rechenweg als Tabelle.',
+   verwandt:['Token','Prompt','KI-Agent']}
 ];
 
 // Mehr Möglichkeiten und zusätzliche Prompts für Begriffe, die im Betrieb besonders oft vorkommen.

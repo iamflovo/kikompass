@@ -171,6 +171,11 @@ const THEMEN = [
     'Der Satz „Ich wollte nur mal nachhaken“ hat mir noch nie einen Abschluss gebracht.',
     ['Mein Zeitpunkt: {zeitpunkt}', 'Mein Inhalt: {inhalt}', 'Nachfassen funktioniert für mich nur, wenn die Nachricht dem Kunden etwas bringt.'],
     'Wie fasst du nach?', ['Vertrieb', 'FollowUp', 'Kundenbeziehung']),
+  T('kiv-postfach', 'ki-vertrieb', 'KI im Kundenpostfach: was darf sie allein?', 'Welche Kundenmails eine KI selbst beantworten darf und welche nie.', 'these', ['frage', 'liste'],
+    [['allein', 'Was darf die KI allein beantworten?', 'z. B. Lieferstatus, Öffnungszeiten, freie Werkstatttermine'], ['nie', 'Was nie?', 'z. B. Reklamationen, Unfälle, verärgerte Stammkunden']],
+    'KI-Agenten beantworten jetzt E-Mails. Bei manchen Mails würde ich das nie zulassen.',
+    ['Das darf die KI bei uns allein: {allein}', 'Das bleibt immer bei einem Menschen: {nie}', 'Für mich zählt: Die KI muss merken, wann sie abgeben muss. Sonst kostet sie mehr Vertrauen, als sie Zeit spart.'],
+    'Welche Kundenmail würdest du nie einer KI überlassen?', ['KI', 'Kundenservice', 'Automatisierung']),
 
   // E-Commerce & Daten
   T('ecom-produktdaten', 'ecom', 'Produktdaten sind das neue Schaufenster', 'Warum Datenqualität Vertrieb ist.', 'these', ['liste', 'vorher'],

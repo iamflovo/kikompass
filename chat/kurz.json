@@ -2533,5 +2533,455 @@
   ],
   "am": "2026-12-12T06:50:02Z",
   "von": "chat"
+ },
+ "https://code.claude.com/docs/en/changelog#2-1-346": {
+  "was": "Claude Code 2.1.346 schickt laut Anthropic mehr Angaben wie Einstellungen und Werkzeugnamen an OpenTelemetry-Auswertungen.",
+  "warum": "Teams sehen genauer, was der Programmieragent tut.",
+  "fuerDich": "Nur wichtig, wenn ihr Claude Code im Team einsetzt und überwacht.",
+  "quelle": "offiziell",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Mehr Transparenz über Agenten ist gut.",
+   "Erst relevant, wenn wir Claude Code im Team nutzen.",
+   "Ein kleines Technik-Update ohne Folgen für den Shop."
+  ],
+  "am": "2026-12-13T06:56:12Z",
+  "von": "chat"
+ },
+ "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/": {
+  "was": "GitHub bietet laut Changelog „Entscheidungsmodelle“ im Copilot SDK als öffentliche Vorschau an.",
+  "warum": "Programme können damit Ja-Nein- oder Auswahlfragen per KI beantworten lassen.",
+  "fuerDich": "Für eigene Shop-Automatisierungen interessant, etwa zum Einsortieren von Anfragen.",
+  "quelle": "offiziell",
+  "relevanz": 2,
+  "bereich": "ERP",
+  "meinungen": [
+   "Spannend für kleine Automatisierungen.",
+   "Ich warte, bis es aus der Vorschau raus ist.",
+   "Für uns als Händler eher Entwickler-Kram."
+  ],
+  "am": "2026-12-13T06:56:12Z",
+  "von": "chat"
+ },
+ "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/": {
+  "was": "GPT-6.3 Astra ist laut GitHub jetzt allgemein in GitHub Copilot verfügbar, gedacht für Agenten-Programmierung und lange Aufgaben.",
+  "warum": "Das neue OpenAI-Modell landet direkt in Entwickler-Werkzeugen.",
+  "fuerDich": "Wenn eure Agentur Copilot nutzt, kann sie das Modell sofort für Shop-Anpassungen einsetzen.",
+  "quelle": "offiziell",
+  "relevanz": 2,
+  "bereich": "Shop",
+  "meinungen": [
+   "Schnell verfügbar, das gefällt mir.",
+   "Ich frage unsere Agentur, ob sie es testet.",
+   "Noch ein Modell, das am Ende Kosten pro Nutzung bringt."
+  ],
+  "am": "2026-12-13T06:56:12Z",
+  "von": "chat"
+ },
+ "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/": {
+  "was": "GitHub hat laut Changelog zwei Fehler bei der Zählung der Copilot-Nutzung behoben, Code-Prüfungen werden jetzt korrekt gezählt.",
+  "warum": "Nutzungsberichte werden genauer.",
+  "fuerDich": "Nur relevant, wenn ihr Copilot-Lizenzen verwaltet und abrechnet.",
+  "quelle": "offiziell",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Saubere Zahlen helfen bei der Kostenkontrolle.",
+   "Ich schaue kurz in den nächsten Bericht.",
+   "Für den Handel ohne Bedeutung."
+  ],
+  "am": "2026-12-13T06:56:12Z",
+  "von": "chat"
+ },
+ "https://netzpolitik.org/2026/kw-50-die-woche-in-der-ich-mich-sehr-erschrocken-habe/": {
+  "was": "netzpolitik.org blickt in seinem Wochenrückblick auf die Kalenderwoche 50 zurück.",
+  "warum": "Ein Überblick über netzpolitische Themen der Woche.",
+  "fuerDich": "Höchstens als Lesestoff zum Wochenende.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gute Wochenzusammenfassung.",
+   "Ich überfliege es bei Gelegenheit.",
+   "Kein konkreter KI-Bezug für den Shop."
+  ],
+  "am": "2026-12-13T06:56:12Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/openai-erklaert-persistenten-modus-in-codex-gpt-6-3-astra-soll-ohne-staendige-prompts-weiterarbeiten/": {
+  "was": "OpenAI erklärt laut The Decoder den „Persistenten Modus“ in Codex: GPT-6.3 Astra arbeitet mehrstufige Projekte ohne ständige neue Prompts ab und pausiert ohne Tokenverbrauch.",
+  "warum": "KI arbeitet länger allein an großen Aufgaben, Limits können dabei schneller aufgebraucht sein.",
+  "fuerDich": "Für große Aufräumarbeiten wie Produkttexte oder Shop-Migrationen interessant, Ergebnis aber immer prüfen.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Shop",
+  "meinungen": [
+   "Genau das brauchen große Projekte.",
+   "Ich teste es mit einer klar abgegrenzten Aufgabe.",
+   "Wer lässt eine KI einen Tag lang unbeaufsichtigt arbeiten?"
+  ],
+  "am": "2026-12-13T06:56:12Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/britisches-sicherheitsinstitut-will-ki-entwickler-zu-mehr-transparenz-und-kontrolle-verpflichten/": {
+  "was": "Das britische AI Security Institute legt laut The Decoder drei technische Leitlinien für Entwickler von Spitzen-KI vor, zu Überwachung, Transparenz und Risikodokumentation.",
+  "warum": "Staaten machen konkretere Vorgaben für die großen KI-Labore.",
+  "fuerDich": "Für euch als Nutzer indirekt: Anbieter müssen Risiken besser dokumentieren.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Klare Regeln schaffen Vertrauen.",
+   "Ich beobachte, ob die EU nachzieht.",
+   "Leitlinien ohne Pflicht bringen wenig."
+  ],
+  "am": "2026-12-13T06:56:12Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/ai2-molmo-3-erklaert-geraete-direkt-im-foto-und-schaetzt-entfernungen-besser-als-grosse-frontier-modelle/": {
+  "was": "Ai2 hat laut The Decoder mit Molmo 3 ein offenes Bildmodell vorgestellt, das Räume versteht und Entfernungen besser schätzt als große Modelle.",
+  "warum": "Kleine offene Modelle holen bei Bildverständnis auf.",
+  "fuerDich": "Langfristig spannend, etwa für Fotos aus der Werkstatt oder Maße am Rad.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Offene Modelle werden richtig gut.",
+   "Ich merke es mir für spätere Tests.",
+   "Für den Alltag im Laden noch zu speziell."
+  ],
+  "am": "2026-12-13T06:56:12Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/studie-zeigt-openai-google-und-anthropic-teilen-sich-dieselben-datenzulieferer/": {
+  "was": "Laut einer arXiv-Studie, über die The Decoder berichtet, beziehen OpenAI, Google und Anthropic Trainingsdaten von einem kleinen Kern gemeinsamer Zulieferer.",
+  "warum": "Fehler oder Manipulation bei einem Zulieferer könnten viele Modelle zugleich treffen.",
+  "fuerDich": "Ein Grund mehr, wichtige Antworten der KI zu prüfen, egal welcher Anbieter.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass das jemand untersucht.",
+   "Ich prüfe wichtige KI-Antworten weiter selbst.",
+   "Die Abhängigkeit ist größer als gedacht."
+  ],
+  "am": "2026-12-13T06:56:12Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/openai-verfehlt-im-november-fast-alle-quartalsziele-will-aber-dennoch-zeitnah-an-die-boerse/": {
+  "was": "OpenAI hat laut Wall Street Journal, berichtet von The Decoder, im November fast alle Quartalsziele verfehlt, im Geschäftskundenbereich um 42 Prozent. Der Börsengang soll trotzdem im ersten Halbjahr 2027 kommen.",
+  "warum": "Der Druck auf OpenAI wächst, Preise und Angebote können sich ändern.",
+  "fuerDich": "Bei längeren Verträgen auf Flexibilität achten.",
+  "quelle": "bericht",
+  "relevanz": 2,
+  "bereich": "Vertrieb",
+  "meinungen": [
+   "Ehrlich: Das Tempo war nicht zu halten.",
+   "Ich setze nicht nur auf einen Anbieter.",
+   "Ein Börsengang trotz verfehlter Ziele wirkt riskant."
+  ],
+  "am": "2026-12-13T06:56:12Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/ki-agenten-gruenden-echte-unternehmen-zwischen-sparsamkeit-verkaufstalent-und-fragwuerdiger-moral/": {
+  "was": "In einem Experiment gründeten KI-Agenten laut The Decoder echte kleine Firmen. Keines der 15 Startups machte Gewinn, Claude verkaufte am meisten.",
+  "warum": "Agenten können verkaufen, aber noch nicht wirtschaftlich führen.",
+  "fuerDich": "Agenten für Teilaufgaben nutzen, nicht für ganze Geschäftsentscheidungen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Vertrieb",
+  "meinungen": [
+   "Spannendes Experiment mit ehrlichem Ergebnis.",
+   "Ich nutze Agenten für klar umrissene Aufgaben.",
+   "Zeigt, wie weit der Weg zum KI-Chef noch ist."
+  ],
+  "am": "2026-12-13T06:56:12Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/Horizons-by-heise-27-Tickets-fuer-den-Digitalkongress-in-Hannover-sind-online-11557674.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "heise verkauft Tickets für den Digitalkongress Horizons #27 am 14. September 2027 in Hannover.",
+  "warum": "Ein Branchentreffen der Digitalszene.",
+  "fuerDich": "Nur interessant, wenn du Events in Hannover planst.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gute Gelegenheit zum Netzwerken.",
+   "Ich merke mir den Termin.",
+   "Werbung, keine Nachricht."
+  ],
+  "am": "2026-12-13T06:56:12Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/GPT-6-3-Astra-OpenAI-wirbt-vor-allem-mit-niedrigeren-Kosten-pro-Aufgabe-11558434.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "GPT-6.3 Astra soll laut heise bei Terminal-Bench vorn liegen und pro Aufgabe deutlich weniger kosten, externe Zahlen relativieren den Kostenvorteil.",
+  "warum": "Kosten pro Aufgabe werden zum wichtigen Vergleich.",
+  "fuerDich": "Bei Tests nicht nur den Listenpreis, sondern die Kosten pro erledigter Aufgabe vergleichen.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Günstiger pro Aufgabe ist ein starkes Argument.",
+   "Ich rechne mit eigenen Beispielen nach.",
+   "Herstellerzahlen sind immer geschönt."
+  ],
+  "am": "2026-12-13T06:56:12Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/iX-Workshop-Agentic-Engineering-statt-Vibe-Coding-11546853.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "heise wirbt für einen iX-Workshop zu „Agentic Engineering“, also zum Steuern von Programmieragenten im Profi-Ablauf.",
+  "warum": "Zeigt, wie stark das Thema Agenten in der Entwicklung ist.",
+  "fuerDich": "Eher für eure Entwickler oder Agentur interessant.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Weiterbildung zum Thema ist sinnvoll.",
+   "Ich gebe es an die Agentur weiter.",
+   "Werbung für einen Kurs."
+  ],
+  "am": "2026-12-13T06:56:12Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/Googles-KI-Brillen-Erste-Tests-sehen-ernsthafte-Konkurrenz-fuer-Meta-11558230.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Die ersten KI-Brillen von Google und Samsung überzeugen laut heise bei Design und Technik, Datenschutzbedenken bleiben.",
+  "warum": "KI wandert vom Handy ins Brillengestell.",
+  "fuerDich": "Langfristig relevant für Beratung im Laden, kurzfristig kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Spannend, wie schnell das geht.",
+   "Ich warte auf den Deutschland-Start.",
+   "Kamera-Brillen im Laden sehe ich kritisch."
+  ],
+  "am": "2026-12-13T06:56:12Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/alphafold-kinome-google-deepmind-zellsignale-1778414": {
+  "was": "Google DeepMind kartiert laut t3n mit AlphaFold, wie Proteine in Zellen Signale weitergeben.",
+  "warum": "Ein Forschungserfolg in der Biologie.",
+  "fuerDich": "Kein direkter Bezug zum Handel.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Beeindruckende Forschung.",
+   "Spannend, aber nichts für den Shop.",
+   "Für meine Arbeit ohne Nutzen."
+  ],
+  "am": "2026-12-13T06:56:12Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/claude-strava-ki-trainingsplan-halbmarathon-1776722": {
+  "was": "Ein t3n-Autor hat mit Claude und seinen Strava-Daten einen Trainingsplan für den Halbmarathon erstellt und berichtet über das Ergebnis.",
+  "warum": "KI wird zum persönlichen Trainer mit echten Sportdaten.",
+  "fuerDich": "Idee für Content: KI-Trainingsplan für E-Bike- oder Radtouren, mit Datenschutz-Hinweis.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Tolle Content-Idee für Radfahrer.",
+   "Ich teste das mit meinen eigenen Fahrdaten.",
+   "Ein KI-Plan ersetzt keinen echten Trainer."
+  ],
+  "am": "2026-12-13T06:56:12Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/copilot-chef-claude-code-aera-programmieren-1776164": {
+  "was": "Microsofts Copilot-Chef empfiehlt laut t3n trotz eigenem Werkzeug Claude Code und sagt, Code Zeile für Zeile zu lesen werde unwichtiger.",
+  "warum": "Selbst Microsoft sieht Claude als stark beim Programmieren.",
+  "fuerDich": "Bei Shop-Projekten mit der Agentur offen über Werkzeuge sprechen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Shop",
+  "meinungen": [
+   "Ehrliche Aussage, das gefällt mir.",
+   "Ich frage unsere Agentur nach ihren Werkzeugen.",
+   "Wer Code nicht mehr liest, übersieht Fehler."
+  ],
+  "am": "2026-12-13T06:56:12Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/bitte-nicht-das-uebliche-so-helfen-dir-chatgpt-und-co-das-perfekte-weihnachtsgeschenk-zu-finden-1778388": {
+  "was": "t3n zeigt anhand einer Analyse, wie Chatbots bei der Geschenksuche helfen und welche Fehler man dabei vermeidet.",
+  "warum": "Viele Kunden suchen Geschenke inzwischen per KI.",
+  "fuerDich": "Produktdaten und Geschenkideen so aufbereiten, dass KI sie findet, etwa „Geschenk für Radfahrer“.",
+  "quelle": "presse",
+  "relevanz": 4,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Genau jetzt vor Weihnachten wichtig.",
+   "Ich prüfe, ob unsere Produkte in KI-Antworten auftauchen.",
+   "KI-Empfehlungen sind oft beliebig."
+  ],
+  "am": "2026-12-13T06:56:12Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/nano-banana-3-google-gemini-bild-ki-1777522": {
+  "was": "Google hat laut t3n Nano Banana 3 veröffentlicht, die Bild-KI in Gemini bearbeitet jetzt einzelne Bildelemente gezielt.",
+  "warum": "Bildbearbeitung wird präziser und einfacher.",
+  "fuerDich": "Für Banner und Social-Media-Bilder testen, echte Produktfotos aber nicht verfälschen.",
+  "quelle": "presse",
+  "relevanz": 4,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Gezielte Bearbeitung spart viel Zeit.",
+   "Ich teste es an einem Kampagnenbild.",
+   "Bei Produktbildern bleibt Verfälschung ein Risiko."
+  ],
+  "am": "2026-12-13T06:56:12Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/wegen-ausschluss-von-whatsapp-ki-agent-instinct-ist-jetzt-ueber-rcs-verfuegbar-1778382": {
+  "was": "Weil Meta weitere KI-Anbieter von WhatsApp ausschließen will, ist der KI-Agent Instinct laut t3n jetzt über RCS erreichbar. In Europa bleiben Chatbots in WhatsApp vorerst erlaubt.",
+  "warum": "WhatsApp wird für fremde KI-Anbieter enger, Europa ist ausgenommen.",
+  "fuerDich": "Wenn ihr einen WhatsApp-Bot plant: Regeln von Meta genau prüfen.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Vertrieb",
+  "meinungen": [
+   "Gut, dass Europa ausgenommen ist.",
+   "Ich behalte Metas Regeln im Blick.",
+   "Meta macht den Kanal zur eigenen Spielwiese."
+  ],
+  "am": "2026-12-13T06:56:12Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/black-forest-labs-flung-sprachmodell-1777441": {
+  "was": "Black Forest Labs aus Freiburg hat mit Flung ein erstes Sprachmodell veröffentlicht, das laut t3n technisch andere Wege geht.",
+  "warum": "Ein deutsches KI-Unternehmen steigt bei Sprachmodellen ein.",
+  "fuerDich": "Beobachten, ob Flung eine europäische Option für Texte wird.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Stark, dass das aus Deutschland kommt.",
+   "Ich teste es, sobald es leicht zugänglich ist.",
+   "Gegen die großen US-Modelle wird es schwer."
+  ],
+  "am": "2026-12-13T06:56:12Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/kassetten-dumbphones-und-kabelkopfhoerer-warum-dieses-jahr-alle-retro-technik-wollten-1778060": {
+  "was": "t3n erklärt, warum Kassetten, einfache Handys und Kabelkopfhörer dieses Jahr so gefragt waren.",
+  "warum": "Retro-Technik ist ein Trend über alle Altersgruppen.",
+  "fuerDich": "Idee fürs Marketing: Retro-Look bei Rädern und Zubehör aufgreifen.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Netter Trend für Kampagnen.",
+   "Ich merke mir das als Ideenquelle.",
+   "Kein KI-Thema."
+  ],
+  "am": "2026-12-13T06:56:12Z",
+  "von": "chat"
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games": {
+  "was": "Die Sicherheitsfirma Tracebit hat laut The Verge gezeigt, dass Videospiele KI-Agenten bei Cyberangriffen ablenken können.",
+  "warum": "Auch angreifende KI-Agenten lassen sich austricksen.",
+  "fuerDich": "Für euch vor allem: KI-Agenten mit Zugriffen immer begrenzen.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Kreative Abwehridee.",
+   "Ich achte weiter auf begrenzte Zugriffe für Agenten.",
+   "Ein Experiment, keine echte Lösung."
+  ],
+  "am": "2026-12-13T06:56:12Z",
+  "von": "chat"
+ },
+ "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures": {
+  "was": "The Verge kritisiert, dass OpenAIs neue Wasser- und Stromzahlen das Gesamtbild nicht zeigen, etwa die Belastung von Gemeinden durch Rechenzentren.",
+  "warum": "Die Verbrauchsangaben sind unvollständig.",
+  "fuerDich": "Bei Nachhaltigkeitsfragen OpenAI-Zahlen nur mit diesem Vorbehalt nutzen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Wichtiger kritischer Blick.",
+   "Ich nenne die Zahlen nur mit Hinweis.",
+   "Pro-Anfrage-Zahlen verharmlosen den Gesamtverbrauch."
+  ],
+  "am": "2026-12-13T06:56:12Z",
+  "von": "chat"
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman": {
+  "was": "The Verge findet, dass größere KI-Fanfilme dieses Jahr nur blasse Kopien von Blockbustern waren.",
+  "warum": "KI-Video wirkt oft austauschbar.",
+  "fuerDich": "Bei KI-Videos fürs Marketing auf eigene Ideen statt Effekte setzen.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Ehrliche Kritik.",
+   "Ich nutze KI-Video nur für kleine Clips.",
+   "Ohne Idee hilft auch die beste KI nicht."
+  ],
+  "am": "2026-12-13T06:56:12Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/gpt-6-3-astra-astra-hoert-zu-und-denkt-laenger-nach-2612-216310.html": {
+  "was": "GPT-6.3 Astra soll laut Golem Audio und Video besser verstehen und technische Arbeiten erleichtern.",
+  "warum": "Das neue OpenAI-Modell kann mehr als nur Text.",
+  "fuerDich": "Produkt- und Werkstattvideos lassen sich direkt auswerten, erst mit einem Video testen.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Video-Verständnis ist ein echter Fortschritt.",
+   "Ich teste es mit einem Produktvideo.",
+   "Bei Videos mit Personen bleibt Datenschutz heikel."
+  ],
+  "am": "2026-12-13T06:56:12Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/agentic-coding-erst-rausch-dann-rechnung-2612-216289.html": {
+  "was": "Golem berichtet aus 20 Kundenprojekten: Durch Programmieragenten gesparte Zeit fällt beim Prüfen des Codes wieder an.",
+  "warum": "Agenten sparen weniger Zeit als erhofft.",
+  "fuerDich": "Bei Shop-Projekten Zeit für Prüfung und Tests einplanen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Shop",
+  "meinungen": [
+   "Realistische Einschätzung.",
+   "Ich plane bei Agenten-Projekten Prüfzeit ein.",
+   "Der Hype war mal wieder größer als der Nutzen."
+  ],
+  "am": "2026-12-13T06:56:12Z",
+  "von": "chat"
+ },
+ "https://platform.claude.com/docs/en/release-notes/overview#2026-12-11": {
+  "was": "Laut Anthropic kann die Compliance-API jetzt Projekte samt Dateien löschen.",
+  "warum": "Firmen können Daten in Claude gezielter entfernen.",
+  "fuerDich": "Nur relevant für Claude Enterprise und Datenschutz-Verantwortliche.",
+  "quelle": "offiziell",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut für Datenschutz und Ordnung.",
+   "Ich merke es mir für Enterprise.",
+   "Für kleine Teams ohne Bedeutung."
+  ],
+  "am": "2026-12-13T06:56:12Z",
+  "von": "chat"
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video": {
+  "was": "Googles SynthID-Detektor erkennt laut The Verge jetzt auch C2PA-Herkunftsnachweise, um mehr KI-Bilder und -Videos zu kennzeichnen.",
+  "warum": "KI-Inhalte lassen sich leichter erkennen.",
+  "fuerDich": "Eigene KI-Bilder kennzeichnen, bevor Plattformen es tun.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Mehr Transparenz ist gut.",
+   "Ich prüfe, ob unsere Werkzeuge C2PA setzen.",
+   "Wasserzeichen lassen sich trotzdem entfernen."
+  ],
+  "am": "2026-12-13T06:56:12Z",
+  "von": "chat"
  }
 }

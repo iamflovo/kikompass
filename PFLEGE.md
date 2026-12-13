@@ -2,6 +2,15 @@
 
 Neueste Einträge oben. Einträge, die älter als 30 Tage sind, werden zusammengefasst.
 
+## 2026-12-13
+**Geprüft:** Workflow-Läufe (letzte 10 grün), 33 Tests, Build mit Rohdaten vom Zweig `daten` plus chat/, Startseite, alle 10 Radar-Ansichten, alle Bereiche mit Unterseiten (29 Klickziele je Größe), LinkedIn (Post bauen → Thema → Deine Meinung: Haltung gewählt → Mit Flovo-Bot), Begriffe („Handoff“ findet den neuen Begriff), Suche („Amazon SES“: Meldung und Begriff) bei 390 × 844 und 1280 × 800. Keine Seitenfehler, 0 Mutationen in 3 s Ruhe, kein waagrechtes Überlaufen. Einzige Konsolenmeldung: Google Fonts im Test blockiert.
+**Behoben:** nichts nötig.
+**Inhalt:** 30 Kurz-Erklärungen, Briefing neu (8 heiß), 4 ausführliche Erklärungen (Amazon SES Autonomous Replies, Googles KI-Brillen, OpenAI-Verbrauchsdaten, Anthropic Model 7) und Steckbrief Qwen-SVG, 6 Dossiers fortgeführt, Ausblick mit Nasdaq-Aufnahme von Anthropic am 21.12. 2 Meldungen (Amazon SES, Google-KI-Brillen), Begriffe „Human Handoff“ und „Kosten pro Aufgabe“, LinkedIn-Thema „KI im Kundenpostfach“. Artifact: dieselben Einträge per gezielter Ersetzung eingefügt (alle Ankerstellen eindeutig gefunden); Ansicht bei 400 px im Viewer nicht geprüft, Einträge sind identisch mit der App, die `node --check` besteht.
+**Veraltet-Check (Sonntag, nur Vorschläge):** KI-Guide ChatGPT und TIERS nennen noch GPT-6.2 Astra als Spitzenmodell, seit 11.12. ist es GPT-6.3 Astra (Plus, Pro, Business, Edu, Enterprise; Quelle Thurrott/OpenAI). Grok 5 steht als „angekündigt vor Ende 2026“, bis heute nicht veröffentlicht. Gemini: kostenloser Agent „Gemini Tasks“ (außerhalb der EU) fehlt im Guide (googlewatchblog 4.12.).
+**Nicht geprüft:** Quellenseiten von Anthropic und heise (Abruf ohne Freigabe); deshalb für die Diktier-Apps keine ausführliche Erklärung.
+
+**Next Level (vorgeschlagen):** „Veraltet-Ampel“ im KI-Guide: Jede KI-Karte vergleicht ihre Modellnamen automatisch mit den Meldungen im Radar. Taucht dort ein neueres Modell desselben Anbieters auf (z. B. GPT-6.3 Astra, während die Karte GPT-6.2 nennt), zeigt die Karte einen gelben Hinweis „Neueres Modell im Radar“ mit Link zur Meldung, bis der Guide aktualisiert ist.
+
 ## 2026-12-12
 **Geprüft:** Workflow-Läufe (letzte 10 grün), 33 Tests, Build mit Rohdaten vom Zweig `daten` plus chat/, Startseite, alle 10 Radar-Ansichten, alle Bereiche mit Unterseiten (29 Klickziele je Größe), LinkedIn (Post bauen → Deine Meinung → Mit Flovo-Bot), Begriffe („Persistent“ findet den neuen Begriff), Suche („Astra“, 11 Treffer) bei 390 × 844 und 1280 × 800. Keine Seitenfehler, keine Mutationen in 3 s Ruhe, kein waagrechtes Überlaufen. Einzige Konsolenmeldung: Google Fonts im Test blockiert.
 **Behoben:** nichts nötig.

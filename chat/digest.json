@@ -1,73 +1,109 @@
 {
- "erstellt": "2026-12-12T06:51:45.000Z",
+ "erstellt": "2026-12-13T06:58:28.000Z",
  "tage": 7,
  "anzahl": 80,
- "satz": "OpenAI legt mit GPT-6.3 Astra nach 24 Tagen ein neues Spitzenmodell vor, das Ton und Video direkt versteht, Midjourney zieht mit V9 nach, und KI-Verbrauch und KI-Sicherheit rücken stärker in den Fokus.",
+ "satz": "GPT-6.3 Astra landet in Copilot, Bedrock und Codex und wird vor allem über niedrigere Kosten pro Aufgabe verkauft, während KI-Agenten ins E-Mail-Postfach rücken und Anthropic sich bei der Sicherheit selbst bremst.",
  "kacheln": [
   {
    "icon": "🧠",
    "thema": "Modelle & Updates",
    "punkte": [
-    "OpenAI stellt am 11.12. GPT-6.3 Astra vor: Es versteht laut OpenAI und The Verge erstmals Ton und Video direkt, laut VentureBeat bleibt der API-Preis bei 8 und 40 Dollar je Million Tokens.",
-    "Midjourney stellt laut The Decoder alle Nutzer auf V9 um, mit besserer Schrift im Bild, Thinking-Modus, 4K-Upscaler und Live-Vorschau.",
-    "Alibabas Qwen-Team zeigt Qwen-SVG, das Bilder, Animationen und Ton als bearbeitbaren Code erzeugt, Benchmarks fehlen laut The Decoder noch."
+    "GPT-6.3 Astra ist laut GitHub seit 11.12. allgemein in GitHub Copilot verfügbar, laut heise wirbt OpenAI vor allem mit niedrigeren Kosten pro Aufgabe.",
+    "Midjourney stellt laut The Decoder alle Nutzer auf V9 um, mit besserer Schrift im Bild, Thinking-Modus und 4K.",
+    "Ai2 veröffentlicht laut The Decoder das offene Bildmodell Molmo 3, das Entfernungen besser schätzt als große API-Modelle."
    ]
   },
   {
    "icon": "🛒",
    "thema": "Handel & Marketing",
    "punkte": [
-    "In ChatGPT lassen sich laut OpenAI-Versionshinweisen vom 10.12. selbst erstellte Bilder direkt als Geschenkartikel bestellen.",
-    "heise testet Nano Banana 3: Einzelne Bildteile ändern klappt gut, bei Auflösung und Gesichtern gibt es Schwächen.",
-    "Meta startet laut t3n das Abo Edits Plus für 4,99 US-Dollar mit höheren KI-Limits im Video-Editor."
+    "In ChatGPT lassen sich laut OpenAI-Versionshinweisen vom 10.12. eigene KI-Bilder direkt als Geschenkartikel bestellen.",
+    "Viele Kunden suchen Weihnachtsgeschenke per Chatbot, t3n zeigt am 12.12., welche Fehler man dabei vermeidet.",
+    "Nano Banana 3 bearbeitet laut t3n einzelne Bildelemente gezielt, direkt in Gemini."
    ]
   },
   {
    "icon": "🤖",
    "thema": "Agenten & Werkzeuge",
    "punkte": [
-    "Anthropic startet Claude Duet am 10.12. in über 150 Ländern, laut The Decoder aber vorerst nicht im EWR.",
-    "GPT-6.3 Astra kann laut VentureBeat im neuen Persistent-Modus in Codex und der API teils über 24 Stunden selbstständig arbeiten.",
-    "Proton bringt laut heise den quelloffenen Programmieragenten Lumo Code und eine Lumo API."
+    "Amazon SES lässt seit 10.12. KI-Agenten eingehende E-Mails beantworten, in allen SES-Regionen.",
+    "OpenAI erklärt laut The Decoder den Persistenten Modus in Codex, in dem GPT-6.3 Astra Projekte ohne ständige Prompts weiterbearbeitet.",
+    "Golem berichtet aus 20 Kundenprojekten: Die Zeit, die Programmieragenten sparen, fällt beim Prüfen wieder an."
    ]
   },
   {
    "icon": "⚖️",
    "thema": "Recht & Sicherheit",
    "punkte": [
-    "Die EU-Kommission schlägt am 10.12. den European Product Act vor, Marktplätze sollen Produkte vor dem Verkauf digital prüfen.",
-    "Anthropic sieht laut The Decoder wegen des internen Model 7 seine Warnschwelle für automatisierte KI-Forschung überschritten.",
-    "Zwei US-Abgeordnete wollen laut Golem offene KI-Modelle aus China wie Qwen nur noch gegen Registrierung zulassen."
+    "Anthropic hebt laut TNW und Al Jazeera wegen Model 7 das Risiko automatisierter KI-Forschung auf „unsicher“ und verschiebt das nächste Großtraining.",
+    "Das britische AI Security Institute legt laut The Decoder drei Leitlinien für Monitoring und Transparenz bei Spitzen-KI vor.",
+    "Meta schließt laut t3n weitere KI-Anbieter von WhatsApp aus, in Europa bleiben Chatbots vorerst erlaubt."
    ]
   },
   {
-   "icon": "⚡",
-   "thema": "Strom & Infrastruktur",
+   "icon": "💶",
+   "thema": "Geld & Infrastruktur",
    "punkte": [
-    "OpenAI nennt laut The Decoder erstmals Verbrauchsdaten: 0,33 Wattstunden für eine typische Anfrage, im Schnitt 2,9 wegen sehr aufwendiger Anfragen.",
-    "Rechenzentren könnten den Strombedarf in Texas laut heise bis 2032 verdreifachen.",
-    "Google DeepMind zeigt mit CANOS Werkzeuge, die Engpässe im Stromnetz in Millisekunden lösen sollen."
+    "OpenAI nennt am 9.12. erstmals Verbrauchsdaten: 0,33 Wattstunden für eine typische Anfrage, im Schnitt 2,9 Wattstunden.",
+    "OpenAI hat laut Wall Street Journal im November fast alle Quartalsziele verfehlt, im Firmenkundengeschäft um 42 Prozent.",
+    "Anthropic wird laut Nasdaq am 21.12. in den Nasdaq-100 aufgenommen."
    ]
   }
  ],
- "fazit": "Für den Onlineshop wird Video zum Thema: Modelle wie GPT-6.3 Astra können Produkt- und Werkstattvideos direkt auswerten, Midjourney V9 und Nano Banana 3 liefern bessere Kampagnenbilder. Diese Woche lohnt ein kleiner Test mit einem eigenen Produktvideo, und für Routineaufgaben bleiben kleinere, günstigere Modelle die bessere Wahl.",
+ "fazit": "Für den Onlineshop rückt der Kundenservice in den Fokus: KI-Agenten wie bei Amazon SES beantworten E-Mails zu Lieferstatus oder Werkstattterminen selbst, solange heikle Fälle an Menschen gehen. Vor Weihnachten lohnt ein Blick, ob eure Räder und Geschenkideen in KI-Antworten auftauchen. Bei neuen Modellen zählt mehr der Preis pro erledigter Aufgabe als der Listenpreis.",
  "heiss": [
   {
    "titel": "GPT-6.3 Astra: OpenAI-Modell versteht Ton und Video direkt",
    "anbieter": "OpenAI",
    "datum": "2026-12-11",
    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-   "text": "OpenAI stellt GPT-6.3 Astra als neues Flaggschiff vor. Laut The Verge und The Decoder verarbeitet es erstmals Audio und Video direkt und kann in einem neuen Modus lange selbstständig arbeiten. Laut VentureBeat bleibt der API-Preis gleich.",
-   "warum": "Produktvideos, Reels und Schulungsvideos lassen sich direkt auswerten, ohne Umweg über Transkripte.",
+   "text": "OpenAI stellt GPT-6.3 Astra als neues Flaggschiff vor. Es verarbeitet Audio und Video direkt und ist laut GitHub seit 11.12. auch in GitHub Copilot verfügbar. Laut heise wirbt OpenAI vor allem mit niedrigeren Kosten pro Aufgabe.",
+   "warum": "Produkt- und Werkstattvideos lassen sich direkt auswerten.",
    "typ": "Modell"
+  },
+  {
+   "titel": "Amazon SES: KI-Agenten beantworten E-Mails selbst",
+   "anbieter": "Amazon",
+   "datum": "2026-12-10",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
+   "text": "Amazons E-Mail-Dienst SES lässt Antworten auf eingehende Mails von einem eigenen KI-Agenten schreiben. SES übernimmt Empfang und Gesprächsverlauf, heikle Fälle kann der Agent an Menschen übergeben.",
+   "warum": "Blaupause für automatische Antworten zu Lieferstatus oder Werkstattterminen.",
+   "typ": "Agent"
+  },
+  {
+   "titel": "Anthropic stuft Risiko wegen Model 7 hoch",
+   "anbieter": "Anthropic",
+   "datum": "2026-12-11",
+   "url": "https://the-decoder.de/anthropic-stuft-risiko-automatisierter-ki-forschung-wegen-model-7-auf-unsicher-hoch/",
+   "text": "Anthropic hebt das Risiko durch automatisierte KI-Forschung von „niedrig“ auf „unsicher“. Das interne Model 7 beschleunigt die Forschung laut TNW etwa um das 2,2-Fache, das nächste Großtraining wird verschoben.",
+   "warum": "Neue Claude-Spitzenmodelle könnten später kommen.",
+   "typ": "Regeln"
+  },
+  {
+   "titel": "OpenAI nennt Strom- und Wasserverbrauch pro Anfrage",
+   "anbieter": "OpenAI",
+   "datum": "2026-12-09",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+   "text": "Eine typische ChatGPT-Anfrage braucht laut OpenAI 0,33 Wattstunden, im Schnitt sind es wegen aufwendiger Aufgaben 2,9 Wattstunden. Training und API fehlen in den Zahlen.",
+   "warum": "Einfache Aufgaben mit kleinen Modellen erledigen spart Strom und Geld.",
+   "typ": "Business"
+  },
+  {
+   "titel": "Googles KI-Brillen sind im Verkauf",
+   "anbieter": "Google",
+   "datum": "2026-12-10",
+   "url": "https://digitaltrends.com/wearables/googles-ai-smart-glasses-are-now-on-sale-and-they-can-do-a-lot-more-than-take-photos",
+   "text": "Die mit Samsung entwickelten Gemini-Brillen gibt es laut Digital Trends bei Warby Parker ab 395 Dollar und bei Gentle Monster ab 449 Dollar, mit Kamera, Live-Übersetzung und Navigation.",
+   "warum": "Kunden könnten Produkte künftig per Brille vergleichen.",
+   "typ": "Produkt"
   },
   {
    "titel": "Midjourney V9: bessere Schrift, Thinking-Modus und 4K",
    "anbieter": "The Decoder",
    "datum": "2026-12-11",
    "url": "https://the-decoder.de/ki-bildgenerator-midjourney-meldet-sich-mit-grossem-v9-update-zurueck/",
-   "text": "Midjourney stellt laut The Decoder alle Nutzer auf V9 um: längere Prompts, Typografie und Diagramme, ein Thinking-Modus, ein 4K-Upscaler und Live-Vorschau in der neuen Weboberfläche.",
-   "warum": "Lesbare Schrift im Bild macht Kampagnenmotive und Banner deutlich brauchbarer.",
+   "text": "Midjourney stellt alle Nutzer auf V9 um: längere Prompts, Schrift und Diagramme im Bild, Thinking-Modus, 4K-Upscaler und Live-Vorschau.",
+   "warum": "Kampagnenbilder und Banner mit Text werden einfacher.",
    "typ": "Modell"
   },
   {
@@ -75,8 +111,8 @@
    "anbieter": "OpenAI",
    "datum": "2026-12-10",
    "url": "https://openai.com/products/release-notes#CL-20261210-CHAT-657",
-   "text": "Laut OpenAI-Versionshinweisen kann man selbst erstellte ChatGPT-Bilder jetzt direkt als Geschenkartikel bestellen, über eine Einkaufstasche am Bild.",
-   "warum": "Kaufen direkt im KI-Chat wird normaler, ein Signal für Shopping in KI-Assistenten.",
+   "text": "Mit ChatGPT erstellte Bilder lassen sich laut OpenAI-Versionshinweisen direkt als individuelle Geschenke bestellen.",
+   "warum": "Kaufen wandert weiter in den KI-Chat.",
    "typ": "Handel"
   },
   {
@@ -84,71 +120,40 @@
    "anbieter": "Anthropic",
    "datum": "2026-12-10",
    "url": "https://the-decoder.de/claude-duet-startet-offiziell-anthropics-neuer-arbeitsagent-soll-e-mails-kalender-und-chats-eigenstaendig-im-blick-behalten/",
-   "text": "Anthropic öffnet den proaktiven Arbeitsagenten Claude Duet in über 150 Ländern. Laut The Decoder bleiben EWR, Großbritannien und Schweiz vorerst außen vor.",
-   "warum": "Zeigt, wohin Büro-Agenten gehen, ist in Deutschland aber vorerst nicht nutzbar.",
+   "text": "Anthropic hat die Warteliste für den proaktiven Arbeitsagenten Claude Duet aufgehoben, laut The Decoder in über 150 Ländern, aber nicht im EWR.",
+   "warum": "Proaktive Büro-Agenten kommen, in Deutschland vorerst ohne Duet.",
    "typ": "Agent"
-  },
-  {
-   "titel": "European Product Act: Marktplätze sollen Produkte vor dem Verkauf prüfen",
-   "anbieter": "EU-Kommission",
-   "datum": "2026-12-10",
-   "url": "https://euperspectives.eu/2026/12/eu-product-act-online-marketplaces-digital-checks-product-safety/",
-   "text": "Die EU-Kommission hat den European Product Act vorgeschlagen. Er bündelt die Regeln aus neun Produktgesetzen. Online-Marktplätze sollen vor dem Einstellen prüfen, ob ein Produkt einen digitalen Produktpass beziehungsweise einen Verantwortlichkeitsnachweis hat, und Angebote mit ungültigem Pass entfernen. Jedes in der EU verkaufte Produkt braucht einen Verantwortlichen mit Sitz in der EU.",
-   "warum": "Saubere Produktdaten und digitale Produktpässe werden für Online-Händler wichtiger.",
-   "typ": "Regeln"
-  },
-  {
-   "titel": "OpenAI nennt erstmals Stromverbrauch pro Anfrage",
-   "anbieter": "The Decoder",
-   "datum": "2026-12-11",
-   "url": "https://the-decoder.de/openai-veroeffentlicht-erstmals-verbrauchsdaten-intensivnutzer-treiben-den-ressourcenbedarf-von-chatgpt-massiv-nach-oben/",
-   "text": "Laut The Decoder braucht eine typische ChatGPT-Anfrage 0,33 Wattstunden, die rechenintensivsten zehn Prozent treiben den Schnitt auf 2,9 Wattstunden. Konzerndaten und Training fehlen.",
-   "warum": "Hilft bei Nachhaltigkeitsfragen: einfache Aufgaben mit kleinen Modellen erledigen.",
-   "typ": "Business"
-  },
-  {
-   "titel": "Anthropic stuft Risiko wegen Model 7 hoch",
-   "anbieter": "The Decoder",
-   "datum": "2026-12-11",
-   "url": "https://the-decoder.de/anthropic-stuft-risiko-automatisierter-ki-forschung-wegen-model-7-auf-unsicher-hoch/",
-   "text": "Anthropic sieht laut The Decoder seine Warnschwelle für automatisierte KI-Forschung überschritten und verschiebt das Vortraining seines nächsten Spitzenmodells.",
-   "warum": "Neue Claude-Spitzenmodelle könnten später kommen, Sicherheit wird zum Wettbewerbsthema.",
-   "typ": "Regeln"
-  },
-  {
-   "titel": "Diktieren mit lokaler KI: schneller als Tippen",
-   "anbieter": "heise online",
-   "datum": "2026-12-11",
-   "url": "https://www.heise.de/news/Lokale-KI-macht-Tippen-ueberfluessig-c-t-3003-11555992.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "text": "c't 3003 hat laut heise KI-Diktier-Apps getestet, die ohne Cloud und Abo laufen und zwei- bis dreimal schneller als Tippen sind.",
-   "warum": "Produkttexte und Mails diktieren, ohne dass Audio in die Cloud geht.",
-   "typ": "Produkt"
   }
  ],
  "kompass": {
-  "Agenten": 27,
-  "Modelle": 31,
-  "Regeln": 24,
-  "Business": 18,
-  "satz": "Modelle übernehmen die Führung: GPT-6.3 Astra und Midjourney V9 setzen neue Maßstäbe bei Video und Bild, Agenten und Regeln bleiben stark.",
+  "Agenten": 28,
+  "Modelle": 27,
+  "Regeln": 23,
+  "Business": 22,
+  "satz": "Agenten und Modelle liegen fast gleichauf: Astra breitet sich in Entwickler-Werkzeugen aus, Agenten ziehen ins Postfach, und Geld- und Verbrauchsfragen werden lauter.",
   "achsen": {
-   "Agenten": "Anthropic startet Claude Duet außerhalb Europas, OpenAI lässt Astra im Persistent-Modus stundenlang selbst arbeiten.",
-   "Modelle": "OpenAI bringt GPT-6.3 Astra mit Ton und Video, Midjourney V9 und Alibabas Qwen-SVG folgen.",
-   "Regeln": "Die EU will Marktplätze per European Product Act verpflichten, Anthropic stuft das Risiko automatisierter KI-Forschung hoch.",
-   "Business": "OpenAI verkauft Merch aus ChatGPT-Bildern und legt Verbrauchsdaten offen, Meta startet Edits Plus."
+   "Agenten": "Amazon lässt SES-Agenten E-Mails beantworten, OpenAI erklärt den Persistenten Modus in Codex.",
+   "Modelle": "OpenAI bringt GPT-6.3 Astra in GitHub Copilot, Midjourney V9 und Ai2s Molmo 3 folgen.",
+   "Regeln": "Anthropic stuft das Risiko wegen Model 7 hoch, das britische AI Security Institute legt Leitlinien vor.",
+   "Business": "OpenAI verfehlt laut WSJ seine Quartalsziele und legt Verbrauchsdaten offen, Anthropic kommt in den Nasdaq-100."
   }
  },
  "neu": {
   "begriffe": [
    {
-    "begriff": "Natives Video-Verständnis",
-    "erklaerung": "Das Modell schaut sich Bild und Ton eines Videos direkt an, statt nur ein Transkript zu lesen. So erkennt es auch, was gezeigt und nicht nur gesagt wird.",
-    "beispiel": "Die KI sieht im Werkstattvideo, welcher Schritt beim Akkutausch fehlt, und schlägt einen Hinweis für die Anleitung vor."
+    "begriff": "Human Handoff",
+    "erklaerung": "Ein KI-Agent übergibt ein Gespräch bewusst an einen Menschen, etwa bei Beschwerden, Reklamationen oder wenn er unsicher ist.",
+    "beispiel": "Der Mail-Agent beantwortet die Frage nach dem Liefertermin selbst, leitet aber die Reklamation eines gerissenen Rahmens sofort an die Werkstattleitung weiter."
    },
    {
-    "begriff": "Persistenter Modus",
-    "erklaerung": "Ein Arbeitsmodus, in dem eine KI eine große Aufgabe über Stunden selbstständig weiterbearbeitet. Du gibst das Ziel vor und prüfst am Ende das Ergebnis.",
-    "beispiel": "Die KI ordnet über Nacht alle E-Bike-Produkttexte nach einem neuen Aufbau und liefert morgens eine Liste zur Freigabe."
+    "begriff": "Kosten pro Aufgabe",
+    "erklaerung": "Was es kostet, bis eine KI eine Aufgabe wirklich erledigt hat, nicht nur der Preis je Million Tokens. Ein teureres Modell kann günstiger sein, wenn es weniger Anläufe braucht.",
+    "beispiel": "Für 100 E-Bike-Produkttexte vergleichst du, was jedes Modell insgesamt kostet, bis alle Texte freigabereif sind."
+   },
+   {
+    "begriff": "Smart Glasses",
+    "erklaerung": "Brillen mit Kamera, Mikrofon und Lautsprecher, die mit einer KI verbunden sind und Fragen zu dem beantworten, was du gerade siehst.",
+    "beispiel": "Eine Kundin schaut im Laden auf ein Lastenrad und fragt ihre Brille, wie es im Test abgeschnitten hat."
    }
   ],
   "modelle": [
@@ -191,54 +196,54 @@
   ],
   "linkedin": [
    {
-    "titel": "Wenn KI Produktvideos versteht",
-    "hook": "KI liest jetzt nicht mehr nur Texte. Sie schaut sich Videos an. Was heißt das für Produktvideos im Shop?",
+    "titel": "Der KI-Agent im Kundenpostfach",
+    "hook": "Amazon lässt jetzt KI-Agenten E-Mails beantworten. Ich frage mich: Welche Kundenmail würde ich nie einer KI überlassen?",
     "winkel": "Frage ans Netzwerk",
     "quelle": {
-     "titel": "OpenAI startet GPT-6.3 Astra mit stärkeren Multimedia-Fähigkeiten",
-     "anbieter": "The Decoder",
-     "datum": "2026-12-11",
-     "url": "https://the-decoder.de/openai-startet-gpt-6-3-astra-mit-staerkeren-multimedia-faehigkeiten/",
-     "text": "3 Astra nicht mal einen Monat nach dem Vorgänger das nächste Modell-Update. Es verarbeitet Ton und Video direkt, ohne Umweg über Transkripte, und kann im neuen persistenten Modus über einen Tag selbstständig arbeiten. 2 in der Gesamtbewertung zurück."
+     "titel": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
+     "anbieter": "Amazon",
+     "datum": "2026-12-10",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
+     "text": "Amazon SES kann eingehende E-Mails von einem KI-Agenten auf Bedrock AgentCore oder Lambda beantworten lassen, verfügbar in allen SES-Regionen."
     },
     "meinungen": [
-     "Ich finde das großartig, weil endlich auch unsere Videos durchsuchbar und auswertbar werden.",
-     "Ich teste das mit einem einzigen Produktvideo, bevor ich irgendetwas umstelle.",
-     "Ich glaube, die meisten Händler haben gar nicht genug gute Videos, damit das etwas bringt."
+     "Ich finde das stark, weil Standardfragen zu Lieferung und Terminen endlich sofort beantwortet werden.",
+     "Ich würde mit einer einzigen Mail-Art starten und jede Antwort eine Woche lang mitlesen.",
+     "Ich glaube, bei Reklamationen verspielt eine KI-Antwort mehr Vertrauen, als sie Zeit spart."
     ]
    },
    {
-    "titel": "Kaufen im Chat statt im Shop",
-    "hook": "ChatGPT verkauft jetzt Tassen und Shirts mit deinen KI-Bildern. Der Chat wird zum Shop.",
+    "titel": "Wie viel Strom kostet eine KI-Frage?",
+    "hook": "Eine ChatGPT-Anfrage braucht so viel Strom wie 15 Sekunden Fernsehen. Klingt harmlos. Ist es das auch?",
+    "winkel": "Einordnung",
+    "quelle": {
+     "titel": "How much water and electricity does AI use?",
+     "anbieter": "OpenAI",
+     "datum": "2026-12-09",
+     "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+     "text": "Median 0,33 Wattstunden pro ChatGPT- oder Codex-Anfrage, Durchschnitt 2,9 Wattstunden. Training, API und Bau der Rechenzentren sind nicht enthalten."
+    },
+    "meinungen": [
+     "Ich finde es gut, dass endlich Zahlen auf dem Tisch liegen.",
+     "Ich nehme daraus mit: Für einfache Aufgaben reicht ein kleines Modell.",
+     "Ich traue Zahlen nicht, die nur ein Viertel der Rechenzentren abdecken."
+    ]
+   },
+   {
+    "titel": "Geschenksuche per KI",
+    "hook": "Immer mehr Leute fragen eine KI nach dem Weihnachtsgeschenk. Taucht dein Shop in der Antwort überhaupt auf?",
     "winkel": "These",
     "quelle": {
-     "titel": "Kaufen Sie Designs und Waren von ChatGPT Images",
-     "anbieter": "OpenAI",
-     "datum": "2026-12-10",
-     "url": "https://openai.com/products/release-notes#CL-20261210-CHAT-657",
-     "text": "Jetzt können Sie individuelle Geschenke mit Designs bestellen, die Sie mit ChatGPT-Bildern erstellt haben. Tippen Sie auf Mobilgeräten auf die Einkaufstasche in der unteren linken Ecke des von ChatGPT erstellten Bildes. Bewegen Sie im Web den Mauszeiger über das Bild und klicken Sie auf „Shop“."
+     "titel": "„Bitte nicht das Übliche“: So helfen dir ChatGPT und Co. das perfekte Weihnachtsgeschenk zu finden",
+     "anbieter": "t3n",
+     "datum": "2026-12-12",
+     "url": "https://t3n.de/news/bitte-nicht-das-uebliche-so-helfen-dir-chatgpt-und-co-das-perfekte-weihnachtsgeschenk-zu-finden-1778388",
+     "text": "Die Suche nach Informationen zählt zu den häufigsten Anwendungsfällen von Chatbots. Dazu zählt auch die Suche nach Geschenken. Welche Fehler dabei vermieden werden sollten, zeigt eine aktuelle Analyse."
     },
     "meinungen": [
-     "Ich finde es konsequent, dass Kaufen dort passiert, wo Menschen ohnehin Fragen stellen.",
-     "Ich schaue mir genau an, wie Produkte in KI-Assistenten auftauchen, und pflege unsere Daten danach.",
-     "Ich sehe die Gefahr, dass Plattformen am Ende selbst zum größten Händler werden."
-    ]
-   },
-   {
-    "titel": "Wie viel Strom kostet eine KI-Anfrage?",
-    "hook": "0,33 Wattstunden pro ChatGPT-Anfrage. Klingt wenig. Ist es auch, bis man genauer hinschaut.",
-    "winkel": "Kritisch hinterfragen",
-    "quelle": {
-     "titel": "OpenAI veröffentlicht erstmals Verbrauchsdaten: Intensivnutzer treiben den Ressourcenbedarf von ChatGPT massiv nach oben",
-     "anbieter": "The Decoder",
-     "datum": "2026-12-11",
-     "url": "https://the-decoder.de/openai-veroeffentlicht-erstmals-verbrauchsdaten-intensivnutzer-treiben-den-ressourcenbedarf-von-chatgpt-massiv-nach-oben/",
-     "text": "OpenAI legt erstmals detaillierte Verbrauchsdaten für ChatGPT- und Codex-Anfragen offen und zeigt dabei eine extreme Kluft: Während eine typische Anfrage 0,33 Wattstunden Strom verbraucht, treiben die zehn Prozent rechenintensivsten Anfragen den Durchschnitt auf 2,9 Wattstunden. Absolute Konzerndaten, API-Verkehr und Vortraining fehlen in der Bilanz weiterhin. Der Artikel OpenAI veröffentlicht ers"
-    },
-    "meinungen": [
-     "Ich finde es gut, dass OpenAI endlich echte Zahlen nennt.",
-     "Ich nutze für einfache Aufgaben bewusst kleinere Modelle, das spart Geld und Strom.",
-     "Ich halte die Zahlen für unvollständig, solange Training und API-Verkehr fehlen."
+     "Ich sehe darin eine riesige Chance für Fachhändler mit guten Produktinfos.",
+     "Ich teste einfach mal selbst, was ChatGPT für Radfahrer empfiehlt.",
+     "Ich finde, KI-Geschenktipps sind oft beliebig und ersetzen keine Beratung."
     ]
    }
   ]

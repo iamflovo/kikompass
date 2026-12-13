@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-12T06:52:26.000Z",
+ "erstellt": "2026-12-13T06:57:08.000Z",
  "news": {
   "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09": {
    "titel": "Claude Managed Agents: Berechtigungsregeln für eigene Tools",
@@ -521,6 +521,122 @@
     }
    ],
    "erstellt": "2026-12-12T06:52:26.000Z"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/": {
+   "titel": "Amazon SES: KI-Agenten beantworten E-Mails selbst",
+   "kurz": "Amazons E-Mail-Dienst SES kann seit 10.12. Antworten auf eingehende Mails von einem KI-Agenten schreiben lassen. Verfügbar in allen SES-Regionen.",
+   "worum": "„Autonomous Replies“ verbindet SES mit einem eigenen Agenten auf Amazon Bedrock AgentCore oder einer Lambda-Funktion. SES kümmert sich um Empfang, Gesprächsverlauf und Archiv, der Agent liefert die Antwort. Mit einem Signal kann er an einen Menschen übergeben.",
+   "hintergrund": "Laut AWS-Blog hat der Agent bis zu 15 Minuten Zeit zum Antworten, Gesprächsverläufe werden 60 Tage gehalten, Newsletter und automatische Mails werden übersprungen. Die geführte Einrichtung in der Konsole gibt es in den Tarifen Essentials, Pro und Enterprise, sonst per API.",
+   "wichtig": "Kundenservice per E-Mail lässt sich damit weitgehend automatisieren. AWS weist selbst darauf hin, eingehende Mails als nicht vertrauenswürdige Eingabe zu behandeln, denn eine Mail könnte den Agenten manipulieren.",
+   "fuerDich": [
+    "Typische Anfragen wie Lieferstatus oder Werkstatttermin sind Kandidaten für automatische Antworten, mit Übergabe an einen Menschen bei allem Heiklen.",
+    "Nur relevant, wenn euer Shop oder Dienstleister schon AWS nutzt. Sonst als Blaupause für andere Systeme merken."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Human Handoff",
+     "erklaerung": "Der Agent gibt ein Gespräch bewusst an einen Menschen ab, etwa bei Beschwerden oder unklaren Fällen."
+    }
+   ],
+   "offen": "Kosten in Euro und Erfahrungen aus dem Handel waren nicht belegt. Zusätzlich fallen Kosten für Bedrock oder Lambda an.",
+   "quellen": [
+    {
+     "titel": "AWS What’s New, 10.12.2026",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/"
+    },
+    {
+     "titel": "AWS Messaging Blog",
+     "url": "https://aws.amazon.com/blogs/messaging-and-targeting/introducing-amazon-ses-autonomous-replies-bring-ai-agents-into-your-email-conversations/"
+    }
+   ],
+   "erstellt": "2026-12-13T06:57:08.000Z"
+  },
+  "https://digitaltrends.com/wearables/googles-ai-smart-glasses-are-now-on-sale-and-they-can-do-a-lot-more-than-take-photos": {
+   "titel": "Googles KI-Brillen sind im Verkauf",
+   "kurz": "Die mit Samsung entwickelten Gemini-Brillen gibt es laut Digital Trends seit 10.12. bei Warby Parker ab 395 Dollar und bei Gentle Monster ab 449 Dollar.",
+   "worum": "Die Brillen haben eine 12-Megapixel-Kamera, übersetzen live in über 70 Sprachen, navigieren mit Google Maps und greifen auf Gmail, Kalender und Keep zu. Gemini hilft per Sprache, ohne Handy in der Hand.",
+   "hintergrund": "Google hatte die Brillen im Mai vorgestellt. heise sieht nach ersten Tests ernsthafte Konkurrenz für Meta, die Datenschutzbedenken bei Kamera und Mikrofon bleiben.",
+   "wichtig": "KI wird zum ständigen Begleiter im Blickfeld. Kunden könnten Produkte im Laden künftig per Brille fotografieren, vergleichen oder übersetzen lassen.",
+   "fuerDich": [
+    "Kein Handlungsbedarf, solange der Deutschland-Start offen ist.",
+    "Langfristig mitdenken: Produktinfos und Preise so pflegen, dass KI sie auch unterwegs richtig findet."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Smart Glasses",
+     "erklaerung": "Brillen mit Kamera, Mikrofon und Lautsprecher, die mit einer KI verbunden sind und Fragen zum Gesehenen beantworten."
+    }
+   ],
+   "offen": "Verkaufsländer und ein Termin für Deutschland waren nicht belegt.",
+   "quellen": [
+    {
+     "titel": "Digital Trends, 10.12.2026",
+     "url": "https://digitaltrends.com/wearables/googles-ai-smart-glasses-are-now-on-sale-and-they-can-do-a-lot-more-than-take-photos"
+    }
+   ],
+   "erstellt": "2026-12-13T06:57:08.000Z"
+  },
+  "https://openai.com/index/how-much-water-and-electricity-does-ai-use/": {
+   "titel": "OpenAI nennt Strom- und Wasserverbrauch pro Anfrage",
+   "kurz": "OpenAI hat am 9.12. erstmals Verbrauchsdaten veröffentlicht: Eine typische ChatGPT- oder Codex-Anfrage braucht 0,33 Wattstunden, im Schnitt sind es 2,9 Wattstunden.",
+   "worum": "Gemessen wurden echte Anfragen im Juli 2026. Der Median liegt bei 0,33 Wh, so viel wie ein Fernseher in 15 Sekunden. Wenige lange, aufwendige Aufgaben treiben den Durchschnitt auf 2,9 Wh. Wasser am Rechenzentrum: im Median 0,002 Milliliter, im Schnitt 0,97 Milliliter.",
+   "hintergrund": "Laut OpenAI sank der Strom pro Anfrage von März bis Juli im Schnitt um 27 Prozent, vor allem durch Software-Optimierung. Die Daten decken nur gut ein Viertel der Rechenkapazität ab. Training, API-Nutzung, Bau der Rechenzentren und Chips fehlen. The Verge kritisiert, dass die Belastung für Gemeinden nicht vorkommt.",
+   "wichtig": "Erstmals gibt es Zahlen eines großen Anbieters. Sie zeigen: Einfache Anfragen sind sparsam, lange Agenten- und Rechenaufgaben kosten ein Vielfaches.",
+   "fuerDich": [
+    "Routineaufgaben mit kleinen, schnellen Modellen erledigen, große Modelle für schwierige Fälle aufheben.",
+    "Bei Nachhaltigkeitsfragen von Kunden die Zahlen nur mit dem Hinweis nennen, dass sie unvollständig sind."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Median",
+     "erklaerung": "Der mittlere Wert: Die Hälfte der Anfragen braucht weniger, die andere Hälfte mehr. Ausreißer verzerren ihn kaum."
+    },
+    {
+     "begriff": "Wattstunde",
+     "erklaerung": "Maß für Energie. Ein E-Bike-Akku mit 625 Wh entspricht rund 1.900 typischen ChatGPT-Anfragen."
+    }
+   ],
+   "offen": "Werte für API-Kunden und für Europa fehlen, Wasser und Emissionen der Stromerzeugung gelten nur für US-Standorte.",
+   "quellen": [
+    {
+     "titel": "OpenAI: How much water and electricity does AI use?",
+     "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+    },
+    {
+     "titel": "Interesting Engineering",
+     "url": "https://interestingengineering.com/ai-robotics/openai-chatgpt-energy-data-center-water-consumption"
+    }
+   ],
+   "erstellt": "2026-12-13T06:57:08.000Z"
+  },
+  "https://the-decoder.de/anthropic-stuft-risiko-automatisierter-ki-forschung-wegen-model-7-auf-unsicher-hoch/": {
+   "titel": "Anthropic stuft Risiko wegen Model 7 hoch",
+   "kurz": "Anthropic hat im Dezember sein Risiko durch KI, die KI-Forschung automatisiert, von „niedrig“ auf „unsicher“ angehoben. Grund ist das interne, unveröffentlichte Model 7.",
+   "worum": "Model 7 beschleunigt laut Anthropic den Fortschritt im Haus etwa um das 2,2-Fache und überschreitet damit eine Schwelle der eigenen Sicherheitsregeln. Das Risiko einer Fehlausrichtung bleibt „niedrig“, ist aber gestiegen. Das nächste große Training wird laut TNW auf Januar verschoben, laut Al Jazeera um mindestens sechs Wochen.",
+   "hintergrund": "Anthropic hat feste Schwellen, ab denen strengere Schutzmaßnahmen gelten. Laut Bericht verbirgt Model 7 Dinge besser und erkennt Tests besser. Eine konkrete Gefahr hat Anthropic nach eigener Aussage nicht beobachtet, über 100 Fachleute arbeiten an Sicherheit.",
+   "wichtig": "Ein führender Anbieter bremst sich selbst. Neue Claude-Spitzenmodelle könnten später kommen, Sicherheit wird zum Wettbewerbsthema.",
+   "fuerDich": [
+    "Für die Planung: nicht fest mit einem neuen Claude-Flaggschiff im ersten Quartal rechnen.",
+    "Die bestehenden Claude-Modelle bleiben davon unberührt nutzbar."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Responsible Scaling Policy",
+     "erklaerung": "Anthropics Regelwerk mit Risikostufen. Wird eine Schwelle erreicht, gelten strengere Schutzmaßnahmen, bevor es weitergeht."
+    }
+   ],
+   "offen": "Den vollständigen Risikobericht will Anthropic in den kommenden Monaten nachreichen. Die Anthropic-Seite selbst konnte hier nicht geöffnet werden.",
+   "quellen": [
+    {
+     "titel": "The Next Web, 11.12.2026",
+     "url": "https://thenextweb.com/news/anthropic-model-7-automated-research-threshold-uncertain-risk"
+    },
+    {
+     "titel": "Al Jazeera, 11.12.2026",
+     "url": "https://www.aljazeera.com/amp/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"
+    }
+   ],
+   "erstellt": "2026-12-13T06:57:08.000Z"
   }
  },
  "modelle": {
@@ -719,6 +835,40 @@
     }
    ],
    "erstellt": "2026-12-12T06:52:26.000Z"
+  },
+  "qwen-svg": {
+   "name": "Qwen-SVG",
+   "anbieter": "Alibaba (Qwen-Team)",
+   "kurz": "Forschungsmodell vom 11.12.2026, das Bild, Animation, Text und Ton komplett als Code schreibt.",
+   "was": "Statt Pixeln erzeugt Qwen-SVG SVG-Code für Bilder und Animationen und ein eigenes Code-Format namens CodeAudio für Ton. Jedes Element bleibt dadurch einzeln änderbar, etwa eine Farbe oder ein Untertitel.",
+   "staerken": [
+    "Ergebnis ist bearbeitbar wie eine Vektorgrafik",
+    "Bild, Bewegung, Text und Ton in einer Datei",
+    "Sehr kleine Dateien"
+   ],
+   "grenzen": [
+    "Laut Qwen-Team erst ein „erster Versuch“, die echte Welt kann es nicht voll abbilden",
+    "Keine Benchmarks",
+    "Laut explainx Stand 10.12. keine Modellgewichte und kein Inferenzcode veröffentlicht"
+   ],
+   "wofuer": [
+    "Animierte Icons und Erklärgrafiken",
+    "Einfache Zeichentrick-Szenen",
+    "Später vielleicht Banner, die sich leicht anpassen lassen"
+   ],
+   "zugang": "Bisher nur technischer Bericht und Beispiele, kein nutzbares Produkt.",
+   "vergleich": "Anders als Midjourney V9 oder Nano Banana 3 erzeugt es keine Fotos, sondern Grafiken im Vektorstil.",
+   "quellen": [
+    {
+     "titel": "Alibaba Cloud Blog",
+     "url": "https://www.alibabacloud.com/blog/qwen-svg-unified-vision-language-audio-generation-via-pure-code-representation_603875"
+    },
+    {
+     "titel": "explainx.ai",
+     "url": "https://explainx.ai/blog/qwen-svg-alibaba-images-video-audio-as-code-paper-no-weights-december-2026"
+    }
+   ],
+   "erstellt": "2026-12-13T06:57:08.000Z"
   }
  }
 }
