@@ -2983,5 +2983,650 @@
   ],
   "am": "2026-12-13T06:56:12Z",
   "von": "chat"
+ },
+ "https://netzpolitik.org/2026/un-klimakonferenz-ki-soll-teil-der-klimaloesung-werden/": {
+  "was": "Auf der UN-Klimakonferenz COP31 haben einige Staaten und Firmen den „Antalya AI Pledge“ unterschrieben, eine gemeinsame Abschlusserklärung scheiterte.",
+  "warum": "KI-Strombedarf wird zum Klimathema.",
+  "fuerDich": "Kein Handlungsbedarf, gutes Hintergrundwissen für Nachhaltigkeitsfragen.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass der KI-Stromhunger auf den Tisch kommt.",
+   "Ich behalte im Blick, ob daraus Pflichten werden.",
+   "Ein freiwilliges Versprechen ändert wenig."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/Seagate-HDDs-fuer-2027-weitgehend-verkauft-Preisdecke-nicht-erreicht-11562049.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Seagate meldet laut heise, dass seine Festplatten für 2027 weitgehend verkauft sind, freie Mengen will es teuer anbieten.",
+  "warum": "KI-Rechenzentren treiben Speicherpreise.",
+  "fuerDich": "Bei Server- oder NAS-Anschaffungen mit höheren Preisen rechnen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "ERP",
+  "meinungen": [
+   "Gut zu wissen, bevor wir Hardware planen.",
+   "Ich kaufe Speicher eher früher als später.",
+   "Der KI-Boom macht normale IT teurer."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/Private-Cloud-Compute-Apple-ruestet-angeblich-KI-Server-fuer-neue-Geraete-auf-11561908.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Laut einem Bericht will Apple 2027 seine KI-Server für Private Cloud Compute deutlich aufrüsten, bisher laufen sie teils auf M2 Ultra.",
+  "warum": "Apple baut seine eigene KI-Rechenleistung aus.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "bericht",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Mehr Leistung für datenschutzfreundliche KI ist gut.",
+   "Ich warte, was davon in Europa ankommt.",
+   "Ein Bericht ist noch keine Ankündigung."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/hintergrund/Demoszene-Von-der-Raubkopie-zum-Kulturerbe-11467620.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag_plus.beitrag_plus": {
+  "was": "heise+ blickt auf die Demoszene, die seit C64 und Amiga aus wenig Hardware viel Kunst macht.",
+  "warum": "Kein KI-Thema, eher Kulturgeschichte.",
+  "fuerDich": "Nicht relevant für die Arbeit.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Schöne Erinnerung, dass Grenzen kreativ machen.",
+   "Lese ich, wenn Zeit ist.",
+   "Für den Shop ohne Nutzen."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/hintergrund/Datenprodukte-fuer-agentische-Analysen-Formal-richtig-fachlich-falsch-11559572.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag_plus.beitrag_plus": {
+  "was": "heise+ zeigt, dass KI-Agenten bei Datenanalysen oft plausible, aber fachlich falsche Antworten liefern, eine geprüfte Begriffsebene (Semantic Layer) hilft.",
+  "warum": "Agenten brauchen saubere Kennzahl-Definitionen.",
+  "fuerDich": "Bevor eine KI ERP-Zahlen auswertet, Kennzahlen wie Marge oder Lagerumschlag eindeutig festlegen.",
+  "quelle": "presse",
+  "relevanz": 4,
+  "bereich": "ERP",
+  "meinungen": [
+   "Genau das ist der Knackpunkt bei KI-Auswertungen.",
+   "Ich lege ein Begriffsblatt für unsere Kennzahlen an.",
+   "Ohne Kontrolle glaubt man schnell falschen Zahlen."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/Digital-Health-Digitalministerium-will-Gesundheits-KI-Made-in-Germany-11561437.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Das Digitalministerium will laut heise „Gesundheits-KI Made in Germany“ und fordert besser nutzbare Daten und mehr Rechenleistung.",
+  "warum": "Politik setzt auf KI im Gesundheitswesen.",
+  "fuerDich": "Für den Fahrradhandel nicht relevant.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass Deutschland eigene KI fördert.",
+   "Abwarten, was konkret passiert.",
+   "Forderungen gab es schon viele."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/Radlader-faehrt-auf-zwei-Reifen-Wie-KI-einem-Baufahrzeug-Tricks-beibringt-11561644.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Forscher der ETH Zürich haben einem Radlader per Reinforcement Learning beigebracht, selbstständig auf zwei Rädern zu fahren.",
+  "warum": "Zeigt, wie KI Maschinen neue Bewegungen lernt.",
+  "fuerDich": "Nett zu wissen, kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Beeindruckend, was Lernen durch Ausprobieren schafft.",
+   "Eher Forschung als Praxis.",
+   "Spektakel ohne direkten Nutzen."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/State-of-CMS-WordPress-verliert-stirbt-aber-nicht-11560969.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Laut einer Studie wechselte 2026 jeder Vierte sein CMS, die Hälfte davon weg von WordPress, 92 Prozent setzen KI ein.",
+  "warum": "KI ist in Content-Systemen Standard.",
+  "fuerDich": "Beim nächsten Shop- oder Website-Relaunch KI-Funktionen des Systems mitbewerten.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Shop",
+  "meinungen": [
+   "Spannend, wie schnell KI im CMS Alltag wird.",
+   "Ich prüfe, was unser System schon an KI kann.",
+   "Ein CMS-Wechsel nur wegen KI lohnt selten."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/betterCode-Agentic-AI-Noch-Fruehbucherticket-fuer-Online-Konferenz-sichern-11559329.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "heise bewirbt die Online-Konferenz betterCode() Agentic AI im Januar, Frühbuchertickets gibt es bis 23. Dezember.",
+  "warum": "Werbung für eine Entwicklerkonferenz.",
+  "fuerDich": "Nur interessant, wenn du tiefer ins Programmieren mit Agenten willst.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gute Themen für Entwickler.",
+   "Nur bei echtem Bedarf buchen.",
+   "Ist eine Anzeige, keine News."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/macbook-air-kaufen-so-bekommst-du-das-apple-notebook-aktuell-zum-bestpreis-1778763": {
+  "was": "t3n zeigt, wo das MacBook Air günstiger zu haben ist, Apple hat die Preise zuletzt um 200 Euro erhöht.",
+  "warum": "Kaufberatung, keine KI-News.",
+  "fuerDich": "Nur relevant, wenn ein Laptop ansteht.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Praktisch, falls ein Mac fällig ist.",
+   "Preise vergleichen lohnt sich.",
+   "Kein KI-Thema."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/videos-erstellen-tipps-anfaenger-1778700": {
+  "was": "Ein t3n-Beitrag erklärt, wie Video-Creator-Tools Anfängern helfen, ansprechende Videos ohne teure Software zu erstellen.",
+  "warum": "Videos werden einfacher und schneller.",
+  "fuerDich": "Für Reels und Produktvideos einfache Tools testen, Ergebnis vor dem Posten prüfen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Gut, dass Video für alle einfacher wird.",
+   "Ich teste ein Tool mit einem Produktclip.",
+   "Klingt nach gesponsertem Inhalt."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/zwischen-mega-ipos-und-flaute-so-liefen-die-boersengaenge-im-jahr-2026-1778710": {
+  "was": "Laut t3n trieben Mega-Börsengänge wie SpaceX und Anthropic 2026 das weltweite IPO-Volumen, in Deutschland blieb das große Geld aus.",
+  "warum": "KI-Firmen prägen den Kapitalmarkt.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Zeigt, wie viel Geld in KI fließt.",
+   "Für uns nur Hintergrund.",
+   "Hoffentlich keine Blase."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/claude-ios-android-widgets-1778674": {
+  "was": "Die Claude-App für iOS und Android kann laut t3n jetzt im Chat eigene Widgets für den Homescreen bauen, als Beta für Bezahlabos.",
+  "warum": "Kleine Helfer fürs Handy ohne Programmieren.",
+  "fuerDich": "Ein Widget für Tagesumsatz oder Werkstatt-Termine ausprobieren, sofern die Daten ohne Kundendaten auskommen.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Cool, ein eigenes Widget per Chat.",
+   "Ich teste eins für meine Tages-To-dos.",
+   "Noch Beta, also nichts Wichtiges dranhängen."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/google-gemini-agent-1778682": {
+  "was": "Google erweitert Gemini laut t3n um einen Agenten, der Recherche, Bestellungen und E-Mails in einem Gespräch bündelt.",
+  "warum": "Kunden könnten bald per Agent bei Händlern bestellen.",
+  "fuerDich": "Produktdaten und Telefonzeiten aktuell halten, damit Agenten richtige Antworten finden.",
+  "quelle": "presse",
+  "relevanz": 4,
+  "bereich": "Shop",
+  "meinungen": [
+   "Spannend, wie Agenten das Einkaufen verändern.",
+   "Ich prüfe, ob unser Shop für Agenten lesbar ist.",
+   "In Deutschland ist er noch nicht da."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/skydive-ueber-diese-chatgpt-funktion-kannst-du-deinen-computer-kuenftig-per-sprache-steuern-1778648": {
+  "was": "OpenAI zeigt mit Skydive, dass ChatGPT den Computer per Sprache steuern kann, laut t3n ein Schritt zu eigenen KI-Geräten.",
+  "warum": "Sprache wird zur Bedienung des Rechners.",
+  "fuerDich": "Kein Handlungsbedarf, solange es nicht in Deutschland für Plus verfügbar ist.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Klingt nach der Zukunft der Bedienung.",
+   "Ich warte auf echte Tests.",
+   "Einer KI den ganzen Rechner zu geben, macht mich nervös."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/apple-ios-27-3-mit-neuen-funktionen-und-eingeschraenkter-ki-2612-216423.html": {
+  "was": "iOS 27.3 bringt laut Golem neues Safari, Health und Standby, Siri AI und einige Audio-Funktionen bleiben in der EU gesperrt.",
+  "warum": "Apple-KI kommt in Europa weiter nicht an.",
+  "fuerDich": "Kein Handlungsbedarf, nicht mit Siri AI für Kundenkontakt planen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Schade, dass Europa wieder wartet.",
+   "Ich nutze bis dahin andere Assistenten.",
+   "Regulierung hat auch ihren Preis."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/ki-im-us-verteidigungsministerium-it-chefin-des-pentagon-haelt-anthropic-aktien-2612-216415.html": {
+  "was": "Laut Golem hält die IT-Chefin des Pentagon Anthropic-Aktien, obwohl sie half, Anthropic im Pentagon zu verbieten.",
+  "warum": "US-Politik um Anthropic bleibt unruhig.",
+  "fuerDich": "Nicht relevant für die Arbeit.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Interessenkonflikte gehören offengelegt.",
+   "Für uns ohne Folgen.",
+   "Wirkt wenig glaubwürdig."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/outdoor-ki-chatbots-schicken-wanderer-auf-gefaehrliche-routen-2612-216410.html": {
+  "was": "Bergretter berichten laut Golem von mehr Einsätzen nach Tourenplanung mit KI-Chatbots, ein Wanderer verletzte sich schwer.",
+  "warum": "KI-Routen können gefährlich falsch sein.",
+  "fuerDich": "Bei Radtouren-Tipps im Blog oder Laden: KI-Routen immer selbst prüfen.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Gute Warnung, KI ist kein Tourenplaner.",
+   "Ich prüfe jede KI-Route selbst.",
+   "Verantwortung kann man nicht an einen Chatbot abgeben."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/opencode-im-praxistest-wie-viel-programmierer-braucht-ein-ki-programmierassistent-2612-216398.html": {
+  "was": "Golem lässt mehrere KI-Modelle per Opencode eine einfache Datenaufgabe lösen und prüft, wie viel Entwicklerarbeit nötig bleibt.",
+  "warum": "KI-Code braucht weiter Prüfung.",
+  "fuerDich": "Bei KI-Skripten fürs ERP Ergebnisse mit Testdaten prüfen.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "ERP",
+  "meinungen": [
+   "Ehrlicher Praxistest.",
+   "Ich teste KI-Skripte immer mit Beispieldaten.",
+   "Ohne Fachwissen sieht man Fehler nicht."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/konkurrenz-fuer-meta-muse-und-openai-dots-google-baut-gemini-zum-persoenlichen-ki-agenten-um-2612-216387.html": {
+  "was": "Laut Golem baut Google Gemini zum persönlichen Agenten um, der online einkauft, Firmen anruft und Kalender und Postfach auswertet.",
+  "warum": "Agenten rufen bald auch Händler an.",
+  "fuerDich": "Öffnungszeiten, Telefon und Google-Profil aktuell halten, damit ein Agent richtig informiert.",
+  "quelle": "presse",
+  "relevanz": 4,
+  "bereich": "Vertrieb",
+  "meinungen": [
+   "Spannend, wenn Agenten im Laden anrufen.",
+   "Ich halte unser Unternehmensprofil aktuell.",
+   "Ein Bot am Telefon nervt das Team."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/digitale-souveraenitaet-windows-anwendungen-bremsen-den-wechsel-zu-linux-2612-216364.html": {
+  "was": "Golem zeigt am Beispiel der Niederlande, dass Windows-Programme den Umstieg von Behörden auf Linux bremsen.",
+  "warum": "Digitale Unabhängigkeit hängt an Fachsoftware.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Wichtige Debatte für Europa.",
+   "Für uns nur Hintergrund.",
+   "Ohne Fachsoftware geht es nicht."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/gearsmith-ki-generiertes-retrospiel-findet-tausende-spieler-auf-steam-2612-216386.html": {
+  "was": "Das Rollenspiel Gearsmith soll laut Golem zu 99 Prozent mit KI entstanden sein und kommt bei Steam-Nutzern meist gut an.",
+  "warum": "KI kann ganze Produkte bauen.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Beeindruckend, was KI schon schafft.",
+   "Spannend, ich schaue es mir an.",
+   "Zahlen zum KI-Anteil sind kaum prüfbar."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/project-vellum-auch-meta-scannt-und-zerstoert-buecher-fuers-ki-training-2612-216381.html": {
+  "was": "Laut internen Dokumenten hat Meta für Project Vellum binnen Monaten 20 Millionen Bücher gekauft, gescannt und offenbar zerstört.",
+  "warum": "Trainingsdaten werden zum Rechtsstreit.",
+  "fuerDich": "Bei eigenen Texten im Shop nichts tun, aber KI-Inhalte nie ungeprüft als eigene Fachtexte ausgeben.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass das öffentlich wird.",
+   "Ich beobachte, wie Gerichte entscheiden.",
+   "Bücher zu zerstören wirkt respektlos."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://platform.claude.com/docs/en/release-notes/overview#2026-12-14": {
+  "was": "Anthropics Plugins-API ist nicht mehr in der Beta, ein Beta-Header ist nicht mehr nötig.",
+  "warum": "Plugins lassen sich stabiler anbinden.",
+  "fuerDich": "Nur relevant, wenn ihr Claude per API mit eigenen Plugins nutzt.",
+  "quelle": "offiziell",
+  "relevanz": 2,
+  "bereich": "ERP",
+  "meinungen": [
+   "Gut für stabile Anbindungen.",
+   "Ich merke es mir für spätere Projekte.",
+   "Für uns gerade kein Thema."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/": {
+  "was": "Google bringt neue Agentenfunktionen kostenlos in Gemini Live und den neuen Gemini-Agenten zunächst in ausgewählten Ländern.",
+  "warum": "Kostenlose Agenten für alle rücken näher.",
+  "fuerDich": "Beobachten, wann der Agent nach Deutschland kommt.",
+  "quelle": "offiziell",
+  "relevanz": 4,
+  "bereich": "Shop",
+  "meinungen": [
+   "Kostenlos ist eine Ansage an OpenAI.",
+   "Ich teste, sobald er hier verfügbar ist.",
+   "Erst mal nicht in Europa."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/": {
+  "was": "Google macht Gemini Live laut Blog vom Sprachassistenten zum proaktiven persönlichen Agenten.",
+  "warum": "Sprachassistenten handeln selbst.",
+  "fuerDich": "Kein Handlungsbedarf, Entwicklung beobachten.",
+  "quelle": "offiziell",
+  "relevanz": 3,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Spannend, wenn der Assistent mitdenkt.",
+   "Ich teste es im Alltag.",
+   "Proaktiv kann auch nerven."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://openai.com/index/norad-tracks-santa-2026": {
+  "was": "OpenAI und NORAD bieten im „NORAD Tracks Santa“-Workshop drei weihnachtliche KI-Aktivitäten an.",
+  "warum": "Weihnachtliche Spielerei.",
+  "fuerDich": "Nicht relevant für die Arbeit.",
+  "quelle": "offiziell",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Nette Idee für Familien.",
+   "Nur zum Spaß.",
+   "Reines Marketing."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://openai.com/index/meet-skydive": {
+  "was": "Mit Skydive sieht und bedient ChatGPT den Mac in Echtzeit, gesteuert per Text oder Stimme.",
+  "warum": "KI übernimmt Klickarbeit am Rechner.",
+  "fuerDich": "In Deutschland für Pro vorerst nicht verfügbar, im Blick behalten.",
+  "quelle": "offiziell",
+  "relevanz": 3,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Endlich KI, die wirklich klickt.",
+   "Ich teste es, sobald es verfügbar ist.",
+   "Volle Rechnerkontrolle braucht klare Grenzen."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://openai.com/index/is-insurance-the-answer": {
+  "was": "Dean Ball untersucht im OpenAI-Blog, wie Versicherer das Risiko von Kontrollverlust über Spitzen-KI-Agenten einpreisen könnten.",
+  "warum": "Versicherung als Sicherheitsidee für KI.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "offiziell",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Interessanter Gedanke.",
+   "Für uns Hintergrund.",
+   "Geld ersetzt keine Sicherheit."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://openai.com/business/customer-stories/coderabbit-design-production-codex": {
+  "was": "Laut OpenAI nutzt eine Designerin bei CodeRabbit Codex, um eigene Entwürfe bis in die fertige Software zu bringen.",
+  "warum": "Auch Nicht-Entwickler bauen mit KI Software.",
+  "fuerDich": "Kleine Shop-Anpassungen könntest du mit Codex selbst prototypen.",
+  "quelle": "offiziell",
+  "relevanz": 2,
+  "bereich": "Shop",
+  "meinungen": [
+   "Zeigt, was mit KI-Coding geht.",
+   "Ich probiere eine kleine Shop-Idee.",
+   "Kundengeschichte des Anbieters, also Werbung."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/project-vellum-meta-ki-buch-1778629": {
+  "was": "t3n erklärt Metas Project Vellum: Meta scannt Bücher fürs KI-Training, laut Bericht machen das auch Anthropic und Apple.",
+  "warum": "Trainingsdaten werden knapp und teuer.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Spannender Blick hinter die Kulissen.",
+   "Ich verfolge die Gerichtsurteile.",
+   "Fragwürdig, wie mit Büchern umgegangen wird."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/ios-27-3-iphone-update-funktionen-health-siri-1771753": {
+  "was": "iOS 27.3 ist laut t3n für kompatible iPhones verfügbar, mit neuer Health-App und Funktionen für das iPhone Duo.",
+  "warum": "Großes iPhone-Update.",
+  "fuerDich": "Diensthandys aktualisieren, KI-Funktionen fehlen in der EU teilweise.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gutes Update.",
+   "Ich installiere es in Ruhe.",
+   "Ohne KI in der EU halb so spannend."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/": {
+  "was": "Laut Ars Technica wird der kostenlose Gemini-Agent ab sofort in der Gemini-App eingeführt, in einem durchgehenden Chat auf Handy, Web, macOS und Windows.",
+  "warum": "Ein Agent für alle Geräte.",
+  "fuerDich": "Beobachten, wann er in Deutschland startet.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ein Chat für alles ist praktisch.",
+   "Ich warte auf den Deutschland-Start.",
+   "Kostenlos heißt meist mit Limits."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/": {
+  "was": "Laut Ars Technica kaufen KI-Firmen Daten bankrotter Unternehmen inklusive Mitarbeiterdaten, die US-Behörde FTC will das stoppen.",
+  "warum": "Daten werden zur Ware, auch bei Pleiten.",
+  "fuerDich": "Kein Handlungsbedarf, aber eigene Datenverträge mit Dienstleistern kennen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass die FTC eingreift.",
+   "Ich prüfe, was Dienstleister mit unseren Daten dürfen.",
+   "Mitarbeiterdaten zu verkaufen geht gar nicht."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/": {
+  "was": "Laut MIT Technology Review zahlen Start-ups Ärzten 500 Dollar pro Stunde, um KI-Klone für Marktforschung zu bauen.",
+  "warum": "KI-Klone ersetzen Befragungen.",
+  "fuerDich": "Idee für später: Kunden-Personas per KI simulieren, aber echte Befragungen nicht ersetzen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Spannende Idee für schnelle Marktforschung.",
+   "Ich nutze KI-Personas nur als Vorstufe.",
+   "Ein Klon ist kein echter Kunde."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://openai.com/products/release-notes#CL-20261211-APIP-665": {
+  "was": "GPT-6.3 Astra ist laut OpenAI in ChatGPT, Codex und der API verfügbar und nimmt dort auch Audio direkt an.",
+  "warum": "Ein Modell für Text, Ton und Video.",
+  "fuerDich": "Für Produktvideos oder Sprachnotizen ausprobieren, ohne Kundendaten.",
+  "quelle": "offiziell",
+  "relevanz": 3,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Starkes Update für Multimedia.",
+   "Ich teste es mit einem Werkstattvideo.",
+   "Wieder ein neues Modell nach wenigen Wochen."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://openai.com/products/release-notes#CL-20261211-APIP-666": {
+  "was": "GPT-6.3 Astra kann laut OpenAI hochgeladene Videos selbst durchsuchen und Ton wie Bild auswerten.",
+  "warum": "Videos lassen sich per Frage auswerten.",
+  "fuerDich": "Produktvideos zusammenfassen oder Untertitel-Ideen holen.",
+  "quelle": "offiziell",
+  "relevanz": 3,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Praktisch für Videoarbeit.",
+   "Ich teste es an einem Produktclip.",
+   "Kunden im Bild nur mit Erlaubnis."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://openai.com/products/release-notes#CL-20261211-APIP-667": {
+  "was": "In der Responses-API kann GPT-6.3 Astra als Beta bis zu 24 Stunden pro Runde an einem Ziel arbeiten.",
+  "warum": "Agenten arbeiten länger selbstständig.",
+  "fuerDich": "Nur relevant für eigene API-Projekte.",
+  "quelle": "offiziell",
+  "relevanz": 2,
+  "bereich": "ERP",
+  "meinungen": [
+   "Lange Läufe öffnen neue Möglichkeiten.",
+   "Ich beobachte erst Praxisberichte.",
+   "24 Stunden ohne Kontrolle sind riskant."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://openai.com/products/release-notes#CL-20261211-APIP-668": {
+  "was": "OpenAI bietet Gesundheits-Konfigurationen für drei Modelle, die bei Websuche einen medizinischen Quellenindex nutzen.",
+  "warum": "Spezialisierte KI für Branchen.",
+  "fuerDich": "Für den Radhandel nicht relevant.",
+  "quelle": "offiziell",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut für die Medizin.",
+   "Kein Thema für uns.",
+   "Medizin-KI braucht strenge Kontrolle."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://openai.com/products/release-notes#CL-20261211-APIP-670": {
+  "was": "Firmen mit Zugriff auf Textwasserzeichen können per Admin-API steuern, welche Modelle ihre Texte markieren.",
+  "warum": "KI-Texte werden erkennbarer.",
+  "fuerDich": "Kein Handlungsbedarf, aber KI-Texte nicht als rein eigene ausgeben.",
+  "quelle": "offiziell",
+  "relevanz": 2,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Mehr Transparenz ist gut.",
+   "Für uns aktuell nicht nötig.",
+   "Wasserzeichen in Text sind leicht zu umgehen."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://openai.com/products/release-notes#CL-20261211-CHAT-669": {
+  "was": "OpenAI hat Advanced und Standard Voice eingestellt, ChatGPT Voice nutzt jetzt GPT-Live.",
+  "warum": "Neue Sprachfunktion in ChatGPT.",
+  "fuerDich": "Sprachmodus einmal neu testen, etwa für Notizen unterwegs.",
+  "quelle": "offiziell",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, eine einheitliche Sprachfunktion.",
+   "Ich teste den neuen Modus.",
+   "Gewohnte Funktionen verschwinden einfach."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/": {
+  "was": "Amazon SES kann eingehende E-Mails von einem eigenen KI-Agenten beantworten lassen, heikle Fälle gehen an Menschen.",
+  "warum": "Blaupause für KI im Kundenpostfach.",
+  "fuerDich": "Für Lieferstatus oder Werkstatttermine denkbar, Reklamationen immer an Menschen.",
+  "quelle": "offiziell",
+  "relevanz": 4,
+  "bereich": "Vertrieb",
+  "meinungen": [
+   "Stark für schnelle Standardantworten.",
+   "Ich starte gedanklich mit einer Mail-Art.",
+   "Ohne Kontrolle kostet das Vertrauen."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
+ },
+ "https://digitaltrends.com/wearables/googles-ai-smart-glasses-are-now-on-sale-and-they-can-do-a-lot-more-than-take-photos": {
+  "was": "Googles mit Samsung entwickelte KI-Brillen sind laut Digital Trends ab 395 Dollar im Verkauf, mit Kamera, Übersetzung und Google-Apps.",
+  "warum": "KI wandert auf die Nase.",
+  "fuerDich": "Kein Handlungsbedarf, Deutschland-Start offen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Spannende Technik.",
+   "Ich warte auf den Europa-Start.",
+   "Kamera im Gesicht wirft Datenschutzfragen auf."
+  ],
+  "am": "2026-12-16T07:10:00Z",
+  "von": "chat"
  }
 }

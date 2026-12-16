@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Einträge, die älter als 30 Tage sind, werden zusammengefasst.
 
+## 2026-12-16
+**Geprüft:** Workflow-Läufe (letzte 10 grün, auch die geplanten Läufe vom 14. und 16.12.), 33 Tests, Build mit Rohdaten vom Zweig `daten` plus chat/, Startseite, alle 10 Radar-Ansichten, alle 19 Bereiche mit Unterseiten, LinkedIn (Post bauen → heutiges Thema „Wenn eine KI im Laden anruft“ → Deine Meinung: Haltung gewählt → Format Mit Flovo-Bot), Begriffe („Computer Use“ und „Digital Markets Act“ gefunden), Suche („Skydive“: Meldung und Begriff) bei 390 × 844 und 1280 × 800. Keine Seitenfehler, keine Konsolenfehler, 0 Mutationen in 3 s Ruhe, kein waagrechtes Überlaufen.
+**Behoben:** nichts nötig.
+**Inhalt:** 43 Kurz-Erklärungen (Lücke seit 13.12.), Briefing neu (8 heiß), 8 ausführliche Erklärungen (Gemini-Agent, Skydive, ChatGPT Chat+Work, Claude-Widgets, Project Vellum, iOS 27.3, DeepSeek-V4.1-Flash, CMA/WhatsApp) und Steckbriefe DeepSeek-V4.1-Flash-1214 und Kling 4.5 Preview, Dossiers fortgeführt (neu: Trainingsdaten und Urheberrecht), Ausblick mit Gemini-Agent-Ausbau Anfang 2027. 5 Meldungen (Gemini-Agent, Skydive, Chat+Work, Claude-Widgets, Project Vellum), Begriffe „Computer Use“ und „Digital Markets Act“, LinkedIn-Thema „Europa wartet“.
+**Nicht geprüft:** Herstellerseiten von Google, OpenAI, Anthropic und Golem/t3n (Abruf ohne Freigabe); Fakten aus MacRumors, SiliconANGLE, Neowin, Releasebot, Digital Trends und weiteren Berichten, im Text als „laut …“ gekennzeichnet. Für den State-of-CMS-Bericht deshalb keine ausführliche Erklärung.
+
+**Next Level (vorgeschlagen):** „Bei uns nutzbar?“-Marke in Alle News: Jede Meldung bekommt aus ihrem Status ein kleines Zeichen 🇩🇪 ja / nein / offen (z. B. „nicht im EWR“ → nein), dazu ein Filter „Nur, was ich in Deutschland nutzen kann“. Diese Woche starteten Gemini-Agent, Skydive, Siri AI und Claude Duet ohne Europa, so sieht Florian auf einen Blick, was er heute ausprobieren kann.
+
 ## 2026-12-13
 **Geprüft:** Workflow-Läufe (letzte 10 grün), 33 Tests, Build mit Rohdaten vom Zweig `daten` plus chat/, Startseite, alle 10 Radar-Ansichten, alle Bereiche mit Unterseiten (29 Klickziele je Größe), LinkedIn (Post bauen → Thema → Deine Meinung: Haltung gewählt → Mit Flovo-Bot), Begriffe („Handoff“ findet den neuen Begriff), Suche („Amazon SES“: Meldung und Begriff) bei 390 × 844 und 1280 × 800. Keine Seitenfehler, 0 Mutationen in 3 s Ruhe, kein waagrechtes Überlaufen. Einzige Konsolenmeldung: Google Fonts im Test blockiert.
 **Behoben:** nichts nötig.

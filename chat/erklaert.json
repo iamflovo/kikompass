@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-13T06:57:08.000Z",
+ "erstellt": "2026-12-16T07:15:00.000Z",
  "news": {
   "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09": {
    "titel": "Claude Managed Agents: Berechtigungsregeln für eigene Tools",
@@ -637,6 +637,235 @@
     }
    ],
    "erstellt": "2026-12-13T06:57:08.000Z"
+  },
+  "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/": {
+   "titel": "Google startet kostenlosen Gemini-Agenten",
+   "kurz": "Google hat am 14.12. einen neuen Agent-Bereich in der Gemini-App gestartet. Er erledigt Aufgaben im Hintergrund, zunächst kostenlos in den USA, Kanada, Australien und Südkorea.",
+   "worum": "Laut Berichten von Ars Technica, Sulat und Shattered lebt der Agent in einem einzigen durchgehenden Chat auf Android, iOS, Web, macOS und Windows. Er schickt ein Morgen-Briefing, meldet sich nur bei Bedarf, schreibt Entwürfe für Gmail und Kalender, recherchiert im Web, ruft Unternehmen an und kauft in den USA mit Google Pay ein. Senden und Kaufen muss man per Stimme oder Tippen bestätigen.",
+   "hintergrund": "Google reagiert damit laut t3n und Golem auf OpenAIs Dots und Metas Muse. Für Firmen hatte Google am 9.12. bereits den Gemini-Agenten in Workspace gestartet. Parallel bekommt Gemini Live ein Upgrade, laut Sulat aber ohne Großbritannien und den EWR.",
+   "wichtig": "Persönliche Agenten, die anrufen und bestellen, werden kostenlos und damit massentauglich. Händler werden künftig öfter von Agenten statt von Menschen kontaktiert.",
+   "fuerDich": [
+    "Google-Unternehmensprofil mit Öffnungszeiten, Telefon und Sortiment aktuell halten, Agenten lesen das zuerst.",
+    "Im Team besprechen, wie ihr mit Anrufen umgeht, bei denen eine KI für einen Kunden fragt.",
+    "In Deutschland noch nicht verfügbar, Start laut Google für weitere Länder „Anfang nächsten Jahres“."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Proaktiver Agent",
+     "erklaerung": "Ein Agent, der sich von selbst meldet, wenn etwas zu tun ist, statt nur auf Fragen zu antworten."
+    }
+   ],
+   "offen": "Welche Konten berechtigt sind und welche Limits gelten, hat Google laut Berichten nicht genau gesagt. Einen Termin für Deutschland gibt es nicht. Die Google-Seite selbst konnte hier nicht geöffnet werden.",
+   "quellen": [
+    {
+     "titel": "Shattered, 15.12.2026",
+     "url": "https://shattered.io/free-gemini-agent-rollout-four-countries-five-platforms-dec-15/"
+    },
+    {
+     "titel": "Sulat, 15.12.2026",
+     "url": "https://news.sulat.com/2026/12/15/gemini-app-agent/"
+    },
+    {
+     "titel": "Google Blog",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+    }
+   ],
+   "erstellt": "2026-12-16T07:15:00.000Z"
+  },
+  "https://openai.com/index/meet-skydive": {
+   "titel": "Skydive: ChatGPT bedient den Mac in Echtzeit",
+   "kurz": "OpenAI hat am 14.12. Skydive gestartet: ChatGPT sieht den Mac-Bildschirm live und klickt, tippt und öffnet Dateien, während du sprichst oder schreibst.",
+   "worum": "Laut MacRumors und SiliconANGLE ist Skydive ein Modus in der ChatGPT-App für macOS. Er ist laut OpenAI 17-mal schneller als die bisherige Computer-Steuerung, im schnellsten Modus 26-mal. Bewegt man die Maus, übernimmt man selbst, zweimal Escape stoppt. Vor dem Senden oder endgültigen Löschen hält Skydive an.",
+   "hintergrund": "Basis ist laut SiliconANGLE GPT-6.1 Terra. Skydive gibt es für Pro-Nutzer außerhalb von EWR, Großbritannien und Schweiz und für Business Premium weltweit. Nutzung zählt gegen die ChatGPT- und Codex-Limits, bei Pro 100 reicht das laut Bericht für etwa fünf Stunden pro Woche. Windows soll folgen.",
+   "wichtig": "KI-Agenten bedienen jetzt beliebige Programme statt nur Webseiten. Das betrifft auch alte Software ohne Schnittstelle, etwa ein ERP.",
+   "fuerDich": [
+    "Merken für später: Wiederkehrende Klickarbeit in Programmen ohne Schnittstelle könnte so ein Agent übernehmen.",
+    "Vorher festlegen, in welchen Programmen eine KI nie klicken darf, etwa Zahlungsfreigaben."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Computer Use",
+     "erklaerung": "Eine KI sieht den Bildschirm und bedient Maus und Tastatur selbst, wie ein Mensch."
+    }
+   ],
+   "offen": "Ob und wann Pro-Nutzer in Deutschland Skydive bekommen, ist offen. Die Geschwindigkeitsangaben stammen von OpenAI und schwanken je nach Bericht. Die OpenAI-Seite konnte hier nicht geöffnet werden.",
+   "quellen": [
+    {
+     "titel": "MacRumors, 14.12.2026",
+     "url": "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/"
+    },
+    {
+     "titel": "SiliconANGLE, 14.12.2026",
+     "url": "https://siliconangle.com/2026/12/14/openai-launches-skydive-a-faster-real-time-way-for-chatgpt-to-operate-a-mac/"
+    }
+   ],
+   "erstellt": "2026-12-16T07:15:00.000Z"
+  },
+  "https://www.neowin.net/news/openai-merges-chat-and-work-into-a-single-chatgpt-experience/": {
+   "titel": "ChatGPT: Chat und Work werden eins",
+   "kurz": "OpenAI führt laut Neowin seit 15.12. die Bereiche Chat und Work in ChatGPT zusammen. ChatGPT entscheidet selbst, wann es länger nachdenkt und Werkzeuge nutzt.",
+   "worum": "Laut Neowin schaltet ChatGPT je nach Aufgabe automatisch auf mehr Denken um, auch aus dem Instant-Modus. Über einen Regler in der Modellauswahl stellt man den Denkaufwand selbst ein. Ab mittlerem Aufwand kann jedes Modell den eingebauten Browser nutzen und Dateien in der Cloud erstellen oder bearbeiten.",
+   "hintergrund": "Ausgerollt wird für Plus, Pro und Business auf Handy, Web und Desktop, Enterprise zunächst als Beta. ChatGPT und Codex teilen sich ein gemeinsames Nutzungskontingent, Text-Chats im Instant-Modus bleiben unbegrenzt. Codex bleibt in der Desktop-App eine eigene Oberfläche.",
+   "wichtig": "Weniger Umschalten zwischen Modi, aber aufwendige Aufgaben verbrauchen jetzt dasselbe Kontingent wie Codex.",
+   "fuerDich": [
+    "Unter Einstellungen > Nutzung im Blick behalten, wie schnell das Kontingent sinkt.",
+    "Für kurze Produkttexte den Regler niedrig lassen, das spart Kontingent."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Reasoning-Regler",
+     "erklaerung": "Einstellung, wie lange und gründlich die KI vor der Antwort nachdenkt. Mehr Denken heißt bessere, aber langsamere und teurere Antworten."
+    }
+   ],
+   "offen": "Ob es Unterschiede für Europa gibt, nennt der Bericht nicht. Die Angaben stammen aus Neowin, die OpenAI-Mitteilung selbst wurde hier nicht geöffnet.",
+   "quellen": [
+    {
+     "titel": "Neowin, 15.12.2026",
+     "url": "https://www.neowin.net/news/openai-merges-chat-and-work-into-a-single-chatgpt-experience/"
+    }
+   ],
+   "erstellt": "2026-12-16T07:15:00.000Z"
+  },
+  "https://t3n.de/news/claude-ios-android-widgets-1778674": {
+   "titel": "Claude baut Handy-Widgets per Chat",
+   "kurz": "Anthropic lässt Claude seit 14.12. eigene Widgets für den Homescreen bauen, als Beta für Bezahlabos auf iPhone, iPad und Android.",
+   "worum": "Laut t3n beschreibt man im Chat, was das Widget zeigen soll, und Claude baut es. Laut Anthropic-Changelog (zitiert bei Releasebot) braucht es iOS 26.4 oder Android 12 und ein Pro-, Max- oder Ultra-Abo. Am selben Tag hat Anthropic Claude Design direkt in Claude eingebaut.",
+   "hintergrund": "Anthropic baut die Claude-App vom Chat zum Werkzeugkasten aus. Laut Releasebot kamen am 14. und 15.12. auch ein automatischer Modellwähler für Enterprise, Salesforce-Skills für Team und Enterprise und SSH-Sitzungen in Claude Desktop dazu.",
+   "wichtig": "Kleine persönliche Helfer entstehen ohne Programmieren in Minuten.",
+   "fuerDich": [
+    "Ein Widget für deine Tages-To-dos oder einen Countdown zur Saisoneröffnung testen.",
+    "Keine Kunden- oder Umsatzdaten in Beta-Widgets einbinden."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Vibe-Coding",
+     "erklaerung": "Software entsteht, indem man der KI in normaler Sprache beschreibt, was man will, statt selbst Code zu schreiben."
+    }
+   ],
+   "offen": "Welche Datenquellen Widgets live anzapfen dürfen, ist noch unklar. Die Anthropic-Seiten konnten hier nicht direkt geöffnet werden.",
+   "quellen": [
+    {
+     "titel": "t3n, 15.12.2026",
+     "url": "https://t3n.de/news/claude-ios-android-widgets-1778674"
+    },
+    {
+     "titel": "Releasebot: Claude-Updates Dezember 2026",
+     "url": "https://releasebot.io/updates/anthropic/claude"
+    }
+   ],
+   "erstellt": "2026-12-16T07:15:00.000Z"
+  },
+  "https://www.golem.de/news/project-vellum-auch-meta-scannt-und-zerstoert-buecher-fuers-ki-training-2612-216381.html": {
+   "titel": "Project Vellum: Meta scannte Millionen Bücher fürs KI-Training",
+   "kurz": "Laut entsperrten Gerichtsakten wollte Meta für Project Vellum bis zu 20 Millionen gedruckte Bücher kaufen, entbinden und scannen, um sein Modell Muse Spark zu trainieren.",
+   "worum": "Laut Digital Trends, das sich auf Politico vom 14.12. stützt, nennt eine interne Präsentation 1 Million Bücher für 20 bis 80 Millionen Dollar in ein bis zwei Wochen. Meta und Dienstleister sollen so viele Scanner gekauft haben, dass es „begann, das weltweite Angebot an Scannern zu beeinflussen“. Ob das Tempo erreicht wurde, ist unklar.",
+   "hintergrund": "Gekaufte Bücher zu scannen gilt nach einem US-Urteil von 2025 im Fall Bartz gegen Anthropic als möglicher Weg, legal an Trainingsdaten zu kommen. Laut Politico hatten Anthropic und Apple ähnliche Projekte. Drei verwandte Klagen gehen im Mai 2027 vor eine Jury.",
+   "wichtig": "Gute Texte werden für KI-Firmen knapp und teuer, das Urheberrecht wird vor Gericht entschieden.",
+   "fuerDich": [
+    "Eigene Ratgebertexte und Produktbeschreibungen sind wertvoll, auch für KI-Suchen.",
+    "Beim Einsatz von KI-Texten nur prüfen, dass nichts wörtlich aus fremden Quellen übernommen wird."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Fair Use",
+     "erklaerung": "US-Rechtsregel, nach der geschützte Werke ohne Erlaubnis genutzt werden dürfen, wenn der Zweck neu genug ist. In Deutschland gibt es das so nicht."
+    }
+   ],
+   "offen": "Meta wollte weder das Budget nennen noch sagen, ob Vellum noch läuft. Die Golem-Seite wurde hier nicht geöffnet.",
+   "quellen": [
+    {
+     "titel": "Digital Trends, 14.12.2026",
+     "url": "https://www.digitaltrends.com/cool-tech/meta-leak-reveals-plans-to-destroy-millions-of-books-for-ai-training-at-a-scale-that-shook-the-global-supply-of-scanners/"
+    },
+    {
+     "titel": "Golem, 15.12.2026",
+     "url": "https://www.golem.de/news/project-vellum-auch-meta-scannt-und-zerstoert-buecher-fuers-ki-training-2612-216381.html"
+    }
+   ],
+   "erstellt": "2026-12-16T07:15:00.000Z"
+  },
+  "https://www.golem.de/news/apple-ios-27-3-mit-neuen-funktionen-und-eingeschraenkter-ki-2612-216423.html": {
+   "titel": "iOS 27.3: Siri AI bleibt in der EU gesperrt",
+   "kurz": "Apple hat iOS 27.3 veröffentlicht. Laut Golem bleiben Siri AI und einige Audio-Funktionen in der EU außen vor.",
+   "worum": "Laut Golem und t3n bringt iOS 27.3 ein neues Safari, eine überarbeitete Health-App und Neuerungen im Standby-Modus. Laut Borncity ist Siri AI auf iPhone, iPad und Apple Watch in der EU nicht verfügbar, Deutsch fehlt zudem auf der Sprachliste. Auf dem Mac ist Siri AI in der EU vorgesehen.",
+   "hintergrund": "Apple begründet die Verzögerung seit Juni mit dem Digital Markets Act der EU. Laut Borncity sagte Apple-Chef John Ternus am 8.12. in Berlin, man arbeite an der EU-Verfügbarkeit, nannte aber keinen Zeitplan. Die EU-Kommission sieht im DMA kein Hindernis für neue Funktionen.",
+   "wichtig": "Immer mehr KI-Funktionen großer Anbieter starten ohne Europa: Siri AI, Gemini Agent, Skydive, Claude Duet.",
+   "fuerDich": [
+    "Bei Kundenservice-Ideen nicht auf Siri AI setzen, Kunden in Deutschland haben es auf dem iPhone nicht.",
+    "Diensthandys trotzdem aktualisieren, das Update bringt Sicherheitskorrekturen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Digital Markets Act (DMA)",
+     "erklaerung": "EU-Gesetz, das großen Plattformen wie Apple und Google faire Regeln für Wettbewerber vorschreibt."
+    }
+   ],
+   "offen": "Ein EU-Starttermin für Siri AI auf dem iPhone ist nicht bekannt. Borncity kennzeichnet seinen Artikel als KI-erstellt.",
+   "quellen": [
+    {
+     "titel": "Golem, 15.12.2026",
+     "url": "https://www.golem.de/news/apple-ios-27-3-mit-neuen-funktionen-und-eingeschraenkter-ki-2612-216423.html"
+    },
+    {
+     "titel": "Borncity, 12.12.2026",
+     "url": "https://borncity.com/news/ios-27-3-siri-ai-fehlt-in-oesterreich-deutsch-wird-nicht-unterstuetzt/"
+    }
+   ],
+   "erstellt": "2026-12-16T07:15:00.000Z"
+  },
+  "https://api-docs.deepseek.com/news/news261214/": {
+   "titel": "DeepSeek-V4.1-Flash-1214: offenes Modell, das den Rechner bedient",
+   "kurz": "DeepSeek hat am 14.12. ein Update seines Flash-Modells veröffentlicht, das lange Agenten-Aufgaben und Computersteuerung besser beherrscht.",
+   "worum": "Laut DeepSeek gibt es das Modell in Web, App, API sowie auf Hugging Face und ModelScope, an den API-Aufrufen ändert sich nichts. Laut VentureBeat steht es unter MIT-Lizenz, hat 763 Milliarden Parameter, verarbeitet 1 Million Tokens und steigt im Computer-Benchmark OSWorld von 74,9 auf 83,3 Prozent.",
+   "hintergrund": "Die API kostet laut VentureBeat außerhalb der Spitzenzeiten 0,15 Dollar je Million Eingabe- und 0,60 Dollar je Million Ausgabe-Tokens. Zum Selbstbetrieb braucht man über 500 GB Speicher und mehrere Großrechner-GPUs. Die US-Regierung schließt DeepSeek von ihren Einkäufen aus.",
+   "wichtig": "Offene Modelle holen bei Agenten-Aufgaben stark auf und sind sehr günstig.",
+   "fuerDich": [
+    "Für euch kein Werkzeug zum Selbstbetrieb, dafür ist das Modell zu groß.",
+    "Die DeepSeek-API läuft in China: keine Kunden- oder Firmendaten dorthin schicken."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Open Weights",
+     "erklaerung": "Die Modellgewichte sind frei herunterladbar, jeder darf das Modell selbst betreiben."
+    }
+   ],
+   "offen": "Die Benchmark-Zahlen stammen vom Hersteller, unabhängige Tests fehlen noch.",
+   "quellen": [
+    {
+     "titel": "DeepSeek API Docs, 14.12.2026",
+     "url": "https://api-docs.deepseek.com/news/news261214/"
+    },
+    {
+     "titel": "VentureBeat, 14.12.2026",
+     "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control"
+    }
+   ],
+   "erstellt": "2026-12-16T07:15:00.000Z"
+  },
+  "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp": {
+   "titel": "UK: Meta muss fremde KI-Agenten auf WhatsApp zulassen",
+   "kurz": "Die britische Wettbewerbsbehörde CMA hat Meta am 14.12. per Eilmaßnahme verpflichtet, andere KI-Agenten auf WhatsApp weiter zu denselben Bedingungen laufen zu lassen wie vor der Untersuchung.",
+   "worum": "Die CMA ermittelt seit 9.12., ob Meta seine Marktmacht missbraucht, um den eigenen Agenten Muse zu bevorzugen. Bis zur Entscheidung darf Meta konkurrierende Agenten nicht aussperren. Bei Verstößen drohen Strafen bis 5 Prozent des weltweiten Umsatzes.",
+   "hintergrund": "Meta hatte zuvor mehrere KI-Anbieter von WhatsApp ausgeschlossen, in Europa blieben Chatbots laut t3n vorerst erlaubt. Ob Meta tatsächlich gegen Wettbewerbsrecht verstößt, ist noch offen.",
+   "wichtig": "Behörden achten darauf, dass Plattformen eigene KI-Agenten nicht bevorzugen. WhatsApp bleibt damit ein offener Kanal für verschiedene Assistenten.",
+   "fuerDich": [
+    "Gilt nur für Großbritannien, für ekone direkt ohne Folgen.",
+    "Wenn ihr WhatsApp für Kundenservice plant: nicht fest auf einen einzigen KI-Anbieter setzen, die Regeln ändern sich gerade schnell."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Einstweilige Maßnahme",
+     "erklaerung": "Vorläufige Anordnung einer Behörde, die gilt, bis die Untersuchung abgeschlossen ist."
+    }
+   ],
+   "offen": "Wann die CMA ihre Untersuchung abschließt, ist nicht bekannt.",
+   "quellen": [
+    {
+     "titel": "GOV.UK, CMA, 14.12.2026",
+     "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
+    }
+   ],
+   "erstellt": "2026-12-16T07:15:00.000Z"
   }
  },
  "modelle": {
@@ -869,6 +1098,70 @@
     }
    ],
    "erstellt": "2026-12-13T06:57:08.000Z"
+  },
+  "deepseek-v4.1-flash-1214": {
+   "name": "DeepSeek-V4.1-Flash-1214",
+   "anbieter": "DeepSeek",
+   "kurz": "Offenes Sprachmodell vom 14.12.2026 mit Fokus auf lange Agenten-Aufgaben und Computersteuerung.",
+   "was": "Ein großes Mixture-of-Experts-Modell, das laut VentureBeat pro Schritt nur 8 bis 16 Milliarden seiner 763 Milliarden Parameter nutzt. Es kann Programme am Rechner bedienen und Terminal-Aufgaben lösen.",
+   "staerken": [
+    "Laut Hersteller deutlich besser bei Computersteuerung (OSWorld 83,3 Prozent)",
+    "1 Million Tokens Kontext",
+    "Sehr günstige API, offene Gewichte unter MIT-Lizenz"
+   ],
+   "grenzen": [
+    "Über 500 GB groß, Selbstbetrieb nur mit mehreren Server-GPUs",
+    "API läuft in China, Datenschutz kritisch",
+    "Benchmarks bisher nur vom Hersteller"
+   ],
+   "wofuer": [
+    "Günstige Agenten-Experimente ohne sensible Daten",
+    "Vergleichstests gegen teure Modelle",
+    "Programmier- und Terminal-Aufgaben"
+   ],
+   "zugang": "DeepSeek-Web, App und API, Gewichte auf Hugging Face und ModelScope.",
+   "vergleich": "Laut VentureBeat bei Agenten-Benchmarks in der Nähe großer US-Modelle, aber nur ein Bruchteil des Preises.",
+   "quellen": [
+    {
+     "titel": "DeepSeek API Docs",
+     "url": "https://api-docs.deepseek.com/news/news261214/"
+    },
+    {
+     "titel": "VentureBeat",
+     "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control"
+    }
+   ],
+   "erstellt": "2026-12-16T07:15:00.000Z"
+  },
+  "kling-4.5-preview": {
+   "name": "Kling 4.5 Preview",
+   "anbieter": "Kuaishou (Kling AI)",
+   "kurz": "Videomodell vom 14.12.2026, das bis zu 45 Sekunden Video in einem Durchgang erzeugt.",
+   "was": "Kling 4.5 erzeugt Videos aus Text oder Bild. Neu sind laut Kling-Blog 45 Sekunden am Stück, Prompts bis 16.000 Tokens, 18 weitere Sprachen und ein günstiger Entwurfsmodus in 480p, die Endfassung kommt in 1080p.",
+   "staerken": [
+    "Lange Szenen ohne Schnitt",
+    "Günstige Entwürfe vor der teuren Endfassung",
+    "Viele Sprachen"
+   ],
+   "grenzen": [
+    "Erst eine Vorschau, die Vollversion steht aus",
+    "Präzisionsmodus nur über die API",
+    "Preise nicht auf der Ankündigungsseite"
+   ],
+   "wofuer": [
+    "Entwürfe für Reels und Produktclips",
+    "Storyboards für Kampagnen",
+    "Kurze Erklärvideos"
+   ],
+   "zugang": "Für Kling-Abonnenten, API für ausgewählte Firmenkunden und Entwickler.",
+   "vergleich": "Längere Clips als die meisten Videomodelle, echte Produktaufnahmen ersetzt es trotzdem nicht.",
+   "quellen": [
+    {
+     "titel": "Kling AI Blog, 14.12.2026",
+     "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access"
+    }
+   ],
+   "erstellt": "2026-12-16T07:15:00.000Z"
   }
  }
 }

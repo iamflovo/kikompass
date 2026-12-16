@@ -1,249 +1,232 @@
 {
- "erstellt": "2026-12-13T06:58:28.000Z",
+ "erstellt": "2026-12-16T07:15:00.000Z",
  "tage": 7,
- "anzahl": 80,
- "satz": "GPT-6.3 Astra landet in Copilot, Bedrock und Codex und wird vor allem über niedrigere Kosten pro Aufgabe verkauft, während KI-Agenten ins E-Mail-Postfach rücken und Anthropic sich bei der Sicherheit selbst bremst.",
+ "anzahl": 78,
+ "satz": "Google, OpenAI und Anthropic bauen ihre Apps zu Agenten um, die anrufen, klicken und Widgets bauen, doch die meisten neuen KI-Funktionen starten wieder ohne Europa.",
  "kacheln": [
-  {
-   "icon": "🧠",
-   "thema": "Modelle & Updates",
-   "punkte": [
-    "GPT-6.3 Astra ist laut GitHub seit 11.12. allgemein in GitHub Copilot verfügbar, laut heise wirbt OpenAI vor allem mit niedrigeren Kosten pro Aufgabe.",
-    "Midjourney stellt laut The Decoder alle Nutzer auf V9 um, mit besserer Schrift im Bild, Thinking-Modus und 4K.",
-    "Ai2 veröffentlicht laut The Decoder das offene Bildmodell Molmo 3, das Entfernungen besser schätzt als große API-Modelle."
-   ]
-  },
-  {
-   "icon": "🛒",
-   "thema": "Handel & Marketing",
-   "punkte": [
-    "In ChatGPT lassen sich laut OpenAI-Versionshinweisen vom 10.12. eigene KI-Bilder direkt als Geschenkartikel bestellen.",
-    "Viele Kunden suchen Weihnachtsgeschenke per Chatbot, t3n zeigt am 12.12., welche Fehler man dabei vermeidet.",
-    "Nano Banana 3 bearbeitet laut t3n einzelne Bildelemente gezielt, direkt in Gemini."
-   ]
-  },
   {
    "icon": "🤖",
    "thema": "Agenten & Werkzeuge",
    "punkte": [
-    "Amazon SES lässt seit 10.12. KI-Agenten eingehende E-Mails beantworten, in allen SES-Regionen.",
-    "OpenAI erklärt laut The Decoder den Persistenten Modus in Codex, in dem GPT-6.3 Astra Projekte ohne ständige Prompts weiterbearbeitet.",
-    "Golem berichtet aus 20 Kundenprojekten: Die Zeit, die Programmieragenten sparen, fällt beim Prüfen wieder an."
+    "Google startet am 14.12. einen kostenlosen Gemini-Agenten, der anruft, einkauft und Mails entwirft, zunächst in USA, Kanada, Australien und Südkorea.",
+    "OpenAI zeigt am 14.12. Skydive: ChatGPT bedient den Mac in Echtzeit, laut OpenAI 17-mal schneller als bisher, für Pro nicht im EWR.",
+    "OpenAI führt laut Neowin am 15.12. Chat und Work in ChatGPT zusammen, ChatGPT und Codex teilen sich jetzt ein Kontingent."
+   ]
+  },
+  {
+   "icon": "📱",
+   "thema": "Apps & Produkte",
+   "punkte": [
+    "Claude baut seit 14.12. per Chat eigene Homescreen-Widgets, als Beta für Pro, Max und Ultra.",
+    "Anthropic hat Claude Design am 14.12. direkt in Claude eingebaut, laut Releasebot für alle Pläne.",
+    "iOS 27.3 ist da, Siri AI bleibt laut Golem auf iPhones in der EU gesperrt."
+   ]
+  },
+  {
+   "icon": "🧠",
+   "thema": "Modelle",
+   "punkte": [
+    "DeepSeek veröffentlicht am 14.12. V4.1-Flash-1214 mit offenen Gewichten, laut VentureBeat 83,3 Prozent im Computer-Benchmark OSWorld.",
+    "Kling 4.5 Preview erzeugt seit 14.12. bis zu 45 Sekunden Video am Stück, mit günstigem 480p-Entwurfsmodus.",
+    "GPT-6.3 Astra führt laut AI Weekly einen neuen Finanz-Benchmark von Artificial Analysis mit 29,3 Prozent an."
    ]
   },
   {
    "icon": "⚖️",
-   "thema": "Recht & Sicherheit",
+   "thema": "Recht & Wettbewerb",
    "punkte": [
-    "Anthropic hebt laut TNW und Al Jazeera wegen Model 7 das Risiko automatisierter KI-Forschung auf „unsicher“ und verschiebt das nächste Großtraining.",
-    "Das britische AI Security Institute legt laut The Decoder drei Leitlinien für Monitoring und Transparenz bei Spitzen-KI vor.",
-    "Meta schließt laut t3n weitere KI-Anbieter von WhatsApp aus, in Europa bleiben Chatbots vorerst erlaubt."
+    "Die britische Wettbewerbsbehörde CMA verpflichtet Meta am 14.12., fremde KI-Agenten auf WhatsApp weiter zuzulassen.",
+    "Laut Politico und Golem wollte Meta für Project Vellum bis zu 20 Millionen Bücher scannen und zerstören.",
+    "Laut Golem schicken KI-Chatbots Wanderer auf gefährliche Routen, Bergretter melden mehr Einsätze."
    ]
   },
   {
-   "icon": "💶",
-   "thema": "Geld & Infrastruktur",
+   "icon": "🛒",
+   "thema": "Handel & Web",
    "punkte": [
-    "OpenAI nennt am 9.12. erstmals Verbrauchsdaten: 0,33 Wattstunden für eine typische Anfrage, im Schnitt 2,9 Wattstunden.",
-    "OpenAI hat laut Wall Street Journal im November fast alle Quartalsziele verfehlt, im Firmenkundengeschäft um 42 Prozent.",
-    "Anthropic wird laut Nasdaq am 21.12. in den Nasdaq-100 aufgenommen."
+    "Laut State of CMS wechselte 2026 jeder Vierte sein CMS, 92 Prozent setzen KI ein.",
+    "heise warnt am 15.12.: KI-Agenten liefern bei Datenanalysen oft plausible, aber fachlich falsche Antworten.",
+    "Seagate meldet laut heise, dass Festplatten für 2027 weitgehend verkauft sind, Speicher wird teurer."
    ]
   }
  ],
- "fazit": "Für den Onlineshop rückt der Kundenservice in den Fokus: KI-Agenten wie bei Amazon SES beantworten E-Mails zu Lieferstatus oder Werkstattterminen selbst, solange heikle Fälle an Menschen gehen. Vor Weihnachten lohnt ein Blick, ob eure Räder und Geschenkideen in KI-Antworten auftauchen. Bei neuen Modellen zählt mehr der Preis pro erledigter Aufgabe als der Listenpreis.",
+ "fazit": "Agenten, die selbst anrufen und bestellen, werden kostenlos. Für den Fahrradhandel heißt das: Google-Profil, Öffnungszeiten, Telefonnummer und Produktdaten müssen stimmen, denn bald fragt öfter eine KI im Auftrag eines Kunden. In Deutschland bleibt Zeit, weil Google, OpenAI und Apple ihre neuen Funktionen hier noch zurückhalten. Bei KI-Auswertungen von Shop- und ERP-Zahlen gilt weiter: Kennzahlen sauber definieren und Ergebnisse gegenprüfen.",
  "heiss": [
   {
-   "titel": "GPT-6.3 Astra: OpenAI-Modell versteht Ton und Video direkt",
-   "anbieter": "OpenAI",
-   "datum": "2026-12-11",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-   "text": "OpenAI stellt GPT-6.3 Astra als neues Flaggschiff vor. Es verarbeitet Audio und Video direkt und ist laut GitHub seit 11.12. auch in GitHub Copilot verfügbar. Laut heise wirbt OpenAI vor allem mit niedrigeren Kosten pro Aufgabe.",
-   "warum": "Produkt- und Werkstattvideos lassen sich direkt auswerten.",
-   "typ": "Modell"
-  },
-  {
-   "titel": "Amazon SES: KI-Agenten beantworten E-Mails selbst",
-   "anbieter": "Amazon",
-   "datum": "2026-12-10",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
-   "text": "Amazons E-Mail-Dienst SES lässt Antworten auf eingehende Mails von einem eigenen KI-Agenten schreiben. SES übernimmt Empfang und Gesprächsverlauf, heikle Fälle kann der Agent an Menschen übergeben.",
-   "warum": "Blaupause für automatische Antworten zu Lieferstatus oder Werkstattterminen.",
+   "titel": "Google startet kostenlosen Gemini-Agenten",
+   "anbieter": "Google",
+   "datum": "2026-12-14",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+   "text": "Der neue Agent-Bereich der Gemini-App erledigt Aufgaben im Hintergrund, ruft Firmen an, entwirft Mails und kauft in den USA ein. Start kostenlos in USA, Kanada, Australien und Südkorea, Europa folgt nicht sofort.",
+   "warum": "Agenten rufen bald auch im Laden an.",
    "typ": "Agent"
   },
   {
-   "titel": "Anthropic stuft Risiko wegen Model 7 hoch",
-   "anbieter": "Anthropic",
-   "datum": "2026-12-11",
-   "url": "https://the-decoder.de/anthropic-stuft-risiko-automatisierter-ki-forschung-wegen-model-7-auf-unsicher-hoch/",
-   "text": "Anthropic hebt das Risiko durch automatisierte KI-Forschung von „niedrig“ auf „unsicher“. Das interne Model 7 beschleunigt die Forschung laut TNW etwa um das 2,2-Fache, das nächste Großtraining wird verschoben.",
-   "warum": "Neue Claude-Spitzenmodelle könnten später kommen.",
-   "typ": "Regeln"
-  },
-  {
-   "titel": "OpenAI nennt Strom- und Wasserverbrauch pro Anfrage",
+   "titel": "Skydive: ChatGPT bedient den Mac in Echtzeit",
    "anbieter": "OpenAI",
-   "datum": "2026-12-09",
-   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-   "text": "Eine typische ChatGPT-Anfrage braucht laut OpenAI 0,33 Wattstunden, im Schnitt sind es wegen aufwendiger Aufgaben 2,9 Wattstunden. Training und API fehlen in den Zahlen.",
-   "warum": "Einfache Aufgaben mit kleinen Modellen erledigen spart Strom und Geld.",
-   "typ": "Business"
+   "datum": "2026-12-14",
+   "url": "https://openai.com/index/meet-skydive",
+   "text": "ChatGPT sieht den Mac-Bildschirm live und klickt und tippt selbst, gesteuert per Stimme oder Text. Für Pro außerhalb des EWR und Business Premium weltweit.",
+   "warum": "KI bedient auch Programme ohne Schnittstelle.",
+   "typ": "Agent"
   },
   {
-   "titel": "Googles KI-Brillen sind im Verkauf",
-   "anbieter": "Google",
-   "datum": "2026-12-10",
-   "url": "https://digitaltrends.com/wearables/googles-ai-smart-glasses-are-now-on-sale-and-they-can-do-a-lot-more-than-take-photos",
-   "text": "Die mit Samsung entwickelten Gemini-Brillen gibt es laut Digital Trends bei Warby Parker ab 395 Dollar und bei Gentle Monster ab 449 Dollar, mit Kamera, Live-Übersetzung und Navigation.",
-   "warum": "Kunden könnten Produkte künftig per Brille vergleichen.",
+   "titel": "ChatGPT: Chat und Work werden eins",
+   "anbieter": "OpenAI",
+   "datum": "2026-12-15",
+   "url": "https://www.neowin.net/news/openai-merges-chat-and-work-into-a-single-chatgpt-experience/",
+   "text": "Laut Neowin entscheidet ChatGPT jetzt selbst, wann es länger nachdenkt und Werkzeuge nutzt, ein Regler steuert den Aufwand. ChatGPT und Codex teilen sich ein Kontingent.",
+   "warum": "Ändert, wie schnell das Abo-Kontingent schrumpft.",
    "typ": "Produkt"
   },
   {
-   "titel": "Midjourney V9: bessere Schrift, Thinking-Modus und 4K",
-   "anbieter": "The Decoder",
-   "datum": "2026-12-11",
-   "url": "https://the-decoder.de/ki-bildgenerator-midjourney-meldet-sich-mit-grossem-v9-update-zurueck/",
-   "text": "Midjourney stellt alle Nutzer auf V9 um: längere Prompts, Schrift und Diagramme im Bild, Thinking-Modus, 4K-Upscaler und Live-Vorschau.",
-   "warum": "Kampagnenbilder und Banner mit Text werden einfacher.",
+   "titel": "Claude baut Handy-Widgets per Chat",
+   "anbieter": "Anthropic",
+   "datum": "2026-12-14",
+   "url": "https://t3n.de/news/claude-ios-android-widgets-1778674",
+   "text": "In der Claude-App für iOS und Android lassen sich per Chat eigene Homescreen-Widgets bauen, als Beta für Bezahlabos. Am selben Tag zog Claude Design direkt in Claude ein.",
+   "warum": "Kleine Helfer ohne Programmieren.",
+   "typ": "Produkt"
+  },
+  {
+   "titel": "DeepSeek-V4.1-Flash-1214 bedient den Rechner",
+   "anbieter": "DeepSeek",
+   "datum": "2026-12-14",
+   "url": "https://api-docs.deepseek.com/news/news261214/",
+   "text": "Das offene Modell wird bei langen Agenten-Aufgaben und Computersteuerung besser, laut VentureBeat unter MIT-Lizenz und sehr günstig in der API.",
+   "warum": "Offene Modelle holen bei Agenten auf.",
    "typ": "Modell"
   },
   {
-   "titel": "ChatGPT verkauft Produkte mit eigenen KI-Bildern",
-   "anbieter": "OpenAI",
-   "datum": "2026-12-10",
-   "url": "https://openai.com/products/release-notes#CL-20261210-CHAT-657",
-   "text": "Mit ChatGPT erstellte Bilder lassen sich laut OpenAI-Versionshinweisen direkt als individuelle Geschenke bestellen.",
-   "warum": "Kaufen wandert weiter in den KI-Chat.",
-   "typ": "Handel"
+   "titel": "UK: Meta muss fremde KI-Agenten auf WhatsApp zulassen",
+   "anbieter": "CMA",
+   "datum": "2026-12-14",
+   "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+   "text": "Die britische Wettbewerbsbehörde verpflichtet Meta per Eilmaßnahme, andere KI-Agenten auf WhatsApp zu den bisherigen Bedingungen laufen zu lassen, während sie ermittelt.",
+   "warum": "WhatsApp bleibt offen für verschiedene KI-Assistenten.",
+   "typ": "Regeln"
   },
   {
-   "titel": "Claude Duet startet, aber nicht in Deutschland",
-   "anbieter": "Anthropic",
-   "datum": "2026-12-10",
-   "url": "https://the-decoder.de/claude-duet-startet-offiziell-anthropics-neuer-arbeitsagent-soll-e-mails-kalender-und-chats-eigenstaendig-im-blick-behalten/",
-   "text": "Anthropic hat die Warteliste für den proaktiven Arbeitsagenten Claude Duet aufgehoben, laut The Decoder in über 150 Ländern, aber nicht im EWR.",
-   "warum": "Proaktive Büro-Agenten kommen, in Deutschland vorerst ohne Duet.",
-   "typ": "Agent"
+   "titel": "Project Vellum: Meta scannte Bücher fürs KI-Training",
+   "anbieter": "Meta",
+   "datum": "2026-12-14",
+   "url": "https://www.golem.de/news/project-vellum-auch-meta-scannt-und-zerstoert-buecher-fuers-ki-training-2612-216381.html",
+   "text": "Laut Gerichtsakten wollte Meta bis zu 20 Millionen Bücher kaufen, entbinden und scannen, um Muse Spark zu trainieren.",
+   "warum": "Urheberrecht an Trainingsdaten wird vor Gericht entschieden.",
+   "typ": "Regeln"
+  },
+  {
+   "titel": "State of CMS: WordPress verliert, KI ist Standard",
+   "anbieter": "heise online",
+   "datum": "2026-12-15",
+   "url": "https://www.heise.de/news/State-of-CMS-WordPress-verliert-stirbt-aber-nicht-11560969.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "text": "Jeder Vierte wechselte 2026 sein CMS, die Hälfte davon weg von WordPress. 92 Prozent setzen inzwischen KI ein.",
+   "warum": "KI-Funktionen gehören zur CMS-Auswahl.",
+   "typ": "Handel"
   }
  ],
  "kompass": {
-  "Agenten": 28,
-  "Modelle": 27,
-  "Regeln": 23,
-  "Business": 22,
-  "satz": "Agenten und Modelle liegen fast gleichauf: Astra breitet sich in Entwickler-Werkzeugen aus, Agenten ziehen ins Postfach, und Geld- und Verbrauchsfragen werden lauter.",
+  "Agenten": 36,
+  "Modelle": 18,
+  "Regeln": 26,
+  "Business": 20,
+  "satz": "Agenten ziehen klar nach vorn: Google, OpenAI und Anthropic bauen ihre Apps zu Assistenten, die selbst handeln, während Europa bei vielen Starts außen vor bleibt.",
   "achsen": {
-   "Agenten": "Amazon lässt SES-Agenten E-Mails beantworten, OpenAI erklärt den Persistenten Modus in Codex.",
-   "Modelle": "OpenAI bringt GPT-6.3 Astra in GitHub Copilot, Midjourney V9 und Ai2s Molmo 3 folgen.",
-   "Regeln": "Anthropic stuft das Risiko wegen Model 7 hoch, das britische AI Security Institute legt Leitlinien vor.",
-   "Business": "OpenAI verfehlt laut WSJ seine Quartalsziele und legt Verbrauchsdaten offen, Anthropic kommt in den Nasdaq-100."
+   "Agenten": "Google startet den kostenlosen Gemini-Agenten, OpenAI lässt ChatGPT mit Skydive den Mac bedienen.",
+   "Modelle": "DeepSeek bringt V4.1-Flash-1214 mit offenen Gewichten, Kling zeigt 45-Sekunden-Videos.",
+   "Regeln": "Die britische CMA hält WhatsApp für fremde KI-Agenten offen, Apple sperrt Siri AI weiter in der EU.",
+   "Business": "Meta kaufte laut Gerichtsakten Millionen Bücher für Trainingsdaten, Anthropic-Aktien gerieten laut Bloomberg vor dem Ende der Haltefrist unter Druck."
   }
  },
  "neu": {
   "begriffe": [
    {
-    "begriff": "Human Handoff",
-    "erklaerung": "Ein KI-Agent übergibt ein Gespräch bewusst an einen Menschen, etwa bei Beschwerden, Reklamationen oder wenn er unsicher ist.",
-    "beispiel": "Der Mail-Agent beantwortet die Frage nach dem Liefertermin selbst, leitet aber die Reklamation eines gerissenen Rahmens sofort an die Werkstattleitung weiter."
+    "begriff": "Computer Use",
+    "erklaerung": "Eine KI sieht den Bildschirm und bedient Maus und Tastatur selbst, wie ein Mensch am Rechner.",
+    "beispiel": "Die KI überträgt Lieferscheine aus dem Hersteller-Portal ins Warenwirtschaftsprogramm, obwohl es dafür keine Schnittstelle gibt."
    },
    {
-    "begriff": "Kosten pro Aufgabe",
-    "erklaerung": "Was es kostet, bis eine KI eine Aufgabe wirklich erledigt hat, nicht nur der Preis je Million Tokens. Ein teureres Modell kann günstiger sein, wenn es weniger Anläufe braucht.",
-    "beispiel": "Für 100 E-Bike-Produkttexte vergleichst du, was jedes Modell insgesamt kostet, bis alle Texte freigabereif sind."
-   },
-   {
-    "begriff": "Smart Glasses",
-    "erklaerung": "Brillen mit Kamera, Mikrofon und Lautsprecher, die mit einer KI verbunden sind und Fragen zu dem beantworten, was du gerade siehst.",
-    "beispiel": "Eine Kundin schaut im Laden auf ein Lastenrad und fragt ihre Brille, wie es im Test abgeschnitten hat."
+    "begriff": "Digital Markets Act (DMA)",
+    "erklaerung": "EU-Gesetz mit Regeln für große Plattformen wie Apple, Google und Meta. Anbieter nennen es oft als Grund, KI-Funktionen in Europa später zu starten.",
+    "beispiel": "Deine Kundin in Österreich hat auf dem iPhone kein Siri AI, ein Kunde in den USA schon, deshalb plant ihr Kundenservice nicht um Siri herum."
    }
   ],
   "modelle": [
    {
-    "name": "GPT-6.3 Astra",
-    "anbieter": "OpenAI",
-    "wofuer": "Neues Spitzenmodell, das Ton und Video direkt versteht und im Persistent-Modus lange selbst arbeiten kann.",
+    "name": "DeepSeek-V4.1-Flash-1214",
+    "anbieter": "DeepSeek",
+    "wofuer": "Offenes, sehr günstiges Modell für lange Agenten-Aufgaben und Computersteuerung.",
     "quelle": {
-     "titel": "Wir stellen vor: GPT-6.3 Astra",
-     "anbieter": "OpenAI",
-     "datum": "2026-12-11",
-     "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-     "text": "3 Astra, unser neues Flaggschiffmodell für deine härteste Arbeit."
+     "titel": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort",
+     "anbieter": "DeepSeek",
+     "datum": "2026-12-14",
+     "url": "https://api-docs.deepseek.com/news/news261214/",
+     "text": "Verbesserte agentische Fähigkeiten bei langen Aufgaben, verfügbar in Web, App, API sowie auf Hugging Face und ModelScope. Die API-Aufrufe bleiben unverändert."
     }
    },
    {
-    "name": "Midjourney V9",
-    "anbieter": "Midjourney",
-    "wofuer": "Bildgenerator mit besserer Schrift im Bild, Thinking-Modus, 4K-Upscaler und Live-Vorschau.",
+    "name": "Kling 4.5 Preview",
+    "anbieter": "Kling AI",
+    "wofuer": "Videomodell für bis zu 45 Sekunden am Stück mit günstigem Entwurfsmodus.",
     "quelle": {
-     "titel": "KI-Bildgenerator Midjourney meldet sich mit großem V9-Update zurück",
-     "anbieter": "The Decoder",
-     "datum": "2026-12-11",
-     "url": "https://the-decoder.de/ki-bildgenerator-midjourney-meldet-sich-mit-grossem-v9-update-zurueck/",
-     "text": "Midjourney stellt alle Nutzer auf das neue Bildmodell V9 um: Es verarbeitet längere Prompts, erzeugt Typografie und Diagramme und bringt einen Thinking-Modus für komplexe Aufgaben. Ein neuer 4K-Upscaler und ein Bearbeitungsmodell für konsistente Gesichter ergänzen das Update. Parallel startet eine überarbeitete Weboberfläche mit Live-Vorschau."
-    }
-   },
-   {
-    "name": "Qwen-SVG",
-    "anbieter": "Alibaba",
-    "wofuer": "Erzeugt Bilder, Animationen und Ton als bearbeitbaren Code, jedes Element bleibt änderbar.",
-    "quelle": {
-     "titel": "Qwen-SVG: Alibaba erzeugt Bilder, Animationen, Text und Ton als reinen Code und sieht darin ein neues Paradigma",
-     "anbieter": "The Decoder",
-     "datum": "2026-12-11",
-     "url": "https://the-decoder.de/qwen-svg-erzeugt-bilder-animationen-text-und-ton-als-reinen-code/",
-     "text": "Alibabas Qwen-Team stellt Qwen-SVG vor, ein KI-Modell, das komplette Zeichentrickszenen mit Bild, Animation, Untertiteln und Ton als reinen Code erzeugt. Statt auf interne Zahlenrepräsentationen setzt es auf SVG und ein eigenes Audioformat namens CodeAudio: jedes Element bleibt editierbar. Benchmarks oder Modelldetails liefert das Team bisher nicht."
+     "titel": "Kling 4.5 Preview is Now Live",
+     "anbieter": "Kling AI",
+     "datum": "2026-12-14",
+     "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+     "text": "Bis zu 45 Sekunden Video in einem Durchgang, Prompts bis 16.000 Tokens, 18 neue Sprachen und ein Entwurfsmodus in 480p."
     }
    }
   ],
   "linkedin": [
    {
-    "titel": "Der KI-Agent im Kundenpostfach",
-    "hook": "Amazon lässt jetzt KI-Agenten E-Mails beantworten. Ich frage mich: Welche Kundenmail würde ich nie einer KI überlassen?",
+    "titel": "Wenn eine KI im Laden anruft",
+    "hook": "Googles neuer Gemini-Agent ruft für Kunden bei Firmen an. Bald fragt bei uns vielleicht eine KI nach dem Liefertermin.",
     "winkel": "Frage ans Netzwerk",
     "quelle": {
-     "titel": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
-     "anbieter": "Amazon",
-     "datum": "2026-12-10",
-     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
-     "text": "Amazon SES kann eingehende E-Mails von einem KI-Agenten auf Bedrock AgentCore oder Lambda beantworten lassen, verfügbar in allen SES-Regionen."
+     "titel": "Lernen Sie den neuen Gemini-Agenten kennen",
+     "anbieter": "Google",
+     "datum": "2026-12-14",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+     "text": "Google bringt neue Agentenfunktionen in Gemini Live und führt den neuen Gemini-Agenten in ausgewählten Ländern ein."
     },
     "meinungen": [
-     "Ich finde das stark, weil Standardfragen zu Lieferung und Terminen endlich sofort beantwortet werden.",
-     "Ich würde mit einer einzigen Mail-Art starten und jede Antwort eine Woche lang mitlesen.",
-     "Ich glaube, bei Reklamationen verspielt eine KI-Antwort mehr Vertrauen, als sie Zeit spart."
+     "Ich finde das gut, weil Standardfragen dann schneller beantwortet sind.",
+     "Ich würde vorbereiten, welche Infos wir einer anrufenden KI geben und welche nicht.",
+     "Ich glaube, ein KI-Anruf ersetzt nie das Gespräch, das ein Rad verkauft."
     ]
    },
    {
-    "titel": "Wie viel Strom kostet eine KI-Frage?",
-    "hook": "Eine ChatGPT-Anfrage braucht so viel Strom wie 15 Sekunden Fernsehen. Klingt harmlos. Ist es das auch?",
-    "winkel": "Einordnung",
+    "titel": "Europa schaut wieder zu",
+    "hook": "Gemini Agent, Skydive, Siri AI: Die spannendsten KI-Funktionen dieser Woche gibt es nicht in Deutschland.",
+    "winkel": "Meinung",
     "quelle": {
-     "titel": "How much water and electricity does AI use?",
-     "anbieter": "OpenAI",
-     "datum": "2026-12-09",
-     "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-     "text": "Median 0,33 Wattstunden pro ChatGPT- oder Codex-Anfrage, Durchschnitt 2,9 Wattstunden. Training, API und Bau der Rechenzentren sind nicht enthalten."
+     "titel": "Apple: iOS 27.3 mit neuen Funktionen und eingeschränkter KI",
+     "anbieter": "Golem.de",
+     "datum": "2026-12-15",
+     "url": "https://www.golem.de/news/apple-ios-27-3-mit-neuen-funktionen-und-eingeschraenkter-ki-2612-216423.html",
+     "text": "Apple erneuert Safari, Health und den Standby-Modus. Bei Siri AI und den Audio-Funktionen bleibt die EU außen vor."
     },
     "meinungen": [
-     "Ich finde es gut, dass endlich Zahlen auf dem Tisch liegen.",
-     "Ich nehme daraus mit: Für einfache Aufgaben reicht ein kleines Modell.",
-     "Ich traue Zahlen nicht, die nur ein Viertel der Rechenzentren abdecken."
+     "Ich sehe darin einen echten Nachteil für Firmen in Europa.",
+     "Ich nutze die Zeit, um Regeln für Agenten festzulegen, bevor sie hier starten.",
+     "Ich finde es gut, dass erst geprüft wird, bevor eine KI meinen Rechner steuert."
     ]
    },
    {
-    "titel": "Geschenksuche per KI",
-    "hook": "Immer mehr Leute fragen eine KI nach dem Weihnachtsgeschenk. Taucht dein Shop in der Antwort überhaupt auf?",
-    "winkel": "These",
+    "titel": "KI-Zahlen gegenprüfen",
+    "hook": "KI-Agenten liefern bei Datenanalysen oft Antworten, die richtig aussehen und fachlich falsch sind. Ich prüfe deshalb jede Zahl.",
+    "winkel": "Erfahrung",
     "quelle": {
-     "titel": "„Bitte nicht das Übliche“: So helfen dir ChatGPT und Co. das perfekte Weihnachtsgeschenk zu finden",
-     "anbieter": "t3n",
-     "datum": "2026-12-12",
-     "url": "https://t3n.de/news/bitte-nicht-das-uebliche-so-helfen-dir-chatgpt-und-co-das-perfekte-weihnachtsgeschenk-zu-finden-1778388",
-     "text": "Die Suche nach Informationen zählt zu den häufigsten Anwendungsfällen von Chatbots. Dazu zählt auch die Suche nach Geschenken. Welche Fehler dabei vermieden werden sollten, zeigt eine aktuelle Analyse."
+     "titel": "Datenprodukte für agentische Analysen: Formal richtig, fachlich falsch",
+     "anbieter": "heise online",
+     "datum": "2026-12-15",
+     "url": "https://www.heise.de/hintergrund/Datenprodukte-fuer-agentische-Analysen-Formal-richtig-fachlich-falsch-11559572.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag_plus.beitrag_plus",
+     "text": "Agenten liefern bei Datenanalysen oft plausible, aber fachlich falsche Antworten. Eine zertifizierte Semantikschicht mit Kontrollpunkt kann das verhindern."
     },
     "meinungen": [
-     "Ich sehe darin eine riesige Chance für Fachhändler mit guten Produktinfos.",
-     "Ich teste einfach mal selbst, was ChatGPT für Radfahrer empfiehlt.",
-     "Ich finde, KI-Geschenktipps sind oft beliebig und ersetzen keine Beratung."
+     "Ich finde KI-Auswertungen trotzdem super für den ersten Überblick.",
+     "Ich lege vorher fest, wie jede Kennzahl berechnet wird.",
+     "Ich glaube, ohne Fachwissen merkt niemand den Fehler."
     ]
    }
   ]

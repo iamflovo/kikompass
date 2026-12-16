@@ -485,7 +485,17 @@ const begriffe = [
    erklaerung:'Was es insgesamt kostet, bis eine KI eine Aufgabe wirklich erledigt hat, statt nur der Preis je Million Tokens. Ein teureres Modell kann günstiger sein, wenn es weniger Anläufe, Korrekturen und Rechenschritte braucht. OpenAI wirbt bei GPT-6.3 Astra genau mit dieser Kennzahl, laut heise relativieren externe Zahlen den Vorteil.',
    beispiel:'Für 100 E-Bike-Produkttexte vergleichst du zwei Modelle: Das günstige braucht pro Text drei Anläufe und viel Nacharbeit, das teurere liefert meist im ersten Versuch. Am Ende ist das teurere Modell pro fertigem Text billiger.',
    prompt:'Hilf mir, zwei KI-Modelle für eine Aufgabe zu vergleichen: [Aufgabe, z. B. 100 Produkttexte für E-Bikes]. Ich gebe dir pro Modell: Preis je Million Eingabe- und Ausgabe-Tokens, durchschnittliche Länge von Prompt und Antwort, Zahl der Anläufe bis zum brauchbaren Ergebnis und Minuten Nacharbeit (Stundensatz [X] Euro). Rechne die Gesamtkosten pro fertigem Text aus und zeig den Rechenweg als Tabelle.',
-   verwandt:['Token','Prompt','KI-Agent']}
+   verwandt:['Token','Prompt','KI-Agent']},
+  {name:'Computer Use', alias:'KI bedient den Rechner', bereich:'KI & Automatisierung',
+   erklaerung:'Eine KI sieht den Bildschirm und bedient Maus und Tastatur selbst, wie ein Mensch am Rechner. So kann sie auch Programme ohne Schnittstelle nutzen. Beispiele sind OpenAI Skydive auf dem Mac, Gemini auf dem Mac oder offene Modelle wie DeepSeek-V4.1-Flash. Vor heiklen Schritten wie Senden oder Löschen sollte sie immer anhalten.',
+   beispiel:'Die KI überträgt Lieferscheine aus dem Hersteller-Portal in die Warenwirtschaft, für die es keine Schnittstelle gibt. Du schaust zu und greifst ein, wenn eine Artikelnummer nicht passt.',
+   prompt:'Ich will eine wiederkehrende Klickarbeit an eine KI mit Computer Use abgeben: [Aufgabe, z. B. Lieferscheine aus einem Hersteller-Portal ins ERP übertragen]. Zerlege sie in einzelne Schritte, markiere die Schritte, bei denen die KI anhalten und mich fragen muss, und nenne die Programme oder Bereiche, in denen sie nie klicken darf. Gib mir zum Schluss eine kurze Testanleitung mit drei Beispieldatensätzen ohne echte Kundendaten.',
+   verwandt:['KI-Agent','Human in the Loop','API']},
+  {name:'Digital Markets Act', alias:'DMA', bereich:'Daten & ERP',
+   erklaerung:'EU-Gesetz mit Regeln für sehr große Plattformen wie Apple, Google, Meta und Microsoft. Sie dürfen eigene Dienste nicht bevorzugen und müssen Wettbewerbern Zugang geben. Apple nennt den DMA als Grund, warum Siri AI auf iPhones in der EU fehlt. Auch andere Anbieter starten neue KI-Funktionen oft erst später in Europa.',
+   beispiel:'Eine Kundin in den USA fragt Siri AI nach eurem Werkstatttermin, deine Kundschaft in Deutschland kann das auf dem iPhone noch nicht. Deshalb plant ihr Kundenservice-Ideen nicht um eine Funktion herum, die es hier nicht gibt.',
+   prompt:'Ich plane eine KI-Funktion für Kunden eines Fahrradhändlers in Deutschland: [Idee, z. B. Terminbuchung per Sprachassistent]. Prüfe, welche der dafür nötigen Dienste von Apple, Google, Meta oder OpenAI in der EU heute verfügbar sind, wo es Einschränkungen gibt und welche Alternative ohne diese Dienste funktioniert. Kennzeichne, was du nicht sicher weißt.',
+   verwandt:['DSGVO','KI-Agent','Chatbot']}
 ];
 
 // Mehr Möglichkeiten und zusätzliche Prompts für Begriffe, die im Betrieb besonders oft vorkommen.

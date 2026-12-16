@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-13T06:58:28.000Z",
+ "erstellt": "2026-12-16T07:15:00.000Z",
  "termine": [
   {
    "datum": "2026-12-21",
@@ -91,6 +91,13 @@
    "text": "Google will UCP-Funktionen „early next year“ nach Australien und Kanada bringen. Der Checkout ist bisher nur für ausgewählte Händler verfügbar. Für Deutschland habe ich keinen Termin gefunden.",
    "art": "Start",
    "url": "https://www.cyberdunes.com/blog/news/google-agentic-checkout-universal-cart/"
+  },
+  {
+   "datum": "2027-03",
+   "titel": "Gemini-Agent: weitere Länder angekündigt",
+   "text": "Google hat den kostenlosen Gemini-Agenten am 14.12. in USA, Kanada, Australien und Südkorea gestartet und weitere Länder für Anfang 2027 angekündigt. Ob Deutschland dabei ist, ist offen.",
+   "art": "Start",
+   "url": "https://shattered.io/free-gemini-agent-rollout-four-countries-five-platforms-dec-15/"
   },
   {
    "datum": "2027-03-15",

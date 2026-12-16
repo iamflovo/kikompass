@@ -134,6 +134,11 @@ const THEMEN = [
     'Seit ich meiner KI erkläre, wie ich arbeite, muss ich ihr viel weniger erklären.',
     ['Was ich hinterlegt habe: {kontext}', 'Der Effekt: {effekt}', 'Mein Tipp: Einmal sauber beschreiben, wer du bist und wofür du schreibst. Das zahlt sich bei jeder Anfrage aus.'],
     'Hast du deinem Assistenten schon Kontext gegeben?', ['KI', 'Produktivität', 'Prompting']),
+  T('ki-europa', 'ki-alltag', 'Neue KI-Funktionen: Europa wartet. Schlimm oder gut?', 'Was es heißt, dass viele KI-Agenten erst später nach Deutschland kommen.', 'these', ['frage'],
+    [['fehlt', 'Welche Funktion fehlt dir hier?', 'z. B. Gemini-Agent, Skydive, Siri AI'], ['nutzen', 'Wie nutzt du die Wartezeit?', 'z. B. Regeln festlegen, was ein Agent bei uns darf']],
+    'Die spannendsten KI-Funktionen dieser Woche gibt es nicht in Deutschland.',
+    ['Das fehlt mir hier gerade: {fehlt}', 'So nutze ich die Wartezeit: {nutzen}', 'Für mich ist das beides: ein Nachteil im Tempo und eine Chance, vorher klare Regeln zu haben.'],
+    'Ärgert dich das oder bist du froh über die Pause?', ['KI', 'Europa', 'Digitalisierung']),
 
   // KI im Vertrieb
   T('kiv-vorbereitung', 'ki-vertrieb', 'Kundengespräche mit KI vorbereiten', 'Wie du in zehn Minuten besser vorbereitet ins Gespräch gehst.', 'howto', ['liste', 'kulissen'],

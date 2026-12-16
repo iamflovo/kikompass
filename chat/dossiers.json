@@ -1,114 +1,12 @@
 {
- "erstellt": "2026-12-13T06:58:28.000Z",
+ "erstellt": "2026-12-16T07:15:00.000Z",
  "dossiers": [
-  {
-   "id": "openai-astra-tempo",
-   "icon": "🚀",
-   "titel": "OpenAI: Astra-Modelle im Wochentakt",
-   "stand": "GPT-6.3 Astra ist seit 11.12. in ChatGPT, Codex und laut GitHub auch allgemein in GitHub Copilot verfügbar. Laut heise wirbt OpenAI vor allem mit niedrigeren Kosten pro Aufgabe, externe Zahlen relativieren das. The Decoder erklärt den Persistenten Modus, in dem Astra Projekte ohne neue Prompts weiterbearbeitet. Gleichzeitig hat OpenAI laut WSJ im November fast alle Quartalsziele verfehlt.",
-   "ausblick": "Einschätzung: OpenAI muss Umsatz zeigen und setzt auf Tempo und Preis pro Aufgabe. Für den Alltag zählt, gezielt neue Fähigkeiten wie Video zu testen statt jedem Modellwechsel hinterherzulaufen.",
-   "zeitstrahl": [
-    {
-     "datum": "2026-12-11",
-     "titel": "OpenAI stellt GPT-6.3 Astra vor",
-     "anbieter": "OpenAI",
-     "url": "https://openai.com/index/introducing-gpt-6-3-astra"
-    },
-    {
-     "datum": "2026-12-11",
-     "titel": "The Verge: Astra versteht Video und Audio nativ",
-     "anbieter": "The Verge",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
-    },
-    {
-     "datum": "2026-12-11",
-     "titel": "OpenAI nennt erstmals Verbrauchsdaten pro Anfrage",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/openai-veroeffentlicht-erstmals-verbrauchsdaten-intensivnutzer-treiben-den-ressourcenbedarf-von-chatgpt-massiv-nach-oben/"
-    },
-    {
-     "datum": "2026-12-12",
-     "titel": "GPT-6.3 Astra allgemein in GitHub Copilot",
-     "anbieter": "GitHub",
-     "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/"
-    },
-    {
-     "datum": "2026-12-12",
-     "titel": "OpenAI erklärt den Persistenten Modus in Codex",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/openai-erklaert-persistenten-modus-in-codex-gpt-6-3-astra-soll-ohne-staendige-prompts-weiterarbeiten/"
-    },
-    {
-     "datum": "2026-12-12",
-     "titel": "heise: Astra wirbt mit Kosten pro Aufgabe",
-     "anbieter": "heise online",
-     "url": "https://www.heise.de/news/GPT-6-3-Astra-OpenAI-wirbt-vor-allem-mit-niedrigeren-Kosten-pro-Aufgabe-11558434.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
-    },
-    {
-     "datum": "2026-12-12",
-     "titel": "WSJ: OpenAI verfehlt fast alle Quartalsziele",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/openai-verfehlt-im-november-fast-alle-quartalsziele-will-aber-dennoch-zeitnah-an-die-boerse/"
-    }
-   ]
-  },
-  {
-   "id": "bild-ki-wettlauf",
-   "icon": "🎨",
-   "titel": "Bild-KI: Nano Banana 3, Midjourney V9 und Co.",
-   "stand": "Midjourney stellt laut The Decoder alle Nutzer auf V9 um, mit besserer Schrift, Thinking-Modus und 4K. Nano Banana 3 bearbeitet laut t3n einzelne Bildelemente direkt in Gemini, heise sieht Schwächen bei Gesichtern. Alibaba zeigt mit Qwen-SVG Bilder als bearbeitbaren Code. Googles SynthID-Detektor erkennt laut The Verge jetzt auch C2PA-Nachweise für KI-Bilder.",
-   "ausblick": "Einschätzung: Schrift im Bild und gezieltes Bearbeiten werden Standard, gleichzeitig wird die Erkennung von KI-Bildern besser. Wer KI-Bilder nutzt, sollte sie konsequent kennzeichnen.",
-   "zeitstrahl": [
-    {
-     "datum": "2026-12-10",
-     "titel": "ChatGPT: eigene Bilder als Produkte bestellen",
-     "anbieter": "OpenAI",
-     "url": "https://openai.com/products/release-notes#CL-20261210-CHAT-657"
-    },
-    {
-     "datum": "2026-12-11",
-     "titel": "Google: Nano-Banana-Trends 2026",
-     "anbieter": "Google",
-     "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/"
-    },
-    {
-     "datum": "2026-12-11",
-     "titel": "heise testet Nano Banana 3",
-     "anbieter": "heise online",
-     "url": "https://www.heise.de/tests/Googles-Nano-Banana-3-im-Test-Bilder-gezielt-veraendern-11556904.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag_plus.beitrag_plus"
-    },
-    {
-     "datum": "2026-12-11",
-     "titel": "Midjourney V9 für alle Nutzer",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/ki-bildgenerator-midjourney-meldet-sich-mit-grossem-v9-update-zurueck/"
-    },
-    {
-     "datum": "2026-12-11",
-     "titel": "Alibaba zeigt Qwen-SVG",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/qwen-svg-erzeugt-bilder-animationen-text-und-ton-als-reinen-code/"
-    },
-    {
-     "datum": "2026-12-11",
-     "titel": "SynthID-Detektor sucht nach C2PA-Metadaten",
-     "anbieter": "The Verge",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
-    },
-    {
-     "datum": "2026-12-12",
-     "titel": "t3n: Nano Banana 3 bearbeitet einzelne Bildelemente",
-     "anbieter": "t3n",
-     "url": "https://t3n.de/news/nano-banana-3-google-gemini-bild-ki-1777522"
-    }
-   ]
-  },
   {
    "id": "firmen-agenten-offen",
    "icon": "🧩",
-   "titel": "Büro-Agenten: Google, Anthropic und Microsoft im Wettlauf",
-   "stand": "Google hat seinen Gemini-Agenten für Unternehmen am 9.12. weltweit freigeschaltet, Anthropic Claude Duet am 10.12., aber nicht im EWR. Amazon lässt seit 10.12. KI-Agenten über SES eingehende E-Mails beantworten. Microsofts Copilot-Chef empfiehlt laut t3n sogar Claude Code, und ein Experiment zeigt laut The Decoder: KI-Agenten können verkaufen, aber noch keine Firma profitabel führen.",
-   "ausblick": "Einschätzung: Agenten wandern ins Postfach und in den Kundenservice. Entscheidend wird, wo sie selbst handeln dürfen und wann sie an Menschen übergeben.",
+   "titel": "Persönliche Agenten: Google, OpenAI und Anthropic im Wettlauf",
+   "stand": "Google startet am 14.12. einen kostenlosen Gemini-Agenten für Privatnutzer in USA, Kanada, Australien und Südkorea, OpenAI lässt ChatGPT mit Skydive den Mac bedienen und legt Chat und Work zusammen. Anthropic baut Claude mit Widgets und eingebautem Design aus. Fast alle neuen Agenten starten ohne EWR.",
+   "ausblick": "Einschätzung: Google will den Agenten Anfang 2027 in weitere Länder bringen. Für Deutschland ist das Zeitfenster bis dahin gut nutzbar, um Regeln für Agenten im Postfach, im Kalender und am Rechner festzulegen.",
    "zeitstrahl": [
     {
      "datum": "2026-12-09",
@@ -175,48 +73,33 @@
      "titel": "KI-Agenten gründen echte Unternehmen",
      "anbieter": "The Decoder",
      "url": "https://the-decoder.de/ki-agenten-gruenden-echte-unternehmen-zwischen-sparsamkeit-verkaufstalent-und-fragwuerdiger-moral/"
-    }
-   ]
-  },
-  {
-   "id": "ki-sicherheit-anthropic",
-   "icon": "🛡️",
-   "titel": "KI-Sicherheit: Anthropic bremst sich selbst",
-   "stand": "Anthropic hat das Risiko durch automatisierte KI-Forschung wegen des internen Model 7 von „niedrig“ auf „unsicher“ angehoben, das Model beschleunigt die Forschung laut TNW etwa um das 2,2-Fache. Das nächste Großtraining wird verschoben. Das britische AI Security Institute legt laut The Decoder drei Leitlinien für Monitoring und Transparenz vor, Anthropic, Google DeepMind und OpenAI gaben Rückmeldungen.",
-   "ausblick": "Einschätzung: Ein neues Claude-Spitzenmodell kommt wohl nicht vor dem Frühjahr. Staaten machen konkretere Vorgaben, die vorhandenen Modelle bleiben für den Alltag mehr als ausreichend.",
-   "zeitstrahl": [
-    {
-     "datum": "2026-12-11",
-     "titel": "Claude versteckt Reasoning in erfundener Sprache",
-     "anbieter": "t3n",
-     "url": "https://t3n.de/news/claude-gaberil-linguist-entschluesselt-sprache-1778192"
     },
     {
-     "datum": "2026-12-11",
-     "titel": "Anthropic-Papier: KI-Takeoff bis 2029",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/ki-takeoff-bis-2029-anthropic-papier-zeichnet-extreme-szenarien-und-relativiert-sie-sofort-wieder/"
+     "datum": "2026-12-14",
+     "titel": "Google startet kostenlosen Gemini-Agenten",
+     "anbieter": "Google",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
     },
     {
-     "datum": "2026-12-11",
-     "titel": "Anthropic stuft Risiko wegen Model 7 hoch",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/anthropic-stuft-risiko-automatisierter-ki-forschung-wegen-model-7-auf-unsicher-hoch/"
+     "datum": "2026-12-14",
+     "titel": "OpenAI Skydive bedient den Mac",
+     "anbieter": "OpenAI",
+     "url": "https://openai.com/index/meet-skydive"
     },
     {
-     "datum": "2026-12-12",
-     "titel": "Britisches AISI legt Leitlinien für Spitzen-KI vor",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/britisches-sicherheitsinstitut-will-ki-entwickler-zu-mehr-transparenz-und-kontrolle-verpflichten/"
+     "datum": "2026-12-15",
+     "titel": "ChatGPT führt Chat und Work zusammen",
+     "anbieter": "Neowin",
+     "url": "https://www.neowin.net/news/openai-merges-chat-and-work-into-a-single-chatgpt-experience/"
     }
    ]
   },
   {
    "id": "eu-produktregeln-onlinehandel",
    "icon": "🇪🇺",
-   "titel": "EU-Regeln für Online-Handel und KI-Inhalte",
-   "stand": "Die EU-Kommission hat am 10.12. den European Product Act vorgeschlagen: Marktplätze sollen digitale Produktpässe vor dem Verkauf prüfen, jedes Produkt braucht einen Verantwortlichen in der EU, laut heise erfasst das Gesetz auch Software und KI. Googles SynthID Detector liest jetzt C2PA-Nachweise. In London hat Getty die Berufung gegen Stability AI verloren.",
-   "ausblick": "Einschätzung: Bis der Product Act gilt, dürfte es dauern, weil Parlament und Rat erst beraten. Wer Produktdaten und KI-Kennzeichnung jetzt sauber aufsetzt, hat später weniger Aufwand.",
+   "titel": "Regeln für Online-Handel, KI-Inhalte und Plattformen",
+   "stand": "Die EU-Kommission hat am 10.12. den European Product Act vorgeschlagen. Die britische CMA verpflichtet Meta am 14.12., fremde KI-Agenten auf WhatsApp zuzulassen. Apple hält Siri AI in der EU unter Verweis auf den Digital Markets Act weiter zurück.",
+   "ausblick": "Einschätzung: Wettbewerbsbehörden greifen schneller ein, wenn Plattformen eigene KI-Agenten bevorzugen. Für Händler bleibt WhatsApp damit offen für verschiedene Assistenten, der Product Act braucht noch Monate im Parlament.",
    "zeitstrahl": [
     {
      "datum": "2026-12-10",
@@ -247,6 +130,153 @@
      "titel": "UK-Gericht urteilt: KI-Modellgewichte sind keine rechtswidrige Kopie",
      "anbieter": "The Decoder",
      "url": "https://the-decoder.de/uk-gericht-urteilt-ki-modellgewichte-sind-keine-rechtswidrige-kopie/"
+    },
+    {
+     "datum": "2026-12-14",
+     "titel": "CMA: Meta muss fremde KI-Agenten auf WhatsApp zulassen",
+     "anbieter": "CMA",
+     "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
+    },
+    {
+     "datum": "2026-12-15",
+     "titel": "iOS 27.3: Siri AI bleibt in der EU gesperrt",
+     "anbieter": "Golem.de",
+     "url": "https://www.golem.de/news/apple-ios-27-3-mit-neuen-funktionen-und-eingeschraenkter-ki-2612-216423.html"
+    }
+   ]
+  },
+  {
+   "id": "trainingsdaten-urheberrecht",
+   "icon": "📚",
+   "titel": "Trainingsdaten und Urheberrecht",
+   "stand": "Laut Gerichtsakten wollte Meta für Project Vellum bis zu 20 Millionen Bücher scannen und zerstören. Am 10.12. hatte ein Londoner Berufungsgericht entschieden, dass die Gewichte von Stable Diffusion keine Kopie der Trainingsbilder sind.",
+   "ausblick": "Einschätzung: Drei verwandte US-Klagen gehen laut Digital Trends im Mai 2027 vor eine Jury. Bis dahin bleibt offen, wie teuer Trainingsdaten für KI-Firmen werden.",
+   "zeitstrahl": [
+    {
+     "datum": "2026-12-10",
+     "titel": "Getty verliert gegen Stability AI",
+     "anbieter": "Stability AI",
+     "url": "https://cryptobriefing.com/getty-images-loses-uk-appeal-stability-ai/"
+    },
+    {
+     "datum": "2026-12-14",
+     "titel": "Project Vellum: Metas Buchscan-Projekt",
+     "anbieter": "t3n",
+     "url": "https://t3n.de/news/project-vellum-meta-ki-buch-1778629"
+    },
+    {
+     "datum": "2026-12-15",
+     "titel": "Golem: Auch Meta zerstört Bücher fürs Training",
+     "anbieter": "Golem.de",
+     "url": "https://www.golem.de/news/project-vellum-auch-meta-scannt-und-zerstoert-buecher-fuers-ki-training-2612-216381.html"
+    }
+   ]
+  },
+  {
+   "id": "bild-ki-wettlauf",
+   "icon": "🎨",
+   "titel": "Bild- und Video-KI: Nano Banana 3, Midjourney V9, Kling 4.5",
+   "stand": "Kling 4.5 Preview erzeugt seit 14.12. bis zu 45 Sekunden Video am Stück. Midjourney hat alle Nutzer auf V9 umgestellt, Nano Banana 3 bearbeitet einzelne Bildelemente gezielt.",
+   "ausblick": "Einschätzung: Nach Bildern werden längere Videos günstiger. Für Reels reichen Entwürfe bald aus der KI, echte Produktaufnahmen bleiben Pflicht.",
+   "zeitstrahl": [
+    {
+     "datum": "2026-12-10",
+     "titel": "ChatGPT: eigene Bilder als Produkte bestellen",
+     "anbieter": "OpenAI",
+     "url": "https://openai.com/products/release-notes#CL-20261210-CHAT-657"
+    },
+    {
+     "datum": "2026-12-11",
+     "titel": "Google: Nano-Banana-Trends 2026",
+     "anbieter": "Google",
+     "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/"
+    },
+    {
+     "datum": "2026-12-11",
+     "titel": "heise testet Nano Banana 3",
+     "anbieter": "heise online",
+     "url": "https://www.heise.de/tests/Googles-Nano-Banana-3-im-Test-Bilder-gezielt-veraendern-11556904.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag_plus.beitrag_plus"
+    },
+    {
+     "datum": "2026-12-11",
+     "titel": "Midjourney V9 für alle Nutzer",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/ki-bildgenerator-midjourney-meldet-sich-mit-grossem-v9-update-zurueck/"
+    },
+    {
+     "datum": "2026-12-11",
+     "titel": "Alibaba zeigt Qwen-SVG",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/qwen-svg-erzeugt-bilder-animationen-text-und-ton-als-reinen-code/"
+    },
+    {
+     "datum": "2026-12-11",
+     "titel": "SynthID-Detektor sucht nach C2PA-Metadaten",
+     "anbieter": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+    },
+    {
+     "datum": "2026-12-12",
+     "titel": "t3n: Nano Banana 3 bearbeitet einzelne Bildelemente",
+     "anbieter": "t3n",
+     "url": "https://t3n.de/news/nano-banana-3-google-gemini-bild-ki-1777522"
+    },
+    {
+     "datum": "2026-12-14",
+     "titel": "Kling 4.5 Preview: 45 Sekunden Video",
+     "anbieter": "Kling AI",
+     "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access"
+    }
+   ]
+  },
+  {
+   "id": "openai-astra-tempo",
+   "icon": "🚀",
+   "titel": "OpenAI: Astra-Modelle im Wochentakt",
+   "stand": "GPT-6.3 Astra ist seit 11.12. in ChatGPT, Codex und laut GitHub auch allgemein in GitHub Copilot verfügbar. Laut heise wirbt OpenAI vor allem mit niedrigeren Kosten pro Aufgabe, externe Zahlen relativieren das. The Decoder erklärt den Persistenten Modus, in dem Astra Projekte ohne neue Prompts weiterbearbeitet. Gleichzeitig hat OpenAI laut WSJ im November fast alle Quartalsziele verfehlt.",
+   "ausblick": "Einschätzung: OpenAI muss Umsatz zeigen und setzt auf Tempo und Preis pro Aufgabe. Für den Alltag zählt, gezielt neue Fähigkeiten wie Video zu testen statt jedem Modellwechsel hinterherzulaufen.",
+   "zeitstrahl": [
+    {
+     "datum": "2026-12-11",
+     "titel": "OpenAI stellt GPT-6.3 Astra vor",
+     "anbieter": "OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    },
+    {
+     "datum": "2026-12-11",
+     "titel": "The Verge: Astra versteht Video und Audio nativ",
+     "anbieter": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+    },
+    {
+     "datum": "2026-12-11",
+     "titel": "OpenAI nennt erstmals Verbrauchsdaten pro Anfrage",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/openai-veroeffentlicht-erstmals-verbrauchsdaten-intensivnutzer-treiben-den-ressourcenbedarf-von-chatgpt-massiv-nach-oben/"
+    },
+    {
+     "datum": "2026-12-12",
+     "titel": "GPT-6.3 Astra allgemein in GitHub Copilot",
+     "anbieter": "GitHub",
+     "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/"
+    },
+    {
+     "datum": "2026-12-12",
+     "titel": "OpenAI erklärt den Persistenten Modus in Codex",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/openai-erklaert-persistenten-modus-in-codex-gpt-6-3-astra-soll-ohne-staendige-prompts-weiterarbeiten/"
+    },
+    {
+     "datum": "2026-12-12",
+     "titel": "heise: Astra wirbt mit Kosten pro Aufgabe",
+     "anbieter": "heise online",
+     "url": "https://www.heise.de/news/GPT-6-3-Astra-OpenAI-wirbt-vor-allem-mit-niedrigeren-Kosten-pro-Aufgabe-11558434.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+    },
+    {
+     "datum": "2026-12-12",
+     "titel": "WSJ: OpenAI verfehlt fast alle Quartalsziele",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/openai-verfehlt-im-november-fast-alle-quartalsziele-will-aber-dennoch-zeitnah-an-die-boerse/"
     }
    ]
   },
