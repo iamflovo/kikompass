@@ -152,3 +152,14 @@ test('Extras: Kurz-Erklärung, Dossiers, Rangliste, Ausblick und Freitags-Paket 
   assert.equal(nochmal, f);
   delete process.env.ANTHROPIC_API_KEY;
 });
+
+test('Marke „bei uns nutzbar?“ liest Feld de und Status',async()=>{
+  const {nutzbarDE} = await import('../app/radar-data.js');
+  assert.equal(nutzbarDE({type:'Agent',status:'Allgemein verfügbar · nicht im EWR'}),'nein');
+  assert.equal(nutzbarDE({type:'Agent',status:'macOS · Pro außerhalb EWR · Business Premium weltweit'}),'teils');
+  assert.equal(nutzbarDE({type:'Modell',status:'Weltweit · Gemini-App, Suche, API'}),'ja');
+  assert.equal(nutzbarDE({type:'Produkt',status:'Laut Digital Trends ab 395 $ · Deutschland offen'}),'offen');
+  assert.equal(nutzbarDE({type:'Produkt',status:'ChatGPT ab Plus'}),null);
+  assert.equal(nutzbarDE({type:'Politik & Regulierung',status:'nicht im EWR'}),null);
+  assert.equal(nutzbarDE({type:'Produkt',de:'ja',status:'nur USA'}),'ja');
+});

@@ -960,6 +960,10 @@ body[data-zone] .begriff-copy.done { background:#2e7d4f; }
   padding:8px 14px; border-radius:999px; font:700 .84rem/1.2 inherit; font-family:inherit; cursor:pointer; }
 .ks-neu-pill:hover { filter:brightness(1.15); }
 .new-badge { background:#ff2e57!important; color:#fff!important; border-color:#ff2e57!important; }
+.de-badge { white-space:nowrap; }
+.de-badge.de-ja { color:#7fe0a6!important; border-color:rgba(127,224,166,.45)!important; background:rgba(127,224,166,.1)!important; }
+.de-badge.de-teils, .de-badge.de-offen { color:#ffd27a!important; border-color:rgba(255,210,122,.45)!important; background:rgba(255,210,122,.1)!important; }
+.de-badge.de-nein { color:#ff9aa9!important; border-color:rgba(255,154,169,.45)!important; background:rgba(255,154,169,.1)!important; }
 .card.is-new { box-shadow:0 0 0 1px #ff2e5799, 0 18px 40px -30px #ff2e57; }
 .begriff-neu { margin-left:auto; padding:2px 8px; border-radius:999px; background:#ff2e57; color:#fff; font-size:.66rem; font-weight:800; letter-spacing:.04em; }
 .begriff-tile.is-new { outline:1px solid #ff2e5799; }

@@ -676,11 +676,12 @@
    "titel": "Skydive: ChatGPT bedient den Mac in Echtzeit",
    "kurz": "OpenAI hat am 14.12. Skydive gestartet: ChatGPT sieht den Mac-Bildschirm live und klickt, tippt und öffnet Dateien, während du sprichst oder schreibst.",
    "worum": "Laut MacRumors und SiliconANGLE ist Skydive ein Modus in der ChatGPT-App für macOS. Er ist laut OpenAI 17-mal schneller als die bisherige Computer-Steuerung, im schnellsten Modus 26-mal. Bewegt man die Maus, übernimmt man selbst, zweimal Escape stoppt. Vor dem Senden oder endgültigen Löschen hält Skydive an.",
-   "hintergrund": "Basis ist laut SiliconANGLE GPT-6.1 Terra. Skydive gibt es für Pro-Nutzer außerhalb von EWR, Großbritannien und Schweiz und für Business Premium weltweit. Nutzung zählt gegen die ChatGPT- und Codex-Limits, bei Pro 100 reicht das laut Bericht für etwa fünf Stunden pro Woche. Windows soll folgen.",
+   "hintergrund": "Laut OpenAI vergleicht sich Skydive mit der bisherigen Computer-Steuerung auf Basis von GPT-6.1 Terra: Im Test OSWorld 2.1 braucht es etwa 2 statt 11 Minuten pro Aufgabe bei ähnlicher Genauigkeit. Es gibt Skydive für alle Pro-Nutzer außerhalb von EWR, Großbritannien und Schweiz und für alle Business-Premium-Nutzer weltweit. Die Nutzung zählt gegen das ChatGPT- und Codex-Kontingent: Reicht bei Pro 100 für etwa 5 Stunden pro Woche, bei Business Premium ebenfalls 5. Windows soll „bald“ folgen.",
    "wichtig": "KI-Agenten bedienen jetzt beliebige Programme statt nur Webseiten. Das betrifft auch alte Software ohne Schnittstelle, etwa ein ERP.",
    "fuerDich": [
     "Merken für später: Wiederkehrende Klickarbeit in Programmen ohne Schnittstelle könnte so ein Agent übernehmen.",
-    "Vorher festlegen, in welchen Programmen eine KI nie klicken darf, etwa Zahlungsfreigaben."
+    "Vorher festlegen, in welchen Programmen eine KI nie klicken darf, etwa Zahlungsfreigaben.",
+    "Wenn ihr ChatGPT Business Premium habt, ist Skydive auch in Deutschland schon nutzbar."
    ],
    "begriffe": [
     {
@@ -688,8 +689,12 @@
      "erklaerung": "Eine KI sieht den Bildschirm und bedient Maus und Tastatur selbst, wie ein Mensch."
     }
    ],
-   "offen": "Ob und wann Pro-Nutzer in Deutschland Skydive bekommen, ist offen. Die Geschwindigkeitsangaben stammen von OpenAI und schwanken je nach Bericht. Die OpenAI-Seite konnte hier nicht geöffnet werden.",
+   "offen": "Wann Pro-Nutzer in Deutschland Skydive bekommen, sagt OpenAI nicht. Laut OpenAI werden Bild, Video und Ton nicht gespeichert, bei Sicherheitsprüfungen können Transkript und Aktionsprotokoll aber aufbewahrt werden.",
    "quellen": [
+    {
+     "titel": "OpenAI: Meet Skydive, 14.12.2026",
+     "url": "https://openai.com/index/meet-skydive/"
+    },
     {
      "titel": "MacRumors, 14.12.2026",
      "url": "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/"
@@ -699,7 +704,7 @@
      "url": "https://siliconangle.com/2026/12/14/openai-launches-skydive-a-faster-real-time-way-for-chatgpt-to-operate-a-mac/"
     }
    ],
-   "erstellt": "2026-12-16T07:15:00.000Z"
+   "erstellt": "2026-12-16T08:20:00.000Z"
   },
   "https://www.neowin.net/news/openai-merges-chat-and-work-into-a-single-chatgpt-experience/": {
    "titel": "ChatGPT: Chat und Work werden eins",
@@ -729,7 +734,7 @@
   "https://t3n.de/news/claude-ios-android-widgets-1778674": {
    "titel": "Claude baut Handy-Widgets per Chat",
    "kurz": "Anthropic lässt Claude seit 14.12. eigene Widgets für den Homescreen bauen, als Beta für Bezahlabos auf iPhone, iPad und Android.",
-   "worum": "Laut t3n beschreibt man im Chat, was das Widget zeigen soll, und Claude baut es. Laut Anthropic-Changelog (zitiert bei Releasebot) braucht es iOS 26.4 oder Android 12 und ein Pro-, Max- oder Ultra-Abo. Am selben Tag hat Anthropic Claude Design direkt in Claude eingebaut.",
+   "worum": "Laut MacRumors und apfelpatient beschreibt man im Chat, was das Widget zeigen soll, und Claude baut es. Jedes Widget nutzt eine verbundene App oder freigegebene Websites, Claude fragt vorher um Erlaubnis. Die Widgets aktualisieren sich meist alle 15 bis 60 Minuten, auch bei geschlossener App, höchstens 30 Abrufe pro Widget, Gerät und Tag. Voraussetzung sind iOS 26.4 und ein Pro-, Max- oder Ultra-Abo.",
    "hintergrund": "Anthropic baut die Claude-App vom Chat zum Werkzeugkasten aus. Laut Releasebot kamen am 14. und 15.12. auch ein automatischer Modellwähler für Enterprise, Salesforce-Skills für Team und Enterprise und SSH-Sitzungen in Claude Desktop dazu.",
    "wichtig": "Kleine persönliche Helfer entstehen ohne Programmieren in Minuten.",
    "fuerDich": [
@@ -742,7 +747,7 @@
      "erklaerung": "Software entsteht, indem man der KI in normaler Sprache beschreibt, was man will, statt selbst Code zu schreiben."
     }
    ],
-   "offen": "Welche Datenquellen Widgets live anzapfen dürfen, ist noch unklar. Die Anthropic-Seiten konnten hier nicht direkt geöffnet werden.",
+   "offen": "Anthropic nennt keine Länderliste. Laut apfelpatient laufen die Widgets in Deutschland bereits. Ob Android schon dabei ist, nennen t3n und apfelpatient, MacRumors nicht. Finanz- und Gesundheits-Apps lassen sich nicht anbinden. Die Anthropic-Seite konnte hier nicht geöffnet werden.",
    "quellen": [
     {
      "titel": "t3n, 15.12.2026",
@@ -751,9 +756,17 @@
     {
      "titel": "Releasebot: Claude-Updates Dezember 2026",
      "url": "https://releasebot.io/updates/anthropic/claude"
+    },
+    {
+     "titel": "MacRumors, 14.12.2026",
+     "url": "https://www.macrumors.com/2026/12/14/claude-custom-home-screen-widgets-iphone/"
+    },
+    {
+     "titel": "apfelpatient, 14.12.2026",
+     "url": "https://www.apfelpatient.de/news/claude-widgets-iphone-ipad"
     }
    ],
-   "erstellt": "2026-12-16T07:15:00.000Z"
+   "erstellt": "2026-12-16T08:20:00.000Z"
   },
   "https://www.golem.de/news/project-vellum-auch-meta-scannt-und-zerstoert-buecher-fuers-ki-training-2612-216381.html": {
    "titel": "Project Vellum: Meta scannte Millionen Bücher fürs KI-Training",
@@ -866,6 +879,40 @@
     }
    ],
    "erstellt": "2026-12-16T07:15:00.000Z"
+  },
+  "https://www.heise.de/news/State-of-CMS-WordPress-verliert-stirbt-aber-nicht-11560969.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+   "titel": "State of CMS: Jeder Vierte wechselt, 92 Prozent nutzen KI",
+   "kurz": "Eine Umfrage unter 291 meist europäischen Webentwicklern zeigt: 2026 hat jeder Vierte sein CMS gewechselt, die Hälfte davon weg von WordPress, und fast alle setzen KI ein.",
+   "worum": "Laut it-daily stammt „State of CMS“ vom norwegischen Webdesigner Bernt Roalkvam. 24 Prozent haben dieses Jahr gewechselt, von 68 Wechslern verließ die Hälfte WordPress, nur zwei stiegen neu ein. 92 Prozent nutzen KI rund ums CMS, 84 Prozent halfen sich beim Umzug mit KI, 66 Prozent haben Inhalte für KI-Antworten wie ChatGPT oder Googles KI-Übersichten angepasst. Nur 6 Prozent würden einem KI-Agenten das Veröffentlichen ganz überlassen.",
+   "hintergrund": "Am zufriedensten sind Nutzer kleinerer Systeme wie Statamic, Craft CMS und October CMS, gefolgt von statischen Seiten. WordPress, Squarespace, Webflow und Wix liegen hinten, WordPress spaltet: 42 Prozent vergeben eine der zwei schlechtesten, 40 Prozent eine der zwei besten Noten. Der Autor sagt selbst, die Umfrage sei nicht repräsentativ.",
+   "wichtig": "Inhalte für KI-Antworten aufzubereiten ist bei Webprofis schon Alltag. KI senkt außerdem die Hürde für einen Systemwechsel.",
+   "fuerDich": [
+    "Prüfen, ob eure wichtigsten Ratgeber- und Produktseiten klar strukturiert sind, damit KI-Antworten sie richtig zitieren.",
+    "Bei einem künftigen Shop- oder Website-Umzug KI fürs Umwandeln und Bereinigen der Inhalte einplanen.",
+    "Veröffentlichen bleibt bei einem Menschen, so sehen es auch 94 Prozent der Befragten."
+   ],
+   "begriffe": [
+    {
+     "begriff": "CMS",
+     "erklaerung": "Content-Management-System: Software, mit der man Inhalte einer Website ohne Programmieren pflegt, etwa WordPress."
+    },
+    {
+     "begriff": "GEO",
+     "erklaerung": "Inhalte so aufbereiten, dass KI-Assistenten sie finden und in Antworten nennen."
+    }
+   ],
+   "offen": "Die Originalstudie wurde hier nicht geöffnet, die Zahlen stammen aus it-daily und heise. Mit 291 Befragten und nur 12 aus Redaktion oder Marketing ist sie nicht repräsentativ.",
+   "quellen": [
+    {
+     "titel": "it-daily, 14.12.2026",
+     "url": "https://www.it-daily.net/shortnews/ki-treibt-cms-wechsel"
+    },
+    {
+     "titel": "heise online, 15.12.2026",
+     "url": "https://www.heise.de/news/State-of-CMS-WordPress-verliert-stirbt-aber-nicht-11560969.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+    }
+   ],
+   "erstellt": "2026-12-16T08:20:00.000Z"
   }
  },
  "modelle": {

@@ -1,4 +1,4 @@
-import {editorialDate, releases, sources, marketNews, marketSources, germanSource, praxisFor, allPraxisAreas} from './radar-data.js';
+import {editorialDate, releases, sources, marketNews, marketSources, germanSource, praxisFor, allPraxisAreas, nutzbarDE, nutzbarLabels} from './radar-data.js';
 window.KIRA_RELEASES = releases;
 
 const select = id => document.getElementById(id);
@@ -101,6 +101,8 @@ function newsCard(item) {
   node.classList.add('tone-'+area.tone);
   meta.append(element('span',area.label,'area-chip'));
   if (window.kompassNeu?.has('news',keyOf(item))) { node.classList.add('is-new'); meta.prepend(element('span','Neu','badge new-badge')); }
+  const de = nutzbarDE(item);
+  if (de) { const m = element('span',nutzbarLabels[de],'badge de-badge de-'+de); m.title = {ja:'In Deutschland nutzbar',teils:'In Deutschland nur teilweise nutzbar (z. B. nur in bestimmten Tarifen)',nein:'In Deutschland noch nicht nutzbar',offen:'Ob und wann es in Deutschland kommt, ist offen'}[de]; meta.append(m); }
   const kz = kurzFuer(item.url,item.date);
   if (kz) meta.append(ampel(kz.quelle));
   if (item.url) { node.dataset.url = item.url; if (gelesen.has(item.url)) node.classList.add('gelesen'); }
@@ -608,13 +610,14 @@ function kurzBlock(k) {
   for (const [label,wert] of [['Was',k.was],['Warum',k.warum],['Für dich',k.fuerDich]]) if (wert) { const p = element('p'); p.append(element('b',label),document.createTextNode(' '+wert)); box.append(p); }
   return box;
 }
-// Sortieren in „Alle News“: Neueste, Wichtigste, nur Wichtige, nur Ungelesene
+// Sortieren in „Alle News“: Neueste, Wichtigste, nur Wichtige, nur Ungelesene, nur in Deutschland nutzbar
 function sortiere(items) {
   const art = select('radar-sort')?.value || 'neu';
   const rel = i => kurzFuer(i.url,i.date)?.relevanz || 0;
   if (art==='wichtig') return [...items].sort((a,b)=>rel(b)-rel(a) || String(b.date).localeCompare(String(a.date)));
   if (art==='top') return items.filter(i=>rel(i) >= 4);
   if (art==='ungelesen') return items.filter(i=>i.url && !gelesen.has(i.url));
+  if (art==='de') return items.filter(i=>!['nein','offen'].includes(nutzbarDE(i)));
   return items;
 }
 
