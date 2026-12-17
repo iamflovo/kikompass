@@ -1,11 +1,11 @@
 {
- "erstellt": "2026-12-16T07:15:00.000Z",
+ "erstellt": "2026-12-17T06:50:00.000Z",
  "dossiers": [
   {
    "id": "firmen-agenten-offen",
    "icon": "🧩",
    "titel": "Persönliche Agenten: Google, OpenAI und Anthropic im Wettlauf",
-   "stand": "Google startet am 14.12. einen kostenlosen Gemini-Agenten für Privatnutzer in USA, Kanada, Australien und Südkorea, OpenAI lässt ChatGPT mit Skydive den Mac bedienen und legt Chat und Work zusammen. Anthropic baut Claude mit Widgets und eingebautem Design aus. Fast alle neuen Agenten starten ohne EWR.",
+   "stand": "Google macht Computer Use in der Gemini-Mac-App am 15.12. kostenlos (USA, Indien, Japan, Südkorea) und bindet Apple Mail und Kalender an, einen Tag nach OpenAIs Skydive. Der kostenlose Gemini-Agent läuft seit 14.12. in vier Ländern, OpenAI hat Chat und Work in ChatGPT zusammengelegt, Anthropic baut Claude mit Widgets aus. Fast alle neuen Agenten starten ohne EWR.",
    "ausblick": "Einschätzung: Google will den Agenten Anfang 2027 in weitere Länder bringen. Für Deutschland ist das Zeitfenster bis dahin gut nutzbar, um Regeln für Agenten im Postfach, im Kalender und am Rechner festzulegen.",
    "zeitstrahl": [
     {
@@ -91,6 +91,12 @@
      "titel": "ChatGPT führt Chat und Work zusammen",
      "anbieter": "Neowin",
      "url": "https://www.neowin.net/news/openai-merges-chat-and-work-into-a-single-chatgpt-experience/"
+    },
+    {
+     "datum": "2026-12-15",
+     "titel": "Gemini für Mac: Computer Use kostenlos, Apple Mail und Kalender angebunden",
+     "anbieter": "9to5Google",
+     "url": "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/"
     }
    ]
   },
@@ -149,8 +155,8 @@
    "id": "trainingsdaten-urheberrecht",
    "icon": "📚",
    "titel": "Trainingsdaten und Urheberrecht",
-   "stand": "Laut Gerichtsakten wollte Meta für Project Vellum bis zu 20 Millionen Bücher scannen und zerstören. Am 10.12. hatte ein Londoner Berufungsgericht entschieden, dass die Gewichte von Stable Diffusion keine Kopie der Trainingsbilder sind.",
-   "ausblick": "Einschätzung: Drei verwandte US-Klagen gehen laut Digital Trends im Mai 2027 vor eine Jury. Bis dahin bleibt offen, wie teuer Trainingsdaten für KI-Firmen werden.",
+   "stand": "Neben Klagen wie der um Metas Project Vellum setzen sich Lizenzverträge durch: Die New York Times erlaubt Google ab 15.12. in einem mehrjährigen Vertrag Training und KI-Zusammenfassungen, ihre Klage gegen OpenAI und Microsoft läuft weiter.",
+   "ausblick": "Einschätzung: Weitere große Verlage dürften 2027 ähnliche Verträge schließen. Für kleinere Anbieter wird eher die Sichtbarkeit in KI-Antworten als Geld die Währung sein.",
    "zeitstrahl": [
     {
      "datum": "2026-12-10",
@@ -169,14 +175,20 @@
      "titel": "Golem: Auch Meta zerstört Bücher fürs Training",
      "anbieter": "Golem.de",
      "url": "https://www.golem.de/news/project-vellum-auch-meta-scannt-und-zerstoert-buecher-fuers-ki-training-2612-216381.html"
+    },
+    {
+     "datum": "2026-12-15",
+     "titel": "New York Times schließt KI-Lizenzvertrag mit Google",
+     "anbieter": "TheWrap",
+     "url": "https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/"
     }
    ]
   },
   {
    "id": "bild-ki-wettlauf",
    "icon": "🎨",
-   "titel": "Bild- und Video-KI: Nano Banana 3, Midjourney V9, Kling 4.5",
-   "stand": "Kling 4.5 Preview erzeugt seit 14.12. bis zu 45 Sekunden Video am Stück. Midjourney hat alle Nutzer auf V9 umgestellt, Nano Banana 3 bearbeitet einzelne Bildelemente gezielt.",
+   "titel": "Bild-, Video- und Musik-KI: Midjourney V9, Kling 4.5, Lyria 4",
+   "stand": "Nach Midjourney V9 und Kling 4.5 Preview legt Google am 15.12. nach: Lyria 4 erzeugt Musik nach Plan und bearbeitet einzelne Teile, der Flow-Agent macht für AI-Ultra-Kunden aus Briefings Videos mit mehreren Szenen. Die Werkzeuge werden steuerbarer statt nur besser.",
    "ausblick": "Einschätzung: Nach Bildern werden längere Videos günstiger. Für Reels reichen Entwürfe bald aus der KI, echte Produktaufnahmen bleiben Pflicht.",
    "zeitstrahl": [
     {
@@ -226,6 +238,18 @@
      "titel": "Kling 4.5 Preview: 45 Sekunden Video",
      "anbieter": "Kling AI",
      "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access"
+    },
+    {
+     "datum": "2026-12-15",
+     "titel": "Lyria 4: Musik-KI mit Song-Plan und gezielter Bearbeitung",
+     "anbieter": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    },
+    {
+     "datum": "2026-12-15",
+     "titel": "Ein hilfreicherer Kreativagent in Google Flow",
+     "anbieter": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
     }
    ]
   },
@@ -340,6 +364,12 @@
      "titel": "The Verge: Den Zahlen fehlt das Gesamtbild",
      "anbieter": "The Verge",
      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+    },
+    {
+     "datum": "2026-12-16",
+     "titel": "KI-Rechenzentren: So gravierend könnten die Folgen des Bau-Booms werden",
+     "anbieter": "netzpolitik.org",
+     "url": "https://netzpolitik.org/2026/ki-rechenzentren-so-gravierend-koennten-die-folgen-des-bau-booms-werden/"
     }
    ]
   }

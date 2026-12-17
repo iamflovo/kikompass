@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-16T07:15:00.000Z",
+ "erstellt": "2026-12-17T06:50:00.000Z",
  "news": {
   "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09": {
    "titel": "Claude Managed Agents: Berechtigungsregeln für eigene Tools",
@@ -913,6 +913,99 @@
     }
    ],
    "erstellt": "2026-12-16T08:20:00.000Z"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/": {
+   "titel": "Lyria 4: Musik-KI baut Songs nach Plan",
+   "kurz": "Googles neues Musikmodell plant einen Song vorab und lässt einzelne Teile, Spuren und Texte gezielt ändern.",
+   "worum": "Google DeepMind hat am 15.12.2026 Lyria 4 vorgestellt. Das Modell legt vor dem Erzeugen einen Plan an: Abschnitte, Tempo (BPM), Instrumente und Liedtexte mit Zeitstempeln. Daraus entstehen Stücke von 45 Sekunden bis 5 Minuten in 48 kHz. Einzelne Abschnitte lassen sich neu schreiben, ohne den Rest zu ändern, Spuren tauschen, das Genre wechseln oder Texte in sechs Sprachen übersetzen. Eigene Aufnahmen wie Gitarrenriffs, Summen oder Stimmen dienen als Vorlage.",
+   "hintergrund": "Laut Google startet Lyria 4 sofort in Google Flow Music, in Google AI Studio und der Gemini API (Gesangsaufnahmen als Vorlage sind über die API nicht erlaubt), als frühe Vorschau in der Gemini-App für Google-AI-Ultra-Abonnenten, breiter in den kommenden Monaten. YouTube nutzt es für Dream Track in Shorts. Jeder erzeugte oder bearbeitete Track trägt ein unhörbares SynthID-Wasserzeichen. Funktionen unterscheiden sich je nach Produkt und Region, Deutschland wird nicht ausdrücklich genannt.",
+   "wichtig": "Musik-KI wird vom Zufallsgenerator zum steuerbaren Werkzeug. Für kurze Clips muss man nicht mehr nach lizenzfreier Musik suchen.",
+   "fuerDich": [
+    "Für Reels und Werkstatt-Clips einen Test mit einer eigenen Hintergrundmusik planen, sobald Lyria 4 hier nutzbar ist.",
+    "Vorher die Nutzungsbedingungen zu kommerzieller Nutzung prüfen.",
+    "KI-Musik in Social Media kennzeichnen, das Wasserzeichen ist ohnehin drin."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Stems",
+     "erklaerung": "Einzelne Spuren eines Songs, etwa Gesang, Schlagzeug oder Bass."
+    },
+    {
+     "begriff": "SynthID",
+     "erklaerung": "Googles unsichtbares Wasserzeichen, mit dem sich KI-Inhalte später erkennen lassen."
+    }
+   ],
+   "offen": "Preise und die Verfügbarkeit in Deutschland nennt Google nicht. Wie gut die Musik im Alltag klingt, zeigen erst unabhängige Tests.",
+   "quellen": [
+    {
+     "titel": "Google Blog, 15.12.2026",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    },
+    {
+     "titel": "The Decoder, 16.12.2026",
+     "url": "https://the-decoder.de/googles-neue-musik-ki-lyria-4-laesst-nutzer-eigene-aufnahmen-hochladen-und-daraus-fertige-songs-bauen/"
+    }
+   ],
+   "erstellt": "2026-12-17T06:50:00.000Z"
+  },
+  "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/": {
+   "titel": "Gemini für Mac: Computer Use kostenlos, dazu Apple-Apps",
+   "kurz": "Die Gemini-App für Mac bedient den Rechner jetzt ohne Abo und verbindet sich mit Apple Mail, Kalender und Nachrichten, vorerst nicht in Deutschland.",
+   "worum": "Laut 9to5Google (15.12.2026) ist Computer Use in der Gemini-App für Mac jetzt kostenlos, auf Englisch in Indien, Japan, Südkorea und den USA. Seit dem Start im November brauchte man dafür ein Google-AI-Abo. Neu ist die Anbindung an Apple Kalender, Mail, Nachrichten, Notizen und Erinnerungen, zunächst in den USA: Gemini entwirft Antworten, holt Infos aus Mail-Verläufen und macht aus Notizen Pläne. Senden oder speichern muss man selbst bestätigen.",
+   "hintergrund": "Gemini wandelt außerdem Ordner, Notizen und CSV-Dateien in Dokumente, PDFs, Folien, Tabellen oder kleine Web-Apps um. Unter Windows öffnet Alt+G einen Mini-Chat über jeder App. Das kommt einen Tag nach OpenAIs Skydive, das ChatGPT den Mac in Echtzeit steuern lässt.",
+   "wichtig": "Computer-Steuerung wandert aus teuren Abos in kostenlose Apps. Damit wird sie bald für viele Menschen Alltag.",
+   "fuerDich": [
+    "In Deutschland noch nicht kostenlos nutzbar, also Zeit, Regeln festzulegen.",
+    "Eine kurze Liste anlegen: Welche Programme (Kasse, Bank, ERP mit Kundendaten) darf eine KI nie bedienen?",
+    "Für Tests nur Rechner ohne Kundendaten und Testkonten nehmen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Computer Use",
+     "erklaerung": "Eine KI sieht den Bildschirm und bedient Maus und Tastatur selbst."
+    }
+   ],
+   "offen": "Wann Computer Use und die Apple-Anbindung nach Deutschland kommen, sagt der Bericht nicht. Googles eigene Mitteilung wurde hier nicht geöffnet.",
+   "quellen": [
+    {
+     "titel": "9to5Google, 15.12.2026",
+     "url": "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/"
+    },
+    {
+     "titel": "Google Blog: Computer Use auf dem Mac (19.11.2026)",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/"
+    }
+   ],
+   "erstellt": "2026-12-17T06:50:00.000Z"
+  },
+  "https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/": {
+   "titel": "New York Times lizenziert Inhalte an Google",
+   "kurz": "Google darf in einem mehrjährigen Vertrag Times-Artikel fürs KI-Training nutzen und in KI-Produkten zusammenfassen.",
+   "worum": "Laut TheWrap hat die New York Times am 15.12.2026 einen mehrjährigen KI-Lizenzvertrag mit Google geschlossen. Google darf laut einer mit dem Vertrag vertrauten Person Zusammenfassungen und kurze Auszüge in Echtzeit in mehreren KI-Produkten zeigen und Textinhalte zum Training seiner Basismodelle nutzen. Finanzielle Details wurden nicht genannt.",
+   "hintergrund": "Die Times verklagt OpenAI und Microsoft seit Dezember 2023 wegen Urheberrechtsverletzung, beide bestreiten die Vorwürfe, das Verfahren läuft weiter. Mit Amazon hat die Times seit Mai 2025 einen ähnlichen Vertrag. Google nennt über 400 Publikationen in seinem News-KI-Programm.",
+   "wichtig": "KI-Firmen zahlen zunehmend für gute Inhalte, statt sie nur abzugreifen. Wer hochwertige Texte hat, hat Verhandlungsmasse oder zumindest Sichtbarkeit in KI-Antworten.",
+   "fuerDich": [
+    "Eure Ratgeber und Produkttexte sind auch für KI-Antworten das Aushängeschild, also aktuell und gut strukturiert halten.",
+    "Prüfen, welche KI-Crawler ihr auf der Website zulasst."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Content-Lizenz",
+     "erklaerung": "Vertrag, der einer KI-Firma erlaubt, Inhalte für Training oder Antworten zu nutzen."
+    }
+   ],
+   "offen": "Summe und genaue Laufzeit sind nicht bekannt. Die Angaben zum Training stammen von einer anonymen Quelle.",
+   "quellen": [
+    {
+     "titel": "TheWrap, 15.12.2026",
+     "url": "https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/"
+    },
+    {
+     "titel": "heise online, 16.12.2026",
+     "url": "https://www.heise.de/news/KI-und-Urheberrecht-New-York-Times-schliesst-Abkommen-mit-Google-11563062.html"
+    }
+   ],
+   "erstellt": "2026-12-17T06:50:00.000Z"
   }
  },
  "modelle": {
@@ -1209,6 +1302,36 @@
     }
    ],
    "erstellt": "2026-12-16T07:15:00.000Z"
+  },
+  "lyria-4": {
+   "name": "Lyria 4",
+   "anbieter": "Google DeepMind",
+   "kurz": "Musikmodell vom 15.12.2026, das Songs nach Plan erzeugt und einzelne Teile gezielt bearbeitet.",
+   "was": "Lyria 4 erzeugt Musik aus Text oder eigenen Aufnahmen. Es plant Abschnitte, Tempo, Instrumente und Texte mit Zeitstempeln vorab und erzeugt Stücke von 45 Sekunden bis 5 Minuten in 48 kHz. Abschnitte, Spuren und Texte lassen sich einzeln ändern.",
+   "staerken": [
+    "Gezielte Bearbeitung statt kompletter Neuberechnung",
+    "Eigene Aufnahmen als Vorlage",
+    "Unhörbares SynthID-Wasserzeichen"
+   ],
+   "grenzen": [
+    "Gemini-App nur als Vorschau für AI Ultra",
+    "Gesangsaufnahmen über die API nicht erlaubt",
+    "Verfügbarkeit je nach Region, Preise nicht genannt"
+   ],
+   "wofuer": [
+    "Hintergrundmusik für Reels und Werbeclips",
+    "Jingles für Werkstatt- oder Produktvideos",
+    "Schnelle Musik-Entwürfe für Kampagnen"
+   ],
+   "zugang": "Google Flow Music, Google AI Studio, Gemini API, Gemini-App (Vorschau für AI Ultra), YouTube Dream Track in Shorts.",
+   "vergleich": "Gegenüber reinen Song-Generatoren vor allem bei der Nachbearbeitung einzelner Teile stärker, echte Künstler und Markenmusik ersetzt es nicht.",
+   "quellen": [
+    {
+     "titel": "Google Blog, 15.12.2026",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    }
+   ],
+   "erstellt": "2026-12-17T06:50:00.000Z"
   }
  }
 }

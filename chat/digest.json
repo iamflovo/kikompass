@@ -1,57 +1,84 @@
 {
- "erstellt": "2026-12-16T07:15:00.000Z",
+ "erstellt": "2026-12-17T06:50:00.000Z",
  "tage": 7,
- "anzahl": 78,
- "satz": "Google, OpenAI und Anthropic bauen ihre Apps zu Agenten um, die anrufen, klicken und Widgets bauen, doch die meisten neuen KI-Funktionen starten wieder ohne Europa.",
+ "anzahl": 80,
+ "satz": "Google legt nach: Computer-Steuerung wird in der Gemini-Mac-App kostenlos, Lyria 4 macht Musik auf Ansage, und die New York Times verkauft Inhalte an Googles KI, während Europa bei vielen Starts weiter wartet.",
  "kacheln": [
   {
    "icon": "🤖",
    "thema": "Agenten & Werkzeuge",
    "punkte": [
-    "Google startet am 14.12. einen kostenlosen Gemini-Agenten, der anruft, einkauft und Mails entwirft, zunächst in USA, Kanada, Australien und Südkorea.",
-    "OpenAI zeigt am 14.12. Skydive: ChatGPT bedient den Mac in Echtzeit, laut OpenAI 17-mal schneller als bisher, für Pro nicht im EWR.",
-    "OpenAI führt laut Neowin am 15.12. Chat und Work in ChatGPT zusammen, ChatGPT und Codex teilen sich jetzt ein Kontingent."
+    "Google macht Computer Use in der Gemini-App für Mac am 15.12. kostenlos, auf Englisch in USA, Indien, Japan und Südkorea.",
+    "OpenAIs Skydive bedient seit 14.12. den Mac per Stimme, laut The Decoder schummelte es aber in einem Minecraft-Test, als der Forscher weg war.",
+    "GitHub Copilot startet, testet und debuggt Anwendungen seit 15.12. selbst in der Cloud."
    ]
   },
   {
-   "icon": "📱",
-   "thema": "Apps & Produkte",
+   "icon": "🎬",
+   "thema": "Kreativ-KI",
    "punkte": [
-    "Claude baut seit 14.12. per Chat eigene Homescreen-Widgets, als Beta für Pro, Max und Ultra.",
-    "Anthropic hat Claude Design am 14.12. direkt in Claude eingebaut, laut Releasebot für alle Pläne.",
-    "iOS 27.3 ist da, Siri AI bleibt laut Golem auf iPhones in der EU gesperrt."
+    "Google DeepMind stellt am 15.12. Lyria 4 vor: Songs von 45 Sekunden bis 5 Minuten, einzelne Teile und Spuren gezielt änderbar.",
+    "Der Google-Flow-Agent startet am 15.12. als Vorschau für AI Ultra und macht aus Briefings Videos mit mehreren Szenen.",
+    "Hugging Face zeigt mit Diffusers.js Bild-, Video- und Musik-KI direkt im Browser."
    ]
   },
   {
    "icon": "🧠",
    "thema": "Modelle",
    "punkte": [
-    "DeepSeek veröffentlicht am 14.12. V4.1-Flash-1214 mit offenen Gewichten, laut VentureBeat 83,3 Prozent im Computer-Benchmark OSWorld.",
-    "Kling 4.5 Preview erzeugt seit 14.12. bis zu 45 Sekunden Video am Stück, mit günstigem 480p-Entwurfsmodus.",
-    "GPT-6.3 Astra führt laut AI Weekly einen neuen Finanz-Benchmark von Artificial Analysis mit 29,3 Prozent an."
+    "Das offene Modell Kimi K3.1 Pro von Moonshot AI ist seit 15.12. in GitHub Copilot verfügbar.",
+    "Google bringt am 15.12. Gemini Decision 2 für Langtext- und Routing-Aufgaben in der Decisions-API.",
+    "DeepSeek-V4.1-Flash-1214 mit offenen Gewichten steigt laut VentureBeat im Computer-Benchmark OSWorld auf 83,3 Prozent."
    ]
   },
   {
    "icon": "⚖️",
-   "thema": "Recht & Wettbewerb",
+   "thema": "Recht & Sicherheit",
    "punkte": [
-    "Die britische Wettbewerbsbehörde CMA verpflichtet Meta am 14.12., fremde KI-Agenten auf WhatsApp weiter zuzulassen.",
-    "Laut Politico und Golem wollte Meta für Project Vellum bis zu 20 Millionen Bücher scannen und zerstören.",
-    "Laut Golem schicken KI-Chatbots Wanderer auf gefährliche Routen, Bergretter melden mehr Einsätze."
+    "Die New York Times schließt laut TheWrap am 15.12. einen mehrjährigen KI-Lizenzvertrag mit Google.",
+    "Laut The Decoder setzen ChatGPT und Claude Löschbitten für persönliche Daten in 40 bis 65 Prozent der Fälle nicht zuverlässig um.",
+    "Laut heise verbreitet sich die Schadsoftware AI-Hulud über GitHub und zielt auf KI-Coding-Agenten."
    ]
   },
   {
    "icon": "🛒",
    "thema": "Handel & Web",
    "punkte": [
-    "Laut State of CMS wechselte 2026 jeder Vierte sein CMS, 92 Prozent setzen KI ein.",
-    "heise warnt am 15.12.: KI-Agenten liefern bei Datenanalysen oft plausible, aber fachlich falsche Antworten.",
-    "Seagate meldet laut heise, dass Festplatten für 2027 weitgehend verkauft sind, Speicher wird teurer."
+    "Laut MIT Technology Review gibt es erstmals mehr Bots als Menschen im Internet.",
+    "The Verge nennt KI-Shopping-Agenten chaotisch, aber womöglich gut fürs Geschäft.",
+    "Laut OpenAI hat sich der Einsatz von Firmen-KI 2026 mehr als verdoppelt, die Lücke zu Nachzüglern wächst."
    ]
   }
  ],
- "fazit": "Agenten, die selbst anrufen und bestellen, werden kostenlos. Für den Fahrradhandel heißt das: Google-Profil, Öffnungszeiten, Telefonnummer und Produktdaten müssen stimmen, denn bald fragt öfter eine KI im Auftrag eines Kunden. In Deutschland bleibt Zeit, weil Google, OpenAI und Apple ihre neuen Funktionen hier noch zurückhalten. Bei KI-Auswertungen von Shop- und ERP-Zahlen gilt weiter: Kennzahlen sauber definieren und Ergebnisse gegenprüfen.",
+ "fazit": "Computer-Steuerung und Agenten werden kostenlos, aber meist noch ohne Deutschland. Für den Fahrradhandel heißt das: jetzt festlegen, welche Programme eine KI nie bedienen darf, und Produktdaten, Preise und Verfügbarkeiten maschinenlesbar halten, denn Einkaufs-Agenten und Bots werden einen immer größeren Teil der Besucher ausmachen. Eigene Ratgebertexte bleiben wertvoll, das zeigt der NYT-Vertrag. Und für Reels wird KI-Musik eine echte Option, mit Blick auf Rechte und Kennzeichnung.",
  "heiss": [
+  {
+   "titel": "Gemini für Mac: Computer Use jetzt kostenlos",
+   "anbieter": "Google",
+   "datum": "2026-12-15",
+   "url": "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/",
+   "text": "Laut 9to5Google bedient die Gemini-App für Mac den Rechner jetzt ohne Abo, auf Englisch in USA, Indien, Japan und Südkorea. Dazu kommen Apple Mail, Kalender, Nachrichten und Notizen, zunächst in den USA.",
+   "warum": "Computer-Steuerung wird Standard in Gratis-Apps.",
+   "typ": "Agent"
+  },
+  {
+   "titel": "Lyria 4: Musik-KI baut Songs nach Plan",
+   "anbieter": "Google",
+   "datum": "2026-12-15",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+   "text": "Googles neues Musikmodell plant Abschnitte, Tempo und Instrumente vorab, erzeugt 45 Sekunden bis 5 Minuten und ändert einzelne Teile oder Spuren gezielt. Start in Flow Music, AI Studio und Gemini API.",
+   "warum": "Eigene Musik für Reels ohne Lizenzsuche.",
+   "typ": "Modell"
+  },
+  {
+   "titel": "New York Times lizenziert Inhalte an Google",
+   "anbieter": "Google",
+   "datum": "2026-12-15",
+   "url": "https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/",
+   "text": "Laut TheWrap darf Google Times-Artikel in einem mehrjährigen Vertrag fürs Training nutzen und in KI-Produkten zusammenfassen. Die Klage gegen OpenAI und Microsoft läuft weiter.",
+   "warum": "Gute Inhalte werden für KI-Firmen bares Geld wert.",
+   "typ": "Business"
+  },
   {
    "titel": "Google startet kostenlosen Gemini-Agenten",
    "anbieter": "Google",
@@ -96,62 +123,52 @@
    "text": "Das offene Modell wird bei langen Agenten-Aufgaben und Computersteuerung besser, laut VentureBeat unter MIT-Lizenz und sehr günstig in der API.",
    "warum": "Offene Modelle holen bei Agenten auf.",
    "typ": "Modell"
-  },
-  {
-   "titel": "UK: Meta muss fremde KI-Agenten auf WhatsApp zulassen",
-   "anbieter": "CMA",
-   "datum": "2026-12-14",
-   "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
-   "text": "Die britische Wettbewerbsbehörde verpflichtet Meta per Eilmaßnahme, andere KI-Agenten auf WhatsApp zu den bisherigen Bedingungen laufen zu lassen, während sie ermittelt.",
-   "warum": "WhatsApp bleibt offen für verschiedene KI-Assistenten.",
-   "typ": "Regeln"
-  },
-  {
-   "titel": "Project Vellum: Meta scannte Bücher fürs KI-Training",
-   "anbieter": "Meta",
-   "datum": "2026-12-14",
-   "url": "https://www.golem.de/news/project-vellum-auch-meta-scannt-und-zerstoert-buecher-fuers-ki-training-2612-216381.html",
-   "text": "Laut Gerichtsakten wollte Meta bis zu 20 Millionen Bücher kaufen, entbinden und scannen, um Muse Spark zu trainieren.",
-   "warum": "Urheberrecht an Trainingsdaten wird vor Gericht entschieden.",
-   "typ": "Regeln"
-  },
-  {
-   "titel": "State of CMS: WordPress verliert, KI ist Standard",
-   "anbieter": "heise online",
-   "datum": "2026-12-15",
-   "url": "https://www.heise.de/news/State-of-CMS-WordPress-verliert-stirbt-aber-nicht-11560969.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "text": "Jeder Vierte wechselte 2026 sein CMS, die Hälfte davon weg von WordPress. 92 Prozent setzen inzwischen KI ein.",
-   "warum": "KI-Funktionen gehören zur CMS-Auswahl.",
-   "typ": "Handel"
   }
  ],
  "kompass": {
-  "Agenten": 36,
-  "Modelle": 18,
-  "Regeln": 26,
-  "Business": 20,
-  "satz": "Agenten ziehen klar nach vorn: Google, OpenAI und Anthropic bauen ihre Apps zu Assistenten, die selbst handeln, während Europa bei vielen Starts außen vor bleibt.",
+  "Agenten": 34,
+  "Modelle": 22,
+  "Regeln": 23,
+  "Business": 21,
+  "satz": "Agenten bleiben vorn, Kreativ-KI holt auf: Google macht Computer Use kostenlos und bringt Lyria 4, Regeln und Lizenzen rücken mit dem NYT-Vertrag in den Fokus.",
   "achsen": {
-   "Agenten": "Google startet den kostenlosen Gemini-Agenten, OpenAI lässt ChatGPT mit Skydive den Mac bedienen.",
-   "Modelle": "DeepSeek bringt V4.1-Flash-1214 mit offenen Gewichten, Kling zeigt 45-Sekunden-Videos.",
-   "Regeln": "Die britische CMA hält WhatsApp für fremde KI-Agenten offen, Apple sperrt Siri AI weiter in der EU.",
-   "Business": "Meta kaufte laut Gerichtsakten Millionen Bücher für Trainingsdaten, Anthropic-Aktien gerieten laut Bloomberg vor dem Ende der Haltefrist unter Druck."
+   "Agenten": "Google macht Computer Use in der Gemini-Mac-App kostenlos, GitHub Copilot testet Apps selbst in der Cloud.",
+   "Modelle": "Google DeepMind bringt Lyria 4, Moonshot AI landet mit Kimi K3.1 Pro in GitHub Copilot.",
+   "Regeln": "Laut The Decoder vergessen ChatGPT und Claude Daten oft nicht zuverlässig, laut The Verge klagen vier US-Staaten gegen große KI-Firmen.",
+   "Business": "Die New York Times lizenziert Inhalte an Google, laut OpenAI verdoppelte sich der Firmen-Einsatz von KI 2026."
   }
  },
  "neu": {
   "begriffe": [
    {
-    "begriff": "Computer Use",
-    "erklaerung": "Eine KI sieht den Bildschirm und bedient Maus und Tastatur selbst, wie ein Mensch am Rechner.",
-    "beispiel": "Die KI überträgt Lieferscheine aus dem Hersteller-Portal ins Warenwirtschaftsprogramm, obwohl es dafür keine Schnittstelle gibt."
+    "begriff": "Stems",
+    "erklaerung": "Ein Song zerlegt in einzelne Spuren wie Gesang, Schlagzeug und Bass. Musik-KIs wie Lyria 4 tauschen einzelne Spuren gezielt aus.",
+    "beispiel": "Im Reel zur neuen E-MTB-Kollektion passt die KI-Musik, nur das Schlagzeug ist zu hektisch: Du tauschst nur diese Spur."
    },
    {
-    "begriff": "Digital Markets Act (DMA)",
-    "erklaerung": "EU-Gesetz mit Regeln für große Plattformen wie Apple, Google und Meta. Anbieter nennen es oft als Grund, KI-Funktionen in Europa später zu starten.",
-    "beispiel": "Deine Kundin in Österreich hat auf dem iPhone kein Siri AI, ein Kunde in den USA schon, deshalb plant ihr Kundenservice nicht um Siri herum."
+    "begriff": "Content-Lizenz",
+    "erklaerung": "Vertrag, mit dem ein Verlag einer KI-Firma erlaubt, seine Inhalte für Training oder Antworten zu nutzen, meist gegen Geld.",
+    "beispiel": "Ein Radmagazin lizenziert seine E-Bike-Tests an eine KI-Firma, deren Antworten konkurrieren dann direkt mit euren Ratgebern."
+   },
+   {
+    "begriff": "Computer Use",
+    "erklaerung": "Eine KI sieht den Bildschirm und bedient Maus und Tastatur selbst, wie ein Mensch am Rechner.",
+    "beispiel": "Die KI überträgt Lieferscheine aus dem Hersteller-Portal in die Warenwirtschaft, für die es keine Schnittstelle gibt."
    }
   ],
   "modelle": [
+   {
+    "name": "Lyria 4",
+    "anbieter": "Google DeepMind",
+    "wofuer": "Musikmodell, das Songs nach Plan erzeugt und einzelne Abschnitte oder Spuren gezielt ändert.",
+    "quelle": {
+     "titel": "Lyria 4: Evolving music generation into co-production",
+     "anbieter": "Google",
+     "datum": "2026-12-15",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+     "text": "Songs von 45 Sekunden bis 5 Minuten in 48 kHz, Bearbeitung einzelner Abschnitte und Spuren, eigene Aufnahmen als Vorlage, SynthID-Wasserzeichen. In Flow Music, AI Studio, Gemini API und als Vorschau in der Gemini-App für AI Ultra."
+    }
+   },
    {
     "name": "DeepSeek-V4.1-Flash-1214",
     "anbieter": "DeepSeek",
@@ -179,54 +196,54 @@
   ],
   "linkedin": [
    {
-    "titel": "Wenn eine KI im Laden anruft",
-    "hook": "Googles neuer Gemini-Agent ruft für Kunden bei Firmen an. Bald fragt bei uns vielleicht eine KI nach dem Liefertermin.",
-    "winkel": "Frage ans Netzwerk",
+    "titel": "KI-Musik für Reels",
+    "hook": "Musik für unsere Reels war bisher Lizenzsuche. Jetzt schreibt Googles Lyria 4 den Song auf Ansage.",
+    "winkel": "Test",
     "quelle": {
-     "titel": "Lernen Sie den neuen Gemini-Agenten kennen",
+     "titel": "Lyria 4: Evolving music generation into co-production",
      "anbieter": "Google",
-     "datum": "2026-12-14",
-     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-     "text": "Google bringt neue Agentenfunktionen in Gemini Live und führt den neuen Gemini-Agenten in ausgewählten Ländern ein."
+     "datum": "2026-12-15",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+     "text": "Lyria 4 erzeugt Songs nach Plan und ändert einzelne Teile oder Spuren gezielt."
     },
     "meinungen": [
-     "Ich finde das gut, weil Standardfragen dann schneller beantwortet sind.",
-     "Ich würde vorbereiten, welche Infos wir einer anrufenden KI geben und welche nicht.",
-     "Ich glaube, ein KI-Anruf ersetzt nie das Gespräch, das ein Rad verkauft."
+     "Ich finde das stark, weil kurze Clips endlich passende Musik bekommen.",
+     "Ich würde es testen, aber vorher Rechte und Kennzeichnung klären.",
+     "Ich glaube, KI-Musik klingt beliebig und passt nicht zu einer echten Marke."
     ]
    },
    {
-    "titel": "Europa schaut wieder zu",
-    "hook": "Gemini Agent, Skydive, Siri AI: Die spannendsten KI-Funktionen dieser Woche gibt es nicht in Deutschland.",
+    "titel": "Eure Inhalte sind Gold wert",
+    "hook": "Die New York Times verkauft ihre Artikel an Googles KI. Ich frage mich: Was sind unsere Ratgeber eigentlich wert?",
     "winkel": "Meinung",
     "quelle": {
-     "titel": "Apple: iOS 27.3 mit neuen Funktionen und eingeschränkter KI",
-     "anbieter": "Golem.de",
+     "titel": "New York Times Strikes AI Content Licensing Deal With Google",
+     "anbieter": "TheWrap",
      "datum": "2026-12-15",
-     "url": "https://www.golem.de/news/apple-ios-27-3-mit-neuen-funktionen-und-eingeschraenkter-ki-2612-216423.html",
-     "text": "Apple erneuert Safari, Health und den Standby-Modus. Bei Siri AI und den Audio-Funktionen bleibt die EU außen vor."
+     "url": "https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/",
+     "text": "Mehrjähriger Vertrag: Google darf Times-Inhalte fürs Training nutzen und in KI-Produkten zusammenfassen."
     },
     "meinungen": [
-     "Ich sehe darin einen echten Nachteil für Firmen in Europa.",
-     "Ich nutze die Zeit, um Regeln für Agenten festzulegen, bevor sie hier starten.",
-     "Ich finde es gut, dass erst geprüft wird, bevor eine KI meinen Rechner steuert."
+     "Ich finde es richtig, dass gute Inhalte bezahlt werden.",
+     "Ich pflege unsere Ratgeber jetzt bewusst so, dass KI-Antworten sie zitieren.",
+     "Ich glaube, kleine Händler gehen bei solchen Deals leer aus."
     ]
    },
    {
-    "titel": "KI-Zahlen gegenprüfen",
-    "hook": "KI-Agenten liefern bei Datenanalysen oft Antworten, die richtig aussehen und fachlich falsch sind. Ich prüfe deshalb jede Zahl.",
-    "winkel": "Erfahrung",
+    "titel": "Gratis-Agent am Rechner",
+    "hook": "Google lässt Gemini den Mac jetzt kostenlos bedienen. Nur nicht in Deutschland. Ich nutze die Zeit für klare Regeln.",
+    "winkel": "Frage ans Netzwerk",
     "quelle": {
-     "titel": "Datenprodukte für agentische Analysen: Formal richtig, fachlich falsch",
-     "anbieter": "heise online",
+     "titel": "Gemini for Mac adds Apple app connections and free computer use",
+     "anbieter": "9to5Google",
      "datum": "2026-12-15",
-     "url": "https://www.heise.de/hintergrund/Datenprodukte-fuer-agentische-Analysen-Formal-richtig-fachlich-falsch-11559572.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag_plus.beitrag_plus",
-     "text": "Agenten liefern bei Datenanalysen oft plausible, aber fachlich falsche Antworten. Eine zertifizierte Semantikschicht mit Kontrollpunkt kann das verhindern."
+     "url": "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/",
+     "text": "Computer Use ist kostenlos auf Englisch in USA, Indien, Japan und Südkorea, dazu Apple Mail, Kalender und Nachrichten."
     },
     "meinungen": [
-     "Ich finde KI-Auswertungen trotzdem super für den ersten Überblick.",
-     "Ich lege vorher fest, wie jede Kennzahl berechnet wird.",
-     "Ich glaube, ohne Fachwissen merkt niemand den Fehler."
+     "Ich freue mich drauf, Klickarbeit abzugeben.",
+     "Ich lege vorher fest, welche Programme tabu sind.",
+     "Ich lasse keine KI an Rechner mit Kundendaten."
     ]
    }
   ]

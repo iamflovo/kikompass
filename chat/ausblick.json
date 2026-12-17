@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-16T07:15:00.000Z",
+ "erstellt": "2026-12-17T06:50:00.000Z",
  "termine": [
   {
    "datum": "2026-12-21",
@@ -7,13 +7,6 @@
    "text": "Laut Nasdaq-Mitteilung vom 3.12. wird Anthropic vor Börsenöffnung am 21. Dezember in den Nasdaq-100 aufgenommen. Indexfonds müssen dann Anteile kaufen.",
    "art": "Event",
    "url": "https://finviz.com/news/430081/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution"
-  },
-  {
-   "datum": "2027-01",
-   "titel": "Anthropic: nächstes Großmodell frühestens ab Januar im Training",
-   "text": "Anthropic hat das Pretraining seines nächsten Modells von November auf frühestens Januar 2027 verschoben. Name und Starttermin sind nicht bekannt. Ein Release in den nächsten 90 Tagen ist daher unsicher. Plane nicht auf ein neues Claude-Flaggschiff im Q1.",
-   "art": "Gerücht",
-   "url": "https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers"
   },
   {
    "datum": "2027-01",
@@ -30,18 +23,18 @@
    "url": "https://the-decoder.de/quick-docs-sheets-und-slides-aws-startet-buero-anwendungen-fuer-ki-agenten/"
   },
   {
+   "datum": "2027-01",
+   "titel": "Digitale Brieftasche „d-you“ soll starten",
+   "text": "Laut t3n soll die staatliche digitale Brieftasche „d-you“ Anfang Januar 2027 deutschlandweit starten. Experten warnen vor Risiken durch KI und Quantencomputer, ob der Termin hält, ist offen.",
+   "art": "Start",
+   "url": "https://t3n.de/news/d-you-gefahren-ki-quantencomputer-1778856"
+  },
+  {
    "datum": "2027-01-04",
    "titel": "WhatsApp: Frist für KI-Assistenten-Anbieter (Twin)",
    "text": "Meta hat dem KI-Startup Twin bis zum 4. Januar 2027 Zeit gegeben, außerhalb von EWR, Brasilien und Türkei keine freien WhatsApp-Nachrichten mehr zu senden.",
    "art": "Frist",
    "url": "https://chatmaxima.com/blog/whatsapp-ai-chatbot-ban-twin/"
-  },
-  {
-   "datum": "2027-01-05",
-   "titel": "Zapier MCP für Grok Bot: Gratisphase endet",
-   "text": "Bis zum 5. Januar 2027 verzichtet Zapier auf Gebühren für MCP-Aufrufe aus Grok Bot. Danach fallen wieder normale Kosten an.",
-   "art": "Frist",
-   "url": "https://zapier.com/blog/grok-bot/"
   },
   {
    "datum": "2027-01-06",
@@ -72,13 +65,6 @@
    "url": "https://www.doofinder.com/de/blog/e-commerce-messen-2027"
   },
   {
-   "datum": "2027-02-01",
-   "titel": "GitHub: Dependabot braucht Docker 23+",
-   "text": "Ab 1. Februar 2027 brauchen Dependabot-Updates auf selbst gehosteten Runnern mit Docker mindestens Docker Engine 23.0.0.",
-   "art": "Frist",
-   "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/"
-  },
-  {
    "datum": "2027-02-17",
    "titel": "E-Commerce Berlin Expo (17.–18.02.)",
    "text": "Kompakte E-Commerce-Messe mit starkem Tech-Anbieter-Fokus, Eintritt frei. Ein Tag reicht für einen Marktüberblick zu KI-Tools für Shop, Marketing und Service. Die Messe läuft am 17. und 18. Februar.",
@@ -98,13 +84,6 @@
    "text": "Google hat den kostenlosen Gemini-Agenten am 14.12. in USA, Kanada, Australien und Südkorea gestartet und weitere Länder für Anfang 2027 angekündigt. Ob Deutschland dabei ist, ist offen.",
    "art": "Start",
    "url": "https://shattered.io/free-gemini-agent-rollout-four-countries-five-platforms-dec-15/"
-  },
-  {
-   "datum": "2027-03-15",
-   "titel": "Chrome: Warnseite bei alten Zertifikaten",
-   "text": "Ab 15. März 2027 vertraut Chrome keinen Zertifikatsketten mit ECDSA-P-256-Schlüsseln mehr und zeigt eine Warnseite. Beim Hoster prüfen lassen, ob das Shop-Zertifikat betroffen ist.",
-   "art": "Frist",
-   "url": "https://the-decoder.de/google-gibt-websites-neue-frist-wer-verschluesselung-nicht-umstellt-wird-im-browser-blockiert/"
   }
  ]
 }

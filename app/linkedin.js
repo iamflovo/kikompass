@@ -218,6 +218,11 @@ const THEMEN = [
     'Die ehrlichste Marktforschung, die ich kenne: die Suchbegriffe in unserem Shop.',
     ['Was ich dort finde: {begriffe}', 'Was ich daraus gemacht habe: {folge}', 'Kunden sagen uns jeden Tag, was sie brauchen. Wir müssen nur hinschauen.'],
     'Schaust du dir eure Suchbegriffe regelmäßig an?', ['ECommerce', 'Suche', 'Kundenverständnis']),
+  T('ecom-ki-musik', 'ecom', 'KI-Musik für Reels: Spielerei oder Werkzeug?', 'Ob KI-Musik wie Google Lyria 4 für Shop-Videos und Reels taugt und was man dabei beachten muss.', 'test', ['these', 'howto'],
+    [['einsatz', 'Wofür würdest du KI-Musik nutzen?', 'z. B. Hintergrund für Produkt-Reels oder Werkstatt-Videos'], ['regel', 'Worauf achtest du dabei?', 'z. B. Nutzungsrechte prüfen und KI-Musik kennzeichnen']],
+    'Musik für unsere Reels war bisher Lizenzsuche. Jetzt schreibt KI den Song auf Ansage.',
+    ['Wo ich es mir vorstellen kann: {einsatz}', 'Meine Regel dafür: {regel}', 'Für mich ersetzt KI-Musik keinen Künstler, aber sie spart Zeit bei Clips, die sonst ohne Ton laufen würden.'],
+    'Würdest du KI-Musik in euren Videos einsetzen?', ['KI', 'SocialMedia', 'Content']),
 
   // ERP & Prozesse
   T('erp-selbst', 'erp', 'Warum wir unser ERP selbst entwickeln', 'Die Entscheidung für eine Eigenentwicklung erklären.', 'these', ['story', 'kulissen'],

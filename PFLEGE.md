@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Einträge, die älter als 30 Tage sind, werden zusammengefasst.
 
+## 2026-12-17
+**Geprüft:** Workflow-Läufe (letzte 10 grün bzw. ein abgebrochener, später überholter Lauf vom 16.12.), 34 Tests, Build mit Rohdaten vom Zweig `daten` plus chat/, Startseite, alle 10 Radar-Ansichten, Bereiche über alle Navigationsziele, LinkedIn (Post bauen → Filter E-Commerce → neues Thema „KI-Musik für Reels“ → Deine Meinung mit Haltungen → Mit Flovo-Bot), Begriffe, Suche („Lyria“, 40 Treffer) bei 390 × 844 und 1280 × 800. Keine Seitenfehler, 0 Mutationen in 3 s Ruhe, kein waagrechtes Überlaufen. Einzige Konsolenmeldung: Google Fonts im Test blockiert.
+**Behoben:** nichts nötig.
+**Inhalt:** 76 Kurz-Erklärungen (Feed vom 16.12. nachmittags), Briefing neu (8 heiß), 3 ausführliche Erklärungen (Lyria 4, Gemini für Mac kostenlos, NYT-Google-Lizenz) und Steckbrief Lyria 4, Dossiers fortgeführt (Bild-KI jetzt mit Musik), Ausblick auf 12 Termine gestrafft (neu: d-you). 3 Meldungen (Lyria 4, Gemini-Mac Computer Use kostenlos, NYT-Google), Begriffe „Stems“ und „Content-Lizenz“, LinkedIn-Thema „KI-Musik für Reels“.
+**Nicht geprüft:** The Verge (Klage von vier US-Staaten), Bloomberg (Webseiten öffnen sich für ChatGPT-Agenten) und Googles Flow-Agent-Seite (Abruf ohne Freigabe bzw. robots.txt), deshalb nicht als Meldung aufgenommen.
+
+**Next Level (vorgeschlagen):** „Dossier folgen“: Bei jedem Dossier ein Stern „Folge ich“ (nur lokal gespeichert). Kommt beim nächsten Update ein neuer Eintrag im Zeitstrahl eines gefolgten Dossiers dazu, zeigt die Startseite einen Hinweis „Neu in deiner Geschichte: …“ mit Sprung zum Eintrag. So verfolgt Florian Themen wie „Trainingsdaten und Urheberrecht“ ohne täglich alle Dossiers zu lesen.
+
 ## 2026-12-16
 **Geprüft:** Workflow-Läufe (letzte 10 grün, auch die geplanten Läufe vom 14. und 16.12.), 33 Tests, Build mit Rohdaten vom Zweig `daten` plus chat/, Startseite, alle 10 Radar-Ansichten, alle 19 Bereiche mit Unterseiten, LinkedIn (Post bauen → heutiges Thema „Wenn eine KI im Laden anruft“ → Deine Meinung: Haltung gewählt → Format Mit Flovo-Bot), Begriffe („Computer Use“ und „Digital Markets Act“ gefunden), Suche („Skydive“: Meldung und Begriff) bei 390 × 844 und 1280 × 800. Keine Seitenfehler, keine Konsolenfehler, 0 Mutationen in 3 s Ruhe, kein waagrechtes Überlaufen.
 **Behoben:** nichts nötig.

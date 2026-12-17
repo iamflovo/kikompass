@@ -495,7 +495,17 @@ const begriffe = [
    erklaerung:'EU-Gesetz mit Regeln für sehr große Plattformen wie Apple, Google, Meta und Microsoft. Sie dürfen eigene Dienste nicht bevorzugen und müssen Wettbewerbern Zugang geben. Apple nennt den DMA als Grund, warum Siri AI auf iPhones in der EU fehlt. Auch andere Anbieter starten neue KI-Funktionen oft erst später in Europa.',
    beispiel:'Eine Kundin in den USA fragt Siri AI nach eurem Werkstatttermin, deine Kundschaft in Deutschland kann das auf dem iPhone noch nicht. Deshalb plant ihr Kundenservice-Ideen nicht um eine Funktion herum, die es hier nicht gibt.',
    prompt:'Ich plane eine KI-Funktion für Kunden eines Fahrradhändlers in Deutschland: [Idee, z. B. Terminbuchung per Sprachassistent]. Prüfe, welche der dafür nötigen Dienste von Apple, Google, Meta oder OpenAI in der EU heute verfügbar sind, wo es Einschränkungen gibt und welche Alternative ohne diese Dienste funktioniert. Kennzeichne, was du nicht sicher weißt.',
-   verwandt:['DSGVO','KI-Agent','Chatbot']}
+   verwandt:['DSGVO','KI-Agent','Chatbot']},
+  {name:'Stems', alias:'Einzelspuren', bereich:'Kunde & Marketing',
+   erklaerung:'Ein Song oder Video-Ton zerlegt in seine einzelnen Spuren, etwa Gesang, Schlagzeug, Bass und Gitarre. Neue Musik-KIs wie Google Lyria 4 können einzelne Spuren gezielt austauschen oder neu erzeugen, ohne den Rest zu verändern.',
+   beispiel:'Für ein Reel zur neuen E-MTB-Kollektion passt die KI-Musik fast, nur das Schlagzeug ist zu hektisch. Statt den ganzen Song neu zu erzeugen, tauschst du nur die Schlagzeug-Spur gegen eine ruhigere.',
+   prompt:'Ich brauche Hintergrundmusik für ein 30-Sekunden-Reel eines Fahrradhändlers: [Thema, z. B. Feierabendrunde mit dem E-Bike]. Beschreibe den Song als Plan: Abschnitte mit Sekunden, Tempo in BPM, Instrumente je Spur (Stems) und Stimmung. Nenne mir zusätzlich zwei Varianten, bei denen nur eine Spur getauscht wird, und erinnere mich daran, Nutzungsrechte und KI-Kennzeichnung zu prüfen.',
+   verwandt:['Social Media','UGC','KI-Kennzeichnung']},
+  {name:'Content-Lizenz', alias:'KI-Lizenzvertrag', bereich:'KI & Automatisierung',
+   erklaerung:'Ein Vertrag, mit dem ein Verlag oder eine Plattform einer KI-Firma erlaubt, ihre Texte, Bilder oder Videos zum Training oder für Antworten zu nutzen, meist gegen Geld. Beispiel: Die New York Times hat im Dezember 2026 einen solchen Vertrag mit Google geschlossen.',
+   beispiel:'Ein Fahrradmagazin lizenziert seine Testberichte an eine KI-Firma. Fragt ein Kunde dann einen KI-Assistenten nach dem besten Trekking-E-Bike, stammen Teile der Antwort aus diesen Tests, und eure eigenen Ratgeber konkurrieren direkt damit.',
+   prompt:'Ich betreue den Onlineshop eines Fahrradhändlers. Erkläre mir einfach, welche unserer Inhalte [z. B. Ratgeber, Produkttexte, Werkstatt-Tipps] KI-Firmen für Training oder Antworten nutzen könnten, wie ich das über robots.txt oder llms.txt steuern kann und welche Vor- und Nachteile es hat, KI-Crawler zuzulassen oder zu sperren. Kennzeichne, was rechtlich unsicher ist.',
+   verwandt:['GEO','llms.txt','KI-Kennzeichnung']}
 ];
 
 // Mehr Möglichkeiten und zusätzliche Prompts für Begriffe, die im Betrieb besonders oft vorkommen.
