@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-17T06:50:00.000Z",
+ "erstellt": "2026-12-18T06:54:56.110Z",
  "termine": [
   {
    "datum": "2026-12-21",
@@ -7,13 +7,6 @@
    "text": "Laut Nasdaq-Mitteilung vom 3.12. wird Anthropic vor Börsenöffnung am 21. Dezember in den Nasdaq-100 aufgenommen. Indexfonds müssen dann Anteile kaufen.",
    "art": "Event",
    "url": "https://finviz.com/news/430081/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution"
-  },
-  {
-   "datum": "2027-01",
-   "titel": "Mistral Crashtral: offene Gewichte angekündigt",
-   "text": "Laut The Decoder sollen die Gewichte des Physik-Modells Crashtral ab Januar 2027 auf Hugging Face erscheinen. Stellantis testet es bereits.",
-   "art": "Start",
-   "url": "https://the-decoder.de/mistral-stellt-physik-ki-crashtral-fuer-schnellere-crashtests-vor/"
   },
   {
    "datum": "2027-01",
@@ -30,11 +23,11 @@
    "url": "https://t3n.de/news/d-you-gefahren-ki-quantencomputer-1778856"
   },
   {
-   "datum": "2027-01-04",
-   "titel": "WhatsApp: Frist für KI-Assistenten-Anbieter (Twin)",
-   "text": "Meta hat dem KI-Startup Twin bis zum 4. Januar 2027 Zeit gegeben, außerhalb von EWR, Brasilien und Türkei keine freien WhatsApp-Nachrichten mehr zu senden.",
-   "art": "Frist",
-   "url": "https://chatmaxima.com/blog/whatsapp-ai-chatbot-ban-twin/"
+   "datum": "2027-01",
+   "titel": "Adobe: KI-Schalter für Illustrator und InDesign",
+   "text": "Nach Photoshop und Lightroom sollen im Januar auch Illustrator und InDesign einen Schalter für generative KI bekommen. Praktisch für klare Regeln bei Prospekten und Aktionsmotiven.",
+   "art": "Start",
+   "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud"
   },
   {
    "datum": "2027-01-06",
@@ -65,6 +58,13 @@
    "url": "https://www.doofinder.com/de/blog/e-commerce-messen-2027"
   },
   {
+   "datum": "2027-02-01",
+   "titel": "Google Workspace: KI-Tools müssen umgestellt sein",
+   "text": "Ab 1. Februar dürfen KI-Werkzeuge laut Android Authority nur noch über Googles MCP-Server oder Kommandozeile auf Gmail und Drive zugreifen. Vorher Automationen prüfen.",
+   "art": "Frist",
+   "url": "https://www.androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088/"
+  },
+  {
    "datum": "2027-02-17",
    "titel": "E-Commerce Berlin Expo (17.–18.02.)",
    "text": "Kompakte E-Commerce-Messe mit starkem Tech-Anbieter-Fokus, Eintritt frei. Ein Tag reicht für einen Marktüberblick zu KI-Tools für Shop, Marketing und Service. Die Messe läuft am 17. und 18. Februar.",
@@ -73,17 +73,17 @@
   },
   {
    "datum": "2027-03",
-   "titel": "Google: KI-Checkout (UCP) in Kanada/Australien, Deutschland offen",
-   "text": "Google will UCP-Funktionen „early next year“ nach Australien und Kanada bringen. Der Checkout ist bisher nur für ausgewählte Händler verfügbar. Für Deutschland habe ich keinen Termin gefunden.",
-   "art": "Start",
-   "url": "https://www.cyberdunes.com/blog/news/google-agentic-checkout-universal-cart/"
-  },
-  {
-   "datum": "2027-03",
    "titel": "Gemini-Agent: weitere Länder angekündigt",
    "text": "Google hat den kostenlosen Gemini-Agenten am 14.12. in USA, Kanada, Australien und Südkorea gestartet und weitere Länder für Anfang 2027 angekündigt. Ob Deutschland dabei ist, ist offen.",
    "art": "Start",
    "url": "https://shattered.io/free-gemini-agent-rollout-four-countries-five-platforms-dec-15/"
+  },
+  {
+   "datum": "2027-03-12",
+   "titel": "Cyclingworld Europe Düsseldorf (12.–14.3.)",
+   "text": "Fahrradmesse auf dem Areal Böhler, der Freitag wird erstmals ein voller Messetag. Keine KI-Messe, aber gut für Neuheiten, Content und Gespräche mit Herstellern.",
+   "art": "Event",
+   "url": "https://pedelec-elektro-fahrrad.de/news/cyclingworld-europe-erweitert-messekonzept-fuer-2027/667199/"
   }
  ]
 }

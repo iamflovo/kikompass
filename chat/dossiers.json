@@ -1,31 +1,13 @@
 {
- "erstellt": "2026-12-17T06:50:00.000Z",
+ "erstellt": "2026-12-18T06:54:56.110Z",
  "dossiers": [
   {
    "id": "firmen-agenten-offen",
    "icon": "🧩",
    "titel": "Persönliche Agenten: Google, OpenAI und Anthropic im Wettlauf",
-   "stand": "Google macht Computer Use in der Gemini-Mac-App am 15.12. kostenlos (USA, Indien, Japan, Südkorea) und bindet Apple Mail und Kalender an, einen Tag nach OpenAIs Skydive. Der kostenlose Gemini-Agent läuft seit 14.12. in vier Ländern, OpenAI hat Chat und Work in ChatGPT zusammengelegt, Anthropic baut Claude mit Widgets aus. Fast alle neuen Agenten starten ohne EWR.",
-   "ausblick": "Einschätzung: Google will den Agenten Anfang 2027 in weitere Länder bringen. Für Deutschland ist das Zeitfenster bis dahin gut nutzbar, um Regeln für Agenten im Postfach, im Kalender und am Rechner festzulegen.",
+   "stand": "Agenten rücken in den Alltag: Claude Quick Write diktiert laut Berichten seit 17.12. in fast jede Desktop-App, OpenAI gibt Dots in ChatGPT Plus eine E-Mail-Adresse. Google setzt gleichzeitig Grenzen: Ab 1. Februar 2027 dürfen KI-Werkzeuge nur noch über eigene Wege auf Gmail und Drive zugreifen. Computer Use in der Gemini-Mac-App bleibt vorerst ohne Deutschland.",
+   "ausblick": "Einschätzung: 2027 geht es weniger um neue Agenten als um einfache Bedienung und klare Zugriffsrechte. Wer jetzt auflistet, welche Tools an Mails und Dateien hängen, hat im Februar keinen Stress.",
    "zeitstrahl": [
-    {
-     "datum": "2026-12-09",
-     "titel": "Google startet Gemini-Agenten mit OpenAI- und Anthropic-Modellen und führt KI-Teamkollegen namens \"Minis\" ein",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/google-startet-gemini-agenten-mit-openai-und-anthropic-modellen-und-fuehrt-ki-teamkollegen-namens-minis-ein/"
-    },
-    {
-     "datum": "2026-12-09",
-     "titel": "Google: Unternehmen weltweit erhalten Zugang zu „Gemini for business“",
-     "anbieter": "heise online",
-     "url": "https://www.heise.de/news/Google-Unternehmen-weltweit-erhalten-Zugang-zu-Gemini-for-business-11555400.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
-    },
-    {
-     "datum": "2026-12-09",
-     "titel": "Google führt seinen Gemini-KI-Agenten für die Arbeit ein",
-     "anbieter": "The Verge",
-     "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
-    },
     {
      "datum": "2026-12-10",
      "titel": "Claude Duet startet offiziell: Anthropics neuer Arbeitsagent soll E-Mails, Kalender und Chats eigenständig im Blick behalten",
@@ -43,12 +25,6 @@
      "titel": "Formulare statt langer Frage-Antwort-Runden: Google lässt KI-Agenten UIs bauen",
      "anbieter": "heise online",
      "url": "https://www.heise.de/news/Formulare-statt-langer-Frage-Antwort-Runden-Google-laesst-KI-Agenten-UIs-bauen-11555828.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
-    },
-    {
-     "datum": "2026-12-10",
-     "titel": "Google Minis: KI-Helfer bekommen eigene E-Mail-Adressen",
-     "anbieter": "Golem.de",
-     "url": "https://www.golem.de/news/google-minis-ki-helfer-bekommen-eigene-e-mail-adressen-2612-216208.html"
     },
     {
      "datum": "2026-12-10",
@@ -97,6 +73,30 @@
      "titel": "Gemini für Mac: Computer Use kostenlos, Apple Mail und Kalender angebunden",
      "anbieter": "9to5Google",
      "url": "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/"
+    },
+    {
+     "datum": "2026-12-15",
+     "titel": "Dots bekommen eine E-Mail-Adresse in ChatGPT Plus",
+     "anbieter": "OpenAI",
+     "url": "https://openai.com/products/release-notes#CL-20261215-CHAT-674"
+    },
+    {
+     "datum": "2026-12-16",
+     "titel": "OpenAI: Agenten müssen einfacher werden",
+     "anbieter": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+    },
+    {
+     "datum": "2026-12-16",
+     "titel": "Gmail und Drive: neue Regeln für KI-Agenten ab Februar",
+     "anbieter": "Google",
+     "url": "https://www.androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088/"
+    },
+    {
+     "datum": "2026-12-17",
+     "titel": "Claude Quick Write diktiert in fast jede App",
+     "anbieter": "Anthropic",
+     "url": "https://www.unite.ai/anthropic-launches-claude-quick-write-and-live-translation-in-beta/"
     }
    ]
   },
@@ -104,8 +104,8 @@
    "id": "eu-produktregeln-onlinehandel",
    "icon": "🇪🇺",
    "titel": "Regeln für Online-Handel, KI-Inhalte und Plattformen",
-   "stand": "Die EU-Kommission hat am 10.12. den European Product Act vorgeschlagen. Die britische CMA verpflichtet Meta am 14.12., fremde KI-Agenten auf WhatsApp zuzulassen. Apple hält Siri AI in der EU unter Verweis auf den Digital Markets Act weiter zurück.",
-   "ausblick": "Einschätzung: Wettbewerbsbehörden greifen schneller ein, wenn Plattformen eigene KI-Agenten bevorzugen. Für Händler bleibt WhatsApp damit offen für verschiedene Assistenten, der Product Act braucht noch Monate im Parlament.",
+   "stand": "Das Bundeskartellamt beschreibt in einem Arbeitspapier Risiken durch KI-Einkaufs-Agenten, etwa bevorzugte Eigenprodukte. Die EU-Kommission legt mit dem Quality Jobs Act Regeln für Algorithmen im Job vor, nach dem European Product Act vom 10.12. Die britische CMA verpflichtet Meta, fremde KI-Agenten auf WhatsApp zuzulassen, und in den USA zahlt Google eine Milliarde Dollar wegen Gemini für Kinder.",
+   "ausblick": "Einschätzung: Neue Pflichten für Händler kommen daraus kurzfristig nicht. Die Richtung ist aber klar: KI muss abwählbar sein, Plattformen dürfen sich nicht selbst bevorzugen, und über Menschen entscheidet am Ende ein Mensch.",
    "zeitstrahl": [
     {
      "datum": "2026-12-10",
@@ -148,6 +148,24 @@
      "titel": "iOS 27.3: Siri AI bleibt in der EU gesperrt",
      "anbieter": "Golem.de",
      "url": "https://www.golem.de/news/apple-ios-27-3-mit-neuen-funktionen-und-eingeschraenkter-ki-2612-216423.html"
+    },
+    {
+     "datum": "2026-12-16",
+     "titel": "Google zahlt 1 Milliarde Dollar, Schulen dürfen KI-Suche abwählen",
+     "anbieter": "The Verge",
+     "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+    },
+    {
+     "datum": "2026-12-17",
+     "titel": "Quality Jobs Act: Regeln für KI im Job",
+     "anbieter": "heise online",
+     "url": "https://www.heise.de/news/Quality-Jobs-Act-KI-darf-Beschaeftigte-bestrafen-Ausnahmen-beim-Feierabend-11563898.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+    },
+    {
+     "datum": "2026-12-17",
+     "titel": "Kartellamt warnt vor Einkaufs-Agenten mit Eigeninteresse",
+     "anbieter": "Retail-News",
+     "url": "https://retail-news.de/bundeskartellamt-ki-agenten-wettbewerbsrisiken/"
     }
    ]
   },
@@ -187,9 +205,9 @@
   {
    "id": "bild-ki-wettlauf",
    "icon": "🎨",
-   "titel": "Bild-, Video- und Musik-KI: Midjourney V9, Kling 4.5, Lyria 4",
-   "stand": "Nach Midjourney V9 und Kling 4.5 Preview legt Google am 15.12. nach: Lyria 4 erzeugt Musik nach Plan und bearbeitet einzelne Teile, der Flow-Agent macht für AI-Ultra-Kunden aus Briefings Videos mit mehreren Szenen. Die Werkzeuge werden steuerbarer statt nur besser.",
-   "ausblick": "Einschätzung: Nach Bildern werden längere Videos günstiger. Für Reels reichen Entwürfe bald aus der KI, echte Produktaufnahmen bleiben Pflicht.",
+   "titel": "Bild-, Video- und Musik-KI: Muse Video 2, Kling 4.5, Lyria 4",
+   "stand": "Meta zieht am 16.12. mit Muse Video 2 (bis 30 Sekunden mit Ton) und Muse Image 2 nach und baut beide in seine Werbetools ein. Kling 4.5 Preview schafft 45 Sekunden, Lyria 4 liefert Musik nach Plan. Adobe geht den Gegenweg und macht generative KI in Photoshop und Lightroom abschaltbar.",
+   "ausblick": "Einschätzung: KI-Video wird in Anzeigen schnell normal. Umso wichtiger werden Kennzeichnung und echte Produktaufnahmen, gerade bei teuren Rädern.",
    "zeitstrahl": [
     {
      "datum": "2026-12-10",
@@ -250,57 +268,24 @@
      "titel": "Ein hilfreicherer Kreativagent in Google Flow",
      "anbieter": "Google",
      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
-    }
-   ]
-  },
-  {
-   "id": "openai-astra-tempo",
-   "icon": "🚀",
-   "titel": "OpenAI: Astra-Modelle im Wochentakt",
-   "stand": "GPT-6.3 Astra ist seit 11.12. in ChatGPT, Codex und laut GitHub auch allgemein in GitHub Copilot verfügbar. Laut heise wirbt OpenAI vor allem mit niedrigeren Kosten pro Aufgabe, externe Zahlen relativieren das. The Decoder erklärt den Persistenten Modus, in dem Astra Projekte ohne neue Prompts weiterbearbeitet. Gleichzeitig hat OpenAI laut WSJ im November fast alle Quartalsziele verfehlt.",
-   "ausblick": "Einschätzung: OpenAI muss Umsatz zeigen und setzt auf Tempo und Preis pro Aufgabe. Für den Alltag zählt, gezielt neue Fähigkeiten wie Video zu testen statt jedem Modellwechsel hinterherzulaufen.",
-   "zeitstrahl": [
-    {
-     "datum": "2026-12-11",
-     "titel": "OpenAI stellt GPT-6.3 Astra vor",
-     "anbieter": "OpenAI",
-     "url": "https://openai.com/index/introducing-gpt-6-3-astra"
     },
     {
-     "datum": "2026-12-11",
-     "titel": "The Verge: Astra versteht Video und Audio nativ",
-     "anbieter": "The Verge",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+     "datum": "2026-12-16",
+     "titel": "Muse Video 2 und Muse Image 2 in Apps und Werbetools",
+     "anbieter": "Meta",
+     "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
     },
     {
-     "datum": "2026-12-11",
-     "titel": "OpenAI nennt erstmals Verbrauchsdaten pro Anfrage",
+     "datum": "2026-12-16",
+     "titel": "Adobe macht generative KI abschaltbar",
+     "anbieter": "Adobe",
+     "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud"
+    },
+    {
+     "datum": "2026-12-17",
+     "titel": "The Decoder: Muse Video 2 und Muse Image 2",
      "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/openai-veroeffentlicht-erstmals-verbrauchsdaten-intensivnutzer-treiben-den-ressourcenbedarf-von-chatgpt-massiv-nach-oben/"
-    },
-    {
-     "datum": "2026-12-12",
-     "titel": "GPT-6.3 Astra allgemein in GitHub Copilot",
-     "anbieter": "GitHub",
-     "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/"
-    },
-    {
-     "datum": "2026-12-12",
-     "titel": "OpenAI erklärt den Persistenten Modus in Codex",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/openai-erklaert-persistenten-modus-in-codex-gpt-6-3-astra-soll-ohne-staendige-prompts-weiterarbeiten/"
-    },
-    {
-     "datum": "2026-12-12",
-     "titel": "heise: Astra wirbt mit Kosten pro Aufgabe",
-     "anbieter": "heise online",
-     "url": "https://www.heise.de/news/GPT-6-3-Astra-OpenAI-wirbt-vor-allem-mit-niedrigeren-Kosten-pro-Aufgabe-11558434.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
-    },
-    {
-     "datum": "2026-12-12",
-     "titel": "WSJ: OpenAI verfehlt fast alle Quartalsziele",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/openai-verfehlt-im-november-fast-alle-quartalsziele-will-aber-dennoch-zeitnah-an-die-boerse/"
+     "url": "https://the-decoder.de/muse-video-2-und-muse-image-2-meta-bringt-neue-ki-modelle-fuer-bild-und-video-mit-ton/"
     }
    ]
   },
@@ -308,7 +293,7 @@
    "id": "ki-rechenzentren-finanzierung",
    "icon": "🏗️",
    "titel": "KI-Rechenzentren: Milliardenpläne, Strom und erste Wackler",
-   "stand": "OpenAI nennt erstmals Verbrauchsdaten: 0,33 Wattstunden für eine typische Anfrage, im Schnitt 2,9. The Verge kritisiert, dass die Belastung von Gemeinden fehlt. Nscale pausiert laut heise und Golem den Bau eines US-Rechenzentrums für Anthropic, und laut heise könnten Rechenzentren den Strombedarf in Texas bis 2032 verdreifachen.",
+   "stand": "Neue Analysen warnen laut netzpolitik.org vor Strom- und Wasserbedarf durch den Bau-Boom. Interne US-Berichte beschreiben laut The Decoder Schmuggel von Nvidia-Chips für mindestens 1,2 Milliarden Dollar nach China. Nscale pausiert den Bau eines US-Rechenzentrums für Anthropic, OpenAI nennt 0,33 Wattstunden für eine typische Anfrage.",
    "ausblick": "Einschätzung: Verbrauch und Finanzierung der Rechenzentren werden zum öffentlichen Thema. Mittelfristig kann das Preise und Verfügbarkeit von KI-Diensten beeinflussen.",
    "zeitstrahl": [
     {
@@ -370,6 +355,45 @@
      "titel": "KI-Rechenzentren: So gravierend könnten die Folgen des Bau-Booms werden",
      "anbieter": "netzpolitik.org",
      "url": "https://netzpolitik.org/2026/ki-rechenzentren-so-gravierend-koennten-die-folgen-des-bau-booms-werden/"
+    },
+    {
+     "datum": "2026-12-17",
+     "titel": "US-Berichte zeigen GPU-Schmuggel nach China",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/interne-us-berichte-zeigen-industriellen-gpu-schmuggel-mit-nvidia-hardware-nach-china/"
+    }
+   ]
+  },
+  {
+   "id": "ki-sicherheitsluecken",
+   "icon": "🛡️",
+   "titel": "KI und Cybersicherheit: Lücken finden im Rekordtempo",
+   "stand": "Google hat am 16.12. Gemini Titanium vorgestellt. Fünf Forscher fanden damit laut Google in 48 Stunden über 100 unbekannte Lücken, das Chrome-Team 140. Zugang bekommen nur geprüfte Partner. Gleichzeitig erriet GPT-6.3 Astra im Golem-Test iPhone-Codes aus Handbewegungen.",
+   "ausblick": "Einschätzung: Lücken werden schneller gefunden, von beiden Seiten. Für Händler zählen zügige Updates, Zwei-Faktor-Anmeldung und keine PIN-Eingaben in Videos.",
+   "zeitstrahl": [
+    {
+     "datum": "2026-12-16",
+     "titel": "Google stellt Gemini Titanium vor",
+     "anbieter": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+     "datum": "2026-12-16",
+     "titel": "Über 100 Zero-Days in 48 Stunden, Zugang nur für Geprüfte",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-ueber-100-zero-days-in-48-stunden/"
+    },
+    {
+     "datum": "2026-12-17",
+     "titel": "140 unbekannte Chromium-Lücken gefunden",
+     "anbieter": "heise online",
+     "url": "https://www.heise.de/news/Gemini-Titanium-Googles-neue-Cyber-KI-findet-140-unbekannte-Chromium-Luecken-11564194.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+    },
+    {
+     "datum": "2026-12-17",
+     "titel": "GPT-6.3 Astra errät iPhone-Codes aus Videos",
+     "anbieter": "Golem.de",
+     "url": "https://www.golem.de/news/videotest-gpt-6-3-astra-erraet-iphone-entsperrcodes-durch-handbewegungen-2612-216477.html"
     }
    ]
   }

@@ -223,6 +223,11 @@ const THEMEN = [
     'Musik für unsere Reels war bisher Lizenzsuche. Jetzt schreibt KI den Song auf Ansage.',
     ['Wo ich es mir vorstellen kann: {einsatz}', 'Meine Regel dafür: {regel}', 'Für mich ersetzt KI-Musik keinen Künstler, aber sie spart Zeit bei Clips, die sonst ohne Ton laufen würden.'],
     'Würdest du KI-Musik in euren Videos einsetzen?', ['KI', 'SocialMedia', 'Content']),
+  T('ecom-echtbild', 'ecom', 'Echtes Foto oder KI-Bild? Meine Grenze im Shop', 'Wo KI-Bilder und KI-Videos im Onlineshop okay sind und wo nur das echte Produkt zählt.', 'these', ['liste', 'frage'],
+    [['ja', 'Wo ist KI für dich okay?', 'z. B. Hintergründe, Stimmungsbilder, Anzeigenvarianten'], ['nein', 'Wo muss es echt sein?', 'z. B. Artikelbild, Ausstattung, Gebrauchträder']],
+    'KI kann unser E-Bike in jede Landschaft stellen. Beim Artikelbild bleibt sie trotzdem aus.',
+    ['Hier lasse ich KI ran: {ja}', 'Hier will ich es echt: {nein}', 'Der Grund ist einfach: Wer ein Rad online kauft, muss genau das bekommen, was er gesehen hat.'],
+    'Wo zieht ihr die Grenze bei KI-Bildern?', ['KI', 'ECommerce', 'Produktfotos']),
 
   // ERP & Prozesse
   T('erp-selbst', 'erp', 'Warum wir unser ERP selbst entwickeln', 'Die Entscheidung für eine Eigenentwicklung erklären.', 'these', ['story', 'kulissen'],

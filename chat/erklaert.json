@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-17T06:50:00.000Z",
+ "erstellt": "2026-12-18T06:54:56.110Z",
  "news": {
   "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09": {
    "titel": "Claude Managed Agents: Berechtigungsregeln für eigene Tools",
@@ -1006,6 +1006,272 @@
     }
    ],
    "erstellt": "2026-12-17T06:50:00.000Z"
+  },
+  "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/": {
+   "titel": "Muse Video 2: KI-Clips mit Ton in Metas Werbetools",
+   "kurz": "Meta bringt ein neues Videomodell für Clips bis 30 Sekunden mit Ton und ein neues Bildmodell, beide auch für Anzeigen.",
+   "worum": "Muse Video 2 erzeugt Clips bis 30 Sekunden mit passendem Ton, verlängert vorhandene Clips und baut mehrere Szenen aus einem Auftrag. Muse Image 2 steckt in Advantage+ Creative, Video kommt über das Ads Creative Studio. Über die API kostet Video laut Trending Topics 0,08 Dollar pro Sekunde und ein Bild 0,01 Dollar.",
+   "hintergrund": "Das erste Muse Image kam im Juli 2026. Jetzt verteilt Meta die Nachfolger auf Instagram, Edits, WhatsApp, Messenger und die Werbetools. Jeder Clip trägt das unsichtbare Wasserzeichen Content Seal.",
+   "wichtig": "Wer Anzeigen bei Meta schaltet, bekommt Video-KI direkt am Arbeitsplatz. Das senkt die Hürde für viele Varianten und macht echte Aufnahmen als Unterschied wertvoller.",
+   "fuerDich": [
+    "Im Werbeanzeigenmanager nachsehen, ob das Ads Creative Studio schon da ist.",
+    "KI für Stimmung und Varianten nutzen, das echte Rad mit echter Ausstattung selbst filmen.",
+    "Laut einem Test, den die Agentur Origami zitiert, hat das Modell Probleme mit schneller Bewegung. Fahrszenen also besonders prüfen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Content Seal",
+     "erklaerung": "Unsichtbares Wasserzeichen von Meta, mit dem KI-Inhalte erkannt werden können."
+    },
+    {
+     "begriff": "Advantage+ Creative",
+     "erklaerung": "Metas Funktion, die Anzeigenmotive automatisch anpasst und Varianten erzeugt."
+    }
+   ],
+   "offen": "Meta nennt keine Länderliste. Ob die neuen Funktionen sofort in der EU laufen, ist offen. Auflösung und Bildrate hat Meta laut Trending Topics nicht veröffentlicht.",
+   "quellen": [
+    {
+     "titel": "Meta Newsroom, 16.12.2026",
+     "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+    },
+    {
+     "titel": "Trending Topics, 17.12.2026",
+     "url": "https://www.trendingtopics.eu/meta-muse-video-2-image-2-en/"
+    },
+    {
+     "titel": "Origami, 17.12.2026",
+     "url": "https://origami.sa/en/blog/meta-muse-video-2-ai-video-ad/"
+    }
+   ],
+   "erstellt": "2026-12-18T06:54:56.110Z"
+  },
+  "https://www.unite.ai/anthropic-launches-claude-quick-write-and-live-translation-in-beta/": {
+   "titel": "Claude Quick Write: Diktieren in fast jede App",
+   "kurz": "Claude schreibt auf dem Desktop per Sprache direkt in fast jede App, auch in der kostenlosen Version.",
+   "worum": "Quick Write läuft laut Berichten seit 17.12. als Beta in der Claude-Desktop-App für Mac, Windows und Linux, in Free, Pro, Max und Ultra. Team und Enterprise fehlen noch. Taste halten, sprechen, Claude räumt Versprecher auf. Markierten Text kann Claude kürzen oder umformulieren. Ein Diktat endet laut XenoSpectrum nach zwei Minuten.",
+   "hintergrund": "Diktieren konnte Claude bisher vor allem in der eigenen App. Die Zahl der Diktiersprachen stieg laut Berichten von 23 auf 60, der Sprachmodus von 15 auf 50. Neu ist außerdem eine Live-Übersetzung auf dem Handy für Pro, Max und Ultra.",
+   "wichtig": "KI verlässt das Chatfenster und arbeitet dort, wo man ohnehin schreibt. Damit konkurriert Claude direkt mit eigenen Diktier-Apps.",
+   "fuerDich": [
+    "In den Einstellungen der Desktop-App aktivieren, es ist ab Werk aus.",
+    "Zuerst mit internen Notizen und Produkttexten testen, ob Deutsch sauber läuft.",
+    "Keine sensiblen Kundendaten diktieren, der Text wird im Verlauf gespeichert."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Beta",
+     "erklaerung": "Testphase: Die Funktion ist nutzbar, kann aber noch Fehler haben oder sich ändern."
+    }
+   ],
+   "offen": "Deutsch wird in den gelesenen Berichten nicht eigens genannt. Der Start läuft schrittweise. Wie lange Texte auf den Servern bleiben, ist nicht genau angegeben.",
+   "quellen": [
+    {
+     "titel": "Unite.ai, 17.12.2026",
+     "url": "https://www.unite.ai/anthropic-launches-claude-quick-write-and-live-translation-in-beta/"
+    },
+    {
+     "titel": "XenoSpectrum, 17.12.2026",
+     "url": "https://xenospectrum.com/en/claude-quick-write-desktop-dictation/"
+    }
+   ],
+   "erstellt": "2026-12-18T06:54:56.110Z"
+  },
+  "https://www.androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088/": {
+   "titel": "Gmail und Drive: neue Regeln für KI-Agenten",
+   "kurz": "Google schreibt vor, wie KI-Werkzeuge ab Februar 2027 auf Gmail, Drive und andere Workspace-Daten zugreifen.",
+   "worum": "Ab 1. Februar 2027 müssen KI-Werkzeuge laut Android Authority Googles MCP-Server oder die Workspace-Kommandozeile nutzen. Abgeleitete Daten wie Suchindexe oder Profile dürfen höchstens 30 Tage bleiben. 5.000 Anfragen am Tag sind kostenlos, stärkere Nutzung kostet ab 1. April 2027.",
+   "hintergrund": "Die MCP-Server sind laut TechStackups seit 24. November 2026 allgemein verfügbar, mit ihnen kam die neue Klausel in den Bedingungen. Bisher griffen viele Werkzeuge direkt über die normalen Schnittstellen zu.",
+   "wichtig": "Google bestimmt damit, wie fremde KI an Firmendaten kommt. Das bringt mehr Kontrolle beim Datenschutz, macht Anbieter aber auch abhängiger von Google.",
+   "fuerDich": [
+    "Liste machen: Welche KI-Tools und Automationen greifen bei euch auf Gmail oder Drive zu?",
+    "Anbieter vor Februar fragen, ob sie umgestellt haben.",
+    "Normale Anbindungen ohne KI, etwa ein Abgleich mit dem CRM, sind laut TechStackups nicht betroffen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "MCP-Server",
+     "erklaerung": "Eine standardisierte Steckdose, über die KI-Programme auf Daten und Werkzeuge zugreifen."
+    },
+    {
+     "begriff": "Aufbewahrungsfrist",
+     "erklaerung": "Zeitraum, nach dem gespeicherte Daten gelöscht sein müssen."
+    }
+   ],
+   "offen": "Ob interne Firmen-Agenten ausgenommen sind, stellen die Quellen unterschiedlich dar. Googles Originaltext konnte ich nicht selbst lesen.",
+   "quellen": [
+    {
+     "titel": "Android Authority, 16.12.2026",
+     "url": "https://www.androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088/"
+    },
+    {
+     "titel": "TechStackups, Stand 17.12.2026",
+     "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/"
+    }
+   ],
+   "erstellt": "2026-12-18T06:54:56.110Z"
+  },
+  "https://retail-news.de/bundeskartellamt-ki-agenten-wettbewerbsrisiken/": {
+   "titel": "Kartellamt warnt vor Risiken durch Einkaufs-Agenten",
+   "kurz": "Das Bundeskartellamt beschreibt in einem Arbeitspapier, wie KI-Agenten den Wettbewerb im Online-Handel verändern könnten.",
+   "worum": "Das Papier heißt „Agentische KI und Wettbewerb: Neue Risiken für digitale Märkte?“. Es nennt unter anderem drei Punkte: Marktplätze verlieren den direkten Kundenkontakt, Agenten-Anbieter bündeln Nachfrage, und ein Marktplatz-Agent könnte eigene Produkte bevorzugen. Laut PPC Land umfasst es 97 Seiten.",
+   "hintergrund": "Veröffentlicht wurde es Anfang Dezember 2026. Es ist kein Verfahren gegen eine Firma und schlägt keine neuen Regeln vor. Als vorhandene Werkzeuge nennt es Paragraf 19a GWB und den Digital Markets Act.",
+   "wichtig": "Wenn ein Agent nur noch eine Empfehlung ausspricht, entscheidet sein Betreiber über Sichtbarkeit. Die Behörde macht früh klar, dass sie genau hinschaut.",
+   "fuerDich": [
+    "Direkten Kundendraht stärken: Newsletter, Werkstatt-Erinnerungen, Laden.",
+    "Produktdaten so pflegen, dass verschiedene Agenten sie lesen können, nicht nur einer.",
+    "Bei Marktplätzen beobachten, ob Eigenmarken in KI-Empfehlungen auffällig oft vorne stehen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Selbstbevorzugung",
+     "erklaerung": "Eine Plattform zeigt eigene Produkte besser als die der Konkurrenz."
+    },
+    {
+     "begriff": "Paragraf 19a GWB",
+     "erklaerung": "Deutsche Sonderregel, mit der das Kartellamt sehr großen Digitalfirmen früh Grenzen setzen kann."
+    }
+   ],
+   "offen": "Ob und wann daraus Verfahren oder Regeln werden, ist offen. Das Originalpapier habe ich nicht selbst gelesen.",
+   "quellen": [
+    {
+     "titel": "Retail-News, 17.12.2026",
+     "url": "https://retail-news.de/bundeskartellamt-ki-agenten-wettbewerbsrisiken/"
+    },
+    {
+     "titel": "PPC Land, 10.12.2026",
+     "url": "https://ppc.land/bundeskartellamt-warns-ai-shopping-agents-may-shop-for-their-owners/"
+    }
+   ],
+   "erstellt": "2026-12-18T06:54:56.110Z"
+  },
+  "https://mistral.ai/news/mistral-5/": {
+   "titel": "Mistral 5: Nano und Flash als erste Modelle",
+   "kurz": "Der europäische Anbieter Mistral zeigt die ersten zwei Modelle der Generation 5, offen und sehr günstig.",
+   "worum": "Am 17.12. sind Mistral 5 Nano und Mistral 5 Flash als Vorschau gestartet. Nano kostet 0,105 Dollar pro Million Eingabe- und 0,30 Dollar pro Million Ausgabe-Tokens, Flash 0,21 und 0,60 Dollar. Die Gewichte liegen auf Hugging Face. Nano läuft laut Mistral auf einer einzelnen Nvidia-Hopper-Karte.",
+   "hintergrund": "Mistral kommt aus Frankreich und hat die Modelle mit Nvidia gebaut. Beide nutzen nur einen kleinen Teil ihrer Größe gleichzeitig: Nano 7 von 95 Milliarden Parametern, Flash 24 von 422 Milliarden. Weitere Modelle der Familie sind angekündigt, ohne Termin.",
+   "wichtig": "Offene und günstige Modelle aus Europa geben Firmen mehr Auswahl bei Datenschutz und Kosten. Auf dem Artificial-Analysis-Index nennt Mistral 40,4 Punkte für Flash und 35,6 für Nano.",
+   "fuerDich": [
+    "Für Massenaufgaben wie Produkttexte oder das Sortieren von Anfragen ein Kandidat, mit fünf eigenen Aufgaben auf Deutsch testen.",
+    "Die Lizenz prüfen, für große Firmen und Hoster gibt es Einschränkungen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Offene Gewichte",
+     "erklaerung": "Das fertige Modell kann man herunterladen und selbst betreiben."
+    },
+    {
+     "begriff": "Mixture of Experts",
+     "erklaerung": "Bauweise, bei der nur der passende Teil des Modells rechnet. Das spart Kosten."
+    }
+   ],
+   "offen": "Es sind Vorschau-Versionen. Die Testwerte stammen vom Anbieter, zur Qualität auf Deutsch gibt es noch keine Angaben.",
+   "quellen": [
+    {
+     "titel": "Mistral, 17.12.2026",
+     "url": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+     "titel": "SiliconANGLE, 17.12.2026",
+     "url": "https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/"
+    }
+   ],
+   "erstellt": "2026-12-18T06:54:56.110Z"
+  },
+  "https://the-decoder.de/google-knickt-ein-schulen-und-eltern-koennen-kuenftig-ki-freie-suche-waehlen/": {
+   "titel": "Google: eine Milliarde Strafe und Suche ohne KI",
+   "kurz": "Google zahlt in den USA eine Milliarde Dollar wegen Kinderdatenschutz und bietet Schulen und Eltern eine Suche ohne KI an.",
+   "worum": "Im Vergleich mit der US-Behörde FTC geht es um Gemini für Kinder unter 13 ohne Zustimmung der Eltern. Schulen können laut Fortune in den kommenden Monaten eine Suche ohne KI-Übersichten, KI-Modus und Lens wählen, Eltern über Family Link ebenfalls.",
+   "hintergrund": "Gemini wurde laut Fortune ab Mai 2025 in von Eltern verwalteten Konten angeboten. Es ist demnach die höchste Summe in einem Verfahren nach dem US-Kinderdatenschutzgesetz COPPA. 2019 zahlte Google wegen YouTube 170 Millionen Dollar.",
+   "wichtig": "Zum ersten Mal muss Google eine Suche ohne KI anbieten, wenn auch nur für eine Gruppe. Das zeigt, dass Behörden bei ungefragt eingeschalteter KI eingreifen.",
+   "fuerDich": [
+    "Klassische Suchtreffer bleiben wichtig, SEO nicht zugunsten der KI-Suche aufgeben.",
+    "Eigene KI-Funktionen im Shop klar kennzeichnen und nicht ungefragt Daten auswerten."
+   ],
+   "begriffe": [
+    {
+     "begriff": "COPPA",
+     "erklaerung": "US-Gesetz, das Daten von Kindern unter 13 Jahren im Netz schützt."
+    },
+    {
+     "begriff": "FTC",
+     "erklaerung": "US-Behörde für Verbraucherschutz und Wettbewerb."
+    }
+   ],
+   "offen": "Der Vergleich braucht laut AI Weekly noch die Zustimmung des Gerichts. Er gilt für die USA, für Deutschland ist nichts angekündigt.",
+   "quellen": [
+    {
+     "titel": "The Decoder, 17.12.2026",
+     "url": "https://the-decoder.de/google-knickt-ein-schulen-und-eltern-koennen-kuenftig-ki-freie-suche-waehlen/"
+    },
+    {
+     "titel": "Fortune, 16.12.2026",
+     "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
+    },
+    {
+     "titel": "AI Weekly, 17.12.2026",
+     "url": "https://aiweekly.co/ai-news-today/edition/2026-12-17"
+    }
+   ],
+   "erstellt": "2026-12-18T06:54:56.110Z"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/": {
+   "titel": "Gemini Live 1 und Duplex 1: Sprach-KI wie am Telefon",
+   "kurz": "Google bringt zwei Sprachmodelle: eins für Sprachassistenten in über 70 Sprachen, eins, das gleichzeitig hört, sieht und spricht.",
+   "worum": "Gemini Live 1 ist für Sprachassistenten im echten Einsatz gedacht und kommt auch in Gemini Live auf dem Handy. Gemini Live Duplex 1 kann zuhören, während es spricht, und sich einklinken, ist aber vor allem auf Englisch ausgelegt. Beide gibt es über AI Studio und die Schnittstellen für Entwickler.",
+   "hintergrund": "Beide bauen laut Google auf Gemini 4 Live auf. Im Sprachtest von Sierra erreicht Live 1 laut Google 88,0 Prozent, der Vorgänger kam auf 79,2 Prozent. Jede Ausgabe trägt ein SynthID-Wasserzeichen.",
+   "wichtig": "Gespräche mit KI verlieren die typischen Pausen. Damit werden Telefonassistenten für Termine und einfache Fragen deutlich brauchbarer.",
+   "fuerDich": [
+    "Für eine Werkstatt-Hotline zuerst mit Öffnungszeiten und Terminfragen testen.",
+    "Deutsch und Dialekt selbst prüfen und immer eine Übergabe an einen Menschen einbauen.",
+    "Am Gesprächsanfang klar sagen, dass eine KI spricht."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Vollduplex",
+     "erklaerung": "Beide Seiten können gleichzeitig sprechen und zuhören, wie am Telefon."
+    },
+    {
+     "begriff": "SynthID",
+     "erklaerung": "Unhörbares Wasserzeichen von Google für KI-Inhalte."
+    }
+   ],
+   "offen": "Regionen nennt Google im Beitrag nicht, einige Funktionen brauchen ein Abo. Die Testwerte stammen von Google.",
+   "quellen": [
+    {
+     "titel": "Google Blog, 16.12.2026",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    }
+   ],
+   "erstellt": "2026-12-18T06:54:56.110Z"
+  },
+  "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud": {
+   "titel": "Adobe: generative KI per Häkchen abschalten",
+   "kurz": "In Photoshop und Lightroom lässt sich generative KI jetzt mit einer einzigen Einstellung ausschalten.",
+   "worum": "Ab Photoshop 28.1, Lightroom 10.1 und Lightroom Classic 16.1 gibt es in den Voreinstellungen ein Häkchen für generative KI. Ohne Häkchen fallen Funktionen wie generatives Füllen, Erweitern oder Entfernen weg. Motiv auswählen und Masken bleiben.",
+   "hintergrund": "Adobe hat in den letzten Jahren immer mehr generative KI in seine Programme gebaut. Nun folgt der Ausschalter: Illustrator und InDesign im Januar, Premiere und After Effects im Frühjahr.",
+   "wichtig": "Ein großer Anbieter macht KI abwählbar. Das hilft allen, die nachweisen wollen oder müssen, dass ein Bild nicht mit generativer KI verändert wurde.",
+   "fuerDich": [
+    "Regel fürs Team festlegen: Artikelbilder ohne generative KI, Kampagnenmotive mit.",
+    "Nach dem Umschalten Lightroom neu starten.",
+    "Alte KI-Änderungen bleiben in den Dateien, der Schalter wirkt nur auf Neues."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Generative KI",
+     "erklaerung": "KI, die neue Bildteile erfindet, statt nur vorhandene zu bearbeiten."
+    }
+   ],
+   "offen": "Eine zentrale Steuerung für Firmen ist angekündigt, im Adobe-Beitrag aber ohne Termin. Plug-ins anderer Anbieter sind nicht erfasst.",
+   "quellen": [
+    {
+     "titel": "Adobe Blog, 16.12.2026",
+     "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud"
+    },
+    {
+     "titel": "Adobe Hilfe, 16.12.2026",
+     "url": "https://helpx.adobe.com/lightroom/desktop/edit-photos/turn-generative-ai-features-off-or-on.html"
+    }
+   ],
+   "erstellt": "2026-12-18T06:54:56.110Z"
   }
  },
  "modelle": {
@@ -1332,6 +1598,142 @@
     }
    ],
    "erstellt": "2026-12-17T06:50:00.000Z"
+  },
+  "muse-video-2": {
+   "name": "Muse Video 2",
+   "anbieter": "Meta",
+   "kurz": "Videomodell vom 16.12.2026 für Clips bis 30 Sekunden mit passendem Ton.",
+   "was": "Muse Video 2 erzeugt Videos aus Text, Bildern oder Videos als Vorlage. Es verlängert Clips, baut mehrere Szenen aus einem Auftrag und ändert einzelne Momente nach Beschreibung. Ton wird passend zum Bild miterzeugt.",
+   "staerken": [
+    "Bis 30 Sekunden mit Ton",
+    "Figuren und Stil bleiben über Vorlagen gleich",
+    "Direkt in Metas Werbetools"
+   ],
+   "grenzen": [
+    "EU-Verfügbarkeit nicht bestätigt",
+    "Probleme mit schneller Bewegung laut Tests, die Origami zitiert",
+    "Auflösung von Meta nicht genannt"
+   ],
+   "wofuer": [
+    "Stimmungsclips für Reels und Stories",
+    "Varianten für Meta-Anzeigen",
+    "Ideen-Entwürfe vor dem echten Dreh"
+   ],
+   "zugang": "Muse-App, Instagram und Edits, Ads Creative Studio, Meta Model API (laut Trending Topics 0,08 Dollar pro Sekunde).",
+   "vergleich": "Kling 4.5 Preview schafft bis 45 Sekunden am Stück, Muse Video 2 punktet mit der Nähe zu Instagram und den Werbetools.",
+   "quellen": [
+    {
+     "titel": "Meta Newsroom, 16.12.2026",
+     "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+    },
+    {
+     "titel": "Trending Topics, 17.12.2026",
+     "url": "https://www.trendingtopics.eu/meta-muse-video-2-image-2-en/"
+    },
+    {
+     "titel": "Origami, 17.12.2026",
+     "url": "https://origami.sa/en/blog/meta-muse-video-2-ai-video-ad/"
+    }
+   ],
+   "erstellt": "2026-12-18T06:54:56.110Z"
+  },
+  "muse-image-2": {
+   "name": "Muse Image 2",
+   "anbieter": "Meta",
+   "kurz": "Bildmodell vom 16.12.2026, das auch Anzeigenmotive in Advantage+ Creative erzeugt.",
+   "was": "Muse Image 2 erstellt und bearbeitet Bilder, etwa Porträts, Produktmotive, Poster und Illustrationen. Laut Meta gibt es Text im Bild sauber wieder. Es ist der Nachfolger des ersten Muse Image vom Juli 2026.",
+   "staerken": [
+    "In Meta-AI-Chats auf WhatsApp und Instagram nutzbar",
+    "In Advantage+ Creative eingebaut",
+    "Sehr günstig über die API"
+   ],
+   "grenzen": [
+    "EU-Verfügbarkeit nicht bestätigt",
+    "Text im Bild trotzdem prüfen",
+    "Keine Vergleichswerte von Meta"
+   ],
+   "wofuer": [
+    "Anzeigenvarianten",
+    "Hintergründe und Aktionsmotive",
+    "Schnelle Entwürfe im Chat"
+   ],
+   "zugang": "Muse-App, Meta AI in WhatsApp, Messenger und Instagram, Advantage+ Creative, Meta Model API (laut Trending Topics 0,01 Dollar pro Bild).",
+   "vergleich": "Für das gezielte Zerlegen von Bildern in Ebenen ist Nano Banana 3 die Alternative, Muse Image 2 sitzt näher an Metas Anzeigen.",
+   "quellen": [
+    {
+     "titel": "Meta Newsroom, 16.12.2026",
+     "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+    },
+    {
+     "titel": "Trending Topics, 17.12.2026",
+     "url": "https://www.trendingtopics.eu/meta-muse-video-2-image-2-en/"
+    }
+   ],
+   "erstellt": "2026-12-18T06:54:56.110Z"
+  },
+  "mistral-5-flash": {
+   "name": "Mistral 5 Flash",
+   "anbieter": "Mistral",
+   "kurz": "Offenes europäisches Modell vom 17.12.2026 für Agenten und Programmierung zum kleinen Preis.",
+   "was": "Mistral 5 Flash hat 422 Milliarden Parameter, von denen immer nur 24 Milliarden rechnen. Es versteht Text und Bilder und ist auf Agenten und Programmieren ausgelegt. Aktuell ist es eine Vorschau.",
+   "staerken": [
+    "Günstig: 0,21 Dollar Eingabe, 0,60 Dollar Ausgabe pro Million Tokens",
+    "Offene Gewichte auf Hugging Face",
+    "Anbieter aus Europa"
+   ],
+   "grenzen": [
+    "Vorschau-Version",
+    "Lizenz schränkt große Firmen und Hoster ein",
+    "Testwerte nur vom Anbieter"
+   ],
+   "wofuer": [
+    "Produkttexte in Serie entwerfen",
+    "Anfragen vorsortieren",
+    "Hilfe beim Programmieren am ERP"
+   ],
+   "zugang": "Mistral-Plattform, OpenRouter, Hugging Face und für zahlende Nutzer in Mistral Vibe.",
+   "vergleich": "Der kleine Bruder Mistral 5 Nano kostet die Hälfte und läuft laut Mistral auf einer einzelnen Nvidia-Hopper-Karte, liegt im Index aber niedriger (35,6 gegen 40,4).",
+   "quellen": [
+    {
+     "titel": "Mistral, 17.12.2026",
+     "url": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+     "titel": "SiliconANGLE, 17.12.2026",
+     "url": "https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/"
+    }
+   ],
+   "erstellt": "2026-12-18T06:54:56.110Z"
+  },
+  "gemini-live-1": {
+   "name": "Gemini Live 1",
+   "anbieter": "Google",
+   "kurz": "Sprachmodell vom 16.12.2026 für Sprachassistenten in über 70 Sprachen.",
+   "was": "Gemini Live 1 führt Gespräche in Echtzeit und erledigt dabei mehrere Schritte mit Werkzeugen. Das Schwestermodell Duplex 1 kann gleichzeitig hören, sehen und sprechen, ist aber vor allem für Englisch gemacht.",
+   "staerken": [
+    "Über 70 Sprachen und mehr als 2.000 Stimmen",
+    "Spricht flüssig weiter, während es Aufgaben erledigt",
+    "SynthID-Wasserzeichen in jeder Ausgabe"
+   ],
+   "grenzen": [
+    "Regionen nicht genannt",
+    "Testwerte stammen von Google",
+    "Einige Funktionen brauchen ein Abo"
+   ],
+   "wofuer": [
+    "Telefonassistent für Werkstatt-Termine",
+    "Antworten auf Standardfragen",
+    "Beratung in mehreren Sprachen"
+   ],
+   "zugang": "Google AI Studio, Gemini API und Gemini Live in der Handy-App (Verteilung läuft).",
+   "vergleich": "Im Sprachtest von Sierra laut Google 88,0 Prozent statt 79,2 beim Vorgänger. Wer Englisch und echtes Dazwischenreden braucht, schaut auf Duplex 1.",
+   "quellen": [
+    {
+     "titel": "Google Blog, 16.12.2026",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    }
+   ],
+   "erstellt": "2026-12-18T06:54:56.110Z"
   }
  }
 }

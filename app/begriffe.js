@@ -505,7 +505,17 @@ const begriffe = [
    erklaerung:'Ein Vertrag, mit dem ein Verlag oder eine Plattform einer KI-Firma erlaubt, ihre Texte, Bilder oder Videos zum Training oder für Antworten zu nutzen, meist gegen Geld. Beispiel: Die New York Times hat im Dezember 2026 einen solchen Vertrag mit Google geschlossen.',
    beispiel:'Ein Fahrradmagazin lizenziert seine Testberichte an eine KI-Firma. Fragt ein Kunde dann einen KI-Assistenten nach dem besten Trekking-E-Bike, stammen Teile der Antwort aus diesen Tests, und eure eigenen Ratgeber konkurrieren direkt damit.',
    prompt:'Ich betreue den Onlineshop eines Fahrradhändlers. Erkläre mir einfach, welche unserer Inhalte [z. B. Ratgeber, Produkttexte, Werkstatt-Tipps] KI-Firmen für Training oder Antworten nutzen könnten, wie ich das über robots.txt oder llms.txt steuern kann und welche Vor- und Nachteile es hat, KI-Crawler zuzulassen oder zu sperren. Kennzeichne, was rechtlich unsicher ist.',
-   verwandt:['GEO','llms.txt','KI-Kennzeichnung']}
+   verwandt:['GEO','llms.txt','KI-Kennzeichnung']},
+  {name:'Selbstbevorzugung', alias:'Self-Preferencing', bereich:'KI & Automatisierung',
+   erklaerung:'Eine Plattform stellt ihre eigenen Produkte oder Dienste besser dar als die der Konkurrenz, zum Beispiel weiter oben in der Liste. Das Bundeskartellamt warnt, dass KI-Einkaufs-Agenten das unbemerkt tun könnten, weil man nur noch eine Empfehlung sieht statt vieler Treffer.',
+   beispiel:'Ein Kunde bittet den Agenten eines Marktplatzes um ein gutes Fahrradschloss. Der schlägt die Eigenmarke vor, euer besser bewertetes Schloss taucht gar nicht erst auf.',
+   prompt:'Ich betreue den Onlineshop eines Fahrradhändlers. Stell dir vor, ein Kunde fragt einen KI-Einkaufs-Agenten nach [Produkt, z. B. Fahrradschloss bis 80 Euro]. Welche Angaben auf unserer Produktseite helfen, dass wir fair berücksichtigt werden, woran könnte Selbstbevorzugung liegen, wenn wir fehlen, und wie stärken wir gleichzeitig unseren direkten Draht zum Kunden? Kennzeichne Vermutungen.',
+   verwandt:['Agentic Commerce','Marktplatz','Digital Markets Act']},
+  {name:'Vollduplex', alias:'Full-Duplex', bereich:'KI & Automatisierung',
+   erklaerung:'Beide Seiten können gleichzeitig sprechen und zuhören, wie am Telefon. Ältere Sprach-KIs warten, bis du fertig bist. Vollduplex-Modelle wie Googles Gemini Live Duplex 1 hören beim Reden weiter zu, reagieren sofort auf Zwischenrufe und können sich selbst einklinken.',
+   beispiel:'Eine Kundin ruft die Werkstatt-Hotline an und sagt mitten in der Antwort der KI: „Nein, das Hinterrad!“ Eine Vollduplex-KI bricht ab und macht direkt beim Hinterrad weiter.',
+   prompt:'Plane einen Sprachassistenten für die Werkstatt-Hotline eines Fahrradhändlers: [Aufgabe, z. B. Termin vereinbaren]. Schreibe einen Beispieldialog, in dem der Kunde zweimal unterbricht oder sich korrigiert, und zeige, wie die KI reagieren soll. Lege fest, wann sie an einen Menschen übergibt und wie sie sich am Anfang als KI zu erkennen gibt.',
+   verwandt:['Chatbot','Human Handoff','KI-Agent']}
 ];
 
 // Mehr Möglichkeiten und zusätzliche Prompts für Begriffe, die im Betrieb besonders oft vorkommen.

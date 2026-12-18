@@ -1,38 +1,38 @@
 {
- "erstellt": "2026-12-11T06:51:14.795Z",
- "woche": "2026-W50",
+ "erstellt": "2026-12-18T06:54:56.110Z",
+ "woche": "2026-W51",
  "posts": [
   {
-   "titel": "Claude Duet startet, nur nicht bei uns",
+   "titel": "KI-Video ohne Kamera",
    "allgemein": false,
-   "meinung": "Ich finde es okay, dass Europa wartet, solange wir die Zeit nutzen, um unsere eigenen Regeln für KI im Postfach zu klären.",
+   "meinung": "Ich finde KI-Video für Ideen stark, aber das echte Rad gehört vor die echte Kamera.",
    "format": "flovo",
-   "text": "Anthropic startet seinen Büro-Agenten in über 150 Ländern. Deutschland ist nicht dabei.\n\nClaude Duet soll Mails, Kalender und Chats selbst im Blick behalten und sich melden, wenn etwas zu tun ist. EWR, Großbritannien und Schweiz: vorerst raus.\n\nErster Reflex: Ärger. Wieder hinten dran.\n\nZweiter Gedanke: Eigentlich ganz gut so. Denn ehrlich, haben wir intern schon geklärt, welche Mails eine KI überhaupt lesen darf? Kundendaten, Reklamationen, Lieferantenpreise?\n\nIch nutze die Wartezeit für genau diese Frage. [Platzhalter: was ihr bei euch schon festgelegt habt]\n\nWenn der Agent dann kommt, ist die Entscheidung schnell getroffen.\n\nWie seht ihr das: Lieber sofort testen oder erst Regeln, dann Agent?\n\n#KI #Agenten #Datenschutz #ECommerce",
-   "flovo": "Flovo-Bot sitzt am Schreibtisch vor einem Postfach mit EU-Sternen-Schloss, Daumen-Kinn-Denkpose, Hoodie. Headline: „Erst Regeln, dann Agent“"
+   "text": "30 Sekunden Werbevideo mit Ton. Ohne Kamera, ohne Dreh, ohne Wetterglück.\n\nMeta baut seine neue Video-KI Muse Video 2 direkt in die Werbetools ein. Ob sie sofort in der EU startet, sagt Meta noch nicht.\n\nMein erster Gedanke: super für kleine Teams.\nMein zweiter: Wenn das alle machen, sieht bald jede Anzeige gleich aus.\n\nDeshalb trenne ich das so:\n→ KI für Stimmung, Ideen und Varianten\n→ echte Kamera für das echte Rad\n\nWer ein E-Bike kauft, will sehen, was wirklich geliefert wird. Nicht, was eine KI sich unter einem Akku vorstellt.\n\n[Platzhalter: euer letztes selbst gedrehtes Video und was daran gut lief]\n\nWürdet ihr eine Anzeige komplett von KI drehen lassen?\n\n#KI #SocialMedia #ECommerce #Fahrradhandel",
+   "flovo": "Flovo-Bot steht mit Smartphone auf dem Stativ neben einem E-Bike im Wald, hinter ihm eine halb aufgeklappte KI-Kulisse, verschmitzter Blick, Cap und Hoodie. Headline: „Echtes Rad, echte Kamera“"
   },
   {
-   "titel": "Produktdaten werden Pflicht",
+   "titel": "Für wen arbeitet der Einkaufs-Agent?",
    "allgemein": false,
-   "meinung": "Ich finde den European Product Act für ehrliche Händler gut, auch wenn er Arbeit macht.",
+   "meinung": "Ich halte unsere Daten für jeden Agenten lesbar, verlasse mich aber auf keinen einzigen.",
    "format": "karussell",
-   "text": "Die EU will, dass Marktplätze Produkte vor dem Verkauf prüfen. Wer schlechte Daten hat, fliegt raus.\n\nDer European Product Act ist erst ein Vorschlag. Aber die Richtung ist klar:\n→ digitaler Produktpass\n→ Verantwortlicher mit Sitz in der EU\n→ Marktplätze müssen prüfen, bevor ein Angebot online geht\n\nFür uns im Fahrradhandel heißt das: Hersteller, Sicherheitsangaben, Akku-Infos sauber und maschinenlesbar im Artikelstamm.\n\nIch sehe das als Chance. Billig-Zubehör ohne Verantwortlichen wird es schwerer haben.\n\nUnd ja: Mit KI lassen sich Lücken im Artikelstamm schnell finden. [Platzhalter: euer Stand]\n\nWie gut sind eure Produktdaten heute vorbereitet?\n\n#ECommerce #Produktdaten #EURecht #Fahrradhandel",
-   "flovo": "Flovo-Bot hält ein Klemmbrett mit Produktpass-Checkliste neben einem E-Bike, zufriedener Blick, Werkstattschürze. Headline: „Saubere Daten gewinnen“"
+   "text": "Eine KI kauft für den Kunden ein. Aber für wen arbeitet sie wirklich?\n\nDas Bundeskartellamt hat sich genau das angeschaut. Eine Sorge: Der Agent eines Marktplatzes könnte die eigenen Produkte nach vorne schieben.\n\nDer Kunde merkt davon nichts. Er sieht ja nur noch eine Empfehlung statt zwanzig Treffer.\n\nWas ich daraus mitnehme:\n→ Produktdaten so pflegen, dass jeder Agent sie versteht\n→ nie von einer einzigen Plattform abhängen\n→ den direkten Draht stärken: Laden, Werkstatt, Newsletter\n\nWer nach der Inspektion wiederkommt, braucht keinen Agenten, um uns zu finden.\n\n[Platzhalter: was euch direkten Kundenkontakt bringt]\n\nWürdet ihr eine KI für euch einkaufen lassen?\n\n#KI #ECommerce #Handel #Agenten",
+   "flovo": "Flovo-Bot als Detektiv mit Lupe, schaut skeptisch auf einen kleinen Einkaufs-Roboter, der ein Produkt hinter dem Rücken versteckt, Trenchcoat. Headline: „Für wen kaufst du ein?“"
   },
   {
-   "titel": "KI im Video-Editor kostet jetzt extra",
+   "titel": "Der Aus-Knopf für KI",
    "allgemein": false,
-   "meinung": "Ich zahle für KI-Werkzeuge, wenn sie messbar Zeit sparen, sonst nicht.",
+   "meinung": "Ich finde den KI-Schalter von Adobe richtig, weil ein Artikelbild zeigen muss, was geliefert wird.",
    "format": "text",
-   "text": "Meta verlangt jetzt Geld für mehr KI in Edits. Die Gratiszeit für Creator-Tools geht zu Ende.\n\nEdits Plus kostet laut t3n 4,99 US-Dollar im Monat: mehr Speicher, höhere KI-Limits.\n\nIst das schlimm? Nein. Gute Werkzeuge kosten Geld.\n\nAber ich stelle mir vorher eine einfache Frage: Spart es mir pro Reel spürbar Zeit?\n\nMein Plan: Einen Monat mit den Gratis-Limits arbeiten und mitschreiben, wann ich an die Grenze stoße. [Platzhalter: Ergebnis nach dem Test]\n\nErst dann entscheide ich.\n\nZahlt ihr schon für KI in Social-Media-Tools, oder reicht euch die Gratisversion?\n\n#SocialMedia #Reels #KI #ContentCreation",
-   "flovo": "Flovo-Bot mit Smartphone-Gimbal, schaut skeptisch auf ein Preisschild „Plus“, Cap und Sneaker. Headline: „Lohnt sich das Abo?“"
+   "text": "Adobe baut einen Aus-Knopf für KI ein. Und ich finde das richtig gut.\n\nIn Photoshop und Lightroom lässt sich generative KI jetzt mit einem Häkchen abschalten.\n\nKlingt nach Rückschritt? Für mich ist es das Gegenteil.\n\nEin Artikelbild ist ein Versprechen. Wenn die KI beim Freistellen mal eben einen Schutzblechhalter dazuerfindet, habe ich ein Problem. Spätestens bei der Retoure.\n\nMeine Regel:\nArtikelbild: KI aus.\nKampagnenmotiv: KI an.\n\nEinfach genug, dass sich jeder im Team daran halten kann.\n\n[Platzhalter: wie ihr Produktfotos heute macht]\n\nHabt ihr schon eine feste Regel für KI-Bilder, oder entscheidet das jeder selbst?\n\n#KI #Produktfotos #ECommerce #Photoshop",
+   "flovo": "Flovo-Bot drückt mit Schwung einen großen roten Schalter „KI aus“, neben ihm ein sauber ausgeleuchtetes Trekkingrad vor weißem Hintergrund, Fotografenweste. Headline: „Artikelbild? KI aus.“"
   },
   {
-   "titel": "Laden und Online sind ein Team",
+   "titel": "Zwischen den Jahren aufräumen",
    "allgemein": true,
-   "meinung": "Ich glaube, die besten Ideen für den Onlineshop kommen aus dem Laden.",
+   "meinung": "Ich glaube, Aufräumen bringt im Onlineshop oft mehr als jedes neue Tool.",
    "format": "flovo",
-   "text": "Die besten Ideen für unseren Onlineshop kommen nicht aus dem Büro. Sie kommen aus dem Laden.\n\nWer täglich mit Kundschaft spricht, hört die echten Fragen. Welcher Akku hält wie lange? Passt das Rad zu meiner Größe? Was kostet der Service?\n\nGenau diese Fragen gehören in Produkttexte, FAQ und Reels.\n\nMein Learning: Regelmäßig fünf Minuten mit dem Verkauf reden bringt mehr als jede Keyword-Liste. [Platzhalter: eine echte Frage aus dem Laden]\n\nKI hilft mir dann beim Formulieren. Aber die Frage selbst kommt von Menschen.\n\nWie holt ihr das Wissen aus dem Laden in euren Onlineshop?\n\n#ECommerce #Teamwork #Fahrradhandel #Omnichannel",
-   "flovo": "Flovo-Bot steht zwischen Ladentheke und Laptop, gibt einem Verkäufer ein High Five, fröhlich, Polo-Shirt. Headline: „Laden trifft Online“"
+   "text": "Mein Vorsatz fürs neue Jahr: weniger neue Tools, mehr aufgeräumte Daten.\n\nDie ruhigeren Tage im Winter sind dafür ideal. Nicht für das nächste große Projekt, sondern für die kleinen Dinge, die sonst liegen bleiben:\n\n→ alte Artikel raus\n→ fehlende Maße rein\n→ Texte löschen, die keiner liest\n→ Zugänge schließen, die keiner mehr braucht\n\nKlingt langweilig. Ist aber die Grundlage für alles, was danach kommt. Auch für KI, denn die arbeitet nur mit dem, was sie vorfindet.\n\n[Platzhalter: eine Sache, die bei euch schon lange auf der Liste steht]\n\nIch nehme mir pro Tag eine Sache vor. Nicht mehr.\n\nWas räumt ihr vor dem Saisonstart auf?\n\n#ECommerce #Produktdaten #Fahrradhandel #Organisation",
+   "flovo": "Flovo-Bot fegt mit Besen alte Preisschilder und Datenkärtchen aus einem Werkstattregal, Wollmütze und Latzhose, zufrieden. Headline: „Erst aufräumen, dann Gas geben“"
   }
  ]
 }
