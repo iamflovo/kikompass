@@ -695,6 +695,21 @@ export const allPraxisAreas = [...praxisAreas, fallback];
 
 // „Bei uns nutzbar?“: Einordnung für Deutschland aus dem Feld `de` (ja|teils|nein|offen) oder aus dem Status-Text.
 // Gibt null zurück, wenn nichts Eindeutiges drinsteht (dann keine Marke).
+// „Diese Woche ausprobieren“: aus dem „Für dich“-Tipp einer Meldung wird eine Aufgabe, höchstens drei gleichzeitig offen.
+export const PROBEN_MAX = 3;
+// Tipps ohne Aufgabe („Kein Handlungsbedarf.“) bekommen keinen Knopf
+export const probeMoeglich = k => !!k?.fuerDich && (k.relevanz || 0) >= 2 && !/^(Keine?[mnr]? |Nur interessant|Nur relevant|Noch nicht|Abwarten)/.test(k.fuerDich);
+export const offeneProben = liste => liste.filter(p => !p.erledigt);
+export function probeDazu(liste, {url, titel, tipp}, jetzt = new Date().toISOString()) {
+  if (!url || !tipp || liste.some(p => p.url === url && !p.erledigt) || offeneProben(liste).length >= PROBEN_MAX) return liste;
+  return [...liste.filter(p => p.url !== url), {url, titel, tipp, seit:jetzt}];
+}
+export function probeFertig(liste, url, ergebnis = '', jetzt = new Date().toISOString()) {
+  const neu = liste.map(p => p.url === url && !p.erledigt ? {...p, erledigt:jetzt, ergebnis:String(ergebnis).trim().slice(0, 600)} : p);
+  const alt = neu.filter(p => p.erledigt).sort((a, b) => b.erledigt.localeCompare(a.erledigt)).slice(0, 30);
+  return [...offeneProben(neu), ...alt];
+}
+
 export const nutzbarLabels = {ja:'🇩🇪 nutzbar', teils:'🇩🇪 teilweise', nein:'🇩🇪 noch nicht', offen:'🇩🇪 offen'};
 export function nutzbarDE(item) {
   if (!item) return null;

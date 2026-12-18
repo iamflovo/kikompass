@@ -2204,3 +2204,24 @@ html.st-offen{overflow:hidden}
 .stimm-status{margin:10px 0 0;padding:10px 12px;border-radius:12px;background:#ffffff10;font-size:.88rem;line-height:1.45}
 .stimm-status.ok{background:#35d0a022;color:#bff5df}
 .stimm-status.warn{background:#ffb23f22;color:#ffe2b0}
+
+/* Diese Woche ausprobieren */
+.home-proben{margin:0 0 24px;scroll-margin-top:130px}
+.probe-liste{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.probe-karte{display:flex;flex-direction:column;gap:6px;min-width:0;padding:15px 16px;border-radius:18px;border:1px solid #3ddc9755;background:linear-gradient(150deg,#3ddc9722,#0b1511 75%);color:#eaf6f0}
+.probe-karte small{font-size:.74rem;font-weight:700;color:#9fd8bf}
+.probe-karte>b{font:800 1rem/1.3 Manrope,sans-serif;overflow-wrap:anywhere}
+.probe-karte p{margin:0;font-size:.92rem;line-height:1.5;overflow-wrap:anywhere}
+.probe-tipp{border-style:dashed}
+.probe-aktionen{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
+.probe-aktionen .button,.probe-knopf{min-height:42px;display:inline-flex;align-items:center;border:1px solid #ffffff26;background:#ffffff12;color:#f3ecf0;font-size:.86rem;text-decoration:none}
+.probe-aktionen .button:hover,.card .probe-knopf:hover,.probe-knopf:hover{background:#ffffff24}
+.probe-aktionen .erkl-btn,.card .probe-knopf,.probe-knopf{border-color:#3ddc9788;background:#3ddc9726;color:#c9f7e2}
+.card .probe-knopf.on,.probe-knopf.on{background:#3ddc97;border-color:#3ddc97;color:#06281a}
+.probe-knopf{justify-self:start;align-self:flex-start;margin-top:4px}
+.probe-frage{display:grid;gap:6px;font-weight:700;font-size:.9rem}
+.probe-frage textarea{width:100%;box-sizing:border-box;padding:11px 12px;border-radius:12px;border:1px solid #3ddc9777;background:#06100c;color:#fff;font:400 1rem/1.45 inherit;font-family:inherit}
+.probe-fertig{margin-top:12px}
+.probe-fertig summary{cursor:pointer;min-height:42px;display:flex;align-items:center;font-weight:700;color:#c9f7e2}
+.probe-fertig .probe-karte{margin-top:8px;background:#ffffff0a;border-color:#ffffff1f}
+.lp-paket-probe{width:100%;min-height:42px;margin:8px 0;padding:8px 10px;border-radius:12px;border:1px solid #3ddc9777;background:#06100c;color:#eaf6f0;font:inherit;font-size:.88rem}

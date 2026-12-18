@@ -182,6 +182,8 @@ test('LinkedIn: Schwerpunkte, Daily und kritischer Modus', async () => {
   vm.createContext(sandbox);
   vm.runInContext(await readFile(new URL('../app/prompts.js', import.meta.url), 'utf8'), sandbox);
   const P = w.kompassPrompts;
+  // Eigenes Ergebnis füllt nur den ersten Platzhalter, $-Zeichen bleiben erhalten
+  assert.equal(P.setzeErgebnis('A [Platzhalter: x] B [Platzhalter]', ' $& 5 $ '), 'A $& 5 $ B [Platzhalter]');
   // KI + Vertrieb zusammen zählt mehr als nur KI
   const beide = P.passung('KI-Agent übernimmt Kundenberatung im Vertrieb'), nurKi = P.passung('Neues KI-Modell vorgestellt');
   assert.ok(beide.score > nurKi.score);

@@ -97,7 +97,7 @@ const KAT_LABEL = Object.fromEntries(KATS);
 const KAT_STIL = {tipp:['⭐', '#ffb347'], alltag:['☕', '#ffc98a'], heute:['⚡', '#ffd24a'], news:['📡', '#7fe3ff'], vertrieb:['🤝', '#3ddc97'], claude:['✳️', '#ff9a5c'], tools:['🤖', '#b98cff'], regeln:['⚖️', '#b6c3cf'],
   praxis:['💡', '#ffe066'], ecom:['🛒', '#5ee0ff'], erp:['🧩', '#8f9dff'], rad:['🚲', '#4fe0a0'], karriere:['🌱', '#9cf29a'], meinung:['🔥', '#ff6b8f'],
   anlass:['📅', '#ffb15c'], serie:['🧵', '#c79bff'], merk:['★', '#ffd24a'], alle:['∑', '#e6dcea'], eigen:['✍️', '#ffffff']};
-const stil = k => KAT_STIL[k] || KAT_STIL.eigen;
+const stil = () => k => KAT_STIL[k] || KAT_STIL.eigen;
 const WELT = {
   alltag:['Was ich in meinen ersten Wochen als E-Commerce-Verantwortlicher gelernt habe', 'Vom Laden an den Schreibtisch: was ich aus dem Verkauf mitnehme', 'Mein Wochenrückblick: drei Dinge, die gut liefen, eins, das nicht lief', 'Ein Fehler, den ich diese Woche gemacht habe', 'Was gute Kundenberatung mit gutem Marketing gemeinsam hat', 'Warum ich jeden Tag 20 Minuten lerne', 'Wie ich meine Woche plane', 'Das beste Feedback, das ich je bekommen habe', 'Was ich am Mittelstand mag', 'Teamarbeit zwischen Laden und Online', 'Weiterbildung neben dem Job: lohnt sich das?', 'Was mich an meinem Job gerade begeistert', 'Ein Werkzeug, ohne das ich nicht mehr arbeiten will', 'Hinter den Kulissen unseres Onlineshops', 'Warum kleine Verbesserungen mehr bringen als große Projekte', 'Was ich von Kollegen gelernt habe', 'Mein Arbeitsplatz und meine Routine', 'Motivation an grauen Wintertagen im Fahrradhandel', 'Netzwerken auf LinkedIn: meine ehrliche Bilanz', 'Danke an …: wer mich beruflich geprägt hat'],
   praxis:['Wie ich KI jeden Morgen für meine Planung nutze', 'Die 3 Prompts, die ich jede Woche benutze', 'Was ich gelernt habe, als mir KI einen Fehler eingebaut hat', 'KI-Notizen aus Meetings: Fluch oder Segen?', 'Wie ich mit KI E-Mails in der Hälfte der Zeit schreibe', 'KI als Sparringspartner vor wichtigen Entscheidungen', 'Warum ich KI-Ergebnisse immer gegenprüfe', 'Meine KI-Werkzeuge im Alltag: was bleibt, was fliegt', 'Wie man Kolleginnen und Kollegen die Angst vor KI nimmt', 'KI im Mittelstand: klein anfangen statt großes Projekt', 'Die eine Aufgabe, die ich nie wieder ohne KI mache', 'KI-Agenten im Alltag: wo sie heute schon helfen', 'Wie ich KI für Recherche nutze, ohne Quellen zu verlieren', 'KI und Excel: meine besten Abkürzungen', 'Was ein guter Prompt wirklich braucht', 'Ein Jahr KI im Job: meine ehrliche Bilanz'],
@@ -533,6 +533,11 @@ const haken = (label, wert, onChange, tipp) => {
   return w;
 };
 
+// Ergebnisse aus „Diese Woche ausprobieren“ (radar.js, Schlüssel kira-proben)
+const probenErgebnisse = () => { const l = store.get('kira-proben', []); return Array.isArray(l) ? l.filter(p => p?.erledigt && p.ergebnis) : []; };
+// Ersetzt die erste [Platzhalter …]-Stelle durch das eigene Ergebnis
+const setzeErgebnis = (text, ergebnis) => String(text).replace(/\[Platzhalter[^\]]*\]/, () => String(ergebnis).trim());
+
 function build() {
   const root = document.getElementById('lp-app');
   if (!root) return;
@@ -541,7 +546,8 @@ function build() {
   if (!Array.isArray(st.fokus) || !st.fokus.length) st.fokus = FOKUS_DEFAULT;
   if (!KAT_LABEL[st.kat]) st.kat = 'heute';
   const save = () => store.set(KEY, {kat:st.kat, fokus:st.fokus, merk:st.merk.slice(-300), used:st.used, o:{...st.o, erlebnis:'', meinung:'', meinungFragen:false}, wahl:st.wahl});
-  let suche = '', limit = 30, ai = null, themen = [], aktuell = null, gewaehlt = false;
+  let suche = '', limit = 30, ai = null, themen = [], aktuell = null, gewaehlt = false, ausProbe = false;
+  const paketTexte = new Map(); // Posts, in die ein eigenes Ergebnis eingesetzt wurde
 
   // Grundgerüst
   const today = el('div', null, 'lp-top');
@@ -699,7 +705,7 @@ function build() {
       persoenlich.dataset.built = '1';
       const sum = el('summary', 'Persönlich machen: dein Erlebnis (optional)');
       const e = el('textarea'); e.rows = 2; e.placeholder = 'Dein Erlebnis oder Beispiel, z. B. „Letzte Woche hat ein Kunde …“'; e.setAttribute('aria-label', 'Dein Erlebnis');
-      e.addEventListener('input', () => { st.o.erlebnis = e.value; renderVorschau(); });
+      e.addEventListener('input', () => { st.o.erlebnis = e.value; ausProbe = false; renderVorschau(); });
       persoenlich.append(sum, e);
     }
     // Extras
@@ -838,7 +844,13 @@ function build() {
     } finally { btn.disabled = false; }
   }
 
+  function setzeErlebnis(text) {
+    st.o.erlebnis = text;
+    const e = persoenlich.querySelector('textarea'); if (e) e.value = text;
+  }
   function waehle(t, scroll) {
+    // Ein Ergebnis aus der Wochenliste gehört nur zu seinem Thema
+    if (ausProbe) { ausProbe = false; setzeErlebnis(''); }
     aktuell = t; st.wahl = t.id; gewaehlt = true; save();
     renderRows(); renderBau();
     ausgabe.hidden = true;
@@ -1014,14 +1026,26 @@ function build() {
       const k = el('article', null, 'lp-ki-karte lp-paket-karte');
       k.append(el('span', (post.allgemein ? '☕ Allgemein · ' : '') + (post.format === 'flovo' ? '🤖 mit Flovo-Bot' : post.format === 'karussell' ? '🎠 Karussell' : '📝 Text'), 'lp-ki-winkel'), el('h4', post.titel));
       if (post.meinung) k.append(el('p', '💭 Haltung: ' + post.meinung, 'lp-paket-meinung'));
-      const pre = el('pre', post.text, 'lp-paket-text');
+      const text = () => paketTexte.get(post.titel) || post.text;
+      const pre = el('pre', text(), 'lp-paket-text');
       k.append(pre);
+      const ergebnisse = probenErgebnisse();
+      if (ergebnisse.length && /\[Platzhalter/.test(post.text)) {
+        const wahl = el('select', null, 'lp-paket-probe'); wahl.setAttribute('aria-label', 'Eigenes Ergebnis in den Platzhalter einsetzen');
+        const leer = el('option', '🎯 Mein Ergebnis einsetzen …'); leer.value = ''; wahl.append(leer);
+        ergebnisse.slice(0, 10).forEach((x, i) => { const op = el('option', kuerzen(x.titel, 60)); op.value = String(i); op.selected = text() === setzeErgebnis(post.text, x.ergebnis); wahl.append(op); });
+        wahl.addEventListener('change', () => {
+          if (wahl.value === '') paketTexte.delete(post.titel); else paketTexte.set(post.titel, setzeErgebnis(post.text, ergebnisse[Number(wahl.value)].ergebnis));
+          pre.textContent = text();
+        });
+        k.append(wahl);
+      }
       const aktionen = el('div', null, 'lp-ki-aktionen');
-      const b1 = el('button', 'Kopieren', 'lab-btn'); b1.type = 'button'; b1.addEventListener('click', () => kopieren(post.text, b1));
+      const b1 = el('button', 'Kopieren', 'lab-btn'); b1.type = 'button'; b1.addEventListener('click', () => kopieren(text(), b1));
       const flovoPrompt = 'Erstelle mit meinem Skill „flovo-bot“ in der 2D-Version eine LinkedIn-Grafik zu diesem Post (Hochformat 1080 × 1350 Pixel). Flovo-Bot versetzt sich in den Post hinein. Idee: ' + (post.flovo || 'passend zum Hook') + '. Headline im Bild höchstens 6 Wörter, sonst kein Text. Die Figur nie neu erfinden.\n\nDer Post:\n' + post.text;
       const b2 = el('button', '🤖 Grafik-Prompt', 'lab-btn ghost'); b2.type = 'button'; b2.addEventListener('click', () => kopieren(flovoPrompt, b2));
-      const stil = 'Schreib diesen LinkedIn-Post so um, dass er klingt wie ich. Kurz und knackig, keine Floskeln, nichts erfinden, [Platzhalter] stehen lassen, wenn ich nichts angebe.' + (p.beispiele ? '\n\nSo klinge ich (Beispiele):\n' + String(p.beispiele).slice(0, 1500) : '') + (p.phrasen ? '\nTypische Formulierungen: ' + p.phrasen : '') + '\n\nDer Post:\n' + post.text;
-      const b3 = el('button', '✍️ In meinem Stil', 'lab-btn ghost'); b3.type = 'button'; b3.addEventListener('click', () => kopieren(stil, b3));
+      const stil = () => 'Schreib diesen LinkedIn-Post so um, dass er klingt wie ich. Kurz und knackig, keine Floskeln, nichts erfinden, [Platzhalter] stehen lassen, wenn ich nichts angebe.' + (p.beispiele ? '\n\nSo klinge ich (Beispiele):\n' + String(p.beispiele).slice(0, 1500) : '') + (p.phrasen ? '\nTypische Formulierungen: ' + p.phrasen : '') + '\n\nDer Post:\n' + text();
+      const b3 = el('button', '✍️ In meinem Stil', 'lab-btn ghost'); b3.type = 'button'; b3.addEventListener('click', () => kopieren(stil(), b3));
       aktionen.append(b1, b2, b3); k.append(aktionen); karten.append(k);
     }
     paketBox.replaceChildren(head, karten);
@@ -1044,10 +1068,23 @@ function build() {
   document.addEventListener('kompass:extras', () => { renderPaket(); refresh(); });
   document.addEventListener('kompass:page', e => { if (e.detail?.page === 'vertrieb') window.kompassRadar?.loadFeeds?.(); });
   if (location.hash === '#vertrieb') setTimeout(() => window.kompassRadar?.loadFeeds?.(), 800);
+  document.addEventListener('kompass:proben', renderPaket);
   window.addEventListener('storage', e => { if (e.key === 'kompass-linkedin-profil') renderVorschau(); });
   if (window.claude?.use) Promise.resolve(window.claude.use('sample')).then(fn => { if (typeof fn === 'function') { ai = fn; renderAktionen(); } }).catch(() => {});
 
   api = {
+    // Ausprobierter Tipp: Thema wählen und das eigene Ergebnis als Erlebnis eintragen
+    probe(p) {
+      document.querySelector('.tabs [data-tab="vertrieb"]')?.click();
+      setTimeout(() => {
+        mix = '';
+        waehle(themen.find(x => x.quelle?.url === p.url) || {id:'c-' + hashId(p.titel), kats:['eigen'], xy:p.titel, kontext:p.tipp, art:'eigen', quelle:{name:'', datum:'', url:p.url}}, false);
+        setzeErlebnis(p.ergebnis); ausProbe = true; persoenlich.open = true;
+        renderVorschau();
+        window.kiraLinkedIn?.setMode('bauen', false);
+        bau.scrollIntoView({behavior:'smooth', block:'start'});
+      }, 80);
+    },
     thema(xy) {
       document.querySelector('.tabs [data-tab="vertrieb"]')?.click();
       setTimeout(() => {
@@ -1061,6 +1098,6 @@ function build() {
 }
 
 const stats = () => { const st = store.get(KEY, {}); const t = alleThemen(); return [[t.length, 'Themen'], [Object.keys(FORMELN).length * Object.keys(FORMATE).length, 'Prompt-Kombis'], [Object.keys(st.used || {}).length, 'verwendet']]; };
-window.kompassPrompts = {FOKUS, FOKUS_DEFAULT, passung, daily, dailyPrompt, EMPFEHLUNGEN, EINSICHTEN, empfehlungen, FORMATE, FORMELN, ZIELE, TONE, LAENGEN, GRUPPEN, HOOKS, CTAS, REZEPTE, OPT_DEFAULT, KATS, WELT, SERIEN, promptText, kette, wochenplan, alleThemen, bibliothek, stats, thema:xy => api?.thema(xy)};
+window.kompassPrompts = {FOKUS, FOKUS_DEFAULT, passung, daily, dailyPrompt, EMPFEHLUNGEN, EINSICHTEN, empfehlungen, FORMATE, FORMELN, ZIELE, TONE, LAENGEN, GRUPPEN, HOOKS, CTAS, REZEPTE, OPT_DEFAULT, KATS, WELT, SERIEN, promptText, kette, wochenplan, alleThemen, bibliothek, stats, setzeErgebnis, thema:xy => api?.thema(xy), probe:p => api?.probe(p)};
 build();
 })();

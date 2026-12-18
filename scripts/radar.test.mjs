@@ -163,3 +163,17 @@ test('Marke „bei uns nutzbar?“ liest Feld de und Status',async()=>{
   assert.equal(nutzbarDE({type:'Politik & Regulierung',status:'nicht im EWR'}),null);
   assert.equal(nutzbarDE({type:'Produkt',de:'ja',status:'nur USA'}),'ja');
 });
+test('Diese Woche ausprobieren: höchstens drei offen, abhaken mit Ergebnis',async()=>{
+  const {PROBEN_MAX,probeMoeglich,offeneProben,probeDazu,probeFertig} = await import('../app/radar-data.js');
+  assert.equal(probeMoeglich({fuerDich:'Mit fünf Artikeln testen.',relevanz:4}),true);
+  assert.equal(probeMoeglich({fuerDich:'Kein Handlungsbedarf.',relevanz:4}),false);
+  assert.equal(probeMoeglich(null),false);
+  let l = [];
+  for (const n of [1,2,3,4]) l = probeDazu(l,{url:'https://example.com/'+n,titel:'T'+n,tipp:'Tipp'});
+  assert.equal(offeneProben(l).length,PROBEN_MAX);
+  assert.equal(probeDazu(l.slice(0,1),l[0]).length,1);
+  l = probeFertig(l,'https://example.com/1','  Ging schnell. ');
+  assert.equal(offeneProben(l).length,2);
+  assert.equal(l.find(p=>p.erledigt).ergebnis,'Ging schnell.');
+  assert.equal(offeneProben(probeDazu(l,{url:'https://example.com/4',titel:'T4',tipp:'Tipp'})).length,3);
+});

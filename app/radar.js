@@ -1,4 +1,4 @@
-import {editorialDate, releases, sources, marketNews, marketSources, germanSource, praxisFor, allPraxisAreas, nutzbarDE, nutzbarLabels} from './radar-data.js';
+import {editorialDate, releases, sources, marketNews, marketSources, germanSource, praxisFor, allPraxisAreas, nutzbarDE, nutzbarLabels, PROBEN_MAX, probeMoeglich, offeneProben, probeDazu, probeFertig} from './radar-data.js';
 window.KIRA_RELEASES = releases;
 
 const select = id => document.getElementById(id);
@@ -111,7 +111,7 @@ function newsCard(item) {
   if (item.title_de && item.title_de !== item.title && !/^Google News/.test(item.source || '')) node.append(element('small','Original: '+item.title,'mo-orig'));
   if (item.status) node.append(element('p',item.status,'radar-date'));
   const text = item.summary_de || item.summary;
-  if (kz) node.append(kurzBlock(kz));
+  if (kz) node.append(kurzBlock(kz,item));
   else if (text) node.append(element('p',text,'radar-summary'));
   else if (item.language !== 'de') node.append(element('p','Zu dieser Meldung liefert die Quelle nur die Überschrift. Tipp auf „Artikel auf Deutsch“ für den ganzen Text.','radar-date'));
   if (!kz && item.summary_quelle === 'uebersetzt') node.append(element('small','Automatisch übersetzter Anriss der Quelle','mo-orig'));
@@ -366,6 +366,7 @@ function renderHome() {
   if (sig !== pulseSig) { pulseSig = sig; renderPulse(); }
   storyKnopf();
   renderNeu();
+  renderProben();
   renderDossiers();
   renderAusblick();
   const n = frischeMeldungen().length + releases.length;
@@ -605,11 +606,112 @@ Promise.all(['radar-kurz.json','radar-dossiers.json','radar-rangliste.json','rad
 const AMPEL = {offiziell:['🟢','Offizielle Quelle'], presse:['🔵','Presse'], bericht:['🟠','Laut Berichten']};
 function ampel(q) { const [i,t] = AMPEL[q] || AMPEL.presse; return element('span',i+' '+t,'ampel ampel-'+(q||'presse')); }
 function sterne(n,bereich) { const s = element('span',null,'sterne'); s.title = 'Wichtigkeit für dich: '+n+' von 5'; s.append(element('b','★'.repeat(n)+'☆'.repeat(5-n)),document.createTextNode(' für dich'+(bereich && bereich!=='Allgemein' ? ' · '+bereich : ''))); return s; }
-function kurzBlock(k) {
+function kurzBlock(k,item) {
   const box = element('div',null,'kurz');
   for (const [label,wert] of [['Was',k.was],['Warum',k.warum],['Für dich',k.fuerDich]]) if (wert) { const p = element('p'); p.append(element('b',label),document.createTextNode(' '+wert)); box.append(p); }
+  if (item?.url && probeMoeglich(k)) box.append(probeKnopf(k,item));
   return box;
 }
+// ===== Diese Woche ausprobieren: „Für dich“-Tipps als kleine Checkliste (nur auf diesem Gerät gespeichert) =====
+const PROBEN_KEY = 'kira-proben';
+const leseProben = () => { try { const l = JSON.parse(localStorage.getItem(PROBEN_KEY) || '[]'); return Array.isArray(l) ? l.filter(p=>p?.url && p.tipp) : []; } catch { return []; } };
+let proben = leseProben(), probeFrage = null;
+function setzeProben(neu) {
+  proben = neu;
+  try { localStorage.setItem(PROBEN_KEY,JSON.stringify(proben)); } catch {}
+  document.querySelectorAll('.probe-knopf').forEach(zeichneProbeKnopf);
+  renderProben();
+  document.dispatchEvent(new CustomEvent('kompass:proben'));
+}
+function zeichneProbeKnopf(b) {
+  const offen = offeneProben(proben), drauf = offen.some(p=>p.url===b.dataset.probe);
+  b.classList.toggle('on',drauf);
+  b.setAttribute('aria-pressed',String(drauf));
+  b.textContent = drauf ? '✓ Auf deiner Wochenliste' : offen.length >= PROBEN_MAX ? '🎯 Liste voll: erst etwas abhaken' : '🎯 Diese Woche ausprobieren';
+}
+function probeKnopf(k,item) {
+  const b = element('button',null,'button probe-knopf'); b.type = 'button'; b.dataset.probe = item.url;
+  zeichneProbeKnopf(b);
+  b.addEventListener('click',()=>{
+    const offen = offeneProben(proben);
+    if (offen.some(p=>p.url===item.url)) return setzeProben(proben.filter(p=>p.url!==item.url || p.erledigt));
+    if (offen.length >= PROBEN_MAX) return zeigeProben();
+    setzeProben(probeDazu(proben,{url:item.url, titel:item.title_de || item.title, tipp:k.fuerDich}));
+  });
+  return b;
+}
+function zeigeProben() {
+  if (select('hot-dialog').open) select('hot-dialog').close();
+  if (view !== 'brief') setView('brief');
+  select('radar-proben').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function probeVorschlag() {
+  const bekannt = new Set(proben.map(p=>p.url));
+  for (const h of uebersicht?.heiss || []) { const k = kurzFuer(h.url,h.datum); if (k && probeMoeglich(k) && !bekannt.has(h.url)) return {k, item:{url:h.url, title:h.titel}}; }
+  return null;
+}
+function renderProben() {
+  const box = select('radar-proben');
+  // Nicht neu zeichnen, während Florian gerade sein Ergebnis tippt
+  if (box.contains(document.activeElement) && document.activeElement.tagName==='TEXTAREA') return;
+  const offen = offeneProben(proben), fertig = proben.filter(p=>p.erledigt), tipp = offen.length ? null : probeVorschlag();
+  box.hidden = !offen.length && !fertig.length && !tipp;
+  if (box.hidden) return box.replaceChildren();
+  const head = element('div',null,'home-h');
+  head.append(element('h3','🎯 Diese Woche ausprobieren'),element('span',offen.length ? offen.length+' von '+PROBEN_MAX : 'max. '+PROBEN_MAX,'home-hint'));
+  const liste = element('div',null,'probe-liste');
+  for (const p of offen) liste.append(probeKarte(p));
+  if (tipp) {
+    const c = element('article',null,'probe-karte probe-tipp');
+    c.append(element('small','Vorschlag aus dem Briefing'),element('b',tipp.item.title),element('p',tipp.k.fuerDich),probeKnopf(tipp.k,tipp.item));
+    liste.append(c);
+  }
+  const teile = [head,liste];
+  if (fertig.length) {
+    const d = element('details',null,'probe-fertig'); d.open = box.querySelector('.probe-fertig')?.open || false;
+    d.append(element('summary','✅ Ausprobiert ('+fertig.length+')'));
+    for (const p of fertig.slice(0,10)) {
+      const c = element('article',null,'probe-karte fertig');
+      c.append(element('small',formatDate(p.erledigt)),element('b',p.titel));
+      if (p.ergebnis) c.append(element('p','„'+p.ergebnis+'“'));
+      const a = element('div',null,'probe-aktionen');
+      if (p.ergebnis) { const post = element('button','✍️ Post daraus bauen','button'); post.type = 'button'; post.addEventListener('click',()=>window.kompassPrompts?.probe?.(p)); a.append(post); }
+      a.append(probeWeg(p)); c.append(a); d.append(c);
+    }
+    teile.push(d);
+  }
+  box.replaceChildren(...teile);
+}
+function probeWeg(p) {
+  const b = element('button','Entfernen','button probe-weg'); b.type = 'button'; b.setAttribute('aria-label','„'+p.titel+'“ entfernen');
+  b.addEventListener('click',()=>{ if (probeFrage?.url===p.url) probeFrage = null; setzeProben(proben.filter(x=>x!==p)); });
+  return b;
+}
+function probeKarte(p) {
+  const c = element('article',null,'probe-karte');
+  const tage = tageSeit(p.seit);
+  c.append(element('small',tage <= 0 ? 'seit heute' : tage === 1 ? 'seit gestern' : 'seit '+tage+' Tagen'),element('b',p.titel),element('p',p.tipp));
+  const a = element('div',null,'probe-aktionen');
+  if (probeFrage?.url === p.url) {
+    const label = element('label','Was kam raus?','probe-frage');
+    const t = element('textarea'); t.rows = 3; t.maxLength = 600; t.value = probeFrage.text; t.placeholder = 'Ein, zwei ehrliche Sätze reichen. Das wird später dein echtes Erlebnis im Post.';
+    t.addEventListener('input',()=>{ if (probeFrage) probeFrage.text = t.value; });
+    label.append(t);
+    const ok = element('button','Speichern','button erkl-btn'); ok.type = 'button';
+    ok.addEventListener('click',()=>{ const text = t.value; probeFrage = null; setzeProben(probeFertig(proben,p.url,text)); const d = select('radar-proben').querySelector('.probe-fertig'); if (d && text.trim()) d.open = true; });
+    const zurueck = element('button','Abbrechen','button'); zurueck.type = 'button';
+    zurueck.addEventListener('click',()=>{ probeFrage = null; renderProben(); });
+    a.append(ok,zurueck); c.append(label,a);
+  } else {
+    const fertig = element('button','✓ Ausprobiert','button erkl-btn'); fertig.type = 'button';
+    fertig.addEventListener('click',()=>{ probeFrage = {url:p.url, text:''}; renderProben(); select('radar-proben').querySelector('textarea')?.focus(); });
+    a.append(fertig);
+    if (safeUrl(p.url)) { const l = element('a','Quelle ↗','button'); l.href = safeUrl(p.url); l.target = '_blank'; l.rel = 'noopener noreferrer'; a.append(l); }
+    a.append(probeWeg(p)); c.append(a);
+  }
+  return c;
+}
+window.addEventListener('storage',e=>{ if (e.key===PROBEN_KEY) { proben = leseProben(); document.querySelectorAll('.probe-knopf').forEach(zeichneProbeKnopf); renderProben(); document.dispatchEvent(new CustomEvent('kompass:proben')); } });
 // Sortieren in „Alle News“: Neueste, Wichtigste, nur Wichtige, nur Ungelesene, nur in Deutschland nutzbar
 function sortiere(items) {
   const art = select('radar-sort')?.value || 'neu';
@@ -1574,7 +1676,8 @@ function openHot(item) {
   const kz = kurzFuer(item.url,item.date);
   if (kz) { titleBox.append(ampel(kz.quelle)); }
   body.append(head,element('p',item.summary,'begriff-lead'));
-  if (kz && !erklaerungFuer(item.url)) body.append(kurzBlock(kz));
+  if (kz && !erklaerungFuer(item.url)) body.append(kurzBlock(kz,item));
+  else if (kz && probeMoeglich(kz)) body.append(probeKnopf(kz,item));
   if (item.impact) {
     const block = element('section',null,'hot-impact');
     block.append(element('h4','Was heißt das für dich?'),element('p',item.impact));
