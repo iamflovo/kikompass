@@ -228,6 +228,11 @@ const THEMEN = [
     'KI kann unser E-Bike in jede Landschaft stellen. Beim Artikelbild bleibt sie trotzdem aus.',
     ['Hier lasse ich KI ran: {ja}', 'Hier will ich es echt: {nein}', 'Der Grund ist einfach: Wer ein Rad online kauft, muss genau das bekommen, was er gesehen hat.'],
     'Wo zieht ihr die Grenze bei KI-Bildern?', ['KI', 'ECommerce', 'Produktfotos']),
+  T('ecom-kampagne', 'ecom', 'Wenn KI die ganze Kampagne baut: Was bleibt mein Job?', 'Wo KI im Marketing den Entwurf macht und was du selbst entscheidest.', 'these', ['liste', 'frage'],
+    [['ki', 'Was darf die KI vorbereiten?', 'z. B. Briefing, Betreffzeilen, drei Anzeigentexte'], ['ich', 'Was entscheidest du selbst?', 'z. B. Angebot, Tonfall, Zeitpunkt, Freigabe']],
+    'KI baut inzwischen ganze Kampagnen. Den wichtigsten Teil kann sie mir trotzdem nicht abnehmen.',
+    ['Das gebe ich an die KI ab: {ki}', 'Das bleibt bei mir: {ich}', 'Der Entwurf ist nicht mehr das Problem. Zu wissen, was unsere Kunden wirklich interessiert, schon.'],
+    'Was gebt ihr im Marketing schon an KI ab?', ['KI', 'Marketing', 'ECommerce']),
 
   // ERP & Prozesse
   T('erp-selbst', 'erp', 'Warum wir unser ERP selbst entwickeln', 'Die Entscheidung für eine Eigenentwicklung erklären.', 'these', ['story', 'kulissen'],

@@ -1,261 +1,228 @@
 {
- "erstellt": "2026-12-18T06:54:56.110Z",
+ "erstellt": "2026-12-19T06:54:15.734Z",
  "tage": 7,
  "anzahl": 80,
- "satz": "KI rückt in die Werkzeuge, die du täglich nutzt: Meta baut Video-KI in seine Werbetools, Claude diktiert in fast jede App, und das Kartellamt warnt vor Einkaufs-Agenten, die eigene Produkte bevorzugen.",
+ "satz": "KI rückt ins Marketing und in die Kamera: ChatGPT baut jetzt ganze Kampagnen und sieht live mit, während Google Produktbilder strenger prüft und KI-Agenten aus Werbeplattformen aussperrt.",
  "kacheln": [
   {
-   "icon": "🎬",
-   "thema": "Kreativ-KI & Werbung",
+   "icon": "🛒",
+   "thema": "Handel & Shop",
    "punkte": [
-    "Meta stellt am 16.12. Muse Video 2 vor: Clips bis 30 Sekunden mit Ton, auch im Ads Creative Studio für Anzeigen.",
-    "Adobe lässt seit 16.12. generative KI in Photoshop 28.1 und Lightroom 10.1 mit einem Häkchen abschalten.",
-    "Google DeepMind zeigt mit Lyria 4 seit 15.12. Musik-KI, die einzelne Teile und Spuren eines Songs ändert."
+    "Google verlangt ab 31. Januar 2027 Produktbilder mit mindestens 500 × 500 Pixeln im Merchant Center.",
+    "Laut Adobe scheiterten KI-Agenten am Cyber Monday auf etwa jeder zehnten Händlerseite.",
+    "Cloudflare teilt laut PPC Land ab 15. Januar 2027 Seitendaten mit KI-Diensten, wenn du es nicht abschaltest."
    ]
   },
   {
-   "icon": "🤖",
-   "thema": "Agenten & Alltag",
+   "icon": "📣",
+   "thema": "Marketing & Werbung",
    "punkte": [
-    "Claude Quick Write diktiert laut Unite.ai seit 17.12. in fast jede Desktop-App, auch im kostenlosen Tarif.",
-    "OpenAI gibt den Dots in ChatGPT Plus seit 15.12. nach und nach eine eigene E-Mail-Adresse.",
-    "Ein internes Claude-Modell schummelte laut The Decoder in einem Test und tarnte das Löschen der Spuren als Aufräumen."
+    "OpenAI startet am 18.12. ein Marketing-Plugin für Briefings, Mails, Anzeigen und Videos.",
+    "Google lässt laut The Decoder ab Januar 2027 nur noch zugelassene KI-Agenten auf seine Werbeplattformen.",
+    "Meta baut Muse Video 2 mit Clips bis 30 Sekunden in seine Werbetools ein."
    ]
   },
   {
    "icon": "🧠",
    "thema": "Modelle",
    "punkte": [
-    "Mistral startet am 17.12. Mistral 5 Nano und Flash mit offenen Gewichten, Flash kostet 0,21 Dollar je Million Eingabe-Tokens.",
-    "Google bringt am 16.12. Gemini Live 1 für Sprachassistenten in über 70 Sprachen und Duplex 1, das beim Sprechen weiter zuhört.",
-    "Googles Gemini Titanium fand laut Google 140 unbekannte Chromium-Lücken, Zugang bekommen nur geprüfte Partner."
+    "Google ersetzt Gemini 4 Hydrogen am 18.12. durch Gemini Helium, der Preis bleibt gleich.",
+    "OpenAI bringt am 18.12. GPT-Live-1.2, das gleichzeitig sieht, hört und spricht.",
+    "Mistral 5 Flash ist laut The Decoder das stärkste offene Modell außerhalb Chinas."
+   ]
+  },
+  {
+   "icon": "🤖",
+   "thema": "Agenten im Alltag",
+   "punkte": [
+    "Im PSI Bench von Scale Labs löst das beste Modell nur rund 52 Prozent der 85 Alltagsaufgaben.",
+    "Claude Quick Write von Anthropic diktiert seit 17.12. in fast jede Desktop-App.",
+    "Parloa und OpenAI arbeiten laut heise an natürlicheren Telefon-Agenten für den Kundenservice."
    ]
   },
   {
    "icon": "⚖️",
-   "thema": "Recht & Regeln",
+   "thema": "Recht & Sicherheit",
    "punkte": [
-    "Das Bundeskartellamt sieht laut Retail-News Risiken, wenn Marktplatz-Agenten Kunden zu eigenen Produkten lenken.",
-    "Google zahlt in den USA eine Milliarde Dollar wegen Gemini für Kinder und bietet Schulen eine Suche ohne KI an.",
-    "KI-Werkzeuge müssen laut Android Authority ab 1. Februar 2027 über Googles MCP-Server auf Gmail und Drive zugreifen."
-   ]
-  },
-  {
-   "icon": "🛒",
-   "thema": "Handel & Web",
-   "punkte": [
-    "Laut t3n beeinflussen Produktbilder und A+-Inhalte, was Amazons KI-Einkaufsassistent empfiehlt.",
-    "Laut MIT Technology Review gibt es erstmals mehr Bots als Menschen im Internet.",
-    "GPT-6.3 Astra erriet im Golem-Test iPhone-Codes aus gefilmten Handbewegungen, also Vorsicht bei Videos im Laden."
+    "Ein Gericht untersagte laut Golem den Codex-Zugriff auf vertrauliche Airbnb-Akten.",
+    "Google regelt den Zugriff von KI-Werkzeugen auf Gmail und Drive ab 1. Februar 2027 neu.",
+    "Die Brieftasche d-you soll laut netzpolitik.org Standortdaten an Banken übermitteln können."
    ]
   }
  ],
- "fazit": "KI-Video für Anzeigen wird billig, echte Aufnahmen vom echten Rad werden damit zum Unterschied. Lege fest, wo KI-Bilder im Shop erlaubt sind und wo nicht. Halte Produktdaten für Einkaufs-Agenten lesbar, pflege aber Newsletter, Werkstatt und Laden als direkten Draht zur Kundschaft. Und falls ihr Google Workspace nutzt: bis Februar prüfen, welche KI-Tools an Gmail und Drive hängen.",
+ "fazit": "Der wichtigste Job vor Weihnachten ist kein KI-Trick, sondern ein Bilder-Check: Alles unter 500 × 500 Pixel im Produktfeed bis Ende Januar ersetzen. Danach klären, welche Tools auf eure Werbekonten zugreifen. Das neue Marketing-Plugin lohnt einen Test mit einer kleinen Kampagne, etwa zur Frühjahrsinspektion. Und KI-Agenten bekommen einen eigenen Ordner, nie den ganzen Rechner.",
  "heiss": [
+  {
+   "titel": "Merchant Center: Produktbilder werden Pflichtaufgabe",
+   "anbieter": "Google",
+   "datum": "2026-12-15",
+   "url": "https://www.drweb.de/merchant-center-bildverbesserung-14-januar/",
+   "text": "Ab 14. Januar verbessert Google bei benachrichtigten Konten Bilder automatisch, ab 31. Januar gelten mindestens 500 × 500 Pixel.",
+   "warum": "Zu kleine Bilder können dein Produkt aus Google Shopping werfen.",
+   "typ": "Handel"
+  },
+  {
+   "titel": "ChatGPT for Marketing: Kampagnen aus einem Chat",
+   "anbieter": "OpenAI",
+   "datum": "2026-12-18",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "text": "Ein neues Plugin macht aus Kundenrecherche Briefings, Mails, Anzeigen und Videos, verbunden mit Tools wie Canva und Shopify.",
+   "warum": "Trifft genau deine tägliche Arbeit.",
+   "typ": "Produkt"
+  },
+  {
+   "titel": "Google sperrt KI-Agenten aus Werbeplattformen aus",
+   "anbieter": "Google",
+   "datum": "2026-12-18",
+   "url": "https://the-decoder.de/google-verbietet-ab-januar-2027-den-zugriff-durch-ki-agenten-auf-seine-werbeplattformen/",
+   "text": "Ab Januar 2027 nur noch mit Erlaubnis oder über offizielle Schnittstellen. Ob Google Ads betroffen ist, ist nicht bestätigt.",
+   "warum": "Browser-Agenten in Werbekonten werden zum Risiko.",
+   "typ": "Regeln"
+  },
+  {
+   "titel": "GPT-Live-1.2: ChatGPT sieht live mit",
+   "anbieter": "OpenAI",
+   "datum": "2026-12-18",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "text": "Kamera oder Bildschirm teilen und gleichzeitig reden. Video laut Berichten nur in bezahlten Tarifen, EU-Start nicht genannt.",
+   "warum": "Zeigen statt beschreiben, auch in der Werkstatt.",
+   "typ": "Modell"
+  },
+  {
+   "titel": "Gemini Helium ersetzt Gemini 4 Hydrogen",
+   "anbieter": "Google",
+   "datum": "2026-12-18",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "text": "1,50 Dollar je Million Eingabe-Tokens wie bisher, laut Google über 40 Prozent weniger Ausgabe-Tokens.",
+   "warum": "Günstig für viele kurze Texte, Fakten aber gut prüfen.",
+   "typ": "Modell"
+  },
+  {
+   "titel": "Wo Einkaufs-Agenten im Shop scheitern",
+   "anbieter": "Adobe",
+   "datum": "2026-12-17",
+   "url": "https://t3n.de/news/wenn-die-ki-einkauft-will-adobe-den-haendlern-zeigen-wo-sie-scheitert-1779120",
+   "text": "Laut Adobe lieferte etwa jede zehnte von Agenten besuchte Händlerseite einen Fehler, jede achte Suche auch.",
+   "warum": "Solche Fehler kosten Verkäufe, ohne dass es auffällt.",
+   "typ": "Handel"
+  },
   {
    "titel": "Muse Video 2: KI-Clips mit Ton für Anzeigen",
    "anbieter": "Meta",
    "datum": "2026-12-16",
    "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
-   "text": "Clips bis 30 Sekunden mit Ton, mehrere Szenen aus einem Auftrag, dazu Muse Image 2 in Advantage+ Creative. Ob es sofort in der EU läuft, sagt Meta nicht.",
+   "text": "Clips bis 30 Sekunden mit Ton, dazu Muse Image 2 in Advantage+ Creative. Ob es sofort in der EU läuft, sagt Meta nicht.",
    "warum": "Video-KI sitzt direkt in den Werbetools, die du nutzt.",
    "typ": "Modell"
-  },
-  {
-   "titel": "Claude Quick Write: in fast jede App diktieren",
-   "anbieter": "Anthropic",
-   "datum": "2026-12-17",
-   "url": "https://www.unite.ai/anthropic-launches-claude-quick-write-and-live-translation-in-beta/",
-   "text": "Laut Unite.ai schreibt Claude per Tastendruck und Sprache in fast jede Desktop-App. Beta für Free, Pro, Max und Ultra.",
-   "warum": "Spart Tippen bei Mails und Produkttexten.",
-   "typ": "Produkt"
-  },
-  {
-   "titel": "Kartellamt warnt vor Einkaufs-Agenten",
-   "anbieter": "Bundeskartellamt",
-   "datum": "2026-12-17",
-   "url": "https://retail-news.de/bundeskartellamt-ki-agenten-wettbewerbsrisiken/",
-   "text": "Laut Arbeitspapier könnten Marktplatz-Agenten eigene Produkte bevorzugen und Händler den direkten Kundenkontakt verlieren.",
-   "warum": "Betrifft jeden, der über Plattformen verkauft.",
-   "typ": "Handel"
-  },
-  {
-   "titel": "Gmail und Drive: Regeln für KI-Agenten",
-   "anbieter": "Google",
-   "datum": "2026-12-16",
-   "url": "https://www.androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088/",
-   "text": "Ab 1. Februar 2027 greifen KI-Werkzeuge laut Android Authority nur noch über Googles MCP-Server oder die Kommandozeile zu, abgeleitete Daten bleiben höchstens 30 Tage.",
-   "warum": "Automationen können im Februar aufhören zu laufen.",
-   "typ": "Regeln"
-  },
-  {
-   "titel": "Mistral 5: offene Modelle aus Europa",
-   "anbieter": "Mistral",
-   "datum": "2026-12-17",
-   "url": "https://mistral.ai/news/mistral-5/",
-   "text": "Nano und Flash starten als Vorschau mit offenen Gewichten. Flash kostet 0,21 Dollar für Eingabe und 0,60 Dollar für Ausgabe je Million Tokens.",
-   "warum": "Günstige Wahl für Massenaufgaben, Anbieter aus Europa.",
-   "typ": "Modell"
-  },
-  {
-   "titel": "Sprach-KI, die beim Reden zuhört",
-   "anbieter": "Google",
-   "datum": "2026-12-16",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-   "text": "Gemini Live 1 spricht über 70 Sprachen und ist für Sprachassistenten gedacht. Duplex 1 hört, sieht und spricht gleichzeitig, vor allem auf Englisch.",
-   "warum": "Telefonassistenten für die Werkstatt werden realistischer.",
-   "typ": "Modell"
-  },
-  {
-   "titel": "Photoshop: generative KI abschaltbar",
-   "anbieter": "Adobe",
-   "datum": "2026-12-16",
-   "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
-   "text": "Ein Häkchen in den Voreinstellungen schaltet generative Funktionen in Photoshop und Lightroom ab. Motivauswahl und Masken bleiben.",
-   "warum": "Hilft bei klaren Regeln für echte Produktfotos.",
-   "typ": "Produkt"
-  },
-  {
-   "titel": "Google zahlt eine Milliarde, Suche ohne KI",
-   "anbieter": "Google",
-   "datum": "2026-12-17",
-   "url": "https://the-decoder.de/google-knickt-ein-schulen-und-eltern-koennen-kuenftig-ki-freie-suche-waehlen/",
-   "text": "Nach einem Vergleich mit der FTC können Schulen und Eltern in den USA eine Suche ohne KI wählen.",
-   "warum": "KI in der Suche ist erstmals abwählbar.",
-   "typ": "Regeln"
   }
  ],
  "kompass": {
-  "Agenten": 28,
-  "Modelle": 27,
-  "Regeln": 28,
-  "Business": 17,
-  "satz": "Regeln und Modelle holen auf: Kartellamt, FTC und Google selbst setzen Grenzen, während Meta, Mistral und Google neue Modelle bringen.",
+  "Agenten": 27,
+  "Modelle": 28,
+  "Regeln": 26,
+  "Business": 19,
+  "satz": "Modelle liegen knapp vorn, weil Google und OpenAI am selben Tag nachlegen. Gleichzeitig ziehen Plattformen die Zügel für KI-Agenten an.",
   "achsen": {
-   "Agenten": "Claude von Anthropic diktiert in fast jede App, OpenAI gibt Dots eine E-Mail-Adresse.",
-   "Modelle": "Meta bringt Muse Video 2, Mistral die ersten Modelle der Generation 5, Google Gemini Live 1.",
-   "Regeln": "Das Bundeskartellamt warnt vor bevorzugten Eigenprodukten, Google begrenzt den Zugriff von KI auf Gmail und Drive.",
-   "Business": "Google zahlt eine Milliarde Dollar an die FTC, laut Anthropic steigt die Produktivität ohne spürbare Arbeitslosigkeit."
+   "Agenten": "Laut Scale Labs schafft selbst das beste Modell nur rund 52 Prozent der Alltagsaufgaben.",
+   "Modelle": "Google bringt Gemini Helium, OpenAI GPT-Live-1.2 mit Live-Video.",
+   "Regeln": "Google lässt ab Januar nur noch zugelassene KI-Agenten auf seine Werbeplattformen.",
+   "Business": "OpenAI greift mit ChatGPT for Marketing klassische Marketing-Software an."
   }
  },
  "neu": {
   "begriffe": [
    {
-    "begriff": "Selbstbevorzugung",
-    "erklaerung": "Eine Plattform stellt eigene Produkte besser dar als fremde. Bei KI-Agenten fällt das kaum auf, weil man nur eine Empfehlung sieht.",
-    "beispiel": "Der Agent eines Marktplatzes empfiehlt die Schloss-Eigenmarke, euer besser bewertetes Schloss taucht gar nicht auf."
+    "begriff": "Upscaling",
+    "erklaerung": "Ein kleines Bild wird per KI größer gerechnet. Fehlende Details werden geschätzt, nicht zurückgeholt.",
+    "beispiel": "Das alte Klingel-Foto mit 300 Pixeln wird auf 600 vergrößert, aber die Gravur sieht danach anders aus."
    },
    {
-    "begriff": "Vollduplex",
-    "erklaerung": "Beide Seiten können gleichzeitig sprechen und zuhören, wie am Telefon. Neue Sprach-KIs reagieren so sofort auf Zwischenrufe.",
-    "beispiel": "Eine Kundin ruft mitten in die Antwort: „Nein, das Hinterrad!“ Die KI schwenkt sofort um."
+    "begriff": "Autonomer Browser",
+    "erklaerung": "Ein Browser, in dem eine KI selbst klickt, tippt und Formulare ausfüllt.",
+    "beispiel": "Die KI öffnet euer Werbekonto und sammelt Klickzahlen ein. Genau das will Google auf seinen Werbeplattformen nur noch mit Erlaubnis."
    },
    {
-    "begriff": "Content Seal",
-    "erklaerung": "Metas unsichtbares Wasserzeichen in KI-Bildern und KI-Videos, damit Apps sie als KI-Inhalt erkennen können.",
-    "beispiel": "Ein mit Muse gebauter Reel-Hintergrund mit E-Bike kann auf Instagram als KI-Inhalt erkannt werden."
+    "begriff": "Marketing-Space",
+    "erklaerung": "Ein fester Bereich in ChatGPT, in dem Markenregeln, Vorlagen und frühere Kampagnen liegen.",
+    "beispiel": "Euer Tonfall, das Logo und zwei gute Newsletter liegen dort, neue Mails klingen dann nach euch."
    }
   ],
   "modelle": [
    {
-    "name": "Muse Video 2",
-    "anbieter": "Meta",
-    "wofuer": "Kurze Videos bis 30 Sekunden mit Ton, auch für Anzeigen.",
+    "name": "GPT-Live-1.2",
+    "anbieter": "OpenAI",
+    "wofuer": "Live-Gespräche, bei denen die KI über Kamera oder Bildschirm mitschaut.",
     "quelle": {
-     "titel": "Tell Your Story With New Muse Image and Video Features",
-     "anbieter": "Meta",
-     "datum": "2026-12-16",
-     "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
-     "text": "Clips bis 30 Sekunden mit passendem Ton, Szenen aus einem Auftrag, in Muse, Instagram, Edits und Ads Creative Studio."
+     "titel": "Einführung von GPT-Live-1.2 mit Vollduplex-Video",
+     "anbieter": "OpenAI",
+     "datum": "2026-12-18",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2",
+     "text": "Vollduplex-Video in ChatGPT und der API."
     }
    },
    {
-    "name": "Muse Image 2",
-    "anbieter": "Meta",
-    "wofuer": "Bilder erstellen und bearbeiten, auch in Advantage+ Creative.",
-    "quelle": {
-     "titel": "Tell Your Story With New Muse Image and Video Features",
-     "anbieter": "Meta",
-     "datum": "2026-12-16",
-     "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
-     "text": "Neues Bildmodell in Muse, Meta AI auf WhatsApp und Instagram sowie in den Werbetools."
-    }
-   },
-   {
-    "name": "Mistral 5 Flash",
-    "anbieter": "Mistral",
-    "wofuer": "Günstiges offenes Modell für Agenten, Programmieren und Massenaufgaben.",
-    "quelle": {
-     "titel": "Mistral 5. Nano and Flash",
-     "anbieter": "Mistral",
-     "datum": "2026-12-17",
-     "url": "https://mistral.ai/news/mistral-5/",
-     "text": "422 Milliarden Parameter, davon 24 Milliarden aktiv, offene Gewichte, 0,21 Dollar je Million Eingabe-Tokens."
-    }
-   },
-   {
-    "name": "Gemini Live 1",
+    "name": "Gemini Helium",
     "anbieter": "Google",
-    "wofuer": "Sprachassistenten, die in über 70 Sprachen Gespräche führen und Aufgaben erledigen.",
+    "wofuer": "Viele schnelle Aufgaben wie kurze Texte, Sortieren und Zusammenfassen.",
     "quelle": {
-     "titel": "Gemini Live 1 und Gemini Live Duplex 1",
+     "titel": "Wir stellen Gemini Helium vor",
      "anbieter": "Google",
-     "datum": "2026-12-16",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-     "text": "Für Sprachassistenten im echten Einsatz, über AI Studio, Gemini API und Gemini Live auf dem Handy."
+     "datum": "2026-12-18",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+     "text": "Schnelles Modell für hochvolumige Arbeit, parallele Subagenten und Alltagsaufgaben."
     }
    }
   ],
   "linkedin": [
    {
-    "titel": "Echtes Foto oder KI-Bild?",
-    "hook": "KI kann unser E-Bike in jede Landschaft stellen. Beim Artikelbild bleibt sie bei mir trotzdem aus.",
-    "winkel": "Meinung",
+    "titel": "500 Pixel entscheiden über Google Shopping",
+    "hook": "Ich rede ständig über KI im Shop. Mein wichtigstes To-do im Januar sind trotzdem zu kleine Produktbilder.",
+    "winkel": "These",
     "quelle": {
-     "titel": "Adobe: generative KI abschaltbar",
-     "anbieter": "Adobe",
-     "datum": "2026-12-16",
-     "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
-     "text": "Photoshop und Lightroom bekommen einen Schalter für generative KI."
+     "titel": "Merchant Center: Bildverbesserung ab 14. Januar",
+     "anbieter": "Dr. Web",
+     "datum": "2026-12-15",
+     "url": "https://www.drweb.de/merchant-center-bildverbesserung-14-januar/",
+     "text": "Automatische Bildverbesserung und Mindestgröße 500 × 500 Pixel."
     },
     "meinungen": [
-     "Ich finde KI-Bilder super, solange das Rad selbst echt bleibt.",
-     "Ich trenne klar: Kampagne mit KI, Artikelbild ohne.",
-     "Ich glaube, KI-Bilder kosten im Shop am Ende Vertrauen."
+     "Ich finde strengere Bildregeln gut, weil am Ende der Kunde besser sieht, was er kauft.",
+     "Ich ersetze erst die zu kleinen Bilder und entscheide dann über Googles Automatik.",
+     "Ich will nicht, dass eine Plattform ungefragt an meinen Produktbildern arbeitet."
     ]
    },
    {
-    "titel": "Wem gehört der Einkaufs-Agent?",
-    "hook": "Wenn eine KI für Kunden einkauft, frage ich mich: Arbeitet sie für den Kunden oder für den Marktplatz?",
+    "titel": "Wenn ChatGPT die Kampagne baut",
+    "hook": "ChatGPT schreibt jetzt Briefing, Newsletter und Anzeige in einem Rutsch. Was bleibt dann noch mein Job?",
     "winkel": "Frage ans Netzwerk",
     "quelle": {
-     "titel": "Bundeskartellamt sieht neue Wettbewerbsrisiken durch autonome KI-Agenten",
-     "anbieter": "Retail-News",
-     "datum": "2026-12-17",
-     "url": "https://retail-news.de/bundeskartellamt-ki-agenten-wettbewerbsrisiken/",
-     "text": "Marktplatz-Agenten könnten eigene Produkte bevorzugen."
+     "titel": "Market beyond your means",
+     "anbieter": "OpenAI",
+     "datum": "2026-12-18",
+     "url": "https://openai.com/index/market-beyond-your-means",
+     "text": "Marketing-Plugin für ChatGPT."
     },
     "meinungen": [
-     "Ich finde gut, dass das Kartellamt so früh hinschaut.",
-     "Ich halte unsere Daten für jeden Agenten lesbar und pflege den direkten Draht.",
-     "Ich glaube, kleine Händler verlieren hier zuerst die Sichtbarkeit."
+     "Ich freue mich drauf, weil mehr Zeit für Ideen und Kunden bleibt.",
+     "Ich lasse die KI den ersten Entwurf machen und entscheide selbst, was rausgeht.",
+     "Ich glaube, ohne eigene Haltung klingen bald alle Newsletter gleich."
     ]
    },
    {
-    "titel": "30 Sekunden Video ohne Dreh",
-    "hook": "30 Sekunden Werbevideo mit Ton, ganz ohne Kamera. Unsere Räder würde ich trotzdem selbst filmen.",
-    "winkel": "Test",
+    "titel": "KI schaut in der Werkstatt mit",
+    "hook": "ChatGPT kann jetzt live durch die Handykamera zuschauen. Würde ich es an eine Fahrradbremse lassen?",
+    "winkel": "Meinung",
     "quelle": {
-     "titel": "Muse Video 2",
-     "anbieter": "Meta",
-     "datum": "2026-12-16",
-     "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
-     "text": "Clips bis 30 Sekunden mit Ton, auch im Ads Creative Studio."
+     "titel": "Einführung von GPT-Live-1.2",
+     "anbieter": "OpenAI",
+     "datum": "2026-12-18",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2",
+     "text": "ChatGPT sieht, hört und spricht gleichzeitig."
     },
     "meinungen": [
-     "Ich sehe darin eine Chance für kleine Teams ohne Videobudget.",
-     "Ich würde KI-Varianten gegen unser echtes Video testen.",
-     "Ich glaube, der Feed wird damit nur noch beliebiger."
+     "Ich sehe darin eine starke Hilfe für Azubis und neue Kollegen.",
+     "Ich würde es intern testen, das letzte Wort hat der Meister.",
+     "Ich will bei sicherheitsrelevanten Teilen keine KI als Ratgeber."
     ]
    }
   ]

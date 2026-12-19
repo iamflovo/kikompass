@@ -515,7 +515,17 @@ const begriffe = [
    erklaerung:'Beide Seiten können gleichzeitig sprechen und zuhören, wie am Telefon. Ältere Sprach-KIs warten, bis du fertig bist. Vollduplex-Modelle wie Googles Gemini Live Duplex 1 hören beim Reden weiter zu, reagieren sofort auf Zwischenrufe und können sich selbst einklinken.',
    beispiel:'Eine Kundin ruft die Werkstatt-Hotline an und sagt mitten in der Antwort der KI: „Nein, das Hinterrad!“ Eine Vollduplex-KI bricht ab und macht direkt beim Hinterrad weiter.',
    prompt:'Plane einen Sprachassistenten für die Werkstatt-Hotline eines Fahrradhändlers: [Aufgabe, z. B. Termin vereinbaren]. Schreibe einen Beispieldialog, in dem der Kunde zweimal unterbricht oder sich korrigiert, und zeige, wie die KI reagieren soll. Lege fest, wann sie an einen Menschen übergibt und wie sie sich am Anfang als KI zu erkennen gibt.',
-   verwandt:['Chatbot','Human Handoff','KI-Agent']}
+   verwandt:['Chatbot','Human Handoff','KI-Agent']},
+  {name:'Upscaling', alias:'Hochskalieren, Bildvergrößerung', bereich:'E-Commerce & Shop',
+   erklaerung:'Ein kleines Bild wird per Software oder KI größer gerechnet. Fehlende Details werden dabei geschätzt, nicht zurückgeholt. Das rettet manches alte Foto, kann aber Schrift, Muster oder Bauteile verändern.',
+   beispiel:'Das alte Foto einer Fahrradklingel hat nur 300 × 300 Pixel, Google verlangt im Merchant Center ab 31. Januar 2027 mindestens 500 × 500. Die KI vergrößert es, aber die Gravur sieht danach anders aus. Besser: kurz neu fotografieren.',
+   prompt:'Ich betreue den Produktfeed eines Fahrradhändlers. Hier ist eine Liste mit Artikelnummer, Bildbreite und Bildhöhe: [Liste einfügen]. Sortiere in drei Gruppen: unter 500 × 500 Pixel (ersetzen), 500 bis 1.499 (später verbessern), ab 1.500 (gut). Schlage eine Reihenfolge fürs Neufotografieren vor und nenne, bei welchen Artikeln Upscaling riskant ist, weil Details wichtig sind.',
+   verwandt:['Produktfeed','Halluzination','Stammdaten']},
+  {name:'Autonomer Browser', alias:'KI-Browser, Browser-Agent', bereich:'KI & Automatisierung',
+   erklaerung:'Ein Browser, in dem eine KI selbst klickt, tippt und Formulare ausfüllt, so wie ein Mensch. Praktisch bei Seiten ohne Schnittstelle, aber fehleranfällig. Manche Anbieter verbieten es: Google verlangt laut Berichten ab Januar 2027 eine Erlaubnis auf seinen Werbeplattformen.',
+   beispiel:'Eine KI soll jeden Montag die Klickzahlen aus dem Werbekonto sammeln und klickt sich dafür durch den Browser. Sicherer ist es, den Bericht über die offizielle Schnittstelle oder als Export zu holen und nur die Auswertung der KI zu überlassen.',
+   prompt:'Wir sind ein Fahrradhändler und überlegen, diese Aufgabe von einem KI-Browser erledigen zu lassen: [Aufgabe, z. B. Zahlen aus einem Lieferantenportal holen]. Prüfe: 1) Gibt es meist einen besseren Weg über API oder Export? 2) Was müssen wir in den Nutzungsbedingungen nachsehen? 3) Welche Rechte sollte der Agent höchstens bekommen? 4) Wo muss ein Mensch freigeben? Kennzeichne Vermutungen.',
+   verwandt:['KI-Agent','API','MCP']}
 ];
 
 // Mehr Möglichkeiten und zusätzliche Prompts für Begriffe, die im Betrieb besonders oft vorkommen.

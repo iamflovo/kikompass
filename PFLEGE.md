@@ -2,6 +2,15 @@
 
 Neueste Einträge oben. Einträge, die älter als 30 Tage sind, werden zusammengefasst.
 
+## 2026-12-19
+**Geprüft:** Workflow-Läufe (letzte 10 ohne Fehler, ein überholter Lauf abgebrochen), 35 Tests, Build mit Rohdaten vom Zweig `daten` plus chat/, Startseite, alle 10 Radar-Ansichten, 19 Bereiche, LinkedIn (Post bauen → Filter E-Commerce → neues Thema „Wenn KI die ganze Kampagne baut“ → Deine Meinung → Flovo-Bot-Post), Begriffe, Suche („Helium“) bei 390 × 844 und 1280 × 800. Keine Seitenfehler, 0 Mutationen in 3 s Ruhe, kein waagrechtes Überlaufen. Konsole nur: Google Fonts blockiert und eine fehlende Datei (404, nur im lokalen Test).
+**Behoben:** nichts nötig. Kleinigkeit für Montag: In der Rangliste stehen Leerzeichen vor Satzzeichen („nichts , und“), das kommt aus dem alten Text und verschwindet mit der neuen Rangliste.
+**Inhalt:** 44 Kurz-Erklärungen, Briefing neu (7 heiß), 6 ausführliche Erklärungen, Steckbriefe GPT-Live-1.2 und Gemini Helium, Dossiers (neu: Einkaufs-Agenten und Produktdaten, Trainingsdaten pausiert mangels Neuigkeiten), Ausblick mit Merchant-Center-Fristen 14.1. und 31.1., Cloudflare 15.1. und OpenAI-API 14.1. 5 Meldungen (Merchant-Center-Bilder, ChatGPT for Marketing, Google-Werbeplattformen, GPT-Live-1.2, Gemini Helium), Begriffe „Upscaling“ und „Autonomer Browser“, LinkedIn-Thema „Wenn KI die ganze Kampagne baut“.
+**Artifact nicht aktualisiert:** Es ist weiterhin die Fassung vom 18.12., 7:03 Uhr mit Inhaltsstand 4.12. Ein neuer Stand würde dort die Live-Meldungen vom 5. bis 18.12. ausblenden, ohne dass sie redaktionell nachgetragen sind. Florian entscheidet: alles seit 5.12. nachtragen oder so lassen.
+**Nicht geprüft:** Originalseiten zu Gemini Helium, GPT-Live-1.2 und Googles Werberichtlinie sowie The Decoder und Search Engine Roundtable (Abruf ohne Freigabe). Die Angaben stammen dort aus Berichten und sind so gekennzeichnet.
+
+**Next Level (vorgeschlagen):** „Bilder-Check für den Produktfeed“ im Bereich Vertrieb: Florian fügt Artikelnummern und Bild-Links aus dem Feed ein, KIRA misst die Bildgröße direkt im Browser und sortiert in rot (unter 500 × 500, bis 31.1. ersetzen), gelb (unter 1.500) und grün, mit Export als Aufgabenliste. Nichts wird hochgeladen oder gespeichert.
+
 ## 2026-12-18
 **Geprüft:** Workflow-Läufe (letzte 10 ohne Fehler), 34 Tests, Build mit Rohdaten vom Zweig `daten` plus chat/, Startseite, alle 10 Radar-Ansichten, 19 Bereiche, LinkedIn (Post bauen → Thema „Echtes Foto oder KI-Bild“ → Deine Meinung mit Haltung → Mit Flovo-Bot, Prompt nennt flovo-bot), Freitags-Paket KW 51, Begriffe („Vollduplex“ gefunden), Suche („Quick Write“) bei 390 × 844 und 1280 × 800. Keine Seitenfehler, 0 Mutationen in 3 s Ruhe, kein waagrechtes Überlaufen. Konsole nur: Google Fonts blockiert und radar-briefing.json fehlt (beides nur im lokalen Test).
 **Behoben:** nichts nötig.

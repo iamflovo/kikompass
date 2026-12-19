@@ -1,20 +1,6 @@
 {
- "erstellt": "2026-12-18T06:54:56.110Z",
+ "erstellt": "2026-12-19T06:54:15.734Z",
  "termine": [
-  {
-   "datum": "2026-12-21",
-   "titel": "Anthropic kommt in den Nasdaq-100",
-   "text": "Laut Nasdaq-Mitteilung vom 3.12. wird Anthropic vor Börsenöffnung am 21. Dezember in den Nasdaq-100 aufgenommen. Indexfonds müssen dann Anteile kaufen.",
-   "art": "Event",
-   "url": "https://finviz.com/news/430081/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution"
-  },
-  {
-   "datum": "2027-01",
-   "titel": "AWS Quick: Sheets und Slides für KI-Agenten",
-   "text": "Laut The Decoder folgen im Januar 2027 Quick Sheets und Quick Slides, nachdem Quick Docs im Dezember als Vorschau startet.",
-   "art": "Start",
-   "url": "https://the-decoder.de/quick-docs-sheets-und-slides-aws-startet-buero-anwendungen-fuer-ki-agenten/"
-  },
   {
    "datum": "2027-01",
    "titel": "Digitale Brieftasche „d-you“ soll starten",
@@ -24,10 +10,10 @@
   },
   {
    "datum": "2027-01",
-   "titel": "Adobe: KI-Schalter für Illustrator und InDesign",
-   "text": "Nach Photoshop und Lightroom sollen im Januar auch Illustrator und InDesign einen Schalter für generative KI bekommen. Praktisch für klare Regeln bei Prospekten und Aktionsmotiven.",
-   "art": "Start",
-   "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud"
+   "titel": "Google: KI-Agenten brauchen Erlaubnis für Werbeplattformen",
+   "text": "Unbefugte KI-Agenten und autonome Browser sind laut Berichten ab Januar gesperrt, ein genauer Tag fehlt. Agentur fragen, welche Tools auf eure Konten zugreifen.",
+   "art": "Frist",
+   "url": "https://news.sulat.com/2026/12/18/google-ad-platform-ai-agents/"
   },
   {
    "datum": "2027-01-06",
@@ -37,11 +23,25 @@
    "url": "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio"
   },
   {
-   "datum": "2027-01-13",
-   "titel": "ChatGPT Dots: kostenloser Enterprise-Test endet",
-   "text": "Enterprise-Kunden können die Hintergrund-Agenten „Dots“ bis zum 13. Januar 2027 kostenlos testen. In Plus, Pro und Business sind sie seit 2.12. auch in Europa verfügbar.",
+   "datum": "2027-01-14",
+   "titel": "Merchant Center: automatische Bildverbesserung startet",
+   "text": "Google schaltet sie laut Dr. Web bei benachrichtigten Konten ein. Schalter unter Produkte > Automatisierungen prüfen.",
+   "art": "Start",
+   "url": "https://www.drweb.de/merchant-center-bildverbesserung-14-januar/"
+  },
+  {
+   "datum": "2027-01-14",
+   "titel": "OpenAI schaltet GPT-4o und GPT-4.1 in der API ab",
+   "text": "Laut Tray.ai auch die Mini-Versionen. Eigene Automationen, zum Beispiel in Make oder n8n, vorher auf alte Modellnamen prüfen.",
    "art": "Frist",
-   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+   "url": "https://tray.ai/blog/ai-model-retirements-2027/"
+  },
+  {
+   "datum": "2027-01-15",
+   "titel": "Cloudflare teilt Seitendaten mit KI-Diensten",
+   "text": "Für bestehende Webseiten ab 15. Januar automatisch an, abschaltbar im Dashboard unter Agent Readiness. Texte, Bilder und Besucherdaten werden laut PPC Land nicht geteilt.",
+   "art": "Frist",
+   "url": "https://ppc.land/cloudflare-opts-every-site-into-ai-page-sharing-from-january-15/"
   },
   {
    "datum": "2027-01-21",
@@ -58,6 +58,13 @@
    "url": "https://www.doofinder.com/de/blog/e-commerce-messen-2027"
   },
   {
+   "datum": "2027-01-31",
+   "titel": "Merchant Center: Bilder mindestens 500 × 500 Pixel",
+   "text": "Kleinere Produktbilder lehnt Google laut Händlerbund ab. Empfohlen sind 1.500 × 1.500 Pixel. Feed jetzt nach Bildgröße prüfen.",
+   "art": "Frist",
+   "url": "https://ohn.haendlerbund.de/ki-tech/unternehmen/google-verschaerft-bildregeln-produktbilder-ab-2027-abgelehnt"
+  },
+  {
    "datum": "2027-02-01",
    "titel": "Google Workspace: KI-Tools müssen umgestellt sein",
    "text": "Ab 1. Februar dürfen KI-Werkzeuge laut Android Authority nur noch über Googles MCP-Server oder Kommandozeile auf Gmail und Drive zugreifen. Vorher Automationen prüfen.",
@@ -70,13 +77,6 @@
    "text": "Kompakte E-Commerce-Messe mit starkem Tech-Anbieter-Fokus, Eintritt frei. Ein Tag reicht für einen Marktüberblick zu KI-Tools für Shop, Marketing und Service. Die Messe läuft am 17. und 18. Februar.",
    "art": "Event",
    "url": "https://www.etailment.de/termine"
-  },
-  {
-   "datum": "2027-03",
-   "titel": "Gemini-Agent: weitere Länder angekündigt",
-   "text": "Google hat den kostenlosen Gemini-Agenten am 14.12. in USA, Kanada, Australien und Südkorea gestartet und weitere Länder für Anfang 2027 angekündigt. Ob Deutschland dabei ist, ist offen.",
-   "art": "Start",
-   "url": "https://shattered.io/free-gemini-agent-rollout-four-countries-five-platforms-dec-15/"
   },
   {
    "datum": "2027-03-12",

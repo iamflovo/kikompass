@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-18T06:54:56.110Z",
+ "erstellt": "2026-12-19T06:54:15.734Z",
  "news": {
   "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09": {
    "titel": "Claude Managed Agents: Berechtigungsregeln für eigene Tools",
@@ -1272,6 +1272,206 @@
     }
    ],
    "erstellt": "2026-12-18T06:54:56.110Z"
+  },
+  "https://www.drweb.de/merchant-center-bildverbesserung-14-januar/": {
+   "titel": "Google Merchant Center: neue Regeln für Produktbilder",
+   "kurz": "Google schaltet bei einigen Händlern eine automatische Bildverbesserung ein und verlangt ab 31. Januar 2027 größere Produktbilder.",
+   "worum": "Laut Dr. Web wird die Automatik am 14. Januar 2027 bei Konten eingeschaltet, die Google per Mail informiert hat. Sie entfernt Werbetexte, Logos und Wasserzeichen und rechnet kleine Bilder hoch. Ab 31. Januar müssen Produktbilder mindestens 500 × 500 Pixel haben, empfohlen sind 1.500 × 1.500.",
+   "hintergrund": "Die Mindestgröße steht laut Händlerbund seit dem 14. April 2026 in den Produktdaten-Vorgaben von Google. Die Bildautomatik gibt es schon länger, laut Googles Hilfeseite war sie bisher standardmäßig aus.",
+   "wichtig": "Google greift direkt in Händlerbilder ein, wenn niemand widerspricht. Zu kleine Bilder werden laut Händlerbund abgelehnt, das Produkt fehlt dann im schlimmsten Fall in Google Shopping.",
+   "fuerDich": [
+    "Im Feed alle Bilder unter 500 × 500 Pixel suchen und vor dem 31. Januar ersetzen, alte Zubehörartikel zuerst.",
+    "Im Merchant Center unter Produkte > Automatisierungen nachsehen, ob die Bildverbesserung an ist, und bewusst entscheiden.",
+    "Neue Bilder früh hochladen: Bei gleicher Adresse kann es laut Händlerbund bis zu sechs Wochen dauern, bis Google sie erkennt."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Merchant Center",
+     "erklaerung": "Googles Verwaltung für Produktdaten, die in Google Shopping und der Suche erscheinen."
+    },
+    {
+     "begriff": "Hochskalieren",
+     "erklaerung": "Ein kleines Bild wird per Software vergrößert, fehlende Details werden geschätzt."
+    }
+   ],
+   "offen": "Ob Konten in Deutschland betroffen sind, steht in keiner der Quellen. Offen ist auch, ob Abschalten vor dem 14. Januar die Aktivierung sicher verhindert.",
+   "quellen": [
+    {
+     "titel": "Dr. Web, 15.12.2026",
+     "url": "https://www.drweb.de/merchant-center-bildverbesserung-14-januar/"
+    },
+    {
+     "titel": "Relevant Audience, 15.12.2026",
+     "url": "https://www.relevantaudience.com/google-ads-en/merchant-center-automatic-image-improvements-january-2027/"
+    },
+    {
+     "titel": "OHN Händlerbund, 25.08.2026",
+     "url": "https://ohn.haendlerbund.de/ki-tech/unternehmen/google-verschaerft-bildregeln-produktbilder-ab-2027-abgelehnt"
+    }
+   ],
+   "erstellt": "2026-12-19T06:54:15.734Z"
+  },
+  "https://the-decoder.de/google-verbietet-ab-januar-2027-den-zugriff-durch-ki-agenten-auf-seine-werbeplattformen/": {
+   "titel": "Google sperrt unbefugte KI-Agenten aus Werbeplattformen aus",
+   "kurz": "Ab Januar 2027 dürfen KI-Agenten und autonome Browser laut Berichten nur noch mit Erlaubnis auf Googles Werbeplattformen zugreifen.",
+   "worum": "Betroffen ist laut Berichten vor allem die Web-Oberfläche des Google Ad Manager. Das gilt laut AlexTech auch fürs reine Auslesen von Zahlen. Offizielle Schnittstellen (APIs) und zugelassene Anbindungen bleiben erlaubt. Einen genauen Tag im Januar nennt Google laut den Berichten nicht.",
+   "hintergrund": "Immer mehr Tools lassen KI wie einen Menschen im Browser klicken. Erst diese Woche wurde bekannt, dass auch der Zugriff von KI-Werkzeugen auf Gmail und Drive ab Februar neu geregelt wird.",
+   "wichtig": "Große Plattformen lenken KI-Agenten auf offizielle, kontrollierbare Wege. Wer auf Browser-Automatik setzt, baut auf wackligem Boden.",
+   "fuerDich": [
+    "Agentur und Tool-Anbieter fragen, ob sie über die offizielle Schnittstelle auf eure Werbekonten zugreifen.",
+    "KI-Browser nicht in Werbekonten klicken lassen, sondern Berichte exportieren und dann auswerten.",
+    "Google Ads hat laut Sulat eigene Bedingungen und einen offiziellen MCP-Server, also vorher getrennt prüfen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "API",
+     "erklaerung": "Offizielle Schnittstelle, über die Programme Daten austauschen, ohne im Browser zu klicken."
+    },
+    {
+     "begriff": "Google Ad Manager",
+     "erklaerung": "Werkzeug, mit dem vor allem Webseiten ihre Werbeplätze verwalten. Nicht dasselbe wie Google Ads."
+    }
+   ],
+   "offen": "Ob auch Google Ads betroffen ist, ist laut Sulat nicht bestätigt. Unklar ist zudem, wie man eine Erlaubnis bekommt.",
+   "quellen": [
+    {
+     "titel": "Sulat, 18.12.2026",
+     "url": "https://news.sulat.com/2026/12/18/google-ad-platform-ai-agents/"
+    },
+    {
+     "titel": "AlexTech, 18.12.2026",
+     "url": "https://www.alextech.ai/en/news/google-will-require-permission-before-ai-agents-access-its-ad-platforms"
+    }
+   ],
+   "erstellt": "2026-12-19T06:54:15.734Z"
+  },
+  "https://openai.com/index/market-beyond-your-means": {
+   "titel": "ChatGPT for Marketing",
+   "kurz": "OpenAI bündelt Marketing-Aufgaben in einem ChatGPT-Plugin: Recherche, Briefing, Mails, Anzeigen und Videos.",
+   "worum": "Das Marketing-Plugin vom 18. Dezember verbindet ChatGPT mit Tools wie Canva, Adobe Express, CapCut, HubSpot, Mailchimp, Semrush und Shopify. In einem Marketing-Space liegen Markenregeln, Vorlagen und frühere Kampagnen. Einen eigenen Preis nennt OpenAI nicht, die Verfügbarkeit hängt von Tarif, Region und Einstellungen ab.",
+   "hintergrund": "OpenAI baut ChatGPT vom Chat zum Arbeitsplatz um und spricht nun einzelne Berufe an. Für das Schalten von Anzeigen gibt es laut OpenAI ein eigenes Plugin, den ChatGPT Ads Manager.",
+   "wichtig": "KI-Anbieter konkurrieren damit direkt mit klassischer Marketing-Software. Der Vorteil liegt nicht mehr im Text allein, sondern in den eigenen Daten und Markenregeln dahinter.",
+   "fuerDich": [
+    "Mit einer kleinen Kampagne testen, etwa Frühjahrsinspektion: Briefing, Newsletter und drei Anzeigentexte aus einem Auftrag.",
+    "Zuerst Markenregeln und zwei gute alte Newsletter hinterlegen, sonst klingt alles nach Standard.",
+    "Keine Kundenlisten hochladen, anonyme Bewertungen und Fragen reichen für die Recherche."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Plugin",
+     "erklaerung": "Zusatzpaket, das ChatGPT mit Werkzeugen und fertigen Abläufen erweitert."
+    }
+   ],
+   "offen": "Welche Tarife in Deutschland dabei sind, steht bei OpenAI nicht. Ein Bericht auf DEV nennt Plus, Pro, Business, Enterprise und Edu, unbestätigt.",
+   "quellen": [
+    {
+     "titel": "OpenAI, 18.12.2026",
+     "url": "https://openai.com/index/market-beyond-your-means"
+    },
+    {
+     "titel": "OpenAI: Marketing plugin",
+     "url": "https://openai.com/business/plugins/marketing/"
+    },
+    {
+     "titel": "DEV Community, 19.12.2026",
+     "url": "https://dev.to/paullovelace/chatgpt-for-marketing-is-live-with-33-integrations-what-it-connects-and-what-it-does-not-replace-441"
+    }
+   ],
+   "erstellt": "2026-12-19T06:54:15.734Z"
+  },
+  "https://openai.com/index/introducing-gpt-live-1-2": {
+   "titel": "GPT-Live-1.2: ChatGPT sieht live mit",
+   "kurz": "ChatGPT kann jetzt gleichzeitig sehen, zuhören und sprechen, zum Beispiel über die Handykamera.",
+   "worum": "OpenAI hat das Modell am 18. Dezember vorgestellt. Live-Video und Bildschirmfreigabe gibt es laut Pulse 2.0 in den Handy-Apps für Plus, Pro, Business und Enterprise. Free und Go bekommen die kleinere Version Quip ohne Video. Dazu kommen 15 neue Stimmen.",
+   "hintergrund": "Zwei Tage vorher hatte Google mit Gemini Live Duplex 1 ein ähnliches Modell gezeigt. Ältere Sprach-KIs warten, bis man fertig geredet hat, Vollduplex-Modelle hören weiter zu.",
+   "wichtig": "KI versteht, was gerade passiert, und kann sich von selbst melden. Damit wird sie zum Begleiter bei Handarbeit, nicht nur bei Text.",
+   "fuerDich": [
+    "Intern testen: eine Schaltung oder Bremse filmen und prüfen, ob die Hinweise stimmen. Der Meister entscheidet.",
+    "Für Content nutzen: Aufbau eines Produktvideos live kommentieren lassen.",
+    "Keine Kunden, Kennzeichen oder Bildschirme mit Kundendaten ins Bild nehmen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Vollduplex",
+     "erklaerung": "Beide Seiten können gleichzeitig sprechen und zuhören, wie am Telefon."
+    }
+   ],
+   "offen": "Zu EU-Verfügbarkeit, Nutzungslimits und API-Preisen nennen die Berichte nichts. Laut explainx kann das Modell schnelle Bewegungen verpassen, kleine Schrift falsch lesen und ausgelassene Schritte als erledigt melden.",
+   "quellen": [
+    {
+     "titel": "Pulse 2.0, 18.12.2026",
+     "url": "https://pulse2.com/openai-launches-gpt-live-1-2-with-full-duplex-video-for-chatgpt-voice-and-developer-api/"
+    },
+    {
+     "titel": "explainx.ai, 18.12.2026",
+     "url": "https://explainx.ai/blog/gpt-live-1-2-chatgpt-live-video-screen-sharing-api-speech-eagerness-december-2026"
+    }
+   ],
+   "erstellt": "2026-12-19T06:54:15.734Z"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/": {
+   "titel": "Gemini Helium: schneller, aber genau hinschauen",
+   "kurz": "Google ersetzt Gemini 4 Hydrogen nach gut einem Monat durch Gemini Helium, zum gleichen Preis.",
+   "worum": "Helium kostet über die API 1,50 Dollar je Million Eingabe- und 7,50 Dollar je Million Ausgabe-Tokens. Laut Google braucht es bei gleicher Leistung über 40 Prozent weniger Ausgabe-Tokens. In der Gemini-App wählt die Automatik es auch für Gratis-Nutzer aus, laut DataCamp.",
+   "hintergrund": "Hydrogen kam erst am 12. November. Bei Helium lässt Google laut DataCamp die Versionsnummer im Namen weg, heißt also nicht mehr „Gemini 4“.",
+   "wichtig": "Modelle wechseln inzwischen im Monatstakt. Wer Abläufe fest an ein Modell bindet, muss ständig nacharbeiten.",
+   "fuerDich": [
+    "Für viele kurze Texte wie Kategorietexte oder Alt-Texte testen, mit festen Produktdaten als Vorlage.",
+    "Technische Daten immer gegenprüfen: Die Halluzinationsrate liegt laut Fello AI bei 18 statt 8 Prozent beim Vorgänger.",
+    "Wenn Daten in der EU verarbeitet werden müssen, noch warten: Laut i10X fehlt in Google Cloud die EU-Region."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Token",
+     "erklaerung": "Kleines Textstück, nach dem KI-Nutzung abgerechnet wird."
+    },
+    {
+     "begriff": "Halluzination",
+     "erklaerung": "Die KI erfindet etwas und klingt dabei sicher."
+    }
+   ],
+   "offen": "Die Ersparnis ist umstritten: Bei gleicher Denkstufe verbrauchen beide Modelle laut Fello AI ähnlich viel. Unabhängige Tests fallen laut i10X gemischt aus.",
+   "quellen": [
+    {
+     "titel": "DataCamp",
+     "url": "https://www.datacamp.com/blog/gemini-helium"
+    },
+    {
+     "titel": "Fello AI",
+     "url": "https://felloai.com/gemini-helium/"
+    },
+    {
+     "titel": "i10X",
+     "url": "https://i10x.ai/news/gemini-helium-price-hydrogen-eu-endpoint-benchmarks-migration"
+    }
+   ],
+   "erstellt": "2026-12-19T06:54:15.734Z"
+  },
+  "https://t3n.de/news/wenn-die-ki-einkauft-will-adobe-den-haendlern-zeigen-wo-sie-scheitert-1779120": {
+   "titel": "Adobe zeigt, wo Einkaufs-Agenten im Shop scheitern",
+   "kurz": "Adobe bringt Werkzeuge, mit denen Händler sehen, wo KI-Einkaufs-Agenten auf ihrer Seite hängen bleiben.",
+   "worum": "Laut Adobe lieferte am Cyber Monday etwa jede zehnte Händlerseite, die ein Agent besuchte, einen Fehler, bei Suchen etwa jede achte. Neue Funktionen im Adobe Experience Manager Sites Optimizer zeigen die Hürden, dazu kommt ein Commerce Business Agent.",
+   "hintergrund": "Persönliche KI-Agenten suchen und kaufen im Auftrag ihrer Nutzer. Shops halten sie laut Adobe oft für schädliche Bots, auch Cookie-Banner und „Bist du ein Mensch?“-Prüfungen stören.",
+   "wichtig": "Wer Agenten aussperrt, verliert Verkäufe, ohne es zu merken. Besuche über KI-Tools stiegen laut Adobe um 91 Prozent zum Vorjahr und führten 72 Prozent häufiger zum Kauf als andere Kanäle.",
+   "fuerDich": [
+    "Einen KI-Agenten bitten, im eigenen Shop ein Schloss für ein bestimmtes Rad zu finden, und notieren, wo er scheitert.",
+    "Fehlerseiten und leere Suchergebnisse prüfen, das hilft Menschen genauso.",
+    "Mit der IT klären, ob Bot-Schutz und Cookie-Banner KI-Agenten pauschal blockieren."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Einkaufs-Agent",
+     "erklaerung": "KI, die im Auftrag eines Menschen Produkte sucht, vergleicht und teils kauft."
+    }
+   ],
+   "offen": "Preise und Starttermine nennt Adobe nicht. Die Zahlen stammen von Adobe selbst, das die passenden Werkzeuge verkauft.",
+   "quellen": [
+    {
+     "titel": "Adobe, 16.12.2026",
+     "url": "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools"
+    }
+   ],
+   "erstellt": "2026-12-19T06:54:15.734Z"
   }
  },
  "modelle": {
@@ -1734,6 +1934,79 @@
     }
    ],
    "erstellt": "2026-12-18T06:54:56.110Z"
+  },
+  "gpt-live-1.2": {
+   "name": "GPT-Live-1.2",
+   "anbieter": "OpenAI",
+   "kurz": "Sprachmodell vom 18.12.2026, das gleichzeitig sieht, zuhört und spricht.",
+   "was": "GPT-Live-1.2 steckt hinter den Sprachgesprächen in ChatGPT. Es schaut über Kamera oder geteilten Bildschirm mit, gibt Schritt-für-Schritt-Hilfe und meldet sich auch von selbst. Für Entwickler gibt es Live-Video über die API.",
+   "staerken": [
+    "Sieht, hört und spricht gleichzeitig",
+    "41 Stimmen in 11 Sprachen in ChatGPT",
+    "Laut OpenAI in 4 von 5 Video-Tests vorn oder gleichauf"
+   ],
+   "grenzen": [
+    "Kann schnelle Bewegungen und kleine Schrift falsch deuten",
+    "Meldet ausgelassene Schritte manchmal als erledigt",
+    "API-Preis und EU-Verfügbarkeit in den Berichten nicht genannt"
+   ],
+   "wofuer": [
+    "Handgriffe in der Werkstatt intern begleiten lassen",
+    "Bildschirm teilen und eine Software erklären lassen",
+    "Gespräche live übersetzen"
+   ],
+   "zugang": "Video laut Berichten in Plus, Pro, Business und Enterprise auf iOS und Android. Free und Go bekommen GPT-Live-1.2 Quip, nur Sprache.",
+   "vergleich": "Direkter Gegner ist Gemini Live Duplex 1 von Google. Im Test ProactiveVideoQA nennt OpenAI 52,3 gegen 37,7 Punkte, das sind Herstellerangaben.",
+   "quellen": [
+    {
+     "titel": "Pulse 2.0, 18.12.2026",
+     "url": "https://pulse2.com/openai-launches-gpt-live-1-2-with-full-duplex-video-for-chatgpt-voice-and-developer-api/"
+    },
+    {
+     "titel": "explainx.ai, 18.12.2026",
+     "url": "https://explainx.ai/blog/gpt-live-1-2-chatgpt-live-video-screen-sharing-api-speech-eagerness-december-2026"
+    }
+   ],
+   "erstellt": "2026-12-19T06:54:15.734Z"
+  },
+  "gemini-helium": {
+   "name": "Gemini Helium",
+   "anbieter": "Google",
+   "kurz": "Schnelles Google-Modell vom 18.12.2026 für große Mengen und Alltagsaufgaben.",
+   "was": "Helium löst Gemini 4 Hydrogen ab. Es ist für viele parallele Aufgaben, Agenten und schnelle Antworten gedacht und verarbeitet bis zu 1 Million Tokens auf einmal.",
+   "staerken": [
+    "Gleicher Preis wie der Vorgänger",
+    "Laut Google über 40 Prozent weniger Ausgabe-Tokens",
+    "1 Million Tokens Kontext",
+    "Auch für Gratis-Nutzer über die Automatik"
+   ],
+   "grenzen": [
+    "Halluzinationsrate laut Fello AI 18 statt 8 Prozent",
+    "Keine EU-Region in Google Cloud, laut i10X",
+    "Nicht Googles stärkstes Modell"
+   ],
+   "wofuer": [
+    "Viele kurze Produkt- und Kategorietexte",
+    "Anfragen vorsortieren",
+    "Lange Dokumente zusammenfassen"
+   ],
+   "zugang": "Gemini-App, AI Studio und Gemini API. API-Preis 1,50 Dollar Eingabe und 7,50 Dollar Ausgabe je Million Tokens.",
+   "vergleich": "Im Intelligence Index 55 statt 50 Punkte bei Hydrogen. Mistral 5 Flash ist mit 0,21 und 0,60 Dollar deutlich billiger und offen, kommt dort aber auf 40 Punkte.",
+   "quellen": [
+    {
+     "titel": "DataCamp",
+     "url": "https://www.datacamp.com/blog/gemini-helium"
+    },
+    {
+     "titel": "Fello AI",
+     "url": "https://felloai.com/gemini-helium/"
+    },
+    {
+     "titel": "i10X",
+     "url": "https://i10x.ai/news/gemini-helium-price-hydrogen-eu-endpoint-benchmarks-migration"
+    }
+   ],
+   "erstellt": "2026-12-19T06:54:15.734Z"
   }
  }
 }
