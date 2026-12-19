@@ -4,8 +4,8 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import vm from 'node:vm';
 
-async function load(file) {
-  const sandbox = {window:{}, document:{getElementById:() => null, dispatchEvent() {}, addEventListener() {}}, localStorage:{getItem:() => null, setItem() {}}, CustomEvent:class {}, Blob:globalThis.Blob};
+async function load(file, extra = {}) {
+  const sandbox = {...extra, window:{}, document:{getElementById:() => null, dispatchEvent() {}, addEventListener() {}}, localStorage:{getItem:() => null, setItem() {}}, CustomEvent:class {}, Blob:globalThis.Blob};
   vm.createContext(sandbox);
   vm.runInContext(await readFile(new URL('../app/' + file, import.meta.url), 'utf8'), sandbox);
   return sandbox.window;
@@ -209,4 +209,21 @@ test('LinkedIn: Schwerpunkte, Daily und kritischer Modus', async () => {
   assert.match(x, /Kritik an der Sache, nie an Personen/);
   assert.doesNotMatch(P.promptText({xy:'Mein Morgen-Prompt', kontext:''}, {}, {}), /ausdrücklich erwünscht/);
   assert.match(P.kette(t, {}, {})[0][1], /kritisch hinterfragen/);
+});
+
+test('Bilder-Check liest Listen, Tabellen und XML-Feeds', async () => {
+  const {kompassBildcheck:B} = await load('bildcheck.js', {URL});
+  const gleich = (text, soll) => assert.deepEqual(JSON.parse(JSON.stringify(B.lies(text).bilder)), soll);
+  gleich('A1; https://shop.de/a.jpg\nA2\thttps://shop.de/b.png', [{nr:'A1', url:'https://shop.de/a.jpg'}, {nr:'A2', url:'https://shop.de/b.png'}]);
+  gleich('id,link,image_link,title\n7,https://shop.de/rad,"https://shop.de/c_w,600.jpg","Rad, blau"', [{nr:'7', url:'https://shop.de/c_w,600.jpg'}]);
+  gleich('A3;https://shop.de/rad-3;https://shop.de/d.webp?v=2', [{nr:'A3', url:'https://shop.de/d.webp?v=2'}]);
+  gleich('<item><g:id>9</g:id><g:image_link><![CDATA[https://shop.de/e.jpg?a=1&b=2]]></g:image_link></item>', [{nr:'9', url:'https://shop.de/e.jpg?a=1&b=2'}]);
+  const ohne = B.lies('id;image_link\n5;\n6;javascript:alert(1)');
+  assert.equal(ohne.bilder.length, 0); assert.equal(ohne.fehlt.length, 2);
+});
+
+test('Bilder-Check bewertet nach den Google-Grenzen und exportiert sicher', async () => {
+  const {kompassBildcheck:B} = await load('bildcheck.js', {URL});
+  assert.deepEqual([[499, 900], [900, 499], [500, 500], [1499, 2000], [1500, 1500], [9000, 9000], [0, 0]].map(([b, h]) => B.bewerte(b, h).stufe), ['rot', 'rot', 'gelb', 'gelb', 'gruen', 'rot', 'fehler']);
+  assert.match(B.alsCsv([{nr:'=1+1', stufe:'rot', b:1, h:1, text:'x', url:'https://a.de'}]), /"'=1\+1";"Ersetzen"/);
 });

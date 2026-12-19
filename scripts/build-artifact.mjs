@@ -23,6 +23,7 @@ const labs = await readFile(app('labs.js'),'utf8');
 const plus = await readFile(app('plus.js'),'utf8');
 const artikel = await readFile(app('artikel.js'),'utf8');
 const llms = await readFile(app('llms.js'),'utf8');
+const bildcheck = await readFile(app('bildcheck.js'),'utf8');
 const linkedin = await readFile(app('linkedin.js'),'utf8');
 const skillsJs = await readFile(app('skills.js'),'utf8');
 const promptsJs = await readFile(app('prompts.js'),'utf8');
@@ -59,6 +60,7 @@ let bodyOut = '<script>document.body.dataset.zone="radar"</script>' + body.repla
 bodyOut = replaceOnce(bodyOut,'<script src="plus.js"></script>','<script>\n'+plus+'\n</script>');
 bodyOut = replaceOnce(bodyOut,'<script src="artikel.js"></script>','<script>\n'+artikel+'\n</script>');
 bodyOut = replaceOnce(bodyOut,'<script src="llms.js"></script>','<script>\n'+llms+'\n</script>');
+bodyOut = replaceOnce(bodyOut,'<script src="bildcheck.js"></script>','<script>\n'+bildcheck+'\n</script>');
 bodyOut = replaceOnce(bodyOut,'<script src="linkedin.js"></script>','<script>\n'+linkedin+'\n</script>');
 bodyOut = replaceOnce(bodyOut,'<script src="skills.js"></script>','<script>\n'+skillsJs+'\n</script>');
 bodyOut = replaceOnce(bodyOut,'<script src="prompts.js"></script>','<script>\n'+promptsJs+'\n</script>');

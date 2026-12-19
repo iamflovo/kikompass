@@ -38,6 +38,7 @@ const pages = {
   datenschutz:{zone:'start', tag:'Datenschutz-Schild', inst:'shield', stats:() => [['5','Anbieter'],['10','Tarife'],['29.11.','geprüft']]},
   artikel:   {zone:'vertrieb', tag:'Ladestand je Kanal', inst:'akku', stats:() => window.kompassArtikel?.stats() || []},
   vertrieb:  {zone:'vertrieb', tag:'LinkedIn-Prompts', live:true, stats:() => window.kompassPrompts?.stats() || []},
+  bildcheck: {zone:'vertrieb', tag:'Pixel-Maß', live:true, stats:() => window.kompassBildcheck?.stats() || []},
   llms:      {zone:'vertrieb', tag:'Wegweiser für KI', live:true, stats:() => window.kompassLlms?.stats() || []},
   skills:    {zone:'tools', tag:'Skill-Tastatur', inst:'tasten', live:true, stats:() => window.kompassSkills?.stats() || []},
   kasten:    {zone:'tools', tag:'Werkzeugkasten', stats:() => window.kompassPlus?.stats.kasten() || []},

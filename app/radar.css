@@ -2225,3 +2225,9 @@ html.st-offen{overflow:hidden}
 .probe-fertig summary{cursor:pointer;min-height:42px;display:flex;align-items:center;font-weight:700;color:#c9f7e2}
 .probe-fertig .probe-karte{margin-top:8px;background:#ffffff0a;border-color:#ffffff1f}
 .lp-paket-probe{width:100%;min-height:42px;margin:8px 0;padding:8px 10px;border-radius:12px;border:1px solid #3ddc9777;background:#06100c;color:#eaf6f0;font:inherit;font-size:.88rem}
+
+/* Bilder-Check */
+.bc-row { display:grid; grid-template-columns:104px minmax(0,1fr) auto; gap:10px; align-items:center; padding:10px 12px; }
+.bc-mass { font:800 .84rem/1.2 Manrope,sans-serif; font-variant-numeric:tabular-nums; }
+.bc-row.good .bc-mass { color:#3ddc97; } .bc-row.mid .bc-mass { color:#ffc24a; } .bc-row.bad .bc-mass { color:#ff7a86; }
+.bc-link { color:var(--z-hi); font-size:.82rem; font-weight:700; padding:10px 2px; white-space:nowrap; }
