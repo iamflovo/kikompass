@@ -1,0 +1,33 @@
+Dein Ka I-Briefing vom Samstag, 19. Dezember.
+Der Kompass zeigt diese Woche auf Modelle und Chips. Modelle liegen knapp vorn, weil Google und OpenAI am selben Tag nachlegen. Gleichzeitig ziehen Plattformen die Zügel für Ka I-Agenten an.
+Ka I rückt ins Marketing und in die Kamera: ChatGPT baut jetzt ganze Kampagnen und sieht live mit, während Google Produktbilder strenger prüft und Ka I-Agenten aus Werbeplattformen aussperrt.
+Handel und Shop.
+Google verlangt ab 31. Januar 2027 Produktbilder mit mindestens 500 × 500 Pixeln im Merchant Center.
+Laut Adobe scheiterten Ka I-Agenten am Cyber Monday auf etwa jeder zehnten Händlerseite.
+Cloudflare teilt laut PPC Land ab 15. Januar 2027 Seitendaten mit Ka I-Diensten, wenn du es nicht abschaltest.
+Marketing und Werbung.
+OpenAI startet am 18.12. ein Marketing-Plugin für Briefings, Mails, Anzeigen und Videos.
+Google lässt laut The Decoder ab Januar 2027 nur noch zugelassene Ka I-Agenten auf seine Werbeplattformen.
+Meta baut Muse Video 2 mit Clips bis 30 Sekunden in seine Werbetools ein.
+Modelle.
+Google ersetzt Gemini 4 Hydrogen am 18.12. durch Gemini Helium, der Preis bleibt gleich.
+OpenAI bringt am 18.12. GPT-Live-1.2, das gleichzeitig sieht, hört und spricht.
+Mistral 5 Flash ist laut The Decoder das stärkste offene Modell außerhalb Chinas.
+Agenten im Alltag.
+Im PSI Bench von Scale Labs löst das beste Modell nur rund 52 Prozent der 85 Alltagsaufgaben.
+Claude Quick Write von Anthropic diktiert seit 17.12. in fast jede Desktop-App.
+Parloa und OpenAI arbeiten laut heise an natürlicheren Telefon-Agenten für den Kundenservice.
+Recht und Sicherheit.
+Ein Gericht untersagte laut Golem den Codex-Zugriff auf vertrauliche Airbnb-Akten.
+Google regelt den Zugriff von Ka I-Werkzeugen auf Gmail und Drive ab 1. Februar 2027 neu.
+Die Brieftasche d-you soll laut netzpolitik.org Standortdaten an Banken übermitteln können.
+Heiß gerade.
+Merchant Center: Produktbilder werden Pflichtaufgabe. Zu kleine Bilder können dein Produkt aus Google Shopping werfen.
+ChatGPT for Marketing: Kampagnen aus einem Chat. Trifft genau deine tägliche Arbeit.
+Google sperrt Ka I-Agenten aus Werbeplattformen aus. Browser-Agenten in Werbekonten werden zum Risiko.
+GPT-Live-1.2: ChatGPT sieht live mit. Zeigen statt beschreiben, auch in der Werkstatt.
+Was als Nächstes kommt.
+Januar: Digitale Brieftasche „d-you“ soll starten.
+Januar: Google: Ka I-Agenten brauchen Erlaubnis für Werbeplattformen.
+Für dich: Der wichtigste Job vor Weihnachten ist kein Ka I-Trick, sondern ein Bilder-Check: Alles unter 500 × 500 Pixel im Produktfeed bis Ende Januar ersetzen. Danach klären, welche Tools auf eure Werbekonten zugreifen. Das neue Marketing-Plugin lohnt einen Test mit einer kleinen Kampagne, etwa zur Frühjahrsinspektion. Und Ka I-Agenten bekommen einen eigenen Ordner, nie den ganzen Rechner.
+Das war dein Briefing. Bis morgen!
