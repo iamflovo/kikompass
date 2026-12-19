@@ -7123,5 +7123,65 @@
   ],
   "am": "2026-12-19T06:54:15.734Z",
   "von": "chat"
+ },
+ "https://www.heise.de/meinung/Kommentar-Die-KI-Revolution-frisst-ihre-Kinder-11566522.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Ein heise-Kommentar meint: Ein Informatikstudium ist durch KI keine Jobgarantie mehr.",
+  "warum": "Berufsbilder rund um Software verändern sich.",
+  "fuerDich": "Beim Ausschreiben von IT-Stellen auf KI-Erfahrung und Prozesswissen achten, nicht nur auf den Abschluss.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Neugier zählt mehr als der Abschluss.",
+   "KI ändert die Aufgaben, nicht den Bedarf an guten Leuten.",
+   "Ohne echte Fachleute merkt keiner die Fehler der KI."
+  ],
+  "am": "2026-12-19T07:05:44.759Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/Faktencheck-Neues-OpenAI-Modell-Astra-erkennt-Geschriebenes-ohne-es-zu-sehen-11566492.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "heise hat virale Clips zu OpenAIs Modell Astra nachgestellt und geprüft, etwa PINs erraten und Handschrift erkennen.",
+  "warum": "Faktenchecks zeigen, was hinter viralen KI-Videos steckt.",
+  "fuerDich": "Virale KI-Clips erst selbst testen, bevor du sie auf LinkedIn teilst.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Solche Faktenchecks brauchen wir viel öfter.",
+   "Erst nachstellen, dann teilen.",
+   "Viele KI-Clips sind vor allem gute Show."
+  ],
+  "am": "2026-12-19T07:05:44.759Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/fritzos-855-update-fuer-diese-9-router-1779381": {
+  "was": "FritzOS 8.55 ist laut t3n für neun Fritzbox-Modelle da und verbessert WLAN und Menüs.",
+  "warum": "Kein KI-Thema, aber ein Update für viele Büros.",
+  "fuerDich": "Falls im Laden eine Fritzbox läuft: nach Feierabend aktualisieren.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Updates sind schnell gemacht und lohnen sich.",
+   "Nach Feierabend einspielen, fertig.",
+   "Updates mitten im Weihnachtsgeschäft lasse ich lieber."
+  ],
+  "am": "2026-12-19T07:05:44.759Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/anzeige-mit-vibe-coding-und-chatgpt-eigene-anwendungen-entwickeln-2612-216419.html": {
+  "was": "Golem bewirbt einen Online-Workshop, in dem man mit ChatGPT eigene kleine Anwendungen baut.",
+  "warum": "Es ist eine Anzeige, zeigt aber den Trend zum Bauen per Sprache.",
+  "fuerDich": "Vor dem Buchen erst gratis ein kleines Werkzeug selbst bauen, etwa einen Rahmengrößen-Rechner.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "ERP",
+  "meinungen": [
+   "Selbst bauen macht unabhängig.",
+   "Erst gratis probieren, dann über Kurse reden.",
+   "Ein Kurs ersetzt keine sauberen Tests."
+  ],
+  "am": "2026-12-19T07:05:44.759Z",
+  "von": "chat"
  }
 }
