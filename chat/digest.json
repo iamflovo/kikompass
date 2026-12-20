@@ -1,57 +1,111 @@
 {
- "erstellt": "2026-12-19T06:54:15.734Z",
+ "erstellt": "2026-12-20T06:57:28.000Z",
  "tage": 7,
  "anzahl": 80,
- "satz": "KI rückt ins Marketing und in die Kamera: ChatGPT baut jetzt ganze Kampagnen und sieht live mit, während Google Produktbilder strenger prüft und KI-Agenten aus Werbeplattformen aussperrt.",
+ "satz": "KI greift direkt in deine Werkzeuge: Google kürzt Produkttitel im Merchant Center, ChatGPT bedient Windows-PCs, und GPT-6.3 Astra rechnet in Excel mit.",
  "kacheln": [
   {
    "icon": "🛒",
    "thema": "Handel & Shop",
    "punkte": [
-    "Google verlangt ab 31. Januar 2027 Produktbilder mit mindestens 500 × 500 Pixeln im Merchant Center.",
-    "Laut Adobe scheiterten KI-Agenten am Cyber Monday auf etwa jeder zehnten Händlerseite.",
-    "Cloudflare teilt laut PPC Land ab 15. Januar 2027 Seitendaten mit KI-Diensten, wenn du es nicht abschaltest."
+    "Google kürzt Produkttitel im Merchant Center seit Mitte Dezember automatisch für YouTube und Discover.",
+    "Ab 31. Januar 2027 verlangt Google Produktbilder mit mindestens 500 × 500 Pixeln.",
+    "Das Bundeskartellamt warnt, dass Einkaufs-Agenten eigene Produkte bevorzugen könnten."
    ]
   },
   {
    "icon": "📣",
-   "thema": "Marketing & Werbung",
+   "thema": "Marketing & Social",
    "punkte": [
-    "OpenAI startet am 18.12. ein Marketing-Plugin für Briefings, Mails, Anzeigen und Videos.",
-    "Google lässt laut The Decoder ab Januar 2027 nur noch zugelassene KI-Agenten auf seine Werbeplattformen.",
-    "Meta baut Muse Video 2 mit Clips bis 30 Sekunden in seine Werbetools ein."
-   ]
-  },
-  {
-   "icon": "🧠",
-   "thema": "Modelle",
-   "punkte": [
-    "Google ersetzt Gemini 4 Hydrogen am 18.12. durch Gemini Helium, der Preis bleibt gleich.",
-    "OpenAI bringt am 18.12. GPT-Live-1.2, das gleichzeitig sieht, hört und spricht.",
-    "Mistral 5 Flash ist laut The Decoder das stärkste offene Modell außerhalb Chinas."
+    "LinkedIn startet die Firmenseiten-Stufen Plus und Pro, die Beiträge von Chefs auswerten.",
+    "OpenAI baut seit 18.12. mit ChatGPT for Marketing Briefings, Mails und Anzeigen.",
+    "Google lässt laut Berichten ab Januar 2027 nur noch zugelassene KI-Agenten auf seine Werbeplattformen."
    ]
   },
   {
    "icon": "🤖",
    "thema": "Agenten im Alltag",
    "punkte": [
+    "OpenAI bringt Skydive am 18.12. auf Windows, in Deutschland laut i10X nur für ChatGPT Business.",
     "Im PSI Bench von Scale Labs löst das beste Modell nur rund 52 Prozent der 85 Alltagsaufgaben.",
-    "Claude Quick Write von Anthropic diktiert seit 17.12. in fast jede Desktop-App.",
-    "Parloa und OpenAI arbeiten laut heise an natürlicheren Telefon-Agenten für den Kundenservice."
+    "Beim Auto-Abo-Anbieter Finn dürfen laut t3n alle Mitarbeitenden KI-Tools ohne Antrag kaufen."
+   ]
+  },
+  {
+   "icon": "🧠",
+   "thema": "Modelle",
+   "punkte": [
+    "Microsoft bietet GPT-6.3 Astra seit 17.12. in Word, Excel und PowerPoint an.",
+    "Metas Muse Glimmer 1.5 läuft seit 18.12. auf einer Grafikkarte mit 24 GB Speicher.",
+    "Google ersetzt Gemini 4 Hydrogen am 18.12. durch Gemini Helium."
    ]
   },
   {
    "icon": "⚖️",
-   "thema": "Recht & Sicherheit",
+   "thema": "Sicherheit & Kontrolle",
    "punkte": [
-    "Ein Gericht untersagte laut Golem den Codex-Zugriff auf vertrauliche Airbnb-Akten.",
-    "Google regelt den Zugriff von KI-Werkzeugen auf Gmail und Drive ab 1. Februar 2027 neu.",
-    "Die Brieftasche d-you soll laut netzpolitik.org Standortdaten an Banken übermitteln können."
+    "Neel Nanda verlässt Google DeepMind und warnt vor einem Kontrollverlust bei KI.",
+    "Microsoft will wichtige Dienste schon Ende 2027 statt 2029 quantensicher verschlüsseln.",
+    "Ein Gericht untersagte laut Golem den Codex-Zugriff auf vertrauliche Airbnb-Akten."
    ]
   }
  ],
- "fazit": "Der wichtigste Job vor Weihnachten ist kein KI-Trick, sondern ein Bilder-Check: Alles unter 500 × 500 Pixel im Produktfeed bis Ende Januar ersetzen. Danach klären, welche Tools auf eure Werbekonten zugreifen. Das neue Marketing-Plugin lohnt einen Test mit einer kleinen Kampagne, etwa zur Frühjahrsinspektion. Und KI-Agenten bekommen einen eigenen Ordner, nie den ganzen Rechner.",
+ "fazit": "Für den Shop zählen im Januar zwei Dinge: zu kleine Produktbilder ersetzen und für die wichtigsten Räder eigene Kurztitel in den Feed schreiben. KI in Excel und am Windows-PC ist spannend, aber erst nach klaren Regeln: ein Kostenlimit, eine Testaufgabe, keine Kundendaten auf dem Bildschirm. Auf LinkedIn bleibt dein persönlicher Post wichtiger als jeder Bezahltarif.",
  "heiss": [
+  {
+   "titel": "Merchant Center kürzt Produkttitel automatisch",
+   "anbieter": "Google",
+   "datum": "2026-12-15",
+   "url": "https://searchengineland.com/google-merchant-center-introduces-automated-short-product-titles-504411",
+   "text": "Kurztitel erscheinen auf YouTube und Discover. Google nennt im Schnitt 5,5 Prozent mehr Klicks, Marke oder Daten können aber wegfallen.",
+   "warum": "Es geht um deine Produkte, also besser selbst kürzen.",
+   "typ": "Handel"
+  },
+  {
+   "titel": "Skydive kommt auf Windows",
+   "anbieter": "OpenAI",
+   "datum": "2026-12-18",
+   "url": "https://www.unite.ai/openai-brings-skydive-to-windows-with-temporary-free-access/",
+   "text": "ChatGPT bedient den PC per Sprache. In Deutschland laut Berichten nur in ChatGPT Business, Gratis-Minuten bis 2. Januar.",
+   "warum": "Könnte Klickarbeit in alten Programmen abnehmen.",
+   "typ": "Agent"
+  },
+  {
+   "titel": "GPT-6.3 Astra in Word, Excel und PowerPoint",
+   "anbieter": "Microsoft",
+   "datum": "2026-12-17",
+   "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-3-astra-in-microsoft-copilot/4583376",
+   "text": "Auswählbar in den Office-Apps, Abrechnung nach Verbrauch. Admins steuern Zugriff und Ausgaben.",
+   "warum": "Starke KI in Excel, aber nur mit Kostenlimit.",
+   "typ": "Produkt"
+  },
+  {
+   "titel": "LinkedIn wertet Beiträge von Chefs aus",
+   "anbieter": "LinkedIn",
+   "datum": "2026-12-15",
+   "url": "https://ppc.land/linkedins-paid-page-tiers-rank-executives-posts-then-sell-ads-on-them/",
+   "text": "Neue Stufen Plus und Pro für Firmenseiten, Preise noch nicht genannt. Essentials kostet laut PPC Land 99,99 Euro im Monat.",
+   "warum": "Bestätigt deinen Weg: Menschen statt Logo.",
+   "typ": "Business"
+  },
+  {
+   "titel": "Muse Glimmer 1.5 läuft auf dem eigenen Rechner",
+   "anbieter": "Meta",
+   "datum": "2026-12-18",
+   "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+   "text": "Offenes Modell mit 30 Milliarden Parametern für 24 GB Grafikspeicher oder einen Mac mit 32 GB.",
+   "warum": "KI ohne Cloud wird brauchbar.",
+   "typ": "Modell"
+  },
+  {
+   "titel": "DeepMind-Forscher warnt vor Kontrollverlust",
+   "anbieter": "Google DeepMind",
+   "datum": "2026-12-19",
+   "url": "https://the-decoder.de/google-deepmind-sicherheitsforscher-tritt-zurueck-und-warnt-vor-ki-kontrollverlust/",
+   "text": "Neel Nanda wechselt zur Prüforganisation METR und fordert, dass Staaten eingreifen.",
+   "warum": "Agenten brauchen Freigaben, nicht nur Vertrauen.",
+   "typ": "Regeln"
+  },
   {
    "titel": "Merchant Center: Produktbilder werden Pflichtaufgabe",
    "anbieter": "Google",
@@ -69,160 +123,115 @@
    "text": "Ein neues Plugin macht aus Kundenrecherche Briefings, Mails, Anzeigen und Videos, verbunden mit Tools wie Canva und Shopify.",
    "warum": "Trifft genau deine tägliche Arbeit.",
    "typ": "Produkt"
-  },
-  {
-   "titel": "Google sperrt KI-Agenten aus Werbeplattformen aus",
-   "anbieter": "Google",
-   "datum": "2026-12-18",
-   "url": "https://the-decoder.de/google-verbietet-ab-januar-2027-den-zugriff-durch-ki-agenten-auf-seine-werbeplattformen/",
-   "text": "Ab Januar 2027 nur noch mit Erlaubnis oder über offizielle Schnittstellen. Ob Google Ads betroffen ist, ist nicht bestätigt.",
-   "warum": "Browser-Agenten in Werbekonten werden zum Risiko.",
-   "typ": "Regeln"
-  },
-  {
-   "titel": "GPT-Live-1.2: ChatGPT sieht live mit",
-   "anbieter": "OpenAI",
-   "datum": "2026-12-18",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2",
-   "text": "Kamera oder Bildschirm teilen und gleichzeitig reden. Video laut Berichten nur in bezahlten Tarifen, EU-Start nicht genannt.",
-   "warum": "Zeigen statt beschreiben, auch in der Werkstatt.",
-   "typ": "Modell"
-  },
-  {
-   "titel": "Gemini Helium ersetzt Gemini 4 Hydrogen",
-   "anbieter": "Google",
-   "datum": "2026-12-18",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-   "text": "1,50 Dollar je Million Eingabe-Tokens wie bisher, laut Google über 40 Prozent weniger Ausgabe-Tokens.",
-   "warum": "Günstig für viele kurze Texte, Fakten aber gut prüfen.",
-   "typ": "Modell"
-  },
-  {
-   "titel": "Wo Einkaufs-Agenten im Shop scheitern",
-   "anbieter": "Adobe",
-   "datum": "2026-12-17",
-   "url": "https://t3n.de/news/wenn-die-ki-einkauft-will-adobe-den-haendlern-zeigen-wo-sie-scheitert-1779120",
-   "text": "Laut Adobe lieferte etwa jede zehnte von Agenten besuchte Händlerseite einen Fehler, jede achte Suche auch.",
-   "warum": "Solche Fehler kosten Verkäufe, ohne dass es auffällt.",
-   "typ": "Handel"
-  },
-  {
-   "titel": "Muse Video 2: KI-Clips mit Ton für Anzeigen",
-   "anbieter": "Meta",
-   "datum": "2026-12-16",
-   "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
-   "text": "Clips bis 30 Sekunden mit Ton, dazu Muse Image 2 in Advantage+ Creative. Ob es sofort in der EU läuft, sagt Meta nicht.",
-   "warum": "Video-KI sitzt direkt in den Werbetools, die du nutzt.",
-   "typ": "Modell"
   }
  ],
  "kompass": {
-  "Agenten": 27,
-  "Modelle": 28,
-  "Regeln": 26,
-  "Business": 19,
-  "satz": "Modelle liegen knapp vorn, weil Google und OpenAI am selben Tag nachlegen. Gleichzeitig ziehen Plattformen die Zügel für KI-Agenten an.",
+  "Agenten": 29,
+  "Modelle": 24,
+  "Regeln": 23,
+  "Business": 24,
+  "satz": "Agenten liegen vorn, weil ChatGPT jetzt auch Windows-PCs bedient. Business holt auf, denn Google, Microsoft und LinkedIn bauen KI direkt in eure Arbeitswerkzeuge.",
   "achsen": {
-   "Agenten": "Laut Scale Labs schafft selbst das beste Modell nur rund 52 Prozent der Alltagsaufgaben.",
-   "Modelle": "Google bringt Gemini Helium, OpenAI GPT-Live-1.2 mit Live-Video.",
-   "Regeln": "Google lässt ab Januar nur noch zugelassene KI-Agenten auf seine Werbeplattformen.",
-   "Business": "OpenAI greift mit ChatGPT for Marketing klassische Marketing-Software an."
+   "Agenten": "OpenAI bringt die Computersteuerung Skydive auf Windows.",
+   "Modelle": "Meta veröffentlicht Muse Glimmer 1.5 für den eigenen Rechner.",
+   "Regeln": "Google sperrt nicht zugelassene KI-Agenten ab Januar von seinen Werbeplattformen aus.",
+   "Business": "LinkedIn und Google verändern Firmenseiten und Produkttitel."
   }
  },
  "neu": {
   "begriffe": [
    {
-    "begriff": "Upscaling",
-    "erklaerung": "Ein kleines Bild wird per KI größer gerechnet. Fehlende Details werden geschätzt, nicht zurückgeholt.",
-    "beispiel": "Das alte Klingel-Foto mit 300 Pixeln wird auf 600 vergrößert, aber die Gravur sieht danach anders aus."
+    "begriff": "Kurztitel",
+    "erklaerung": "Eine kurze Fassung des Produkttitels für Flächen mit wenig Platz wie YouTube oder Discover.",
+    "beispiel": "Aus dem langen E-Bike-Titel wird „Marke Modell Trekking, 625 Wh“. Die Akkugröße muss drinbleiben."
    },
    {
-    "begriff": "Autonomer Browser",
-    "erklaerung": "Ein Browser, in dem eine KI selbst klickt, tippt und Formulare ausfüllt.",
-    "beispiel": "Die KI öffnet euer Werbekonto und sammelt Klickzahlen ein. Genau das will Google auf seinen Werbeplattformen nur noch mit Erlaubnis."
+    "begriff": "Lokale KI",
+    "erklaerung": "KI, die auf dem eigenen Rechner läuft. Eingaben bleiben im Haus, dafür braucht es starke Technik.",
+    "beispiel": "Ein Mac im Büro sortiert Werkstattnotizen nach Motor, Bremse und Akku, ohne sie ins Internet zu schicken."
    },
    {
-    "begriff": "Marketing-Space",
-    "erklaerung": "Ein fester Bereich in ChatGPT, in dem Markenregeln, Vorlagen und frühere Kampagnen liegen.",
-    "beispiel": "Euer Tonfall, das Logo und zwei gute Newsletter liegen dort, neue Mails klingen dann nach euch."
+    "begriff": "Thought Leader Ad",
+    "erklaerung": "Eine LinkedIn-Anzeige, die den Beitrag einer Person bewirbt statt den einer Firmenseite.",
+    "beispiel": "Dein Post über die Frühjahrsinspektion läuft als Anzeige an Pendler in eurer Region."
    }
   ],
   "modelle": [
    {
-    "name": "GPT-Live-1.2",
-    "anbieter": "OpenAI",
-    "wofuer": "Live-Gespräche, bei denen die KI über Kamera oder Bildschirm mitschaut.",
+    "name": "Muse Glimmer 1.5",
+    "anbieter": "Meta",
+    "wofuer": "Texte und Bilder auf dem eigenen Rechner verarbeiten, ohne Cloud.",
     "quelle": {
-     "titel": "Einführung von GPT-Live-1.2 mit Vollduplex-Video",
-     "anbieter": "OpenAI",
-     "datum": "2026-12-18",
-     "url": "https://openai.com/index/introducing-gpt-live-1-2",
-     "text": "Vollduplex-Video in ChatGPT und der API."
+     "titel": "Meta's Muse Glimmer 1.5 runs locally",
+     "anbieter": "The Decoder",
+     "datum": "2026-12-19",
+     "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+     "text": "Offenes Modell mit 30 Milliarden Parametern für eine Grafikkarte mit 24 GB."
     }
    },
    {
-    "name": "Gemini Helium",
-    "anbieter": "Google",
-    "wofuer": "Viele schnelle Aufgaben wie kurze Texte, Sortieren und Zusammenfassen.",
+    "name": "GPT-6.3 Astra",
+    "anbieter": "OpenAI",
+    "wofuer": "Große Auswertungen und Präsentationen, jetzt auch direkt in Excel und PowerPoint.",
     "quelle": {
-     "titel": "Wir stellen Gemini Helium vor",
-     "anbieter": "Google",
-     "datum": "2026-12-18",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-     "text": "Schnelles Modell für hochvolumige Arbeit, parallele Subagenten und Alltagsaufgaben."
+     "titel": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot",
+     "anbieter": "Microsoft",
+     "datum": "2026-12-17",
+     "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-3-astra-in-microsoft-copilot/4583376",
+     "text": "Auswählbar in Word, Excel, PowerPoint, Copilot Cowork und Copilot Studio."
     }
    }
   ],
   "linkedin": [
    {
-    "titel": "500 Pixel entscheiden über Google Shopping",
-    "hook": "Ich rede ständig über KI im Shop. Mein wichtigstes To-do im Januar sind trotzdem zu kleine Produktbilder.",
-    "winkel": "These",
-    "quelle": {
-     "titel": "Merchant Center: Bildverbesserung ab 14. Januar",
-     "anbieter": "Dr. Web",
-     "datum": "2026-12-15",
-     "url": "https://www.drweb.de/merchant-center-bildverbesserung-14-januar/",
-     "text": "Automatische Bildverbesserung und Mindestgröße 500 × 500 Pixel."
-    },
-    "meinungen": [
-     "Ich finde strengere Bildregeln gut, weil am Ende der Kunde besser sieht, was er kauft.",
-     "Ich ersetze erst die zu kleinen Bilder und entscheide dann über Googles Automatik.",
-     "Ich will nicht, dass eine Plattform ungefragt an meinen Produktbildern arbeitet."
-    ]
-   },
-   {
-    "titel": "Wenn ChatGPT die Kampagne baut",
-    "hook": "ChatGPT schreibt jetzt Briefing, Newsletter und Anzeige in einem Rutsch. Was bleibt dann noch mein Job?",
-    "winkel": "Frage ans Netzwerk",
-    "quelle": {
-     "titel": "Market beyond your means",
-     "anbieter": "OpenAI",
-     "datum": "2026-12-18",
-     "url": "https://openai.com/index/market-beyond-your-means",
-     "text": "Marketing-Plugin für ChatGPT."
-    },
-    "meinungen": [
-     "Ich freue mich drauf, weil mehr Zeit für Ideen und Kunden bleibt.",
-     "Ich lasse die KI den ersten Entwurf machen und entscheide selbst, was rausgeht.",
-     "Ich glaube, ohne eigene Haltung klingen bald alle Newsletter gleich."
-    ]
-   },
-   {
-    "titel": "KI schaut in der Werkstatt mit",
-    "hook": "ChatGPT kann jetzt live durch die Handykamera zuschauen. Würde ich es an eine Fahrradbremse lassen?",
+    "titel": "Google kürzt meine Produkttitel",
+    "hook": "Google schreibt jetzt meine Produkttitel um. Da will ich mitreden.",
     "winkel": "Meinung",
     "quelle": {
-     "titel": "Einführung von GPT-Live-1.2",
-     "anbieter": "OpenAI",
-     "datum": "2026-12-18",
-     "url": "https://openai.com/index/introducing-gpt-live-1-2",
-     "text": "ChatGPT sieht, hört und spricht gleichzeitig."
+     "titel": "Automatische Kurztitel im Merchant Center",
+     "anbieter": "Search Engine Land",
+     "datum": "2026-12-15",
+     "url": "https://searchengineland.com/google-merchant-center-introduces-automated-short-product-titles-504411",
+     "text": "Google kürzt Titel für YouTube und Discover."
     },
     "meinungen": [
-     "Ich sehe darin eine starke Hilfe für Azubis und neue Kollegen.",
-     "Ich würde es intern testen, das letzte Wort hat der Meister.",
-     "Ich will bei sicherheitsrelevanten Teilen keine KI als Ratgeber."
+     "Ich finde kurze Titel gut, weil auf dem Handy niemand zwanzig Wörter liest.",
+     "Ich kürze die wichtigsten Produkte selbst und lasse die Automatik beim Rest mitlaufen.",
+     "Ich will nicht, dass eine Plattform entscheidet, was an unseren Rädern wichtig ist."
+    ]
+   },
+   {
+    "titel": "KI-Tools ohne Antrag kaufen",
+    "hook": "Alle dürfen KI-Tools kaufen, begründet wird später. Würde ich das bei uns erlauben?",
+    "winkel": "Frage ans Netzwerk",
+    "quelle": {
+     "titel": "KI-Einkauf ohne Antrag: Wie Finn auf Vertrauen setzt",
+     "anbieter": "t3n",
+     "datum": "2026-12-19",
+     "url": "https://t3n.de/news/ki-einfuehren-unternehmen-finn-strategie-1777587",
+     "text": "Bei Finn kaufen Mitarbeitende KI-Tools ohne vorherige Begründung."
+    },
+    "meinungen": [
+     "Ich glaube, Vertrauen bringt mehr gute Ideen als jedes Formular.",
+     "Ich würde es mit kleinem Budget und einer klaren Datenregel probieren.",
+     "Ich halte das für riskant, solange nicht jeder weiß, welche Daten tabu sind."
+    ]
+   },
+   {
+    "titel": "Menschen statt Logos",
+    "hook": "LinkedIn misst jetzt, was Chefs posten. Ich finde: Das Logo war nie der spannende Teil.",
+    "winkel": "These",
+    "quelle": {
+     "titel": "Neue Bezahlstufen für LinkedIn-Firmenseiten",
+     "anbieter": "PPC Land",
+     "datum": "2026-12-17",
+     "url": "https://ppc.land/linkedins-paid-page-tiers-rank-executives-posts-then-sell-ads-on-them/",
+     "text": "Plus und Pro werten Beiträge von Führungskräften aus."
+    },
+    "meinungen": [
+     "Ich sehe das positiv, weil Menschen aus dem Team endlich mehr zählen als das Logo.",
+     "Ich würde erst regelmäßig posten und dann schauen, ob sich ein Tarif lohnt.",
+     "Ich finde es schwierig, wenn Beiträge von Kollegen zur Kennzahl werden."
     ]
    }
   ]

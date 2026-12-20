@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-19T06:54:15.734Z",
+ "erstellt": "2026-12-20T06:57:28.000Z",
  "news": {
   "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09": {
    "titel": "Claude Managed Agents: Berechtigungsregeln für eigene Tools",
@@ -1472,6 +1472,202 @@
     }
    ],
    "erstellt": "2026-12-19T06:54:15.734Z"
+  },
+  "https://searchengineland.com/google-merchant-center-introduces-automated-short-product-titles-504411": {
+   "titel": "Merchant Center kürzt Produkttitel automatisch",
+   "kurz": "Google erzeugt kürzere Produkttitel für YouTube und Discover. Die Titel in der normalen Suche bleiben gleich.",
+   "worum": "Aus langen Titeln im Produktfeed macht Google automatisch kurze Fassungen. Sie erscheinen nur auf visuellen Flächen wie YouTube und Discover. Die Funktion lässt sich laut den Berichten jederzeit an- und ausschalten.",
+   "hintergrund": "Produkttitel sind oft lang, weil sie viele Suchwörter enthalten. Auf kleinen Kacheln werden sie abgeschnitten. Im Feed gibt es dafür schon länger das eigene Feld short_title. Ist es gefüllt, hat es laut Adriaan Dekker Vorrang.",
+   "wichtig": "Google nennt im Schnitt 5,5 Prozent mehr Klicks über alle Werbetreibenden. Search Engine Land warnt aber, dass Marke oder technische Daten verloren gehen können, und genau danach entscheiden Radkäufer.",
+   "fuerDich": [
+    "Für die 20 wichtigsten Räder eigene Kurztitel schreiben: Marke, Modell, ein Merkmal.",
+    "Im Merchant Center nachsehen, ob die Automatik aktiv ist.",
+    "Nach zwei Wochen Klicks auf YouTube und Discover vergleichen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Produktfeed",
+     "erklaerung": "Die Datei mit allen Artikeldaten, die euer Shop an Google schickt."
+    }
+   ],
+   "offen": "Ob die Funktion ab Werk an ist und in welchen Ländern sie läuft, nennen die Berichte nicht. Eine offizielle Google-Seite konnte ich nicht prüfen.",
+   "quellen": [
+    {
+     "titel": "Search Engine Land",
+     "url": "https://searchengineland.com/google-merchant-center-introduces-automated-short-product-titles-504411"
+    },
+    {
+     "titel": "Adriaan Dekker",
+     "url": "https://adriaan-dekker.nl/merchant-center-can-now-shorten-your-product-titles-automatically/"
+    }
+   ],
+   "erstellt": "2026-12-20T06:57:28.000Z"
+  },
+  "https://www.unite.ai/openai-brings-skydive-to-windows-with-temporary-free-access/": {
+   "titel": "Skydive für Windows: ChatGPT bedient den PC",
+   "kurz": "ChatGPT kann jetzt auch Windows-PCs per Sprache oder Text steuern. In Deutschland geht das laut Berichten nur mit ChatGPT Business.",
+   "worum": "Skydive sitzt in der ChatGPT-Desktop-App. Der Agent klickt, tippt und öffnet Programme, du siehst zu und kannst jederzeit stoppen. Vor dem Senden oder dauerhaften Löschen fragt er laut Unite.ai nach. Nötig ist laut ContextBolt Windows 10 Version 2004 oder neuer.",
+   "hintergrund": "Auf dem Mac startete Skydive am 14. Dezember. Für Plus und Pro gilt die Freigabe laut i10X nicht im Europäischen Wirtschaftsraum. ChatGPT Business ist die Ausnahme: im Premium-Platz enthalten, im Standard-Platz bis 2. Januar mit bis zu 60 Minuten pro Woche gratis.",
+   "wichtig": "Viele Händler arbeiten mit Programmen ohne moderne Schnittstelle. Eine KI, die den Bildschirm bedient, könnte dort Klickarbeit übernehmen. Sie sieht dabei aber alles, was offen ist.",
+   "fuerDich": [
+    "Prüfen, ob ihr ChatGPT Business habt. Nur dann lohnt der Test bis 2. Januar.",
+    "Mit einer harmlosen Aufgabe starten, etwa Bildgrößen in eine Tabelle schreiben.",
+    "Mikrofon nach dem Test ausschalten, sonst laufen die Minuten weiter."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Computer Use",
+     "erklaerung": "Eine KI bedient einen Computer mit Maus und Tastatur wie ein Mensch."
+    }
+   ],
+   "offen": "Wann Plus und Pro in Europa dazukommen, ist nicht bekannt. Zum Speicherort der Daten sagen die Berichte nichts. OpenAIs Hilfeseite konnte ich nicht selbst prüfen.",
+   "quellen": [
+    {
+     "titel": "Unite.ai",
+     "url": "https://www.unite.ai/openai-brings-skydive-to-windows-with-temporary-free-access/"
+    },
+    {
+     "titel": "i10X",
+     "url": "https://i10x.ai/news/openai-skydive-windows-holiday-promo-europe-business-access"
+    },
+    {
+     "titel": "ContextBolt",
+     "url": "https://contextbolt.com/blog/chatgpt-skydive-windows/"
+    }
+   ],
+   "erstellt": "2026-12-20T06:57:28.000Z"
+  },
+  "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-3-astra-in-microsoft-copilot/4583376": {
+   "titel": "GPT-6.3 Astra in Microsoft Copilot",
+   "kurz": "Microsoft baut OpenAIs stärkstes Modell in Word, Excel und PowerPoint ein. Bezahlt wird nach Verbrauch.",
+   "worum": "Berechtigte Nutzer wählen GPT-6.3 Astra seit 17. Dezember in Word, Excel, PowerPoint, Copilot Cowork und Copilot Studio. Im Copilot Chat kommt es zuerst über das Vorabprogramm Frontier. Über Work IQ nutzt das Modell Dateien, Besprechungen, Chats und Geschäftsdaten als Grundlage.",
+   "hintergrund": "OpenAI hat GPT-6.3 Astra am 11. Dezember vorgestellt. Microsoft bietet in Copilot Modelle mehrerer Anbieter an, aus denen Nutzer wählen können.",
+   "wichtig": "Die KI arbeitet direkt in der Tabelle, statt dass du Daten kopierst. Weil nach Verbrauch abgerechnet wird, kann eine große Auswertung spürbar kosten.",
+   "fuerDich": [
+    "Mit der IT klären, ob Astra bei euch freigeschaltet ist und welches Ausgabenlimit gilt.",
+    "Eine große Auswertung testen, etwa Verkäufe nach Marke über zwei Saisons.",
+    "Zugriffsrechte auf Firmendateien vorher aufräumen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Work IQ",
+     "erklaerung": "Microsofts Schicht, die Copilot Zugriff auf eure Dateien, Termine und Chats gibt."
+    }
+   ],
+   "offen": "Preise und eine Länderliste nennt Microsoft im Beitrag nicht. Die Verfügbarkeit kann je nach Region und Firma abweichen.",
+   "quellen": [
+    {
+     "titel": "Microsoft, 17.12.2026",
+     "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-3-astra-in-microsoft-copilot/4583376"
+    },
+    {
+     "titel": "Neowin",
+     "url": "https://www.neowin.net/news/gpt-63-astra-is-now-available-in-microsoft-copilot/"
+    }
+   ],
+   "erstellt": "2026-12-20T06:57:28.000Z"
+  },
+  "https://ppc.land/linkedins-paid-page-tiers-rank-executives-posts-then-sell-ads-on-them/": {
+   "titel": "LinkedIn: Neue Bezahlstufen für Firmenseiten",
+   "kurz": "LinkedIn ergänzt die bezahlte Firmenseite um Plus und Pro. Neu ist vor allem, dass Beiträge von Führungskräften ausgewertet werden.",
+   "worum": "Firmen können auf ihrer Seite einen Bereich „Meet the Leaders“ zeigen und sehen, wie Beiträge ihrer Führungskräfte laufen. Dazu kommen Einblicke in die Zielgruppe und ein Vergleich mit Wettbewerbern. Beiträge einzelner Personen lassen sich extra als Anzeige bewerben.",
+   "hintergrund": "Die Stufe Essentials gibt es schon. Sie kostet laut PPC Land 99,99 Euro im Monat oder 839,89 Euro im Jahr. Für Plus und Pro nennt LinkedIn keine festen Preise, der Start läuft schrittweise.",
+   "wichtig": "LinkedIn verdient daran, dass persönliche Beiträge wichtig sind. Das kannst du auch ohne Tarif nutzen: selbst posten und Kollegen ermutigen.",
+   "fuerDich": [
+    "Kein Abo nötig: erst vier Wochen lang regelmäßig persönlich posten.",
+    "Firmenseite für Stellen, Termine und geteilte Beiträge aus dem Team nutzen.",
+    "Falls ihr es später testet: vorher im Team klären, wessen Beiträge ausgewertet werden."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Thought Leader Ad",
+     "erklaerung": "Anzeige, die den Beitrag einer Person bewirbt statt den der Firmenseite."
+    }
+   ],
+   "offen": "Offen ist laut PPC Land, ob Führungskräfte der Auswertung zustimmen müssen. Preise vor dem Buchen direkt bei LinkedIn prüfen.",
+   "quellen": [
+    {
+     "titel": "PPC Land",
+     "url": "https://ppc.land/linkedins-paid-page-tiers-rank-executives-posts-then-sell-ads-on-them/"
+    },
+    {
+     "titel": "HeyMark",
+     "url": "https://heymark.ai/en/guides/linkedin-premium-company-page/"
+    }
+   ],
+   "erstellt": "2026-12-20T06:57:28.000Z"
+  },
+  "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/": {
+   "titel": "Muse Glimmer 1.5: KI für den eigenen Rechner",
+   "kurz": "Meta hat ein offenes Modell veröffentlicht, das auf einer guten Grafikkarte oder einem aktuellen Mac läuft.",
+   "worum": "Muse Glimmer 1.5 hat 30 Milliarden Parameter und versteht Text und Bilder. In der verkleinerten Fassung reichen 24 GB Grafikspeicher oder ein Mac mit M4- oder M5-Chip und 32 GB. Es ist vor allem für Programmieren und Agenten gedacht.",
+   "hintergrund": "Artificial Analysis gibt ihm 31 Punkte im Intelligence Index, der Vorgänger hatte 6, Qwen4-35B-A3B 24. Die Lizenz Apache 2.0 erlaubt auch den Einsatz in Firmen, dazu kommen eigene Nutzungsregeln von Meta.",
+   "wichtig": "Wer KI lokal betreibt, schickt keine Daten an einen Anbieter. Beim Faktenwissen bleibt das Modell aber schwach: Es erfindet weniger als früher, weil es rund die Hälfte der schwersten Wissensfragen ablehnt.",
+   "fuerDich": [
+    "Nur testen, wenn ein passender Rechner vorhanden ist, zum Beispiel über Ollama.",
+    "Gute Aufgabe: interne Notizen sortieren, mit allen Fakten in der Eingabe.",
+    "Nicht für Produktfakten oder Motorendaten als Wissensquelle nutzen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Parameter",
+     "erklaerung": "Die Stellschrauben eines Modells. Mehr davon heißt oft klüger, aber auch größer."
+    },
+    {
+     "begriff": "Lokale KI",
+     "erklaerung": "KI, die auf dem eigenen Gerät läuft statt im Rechenzentrum."
+    }
+   ],
+   "offen": "Wie gut es Deutsch kann, steht in keiner der geprüften Quellen. Viele Testwerte stammen von Meta selbst.",
+   "quellen": [
+    {
+     "titel": "The Decoder",
+     "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/"
+    },
+    {
+     "titel": "CASRAI",
+     "url": "https://casrai.org/news/meta-muse-glimmer-1-5-open-weights-30b-local-model-2026"
+    },
+    {
+     "titel": "Ollama",
+     "url": "https://ollama.com/library/muse-glimmer-1.5:30b"
+    }
+   ],
+   "erstellt": "2026-12-20T06:57:28.000Z"
+  },
+  "https://the-decoder.de/google-deepmind-sicherheitsforscher-tritt-zurueck-und-warnt-vor-ki-kontrollverlust/": {
+   "titel": "DeepMind-Forscher geht und warnt",
+   "kurz": "Neel Nanda leitete bei Google DeepMind die Forschung, die KI verständlich machen soll. Er wechselt zu METR und fordert mehr Vorsicht.",
+   "worum": "Nanda hat seinen Abschied am 18. Dezember bekannt gegeben. Er sagt, die Sicherheitsforschung komme beim Tempo der Entwicklung nicht mit. Bei METR will er prüfen, ob führende Modelle das tun, was sie sollen.",
+   "hintergrund": "Heute kann man bei vielen Modellen mitlesen, wie sie denken. Nanda schätzt laut The Decoder, dass dieser Schutz nur noch drei bis zwölf Monate hilft, weil neue Modelle mehr im Verborgenen verarbeiten. Er nennt das selbst eine Schätzung.",
+   "wichtig": "Die Warnung kommt von jemandem, der nah dran war. Für den Alltag heißt das: Die Begründung einer KI ist kein Beweis, dass sie richtig gearbeitet hat.",
+   "fuerDich": [
+    "KI-Agenten nur Rechte geben, die sie für eine Aufgabe brauchen.",
+    "Vor Mails, Preisen und Bestellungen immer eine Freigabe einbauen.",
+    "Ergebnisse stichprobenartig an echten Daten prüfen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Gedankenkette",
+     "erklaerung": "Die Zwischenschritte, die ein KI-Modell vor seiner Antwort aufschreibt."
+    },
+    {
+     "begriff": "METR",
+     "erklaerung": "Eine unabhängige Organisation, die KI-Modelle auf Risiken prüft."
+    }
+   ],
+   "offen": "Eine Stellungnahme von Google enthalten die geprüften Artikel nicht. Nanda fordert laut CASRAI mehr Vorsicht, aber keine Pause.",
+   "quellen": [
+    {
+     "titel": "The Decoder",
+     "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/"
+    },
+    {
+     "titel": "CASRAI",
+     "url": "https://casrai.org/news/neel-nanda-resigns-google-deepmind-urges-slower-ai-development-2026"
+    }
+   ],
+   "erstellt": "2026-12-20T06:57:28.000Z"
   }
  },
  "modelle": {
@@ -2007,6 +2203,44 @@
     }
    ],
    "erstellt": "2026-12-19T06:54:15.734Z"
+  },
+  "muse-glimmer-1.5": {
+   "name": "Muse Glimmer 1.5",
+   "anbieter": "Meta",
+   "kurz": "Offenes Modell vom 18.12.2026, das auf dem eigenen Rechner läuft.",
+   "was": "Glimmer 1.5 hat 30 Milliarden Parameter, versteht Text und Bilder und ist vor allem für Programmieren und Agenten gedacht. Je nach Speicher verarbeitet es 512.000 bis 1 Million Tokens auf einmal.",
+   "staerken": [
+    "Läuft lokal, Eingaben bleiben im Haus",
+    "31 Punkte im Intelligence Index, laut The Decoder Bestwert unter 50 Milliarden Parametern",
+    "Apache-2.0-Lizenz, kostenloser Download"
+   ],
+   "grenzen": [
+    "Schwaches Faktenwissen, lehnt viele Wissensfragen ab",
+    "Braucht 24 GB Grafikspeicher oder einen Mac mit 32 GB",
+    "Deutsch-Qualität in den geprüften Quellen nicht belegt"
+   ],
+   "wofuer": [
+    "Interne Notizen sortieren und zusammenfassen",
+    "Kleine Programme und Automationen bauen",
+    "Tests mit Daten, die nicht in die Cloud sollen"
+   ],
+   "zugang": "Download über Hugging Face oder Ollama (rund 19 GB). Eine eigene API bietet Meta laut CASRAI zum Start nicht an.",
+   "vergleich": "Qwen4-35B-A3B und Mistral Large 4 kommen laut CASRAI auf je 24 Punkte, Amazon Ergo auf 35. Große Cloud-Modelle sind deutlich stärker, vor allem bei Wissen.",
+   "quellen": [
+    {
+     "titel": "The Decoder",
+     "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/"
+    },
+    {
+     "titel": "CASRAI",
+     "url": "https://casrai.org/news/meta-muse-glimmer-1-5-open-weights-30b-local-model-2026"
+    },
+    {
+     "titel": "Ollama",
+     "url": "https://ollama.com/library/muse-glimmer-1.5:30b"
+    }
+   ],
+   "erstellt": "2026-12-20T06:57:28.000Z"
   }
  }
 }

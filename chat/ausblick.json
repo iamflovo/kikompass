@@ -1,12 +1,19 @@
 {
- "erstellt": "2026-12-19T06:54:15.734Z",
+ "erstellt": "2026-12-20T06:57:28.000Z",
  "termine": [
   {
-   "datum": "2027-01",
-   "titel": "Digitale Brieftasche „d-you“ soll starten",
-   "text": "Laut t3n soll die staatliche digitale Brieftasche „d-you“ Anfang Januar 2027 deutschlandweit starten. Experten warnen vor Risiken durch KI und Quantencomputer, ob der Termin hält, ist offen.",
-   "art": "Start",
-   "url": "https://t3n.de/news/d-you-gefahren-ki-quantencomputer-1778856"
+   "datum": "2026-12-23",
+   "titel": "GPT-5.6 verschwindet aus ChatGPT",
+   "text": "Laut Jean Hinz ist der 23. Dezember das Zieldatum: GPT-5.6 Sol fällt im Chat weg, Sol und Terra auch in Work und Codex. Wer alte Modelle fest eingestellt hat, wechselt jetzt.",
+   "art": "Frist",
+   "url": "https://jeanhinz.io/chatgpt/modelle/"
+  },
+  {
+   "datum": "2026-12-31",
+   "titel": "Aktionspreis für Copilot Business endet",
+   "text": "Microsoft 365 Copilot Business kostet laut Weber AI bis Jahresende 15,60 statt 18,20 Euro je Nutzer und Monat, netto im Jahresabo. Nur buchen, wenn ihr es wirklich nutzt.",
+   "art": "Frist",
+   "url": "https://www.weber-ai.com/blog/tools/copilot-kosten-lizenzen/"
   },
   {
    "datum": "2027-01",
@@ -16,11 +23,11 @@
    "url": "https://news.sulat.com/2026/12/18/google-ad-platform-ai-agents/"
   },
   {
-   "datum": "2027-01-06",
-   "titel": "CES 2027 in Las Vegas (6.–9.1.)",
-   "text": "Die Technikmesse CES läuft vom 6. bis 9. Januar 2027, KI und vernetzte Mobilität sind Schwerpunkte. Erfahrungsgemäß zeigen dort auch E-Bike- und Mobilitätsanbieter Neuheiten.",
-   "art": "Event",
-   "url": "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio"
+   "datum": "2027-01-02",
+   "titel": "Skydive: Gratis-Minuten enden",
+   "text": "In ChatGPT Business Standard sind laut i10X bis 2. Januar, 19 Uhr, bis zu 60 Minuten pro Woche frei. Danach braucht es einen Premium-Platz.",
+   "art": "Frist",
+   "url": "https://i10x.ai/news/openai-skydive-windows-holiday-promo-europe-business-access"
   },
   {
    "datum": "2027-01-14",
@@ -42,20 +49,6 @@
    "text": "Für bestehende Webseiten ab 15. Januar automatisch an, abschaltbar im Dashboard unter Agent Readiness. Texte, Bilder und Besucherdaten werden laut PPC Land nicht geteilt.",
    "art": "Frist",
    "url": "https://ppc.land/cloudflare-opts-every-site-into-ai-page-sharing-from-january-15/"
-  },
-  {
-   "datum": "2027-01-21",
-   "titel": "Meta: Graph API v21.0 wird abgeschaltet",
-   "text": "Meta entfernt Graph API v21.0 am 21. Januar 2027 und v22.0 am 20. Mai 2027. Das betrifft Anbindungen, die den Produktkatalog mit Meta synchronisieren.",
-   "art": "Frist",
-   "url": "https://ppc.land/metas-api-v27-may-add-catalog-products-to-new-ads-by-default/"
-  },
-  {
-   "datum": "2027-01-27",
-   "titel": "Savant E-Commerce Berlin",
-   "text": "Die Konferenz findet am 27.01.2027 in Berlin statt. Themen sind unter anderem Plattformgeschäft, KI, Customer Experience und Retail Media. Ein guter Einstieg für Impulse zu KI im Shop.",
-   "art": "Event",
-   "url": "https://www.doofinder.com/de/blog/e-commerce-messen-2027"
   },
   {
    "datum": "2027-01-31",
@@ -84,6 +77,13 @@
    "text": "Fahrradmesse auf dem Areal Böhler, der Freitag wird erstmals ein voller Messetag. Keine KI-Messe, aber gut für Neuheiten, Content und Gespräche mit Herstellern.",
    "art": "Event",
    "url": "https://pedelec-elektro-fahrrad.de/news/cyclingworld-europe-erweitert-messekonzept-fuer-2027/667199/"
+  },
+  {
+   "datum": "2027-03-18",
+   "titel": "OMKI Bielefeld",
+   "text": "Online-Marketing-Konferenz am 18. März in Bielefeld. Gut für Impulse zu Anzeigen, Suche und KI im Marketing.",
+   "art": "Event",
+   "url": "https://www.campixx.de/events/"
   }
  ]
 }

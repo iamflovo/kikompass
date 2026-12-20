@@ -525,7 +525,17 @@ const begriffe = [
    erklaerung:'Ein Browser, in dem eine KI selbst klickt, tippt und Formulare ausfüllt, so wie ein Mensch. Praktisch bei Seiten ohne Schnittstelle, aber fehleranfällig. Manche Anbieter verbieten es: Google verlangt laut Berichten ab Januar 2027 eine Erlaubnis auf seinen Werbeplattformen.',
    beispiel:'Eine KI soll jeden Montag die Klickzahlen aus dem Werbekonto sammeln und klickt sich dafür durch den Browser. Sicherer ist es, den Bericht über die offizielle Schnittstelle oder als Export zu holen und nur die Auswertung der KI zu überlassen.',
    prompt:'Wir sind ein Fahrradhändler und überlegen, diese Aufgabe von einem KI-Browser erledigen zu lassen: [Aufgabe, z. B. Zahlen aus einem Lieferantenportal holen]. Prüfe: 1) Gibt es meist einen besseren Weg über API oder Export? 2) Was müssen wir in den Nutzungsbedingungen nachsehen? 3) Welche Rechte sollte der Agent höchstens bekommen? 4) Wo muss ein Mensch freigeben? Kennzeichne Vermutungen.',
-   verwandt:['KI-Agent','API','MCP']}
+   verwandt:['KI-Agent','API','MCP']},
+  {name:'Lokale KI', alias:'Lokales Modell, On-Device-KI', bereich:'KI & Automatisierung',
+   erklaerung:'Eine KI, die auf dem eigenen Rechner läuft statt im Rechenzentrum eines Anbieters. Eingaben bleiben auf dem Gerät, und es fallen keine Kosten pro Anfrage an. Dafür brauchst du einen starken Rechner, und das Modell weiß und kann meist weniger als die großen Dienste.',
+   beispiel:'Auf einem Mac im Büro sortiert ein lokales Modell interne Werkstattnotizen nach Motor, Bremse und Akku. Die Notizen verlassen das Haus nicht. Für Fragen zu aktuellen Motoren taugt es weniger, dafür fehlt ihm das Wissen.',
+   prompt:'Ich arbeite bei einem Fahrradhändler und überlege, für diese Aufgabe eine lokale KI statt eines Online-Dienstes zu nutzen: [Aufgabe]. Unser Rechner: [Modell, Arbeitsspeicher, Grafikkarte]. Vergleiche beide Wege in einer Tabelle nach Datenschutz, Qualität, Kosten, Einrichtung und Wartung. Sag mir, ab wann sich lokal lohnt, und kennzeichne Annahmen.',
+   verwandt:['Open Weights','DSGVO','Token']},
+  {name:'Kurztitel', alias:'short_title, Short Title', bereich:'E-Commerce & Shop',
+   erklaerung:'Eine kurze Fassung des Produkttitels im Produktfeed, gedacht für Flächen mit wenig Platz wie YouTube oder Discover. Google kann sie laut Berichten automatisch erzeugen. Wer das Feld selbst füllt, bestimmt, was vorne steht.',
+   beispiel:'Aus „Marke Modell Trekking E-Bike Herren 28 Zoll 625 Wh schwarz matt 2026“ wird „Marke Modell Trekking, 625 Wh“. Eine Automatik könnte ausgerechnet die Akkugröße weglassen, also den Punkt, nach dem Kunden fragen.',
+   prompt:'Du pflegst den Produktfeed eines Fahrradhändlers. Schreibe zu jedem Produkttitel einen Kurztitel mit höchstens [Zeichenzahl] Zeichen. Reihenfolge: Marke, Modell, wichtigstes Merkmal. Erfinde nichts und lass keine Marke weg. Gib eine Tabelle mit Artikelnummer, alter Titel, Kurztitel und „weggelassen“ aus: [Liste einfügen].',
+   verwandt:['Produktfeed','Produktdaten / PIM','CTR']}
 ];
 
 // Mehr Möglichkeiten und zusätzliche Prompts für Begriffe, die im Betrieb besonders oft vorkommen.
