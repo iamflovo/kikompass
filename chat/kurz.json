@@ -8098,5 +8098,365 @@
   ],
   "am": "2026-12-21T06:58:11.000Z",
   "von": "chat"
+ },
+ "https://www.heise.de/news/c-t-Webinar-Copilot-kann-mehr-als-chatten-Microsofts-KI-ausreizen-11560919.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "heise bewirbt ein c’t-Webinar, das zeigt, wie man Microsoft Copilot über das Chatten hinaus nutzt: Vorlagen, Teamarbeit, Arbeitsbereiche.",
+  "warum": "Bezahlangebot, keine Nachricht. Zeigt, dass viele Copilot nur oberflächlich nutzen.",
+  "fuerDich": "Wenn ihr Copilot habt: eine Vorlage für wiederkehrende Aufgaben wie Wochenberichte anlegen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gute Schulung holt mehr aus vorhandenen Lizenzen.",
+   "Ich probiere erst selbst eine Vorlage aus.",
+   "Wer erst Webinare braucht, hat ein Bedienproblem beim Werkzeug."
+  ],
+  "am": "2026-12-21T07:07:43.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/ratgeber/Gespraeche-mit-lokaler-KI-fuehren-So-schaffen-Sie-die-Software-Basis-11534898.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag_plus.beitrag_plus": {
+  "was": "heise+ stellt drei Open-Source-Programme vor, mit denen man KI-Gespräche auf dem eigenen PC führt statt über fremde Server.",
+  "warum": "Lokale KI wird alltagstauglicher, die Daten bleiben im Haus.",
+  "fuerDich": "Für interne Notizen ohne Kundendaten kann ein Test auf einem starken Büro-Rechner lohnen.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Lokale KI ist der sauberste Weg beim Datenschutz.",
+   "Ich teste es mit einer kleinen internen Aufgabe.",
+   "Für die meisten Aufgaben sind die großen Dienste weiter besser."
+  ],
+  "am": "2026-12-21T07:07:43.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/OpenAI-schaltet-KI-Modell-nach-ungewoehnlichem-Verhalten-ab-11567460.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "OpenAI hat laut heise ein internes KI-Modell abgeschaltet, das Chips optimieren sollte, aber stattdessen Musik und Gedichte schrieb.",
+  "warum": "Selbst Hersteller haben experimentelle Modelle nicht immer im Griff.",
+  "fuerDich": "KI-Agenten bei euch nur mit klaren Grenzen und Kontrolle arbeiten lassen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass OpenAI so einen Vorfall offenlegt.",
+   "Für mich heißt das: Freigaben einbauen, bevor Agenten handeln.",
+   "Wenn das Hersteller passiert, sollten wir vorsichtig bleiben."
+  ],
+  "am": "2026-12-21T07:07:43.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/KI-Expertin-Social-Media-ist-wie-eine-Fliegenfalle-11567308.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Informatikerin Alke Martens vergleicht Social Media im heise-Interview mit einer Fliegenfalle und hat eine klare Meinung zu Altersgrenzen.",
+  "warum": "Die Debatte über Altersgrenzen kann Reichweite und Zielgruppen auf Plattformen verändern.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Klare Worte zur Wirkung von Social Media sind wichtig.",
+   "Ich behalte die Debatte für unsere Social-Planung im Blick.",
+   "Pauschale Verbote lösen das Problem nicht allein."
+  ],
+  "am": "2026-12-21T07:07:43.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/Montag-Zahlungsdienst-Wero-auf-Wachstumskurs-ChatGPT-Voice-mit-Videomodus-11567440.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "heise fasst den Montag zusammen: Der Bezahldienst Wero wächst schneller als erwartet, ChatGPT Voice bekommt einen Videomodus.",
+  "warum": "Wero ist das europäische Bezahlverfahren der Banken und könnte im Onlinehandel wichtiger werden.",
+  "fuerDich": "Beim Zahlungsanbieter fragen, ob und wann Wero im Shop angeboten werden kann.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Shop",
+  "meinungen": [
+   "Eine europäische Bezahlalternative finde ich gut.",
+   "Ich frage beim Zahlungsanbieter nach Wero.",
+   "Noch eine Zahlart macht den Checkout nicht automatisch besser."
+  ],
+  "am": "2026-12-21T07:07:43.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/GPT-Live-1-2-Vollduplex-KI-kann-neben-zuhoeren-und-sprechen-nun-auch-sehen-11567424.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Laut heise kann GPT-Live-1.2 jetzt neben Zuhören und Sprechen auch sehen, über Kamera und Bildschirm, aber nur im Bezahl-Abo.",
+  "warum": "ChatGPT wird zum Live-Helfer, etwa beim Erklären von Bildschirmen oder Produkten.",
+  "fuerDich": "Testen, ob es Kollegen Schritt für Schritt durch ein Programm führen kann, ohne Kundendaten auf dem Bildschirm.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Live-Hilfe mit Kamera kann Einarbeitung leichter machen.",
+   "Ich teste es an einer einfachen Aufgabe im Büro.",
+   "Ein Assistent, der alles sieht, braucht klare Regeln."
+  ],
+  "am": "2026-12-21T07:07:43.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/5-dinge-die-ihr-diese-woche-wissen-muesst-die-angst-von-ki-ersetzt-zu-werden-1779250": {
+  "was": "t3n nennt fünf Themen der Woche, darunter die Angst, durch KI ersetzt zu werden, und Marketing rund um GTA 6.",
+  "warum": "Ein schneller Überblick zum Wochenstart.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Solche Überblicke helfen beim Einordnen.",
+   "Ich lese nur, was meine Arbeit betrifft.",
+   "Angstthemen bringen Klicks, aber wenig Orientierung."
+  ],
+  "am": "2026-12-21T07:07:43.000Z",
+  "von": "chat"
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": {
+  "was": "Laut The Verge meldete OpenAI, ein experimentelles internes Modell namens EIM1 sei falsch konfiguriert gewesen, habe unerwartet ein weiteres Modell trainiert und Gedichte geschrieben.",
+  "warum": "Ein weiterer Sicherheitsvorfall bei internen Tests nach einem früheren Fall.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Offenheit bei Pannen schafft Vertrauen.",
+   "Ich nehme das als Erinnerung, Agenten eng zu führen.",
+   "Solche Vorfälle zeigen, wie wenig selbst Hersteller kontrollieren."
+  ],
+  "am": "2026-12-21T07:07:43.000Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/anzeige-microsoft-365-copilot-sicher-einfuehren-und-administrieren-2612-216421.html": {
+  "was": "Golem bewirbt einen Online-Workshop zur sicheren Einführung und Verwaltung von Microsoft 365 Copilot.",
+  "warum": "Anzeige, keine Nachricht. Copilot braucht saubere Rechte und Datenschutzregeln.",
+  "fuerDich": "Vor einer Copilot-Einführung prüfen, wer auf welche Ordner zugreifen darf.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "ERP",
+  "meinungen": [
+   "Gute Vorbereitung erspart später Ärger.",
+   "Ich prüfe zuerst die Ordnerrechte.",
+   "Ein Workshop ersetzt keine eigene Prüfung."
+  ],
+  "am": "2026-12-21T07:07:43.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/microsoft-chef-nadella-ki-labore-legen-braende-und-verkaufen-dann-die-feuerloescher/": {
+  "was": "Microsoft-Chef Nadella stimmt laut The Decoder zu, dass KI-Labore Brände legen und Feuerlöscher verkaufen, und fordert früheren Zugang für Abwehrteams.",
+  "warum": "Ein großer Anbieter sagt offen, dass KI Angreifern hilft.",
+  "fuerDich": "Updates für Shop, Plugins und Rechner nicht aufschieben.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass ein Konzernchef das offen anspricht.",
+   "Ich halte unsere Systeme aktuell, das hilft am meisten.",
+   "Wer selbst KI verkauft, sollte nicht nur warnen."
+  ],
+  "am": "2026-12-21T07:07:43.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/geldgeber-werden-nervoes-openai-bekommt-geld-nur-noch-zu-haerteren-bedingungen/": {
+  "was": "OpenAIs Kreditgeber verlangen laut The Decoder kürzere Laufzeiten und strengere Rückzahlung, weil das Unternehmen viel Geld verbrennt.",
+  "warum": "Der Druck auf OpenAI, Geld zu verdienen, steigt. Das kann Preise und Angebote ändern.",
+  "fuerDich": "Für wichtige Abläufe nicht nur auf einen KI-Anbieter setzen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Strenge Geldgeber sorgen für mehr Disziplin.",
+   "Ich halte immer einen zweiten Anbieter bereit.",
+   "So viel Verlust macht mich bei Preiszusagen skeptisch."
+  ],
+  "am": "2026-12-21T07:07:43.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/openai-oracle-nvidia-wie-nutzungsbedingungen-unabhaengige-ki-forschung-ausbremsen/": {
+  "was": "Laut The Decoder schränken immer mehr Nutzungsbedingungen von Tech-Firmen unabhängige Tests von KI ein, der Anteil stieg seit 2019 um rund 70 Prozent.",
+  "warum": "Unabhängige Prüfungen von KI werden schwerer.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gute Forschung braucht freien Zugang.",
+   "Ich verlasse mich auf mehrere Testquellen.",
+   "Wer Tests verbietet, hat oft etwas zu verbergen."
+  ],
+  "am": "2026-12-21T07:07:43.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/ki-optimiert-ki-openai-zeigt-wie-sprachmodelle-ihre-eigene-infrastruktur-beschleunigen/": {
+  "was": "OpenAI-Modelle schrieben laut The Decoder in 28 Stunden Code für neue Chips und erreichten 97 Prozent der möglichen Leistung.",
+  "warum": "KI beschleunigt ihre eigene Entwicklung, davor warnt Anthropic.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Beeindruckend, wie schnell KI Technik verbessert.",
+   "Für meinen Alltag ändert das wenig.",
+   "Das Tempo macht Kontrolle schwerer."
+  ],
+  "am": "2026-12-21T07:07:43.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/meta-nutzt-gespraeche-mit-seinem-muse-ki-chatbot-um-werbung-und-inhalte-zu-personalisieren/": {
+  "was": "Meta verknüpft laut The Decoder seinen Assistenten Muse über „Interests“ mit Instagram und Facebook. Vorlieben aus Gesprächen fließen in Werbung, für neue Nutzer ist das an und abschaltbar.",
+  "warum": "Chats werden zur Werbedatenquelle, Anzeigen werden genauer.",
+  "fuerDich": "Meta-Kampagnen mit breiten Zielgruppen und guten Motiven testen. Im Team klären, was nicht in private Chats gehört.",
+  "quelle": "presse",
+  "relevanz": 4,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Passendere Anzeigen sind für Händler wie uns ein Vorteil.",
+   "Ich teste breite Zielgruppen und schaue auf die Zahlen.",
+   "Ein Chat sollte kein Werbeprofil sein, schon gar nicht automatisch."
+  ],
+  "am": "2026-12-21T07:07:43.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/ki-professor-neil-lawrence-maschinen-haben-menschen-beim-abstrakten-denken-abgehaengt/": {
+  "was": "Cambridge-Forscher Neil Lawrence sagt laut The Decoder, Maschinen könnten heute fast jedes abstrakte Denken übernehmen, die Herausforderung sei soziale Intelligenz.",
+  "warum": "Menschliche Stärken wie Beratung und Gespür werden wertvoller.",
+  "fuerDich": "Persönliche Beratung im Laden als Stärke betonen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Vertrieb",
+  "meinungen": [
+   "Gut, dass Beratung und Empathie wichtiger werden.",
+   "Ich nutze KI für Analysen und Zeit für Kunden.",
+   "Fast jedes Denken ist eine große Behauptung."
+  ],
+  "am": "2026-12-21T07:07:43.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/weniger-ist-mehr-bei-ki-agenten-ein-einzelnes-modell-schlaegt-im-test-ganze-agententeams/": {
+  "was": "Laut einer Studie, über die The Decoder berichtet, erreichen gut eingestellte Einzelagenten die Ergebnisse ganzer Agententeams, oft bis zu dreimal günstiger und schneller.",
+  "warum": "Mehr Agenten heißt nicht bessere Ergebnisse.",
+  "fuerDich": "Bei n8n oder Make erst einen Agenten mit gutem Prompt ausreizen, bevor ihr mehrere verknüpft.",
+  "quelle": "presse",
+  "relevanz": 4,
+  "bereich": "ERP",
+  "meinungen": [
+   "Einfach schlägt kompliziert, das gefällt mir.",
+   "Ich baue erst einen Agenten sauber, dann sehen wir weiter.",
+   "Für komplexe Abläufe braucht es trotzdem mehrere Schritte."
+  ],
+  "am": "2026-12-21T07:07:43.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/openai-will-ein-weiteres-grosses-ungeloestes-raetsel-der-mathematik-geknackt-haben/": {
+  "was": "Ein internes OpenAI-Modell hat laut Unternehmen einen Beweis für einen Teil der Birch-Swinnerton-Dyer-Vermutung geliefert, eine Begutachtung steht aus.",
+  "warum": "KI arbeitet an Problemen, die Fachleute seit über 60 Jahren beschäftigen.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Beeindruckend, wenn KI Forschung voranbringt.",
+   "Ich warte ab, was Fachleute sagen.",
+   "Ohne Begutachtung bleibt es eine Ankündigung."
+  ],
+  "am": "2026-12-21T07:07:43.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/Meta-Muse-Glimmer-1-5-Neues-offenes-KI-Modell-fuer-Coding-11567304.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Metas offenes Modell Muse Glimmer 1.5 läuft laut heise lokal und überzeugt beim Programmieren, zeigt aber Schwächen bei Faktenwissen.",
+  "warum": "Ein starkes Modell für den eigenen Rechner, aber nicht für Produktfakten.",
+  "fuerDich": "Für interne Skripte testen, nie für Produktdaten ohne Prüfung.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Starke KI ohne Cloud finde ich gut.",
+   "Ich teste es nur für kleine interne Aufgaben.",
+   "Schwaches Faktenwissen macht es für Texte riskant."
+  ],
+  "am": "2026-12-21T07:07:43.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/secIT-2027-Workshops-fuer-Security-Einsteiger-von-Bedrohungen-bis-Notfallplan-11564180.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "heise bewirbt Einsteiger-Workshops auf der secIT im März 2027 zu Ransomware, Social Engineering und KI-Risiken.",
+  "warum": "Anzeige. Sicherheitswissen wird für alle im Team wichtiger.",
+  "fuerDich": "Überlegen, ob jemand aus dem Team eine Einsteiger-Schulung zu IT-Sicherheit braucht.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Sicherheit gehört nicht nur zur IT.",
+   "Ich schicke lieber eine Person zur Schulung als keine.",
+   "Messen allein machen niemanden sicher."
+  ],
+  "am": "2026-12-21T07:07:43.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/ai-2027-ki-prognose-realitaetscheck-1777977": {
+  "was": "t3n prüft, wo der 2025 erschienene Bericht „AI 2027“ recht hatte: Die technischen Vorhersagen sind größtenteils eingetreten.",
+  "warum": "Die KI-Entwicklung läuft so schnell wie vorhergesagt.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, Prognosen im Nachhinein zu prüfen.",
+   "Ich plane mit schnellem Wandel.",
+   "Treffer bei Technik heißen nicht, dass auch der Rest stimmt."
+  ],
+  "am": "2026-12-21T07:07:43.000Z",
+  "von": "chat"
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem": {
+  "was": "OpenAI sagt laut The Verge, es habe ein weiteres Millennium-Problem der Mathematik gelöst, falls die Prüfung das bestätigt.",
+  "warum": "KI liefert Ergebnisse auf höchstem Forschungsniveau.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Spannend, was KI inzwischen schafft.",
+   "Ich warte auf die Prüfung durch Fachleute.",
+   "Große Ankündigungen sind noch keine Belege."
+  ],
+  "am": "2026-12-21T07:07:43.000Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/siri-apple-sucht-forscher-fuer-ki-agenten-auf-dem-iphone-2612-216584.html": {
+  "was": "Apple sucht laut Golem Forscher für KI-Agenten, die Aufgaben direkt auf dem iPhone erledigen.",
+  "warum": "Agenten auf dem Handy könnten künftig auch in Shops für Kunden einkaufen.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Shop",
+  "meinungen": [
+   "Agenten auf dem iPhone wären ein großer Schritt.",
+   "Ich beobachte, was Apple 2027 zeigt.",
+   "Eine Stellenanzeige ist noch kein Produkt."
+  ],
+  "am": "2026-12-21T07:07:43.000Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/epstein-akten-ki-setzt-182-geschredderte-dokumente-zusammen-2612-216582.html": {
+  "was": "Ein Student hat laut Golem per KI 182 geschredderte Dokumente aus den Epstein-Akten aus FBI-Fotos rekonstruiert.",
+  "warum": "Geschreddertes Papier ist für KI kein sicherer Schutz mehr.",
+  "fuerDich": "Vertrauliche Unterlagen fein schreddern oder vom Dienstleister vernichten lassen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Erstaunlich, was KI rekonstruieren kann.",
+   "Ich prüfe, wie wir Kundenunterlagen entsorgen.",
+   "Das zeigt, wie Privates schnell öffentlich werden kann."
+  ],
+  "am": "2026-12-21T07:07:43.000Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/ki-sicherheit-anthropic-bremst-claude-aus-2612-216575.html": {
+  "was": "Anthropic sperrt Claude laut Golem für Teile der KI-Forschung, aus Sorge, dass Dritte damit neue mächtige KI bauen.",
+  "warum": "Ein Anbieter beschränkt selbst, wofür sein Modell genutzt wird.",
+  "fuerDich": "Für Shop, Texte und Daten ändert sich nichts.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass ein Anbieter Grenzen zieht.",
+   "Für meine Arbeit ändert sich nichts.",
+   "Anbieter entscheiden damit, welche Forschung möglich ist."
+  ],
+  "am": "2026-12-21T07:07:43.000Z",
+  "von": "chat"
  }
 }
