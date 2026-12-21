@@ -1,89 +1,89 @@
 {
- "erstellt": "2026-12-20T06:57:28.000Z",
+ "erstellt": "2026-12-21T06:58:11.000Z",
  "termine": [
   {
    "datum": "2026-12-23",
    "titel": "GPT-5.6 verschwindet aus ChatGPT",
-   "text": "Laut Jean Hinz ist der 23. Dezember das Zieldatum: GPT-5.6 Sol fällt im Chat weg, Sol und Terra auch in Work und Codex. Wer alte Modelle fest eingestellt hat, wechselt jetzt.",
+   "text": "GPT-5.6 Sol fällt laut Borncity aus Chat, Work und Codex, Terra aus Work und Codex. Feste Prompts vorher mit dem Nachfolger testen.",
    "art": "Frist",
-   "url": "https://jeanhinz.io/chatgpt/modelle/"
+   "url": "https://borncity.com/news/gpt-5-6-sol-und-terra-openai-schaltet-modelle-am-23-dezember-ab/"
   },
   {
    "datum": "2026-12-31",
    "titel": "Aktionspreis für Copilot Business endet",
-   "text": "Microsoft 365 Copilot Business kostet laut Weber AI bis Jahresende 15,60 statt 18,20 Euro je Nutzer und Monat, netto im Jahresabo. Nur buchen, wenn ihr es wirklich nutzt.",
+   "text": "Microsoft 365 Copilot Business kostet bis Jahresende 15,60 statt 18,20 Euro je Nutzer und Monat, im Jahresabo und im ersten Jahr. Nur buchen, wenn ihr es wirklich nutzt.",
    "art": "Frist",
-   "url": "https://www.weber-ai.com/blog/tools/copilot-kosten-lizenzen/"
+   "url": "https://www.microsoft.com/de-de/microsoft-365-copilot/pricing"
   },
   {
    "datum": "2027-01",
    "titel": "Google: KI-Agenten brauchen Erlaubnis für Werbeplattformen",
-   "text": "Unbefugte KI-Agenten und autonome Browser sind laut Berichten ab Januar gesperrt, ein genauer Tag fehlt. Agentur fragen, welche Tools auf eure Konten zugreifen.",
-   "art": "Frist",
+   "text": "Laut Berichten ab Januar, ein genauer Tag fehlt und Googles Hilfeseiten nennen es nicht. Agentur fragen, welche Tools auf eure Konten zugreifen.",
+   "art": "Gerücht",
    "url": "https://news.sulat.com/2026/12/18/google-ad-platform-ai-agents/"
   },
   {
    "datum": "2027-01-02",
    "titel": "Skydive: Gratis-Minuten enden",
-   "text": "In ChatGPT Business Standard sind laut i10X bis 2. Januar, 19 Uhr, bis zu 60 Minuten pro Woche frei. Danach braucht es einen Premium-Platz.",
+   "text": "Die Aktion endet laut OpenAI um 19 Uhr deutscher Zeit. Danach braucht es Pro oder einen Premium-Platz in ChatGPT Business.",
    "art": "Frist",
-   "url": "https://i10x.ai/news/openai-skydive-windows-holiday-promo-europe-business-access"
+   "url": "https://help.openai.com/de-de/articles/20001753-skydive-holiday-promo"
+  },
+  {
+   "datum": "2027-01-06",
+   "titel": "CES 2027 in Las Vegas (6.–9.1.)",
+   "text": "Schwerpunkte sind laut Veranstalter-Berichten agentische KI, Physical AI und vernetzte Mobilität. Gute Quelle für E-Bike-Technik und KI-Geräte.",
+   "art": "Event",
+   "url": "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio"
   },
   {
    "datum": "2027-01-14",
    "titel": "Merchant Center: automatische Bildverbesserung startet",
-   "text": "Google schaltet sie laut Dr. Web bei benachrichtigten Konten ein. Schalter unter Produkte > Automatisierungen prüfen.",
+   "text": "Google schaltet sie bei benachrichtigten Konten ein. Schalter unter Produkte > Automatisierungen prüfen und nach dem 14.1. noch einmal kontrollieren.",
    "art": "Start",
-   "url": "https://www.drweb.de/merchant-center-bildverbesserung-14-januar/"
+   "url": "https://www.relevantaudience.com/google-ads-en/merchant-center-automatic-image-improvements-january-2027/"
   },
   {
    "datum": "2027-01-14",
    "titel": "OpenAI schaltet GPT-4o und GPT-4.1 in der API ab",
-   "text": "Laut Tray.ai auch die Mini-Versionen. Eigene Automationen, zum Beispiel in Make oder n8n, vorher auf alte Modellnamen prüfen.",
+   "text": "Auch die Mini-Versionen. Shop-Plugins, Feed-Tools und Automationen in Make oder n8n vorher auf alte Modellnamen prüfen.",
    "art": "Frist",
-   "url": "https://tray.ai/blog/ai-model-retirements-2027/"
+   "url": "https://mixed-news.com/en/openai-gpt-4o-gpt-4-1-shutdown-january-14-2027-92-days-notice"
   },
   {
    "datum": "2027-01-15",
    "titel": "Cloudflare teilt Seitendaten mit KI-Diensten",
-   "text": "Für bestehende Webseiten ab 15. Januar automatisch an, abschaltbar im Dashboard unter Agent Readiness. Texte, Bilder und Besucherdaten werden laut PPC Land nicht geteilt.",
+   "text": "Für bestehende Seiten automatisch an, pro Domain abschaltbar. Bewusst entscheiden, ob ihr mehr KI-Sichtbarkeit wollt.",
    "art": "Frist",
    "url": "https://ppc.land/cloudflare-opts-every-site-into-ai-page-sharing-from-january-15/"
   },
   {
    "datum": "2027-01-31",
    "titel": "Merchant Center: Bilder mindestens 500 × 500 Pixel",
-   "text": "Kleinere Produktbilder lehnt Google laut Händlerbund ab. Empfohlen sind 1.500 × 1.500 Pixel. Feed jetzt nach Bildgröße prüfen.",
+   "text": "Kleinere Produktbilder lehnt Google ab, empfohlen sind 1.500 × 1.500. Mit dem Bilder-Check in KIRA jetzt prüfen.",
    "art": "Frist",
-   "url": "https://ohn.haendlerbund.de/ki-tech/unternehmen/google-verschaerft-bildregeln-produktbilder-ab-2027-abgelehnt"
+   "url": "https://ppc.land/google-blocks-product-images-under-500-x-500-pixels-from-31-january-2027/"
   },
   {
    "datum": "2027-02-01",
-   "titel": "Google Workspace: KI-Tools müssen umgestellt sein",
-   "text": "Ab 1. Februar dürfen KI-Werkzeuge laut Android Authority nur noch über Googles MCP-Server oder Kommandozeile auf Gmail und Drive zugreifen. Vorher Automationen prüfen.",
+   "titel": "Google Workspace: neue Regeln für KI-Agenten",
+   "text": "KI-Werkzeuge dürfen nur noch über Googles MCP-Server oder die Kommandozeile auf Gmail und Drive. Vor Mails braucht es eine Freigabe. Automationen vorher prüfen.",
    "art": "Frist",
-   "url": "https://www.androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088/"
+   "url": "https://thenextweb.com/news/google-workspace-ai-agents-mcp-servers-rules"
   },
   {
    "datum": "2027-02-17",
    "titel": "E-Commerce Berlin Expo (17.–18.02.)",
-   "text": "Kompakte E-Commerce-Messe mit starkem Tech-Anbieter-Fokus, Eintritt frei. Ein Tag reicht für einen Marktüberblick zu KI-Tools für Shop, Marketing und Service. Die Messe läuft am 17. und 18. Februar.",
+   "text": "E-Commerce-Messe in Berlin mit Schwerpunkten wie KI im Shop und Agentic Commerce. Ein Tag reicht für einen Marktüberblick.",
    "art": "Event",
-   "url": "https://www.etailment.de/termine"
+   "url": "https://www.visitberlin.de/de/event/e-commerce-berlin-expo-2027"
   },
   {
    "datum": "2027-03-12",
    "titel": "Cyclingworld Europe Düsseldorf (12.–14.3.)",
-   "text": "Fahrradmesse auf dem Areal Böhler, der Freitag wird erstmals ein voller Messetag. Keine KI-Messe, aber gut für Neuheiten, Content und Gespräche mit Herstellern.",
+   "text": "Fahrradmesse auf dem Areal Böhler, der Freitag ist erstmals ein voller Messetag. Gut für Neuheiten, Content und Gespräche mit Herstellern.",
    "art": "Event",
    "url": "https://pedelec-elektro-fahrrad.de/news/cyclingworld-europe-erweitert-messekonzept-fuer-2027/667199/"
-  },
-  {
-   "datum": "2027-03-18",
-   "titel": "OMKI Bielefeld",
-   "text": "Online-Marketing-Konferenz am 18. März in Bielefeld. Gut für Impulse zu Anzeigen, Suche und KI im Marketing.",
-   "art": "Event",
-   "url": "https://www.campixx.de/events/"
   }
  ]
 }

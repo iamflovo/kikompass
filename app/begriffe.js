@@ -535,7 +535,17 @@ const begriffe = [
    erklaerung:'Eine kurze Fassung des Produkttitels im Produktfeed, gedacht für Flächen mit wenig Platz wie YouTube oder Discover. Google kann sie laut Berichten automatisch erzeugen. Wer das Feld selbst füllt, bestimmt, was vorne steht.',
    beispiel:'Aus „Marke Modell Trekking E-Bike Herren 28 Zoll 625 Wh schwarz matt 2026“ wird „Marke Modell Trekking, 625 Wh“. Eine Automatik könnte ausgerechnet die Akkugröße weglassen, also den Punkt, nach dem Kunden fragen.',
    prompt:'Du pflegst den Produktfeed eines Fahrradhändlers. Schreibe zu jedem Produkttitel einen Kurztitel mit höchstens [Zeichenzahl] Zeichen. Reihenfolge: Marke, Modell, wichtigstes Merkmal. Erfinde nichts und lass keine Marke weg. Gib eine Tabelle mit Artikelnummer, alter Titel, Kurztitel und „weggelassen“ aus: [Liste einfügen].',
-   verwandt:['Produktfeed','Produktdaten / PIM','CTR']}
+   verwandt:['Produktfeed','Produktdaten / PIM','CTR']},
+  {name:'Bot-Schutz', alias:'Bot-Erkennung, Captcha', bereich:'E-Commerce & Shop',
+   erklaerung:'Technik, die automatische Zugriffe auf einen Shop erkennt und bremst, etwa mit Prüfaufgaben oder durch Auswertung des Klickverhaltens. KI-Agenten, die mit dem Login eines echten Kunden arbeiten, rutschen laut Berichten oft durch.',
+   beispiel:'Euer Shop sperrt, wenn jemand in Sekunden zehn E-Bikes in den Warenkorb legt. Der Agent eines Stammkunden, der in Ruhe ein Ersatzteil bestellt, sieht dagegen aus wie ein Mensch und kommt durch. Das ist erwünscht, solange es wirklich der Kunde ist.',
+   prompt:'Ich betreue den Onlineshop eines Fahrradhändlers mit [Shopsystem]. Erkläre mir verständlich, welche Arten von Bot-Schutz es gibt und wie sie mit KI-Einkaufsagenten umgehen. Gib mir eine Liste mit Warnzeichen für Betrug in Bestellungen und Vorschläge, wie wir echte Kunden mit Agenten nicht aussperren. Kennzeichne, was wir mit unserem Dienstleister klären müssen.',
+   verwandt:['KI-Agent','Agentic Commerce','Warenkorbabbruch']},
+  {name:'Interessen-Targeting', alias:'Interessenbasierte Werbung', bereich:'Kunde & Marketing',
+   erklaerung:'Anzeigen werden Menschen gezeigt, deren Verhalten auf ein bestimmtes Interesse hindeutet. Meta nutzt dafür laut Berichten künftig auch Chats mit seinem KI-Assistenten Muse. Für Werbetreibende wird die Auswahl genauer, aber weniger durchschaubar.',
+   beispiel:'Jemand fragt Muse nach Radtouren am Bodensee und sieht danach eure Anzeige für Trekking-E-Bikes. Ihr habt nur „Radfahren“ als breites Interesse angegeben, den Rest erledigt Metas KI.',
+   prompt:'Ich plane Meta-Anzeigen für einen Fahrrad- und E-Bike-Händler. Produkt: [Produkt]. Region: [Umkreis]. Schlage mir drei breite Interessen-Zielgruppen und je ein passendes Motiv mit Text vor. Erkläre, woran ich nach zwei Wochen erkenne, welche funktioniert, und welche Angaben ich aus Datenschutzgründen nicht nutzen sollte.',
+   verwandt:['Zielgruppe','Retargeting','Kampagne']}
 ];
 
 // Mehr Möglichkeiten und zusätzliche Prompts für Begriffe, die im Betrieb besonders oft vorkommen.

@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-20T06:57:28.000Z",
+ "erstellt": "2026-12-21T06:58:11.000Z",
  "news": {
   "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09": {
    "titel": "Claude Managed Agents: Berechtigungsregeln für eigene Tools",
@@ -1668,6 +1668,110 @@
     }
    ],
    "erstellt": "2026-12-20T06:57:28.000Z"
+  },
+  "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/": {
+   "titel": "Muse-Chats steuern Werbung",
+   "kurz": "Meta wertet laut The Decoder aus, worüber Menschen mit dem Assistenten Muse sprechen, und nutzt diese Interessen für Anzeigen auf Instagram und Facebook.",
+   "worum": "Die Funktion heißt laut Berichten „Interests“. Aus Chats mit Muse entstehen Zusammenfassungen von Interessen, die in die Anzeigenauswahl auf Instagram und Facebook einfließen. Für neue Muse-Nutzer ist das laut The Decoder voreingestellt, man kann es abschalten.",
+   "hintergrund": "Meta hatte schon im Oktober 2025 angekündigt, Chats mit seinem KI-Assistenten für Werbung zu nutzen. Damals galt das laut Euronews nicht in der EU, in Großbritannien und Südkorea. Ob die neue Funktion in Deutschland läuft, nennen die Berichte nicht.",
+   "wichtig": "Für Werbetreibende wird die Zielgruppe genauer: Wer mit Muse über eine Radtour oder ein neues E-Bike spricht, kann passende Anzeigen sehen. Gleichzeitig wird ein privater Chat zur Werbedatenquelle, das kann Vertrauen kosten.",
+   "fuerDich": [
+    "In Meta-Kampagnen auf breite Interessen und gute Motive setzen, die Auswahl übernimmt zunehmend Metas KI.",
+    "Im Team klären, dass dienstliche Infos nicht in private Muse-Chats gehören.",
+    "Beobachten, ob Meta die Funktion für die EU ankündigt."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Interessen-Targeting",
+     "erklaerung": "Anzeigen werden Menschen gezeigt, deren Verhalten auf ein bestimmtes Interesse hindeutet."
+    },
+    {
+     "begriff": "Opt-out",
+     "erklaerung": "Eine Funktion ist automatisch an und man muss sie selbst ausschalten."
+    }
+   ],
+   "offen": "Die Originalseite von The Decoder ließ sich hier nicht öffnen. Angaben aus Zusammenfassungen des Artikels, Verfügbarkeit in der EU unbekannt.",
+   "quellen": [
+    {
+     "titel": "The Decoder",
+     "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/"
+    },
+    {
+     "titel": "Captain Compliance",
+     "url": "https://captaincompliance.com/news/meta-is-selling-muse-on-an-opt-out-the-default-still-trains-the-model/"
+    },
+    {
+     "titel": "Euronews (Oktober 2025)",
+     "url": "https://www.euronews.com/2025/10/02/meta-to-use-your-ai-chats-to-give-you-targeted-ads-will-it-come-to-europe-and-can-you-opt-"
+    }
+   ],
+   "erstellt": "2026-12-21T06:58:11.000Z"
+  },
+  "https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus": {
+   "titel": "Nächstes Opus blockt KI-Trainingsforschung",
+   "kurz": "Anthropic lässt sein nächstes Spitzenmodell laut Berichten nicht mehr bei der Forschung an neuen Sprachmodellen helfen.",
+   "worum": "Laut TNW hat Sam McCandlish von Anthropic am Freitag angekündigt, dass das nächste Opus Anfragen zum Training großer Sprachmodelle ablehnt: Daten, Tokenizer, Architekturen, Optimierer und Skalierung. Solche Anfragen beantwortet dann Claude Opus 5.5. Andere Arbeit mit maschinellem Lernen bleibt erlaubt, der Filter kann laut Anthropic aber danebenliegen.",
+   "hintergrund": "Anthropic will verhindern, dass KI die Entwicklung noch stärkerer KI unkontrolliert beschleunigt. Nvidia kritisierte die Sperre laut TNW öffentlich, Elon Musk stimmte zu. Gizmodo schreibt, auch legitime Forschung werde blockiert.",
+   "wichtig": "Zum ersten Mal schränkt ein großer Anbieter ein ganzes Fachgebiet für sein Modell ein. Das zeigt, dass Anbieter Regeln selbst setzen, nicht nur Gesetze.",
+   "fuerDich": [
+    "Für Shop, Texte und Daten ändert sich nichts.",
+    "Bei wichtigen Abläufen immer ein zweites Modell als Ausweichlösung kennen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Pretraining",
+     "erklaerung": "Das erste, teure Training eines Sprachmodells mit riesigen Textmengen."
+    }
+   ],
+   "offen": "Wann das nächste Opus erscheint, ist nicht bekannt. Den Originalbeitrag von Anthropic konnte ich nicht öffnen.",
+   "quellen": [
+    {
+     "titel": "The Next Web",
+     "url": "https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus"
+    },
+    {
+     "titel": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+    },
+    {
+     "titel": "Gizmodo",
+     "url": "https://gizmodo.com/some-legitimate-research-will-be-blocked-anthropic-adds-unpopular-new-safegaurd-2000854556"
+    }
+   ],
+   "erstellt": "2026-12-21T06:58:11.000Z"
+  },
+  "https://thenextweb.com/news/anthropic-2-trillion-market-cap-nasdaq-100-daniela-amodei-richest-self-made-woman": {
+   "titel": "Anthropic im Nasdaq-100",
+   "kurz": "Der Claude-Anbieter ist an der Börse über 2 Billionen Dollar wert und gehört ab 21. Dezember zum Nasdaq-100.",
+   "worum": "Laut TNW stieg die Aktie am Freitag um 12,8 Prozent auf 155,07 Dollar, der Börsenwert lag damit erstmals über 2 Billionen Dollar. Am Montag, 21. Dezember, wird Anthropic in den Nasdaq-100 aufgenommen.",
+   "hintergrund": "Anthropic ist erst seit wenigen Wochen an der Börse. Durch die Aufnahme in den Index kaufen Fonds, die den Nasdaq-100 abbilden, die Aktie automatisch.",
+   "wichtig": "Die großen KI-Anbieter sind jetzt Schwergewichte wie Apple oder Microsoft. Das spricht für Stabilität, erhöht aber den Druck, Geld zu verdienen.",
+   "fuerDich": [
+    "Für die Toolwahl zählt weiter, was im Alltag funktioniert.",
+    "Preisänderungen bei Claude und ChatGPT 2027 im Blick behalten."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Nasdaq-100",
+     "erklaerung": "Ein Börsenindex mit den 100 größten Firmen an der US-Börse Nasdaq außerhalb der Finanzbranche."
+    }
+   ],
+   "offen": "Der Originalartikel ließ sich hier nicht öffnen, Zahlen aus Zusammenfassungen.",
+   "quellen": [
+    {
+     "titel": "The Next Web",
+     "url": "https://thenextweb.com/news/anthropic-2-trillion-market-cap-nasdaq-100-daniela-amodei-richest-self-made-woman"
+    },
+    {
+     "titel": "Stock Analysis",
+     "url": "https://stockanalysis.com/news/anthropic-closes-above-2-trillion-market-cap/"
+    },
+    {
+     "titel": "Business Today Malaysia",
+     "url": "https://www.businesstoday.com.my/2026/12/12/anthropic-to-join-tech-heavyweights-nasdaq-100-index-on-dec-21/"
+    }
+   ],
+   "erstellt": "2026-12-21T06:58:11.000Z"
   }
  },
  "modelle": {

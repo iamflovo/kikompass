@@ -1014,7 +1014,8 @@ function renderRangliste() {
   for (const k of r.kategorien) { const c = element('button',k.titel,'chip'+(k.id===rangKat ? ' on' : '')); c.type = 'button'; c.setAttribute('aria-pressed',String(k.id===rangKat)); c.addEventListener('click',()=>{ rangKat = k.id; renderRangliste(); }); chips.append(c); }
   const kat = r.kategorien.find(k=>k.id===rangKat);
   const liste = element('ol',null,'rang-liste');
-  for (const p of kat.plaetze) {
+  for (const [i,platz] of kat.plaetze.entries()) {
+    const p = {...platz, rang:Number(platz.rang) || i + 1};
     const li = element('li',null,'rang-platz'+(p.rang===1 ? ' erster' : ''));
     const bew = p.vorher==null ? element('span','neu','rang-bew neu') : p.vorher > p.rang ? element('span','▲'+(p.vorher-p.rang),'rang-bew k-up') : p.vorher < p.rang ? element('span','▼'+(p.rang-p.vorher),'rang-bew k-down') : element('span','–','rang-bew');
     const kopf = element('div',null,'rang-kopf'); kopf.append(element('span',String(p.rang),'rang-nr'),element('b',p.name),element('span',p.anbieter,'mn-anb'),bew);

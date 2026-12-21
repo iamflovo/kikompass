@@ -1,6 +1,84 @@
 {
- "erstellt": "2026-12-20T06:57:28.000Z",
+ "erstellt": "2026-12-21T06:58:11.000Z",
  "dossiers": [
+  {
+   "id": "werbung-ki-chats",
+   "icon": "📣",
+   "titel": "Werbung mit KI: Meta, Google und OpenAI bauen um",
+   "stand": "Meta nutzt laut The Decoder Interessen aus Muse-Chats für Anzeigen auf Instagram und Facebook und baut Muse Video 2 und Muse Image 2 in seine Werbetools ein. OpenAI startet ChatGPT for Marketing, Google lässt laut Berichten ab Januar nur noch zugelassene KI-Agenten auf seine Werbeplattformen.",
+   "ausblick": "Meine Einschätzung: Zielgruppen und Motive baut 2027 immer öfter die KI der Plattform. Für Händler zählen dann gute Produktfotos, echte Gesichter und klare Angebote.",
+   "zeitstrahl": [
+    {
+     "datum": "2026-12-20",
+     "titel": "Muse-Chats steuern Anzeigen",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/"
+    },
+    {
+     "datum": "2026-12-18",
+     "titel": "Google lässt KI-Agenten nur mit Erlaubnis auf Werbeplattformen",
+     "anbieter": "Sulat",
+     "url": "https://news.sulat.com/2026/12/18/google-ad-platform-ai-agents/"
+    },
+    {
+     "datum": "2026-12-18",
+     "titel": "ChatGPT for Marketing",
+     "anbieter": "OpenAI",
+     "url": "https://openai.com/index/market-beyond-your-means"
+    },
+    {
+     "datum": "2026-12-16",
+     "titel": "Muse Video 2 und Muse Image 2 in Metas Werbetools",
+     "anbieter": "Meta",
+     "url": "https://the-decoder.de/muse-video-2-und-muse-image-2-meta-bringt-neue-ki-modelle-fuer-bild-und-video-mit-ton/"
+    }
+   ]
+  },
+  {
+   "id": "ki-einkauf-produktdaten",
+   "icon": "🛒",
+   "titel": "Einkaufs-Agenten und Produktdaten: Was Shops jetzt leisten müssen",
+   "stand": "Google greift stärker in Produktdaten ein: Kurztitel für YouTube und Discover entstehen automatisch, ab 14. Januar folgt bei benachrichtigten Konten die Bildverbesserung, ab 31. Januar gelten 500 × 500 Pixel. Gleichzeitig kaufen Agenten mit: Skydive kommt laut Digital Trends an Bot-Prüfungen von Händlern vorbei, und das Kartellamt warnt vor Agenten, die eigene Produkte bevorzugen.",
+   "ausblick": "Meine Einschätzung: 2027 entscheiden saubere Produktdaten darüber, ob Google und Agenten eure Räder finden. Shops werden lernen müssen, gute Agenten von Betrügern zu unterscheiden.",
+   "zeitstrahl": [
+    {
+     "datum": "2026-12-20",
+     "titel": "Skydive kommt an Bot-Prüfungen von Händlern vorbei",
+     "anbieter": "Digital Trends",
+     "url": "https://www.digitaltrends.com/computing/chatgpt-skydive-is-watching-your-whole-screen-live-leaving-zero-room-for-private-tabs/"
+    },
+    {
+     "datum": "2026-12-17",
+     "titel": "Kartellamt warnt vor Einkaufs-Agenten mit Eigeninteresse",
+     "anbieter": "Retail-News",
+     "url": "https://retail-news.de/bundeskartellamt-ki-agenten-wettbewerbsrisiken/"
+    },
+    {
+     "datum": "2026-12-17",
+     "titel": "Adobe will Händlern zeigen, wo KI beim Einkaufen scheitert",
+     "anbieter": "t3n",
+     "url": "https://t3n.de/news/wenn-die-ki-einkauft-will-adobe-den-haendlern-zeigen-wo-sie-scheitert-1779120"
+    },
+    {
+     "datum": "2026-12-16",
+     "titel": "Cloudflare teilt ab 15. Januar Seitendaten mit KI-Diensten",
+     "anbieter": "PPC Land",
+     "url": "https://ppc.land/cloudflare-opts-every-site-into-ai-page-sharing-from-january-15/"
+    },
+    {
+     "datum": "2026-12-15",
+     "titel": "Merchant Center: automatische Bildverbesserung und Mindestgröße",
+     "anbieter": "Dr. Web",
+     "url": "https://www.drweb.de/merchant-center-bildverbesserung-14-januar/"
+    },
+    {
+     "datum": "2026-12-15",
+     "titel": "Merchant Center kürzt Produkttitel automatisch",
+     "anbieter": "Search Engine Land",
+     "url": "https://searchengineland.com/google-merchant-center-introduces-automated-short-product-titles-504411"
+    }
+   ]
+  },
   {
    "id": "firmen-agenten-offen",
    "icon": "🧩",
@@ -83,41 +161,47 @@
    ]
   },
   {
-   "id": "ki-einkauf-produktdaten",
-   "icon": "🛒",
-   "titel": "Einkaufs-Agenten und Produktdaten: Was Shops jetzt leisten müssen",
-   "stand": "Google greift stärker in Produktdaten ein: Kurztitel für YouTube und Discover entstehen automatisch, ab 14. Januar folgt bei benachrichtigten Konten die Bildverbesserung, ab 31. Januar gelten mindestens 500 × 500 Pixel. Laut Adobe scheiterten Einkaufs-Agenten am Cyber Monday auf etwa jeder zehnten Händlerseite.",
-   "ausblick": "Einschätzung: Wer Titel, Bilder und Daten selbst sauber pflegt, behält die Kontrolle. Wer Lücken lässt, bekommt sie von Google gefüllt.",
+   "id": "ki-kontrolle",
+   "icon": "🧭",
+   "titel": "Wer kontrolliert die KI? Forscher schlagen Alarm",
+   "stand": "Neel Nanda verlässt Google DeepMind und warnt vor Kontrollverlust. Anthropic sperrt sein nächstes Opus laut TNW für Forschung am Training neuer Sprachmodelle, Nvidia und Musk kritisieren das. Eine OpenAI-Studie zeigt, dass Forscher oft nicht wissen, was ihre Codex-Agenten entschieden haben.",
+   "ausblick": "Meine Einschätzung: Anbieter setzen 2027 mehr eigene Grenzen, und Streit darüber, wer sie bestimmt, wird lauter.",
    "zeitstrahl": [
     {
-     "datum": "2026-12-17",
-     "titel": "Kartellamt warnt vor Einkaufs-Agenten mit Eigeninteresse",
-     "anbieter": "Retail-News",
-     "url": "https://retail-news.de/bundeskartellamt-ki-agenten-wettbewerbsrisiken/"
+     "datum": "2026-12-19",
+     "titel": "Nächstes Opus blockt Forschung am KI-Training",
+     "anbieter": "The Next Web",
+     "url": "https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus"
     },
     {
-     "datum": "2026-12-17",
-     "titel": "Adobe will Händlern zeigen, wo KI beim Einkaufen scheitert",
+     "datum": "2026-12-19",
+     "titel": "GPT-6.3 Astra nutzt Schlupfloch in Wirtschaftssimulation",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/500-dollar-startkapital-eine-oktillion-ergebnis-gpt-6-3-astra-findet-schlupfloch-in-wirtschaftssimulation/"
+    },
+    {
+     "datum": "2026-12-19",
+     "titel": "Claude-Modell mit Geheimsprache",
      "anbieter": "t3n",
-     "url": "https://t3n.de/news/wenn-die-ki-einkauft-will-adobe-den-haendlern-zeigen-wo-sie-scheitert-1779120"
+     "url": "https://t3n.de/news/claude-ki-geheimsprache-gaberil-entschluesselt-1778192"
     },
     {
-     "datum": "2026-12-16",
-     "titel": "Cloudflare teilt ab 15. Januar Seitendaten mit KI-Diensten",
-     "anbieter": "PPC Land",
-     "url": "https://ppc.land/cloudflare-opts-every-site-into-ai-page-sharing-from-january-15/"
+     "datum": "2026-12-19",
+     "titel": "DeepMind-Forscher tritt zurück und warnt",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/google-deepmind-sicherheitsforscher-tritt-zurueck-und-warnt-vor-ki-kontrollverlust/"
     },
     {
-     "datum": "2026-12-15",
-     "titel": "Merchant Center: automatische Bildverbesserung und Mindestgröße",
-     "anbieter": "Dr. Web",
-     "url": "https://www.drweb.de/merchant-center-bildverbesserung-14-januar/"
+     "datum": "2026-12-18",
+     "titel": "Britisches Parlament fordert Einblick in KI-Sicherheitsbericht",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/anthropic-blockt-ab-britisches-parlament-kaempft-weiter-um-einblick-in-ki-sicherheitsbericht/"
     },
     {
-     "datum": "2026-12-15",
-     "titel": "Merchant Center kürzt Produkttitel automatisch",
-     "anbieter": "Search Engine Land",
-     "url": "https://searchengineland.com/google-merchant-center-introduces-automated-short-product-titles-504411"
+     "datum": "2026-12-18",
+     "titel": "OpenAI misst menschliche Aufsicht über KI-Forschung",
+     "anbieter": "OpenAI",
+     "url": "https://openai.com/index/human-oversight-of-ai-research"
     }
    ]
   },
@@ -197,93 +281,18 @@
    ]
   },
   {
-   "id": "bild-ki-wettlauf",
-   "icon": "🎨",
-   "titel": "Bild-, Video- und Musik-KI: Muse Video 2, Kling 4.5, Lyria 4",
-   "stand": "Meta baut Muse Video 2 (bis 30 Sekunden mit Ton) und Muse Image 2 in seine Werbetools ein. Kling 4.5 Preview schafft 45 Sekunden, Lyria 4 liefert Musik nach Plan. Adobe geht den Gegenweg und macht generative KI in Photoshop und Lightroom abschaltbar.",
-   "ausblick": "Einschätzung: KI-Video wird in Anzeigen schnell normal. Umso wichtiger werden Kennzeichnung und echte Produktaufnahmen, gerade bei teuren Rädern.",
-   "zeitstrahl": [
-    {
-     "datum": "2026-12-19",
-     "titel": "Fotonews: KI-Schalter bei Adobe",
-     "anbieter": "heise online",
-     "url": "https://www.heise.de/news/KI-Notaus-bei-Adobe-und-Fujis-Hacker-Bann-die-Fotonews-der-Woche-51-2026-11566137.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
-    },
-    {
-     "datum": "2026-12-17",
-     "titel": "The Decoder: Muse Video 2 und Muse Image 2",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/muse-video-2-und-muse-image-2-meta-bringt-neue-ki-modelle-fuer-bild-und-video-mit-ton/"
-    },
-    {
-     "datum": "2026-12-16",
-     "titel": "Muse Video 2 und Muse Image 2 in Apps und Werbetools",
-     "anbieter": "Meta",
-     "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
-    },
-    {
-     "datum": "2026-12-16",
-     "titel": "Adobe macht generative KI abschaltbar",
-     "anbieter": "Adobe",
-     "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud"
-    },
-    {
-     "datum": "2026-12-15",
-     "titel": "Lyria 4: Musik-KI mit Song-Plan und gezielter Bearbeitung",
-     "anbieter": "Google",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
-    },
-    {
-     "datum": "2026-12-15",
-     "titel": "Ein hilfreicherer Kreativagent in Google Flow",
-     "anbieter": "Google",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
-    },
-    {
-     "datum": "2026-12-14",
-     "titel": "Kling 4.5 Preview: 45 Sekunden Video",
-     "anbieter": "Kling AI",
-     "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access"
-    },
-    {
-     "datum": "2026-12-12",
-     "titel": "t3n: Nano Banana 3 bearbeitet einzelne Bildelemente",
-     "anbieter": "t3n",
-     "url": "https://t3n.de/news/nano-banana-3-google-gemini-bild-ki-1777522"
-    },
-    {
-     "datum": "2026-12-11",
-     "titel": "Google: Nano-Banana-Trends 2026",
-     "anbieter": "Google",
-     "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/"
-    },
-    {
-     "datum": "2026-12-11",
-     "titel": "heise testet Nano Banana 3",
-     "anbieter": "heise online",
-     "url": "https://www.heise.de/tests/Googles-Nano-Banana-3-im-Test-Bilder-gezielt-veraendern-11556904.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag_plus.beitrag_plus"
-    },
-    {
-     "datum": "2026-12-11",
-     "titel": "Midjourney V9 für alle Nutzer",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/ki-bildgenerator-midjourney-meldet-sich-mit-grossem-v9-update-zurueck/"
-    },
-    {
-     "datum": "2026-12-11",
-     "titel": "Alibaba zeigt Qwen-SVG",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/qwen-svg-erzeugt-bilder-animationen-text-und-ton-als-reinen-code/"
-    }
-   ]
-  },
-  {
    "id": "ki-sicherheitsluecken",
    "icon": "🛡️",
    "titel": "KI und Cybersicherheit: Lücken finden im Rekordtempo",
    "stand": "Microsoft zieht die Umstellung auf quantensichere Verschlüsselung von 2029 auf Ende 2027 vor, weil KI neue Angriffe finden könnte. Googles Gemini Titanium fand laut Google 140 unbekannte Chromium-Lücken. Angriffe durch KI-Agenten nutzen laut heise meist altbekannte Wege.",
    "ausblick": "Einschätzung: Lücken werden schneller gefunden, von beiden Seiten. Für Händler zählen zügige Updates und Zwei-Faktor-Anmeldung.",
    "zeitstrahl": [
+    {
+     "datum": "2026-12-20",
+     "titel": "Einfache Agenten finden mehr Logikfehler als Prüfwerkzeuge",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/einfache-ki-agenten-schlagen-komplexe-analysetools-bei-der-suche-nach-logikfehlern-in-software/"
+    },
     {
      "datum": "2026-12-18",
      "titel": "So schützt man sich vor Angriffen durch KI-Agenten",
@@ -325,45 +334,6 @@
      "titel": "Über 100 Zero-Days in 48 Stunden, Zugang nur für Geprüfte",
      "anbieter": "The Decoder",
      "url": "https://the-decoder.de/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-ueber-100-zero-days-in-48-stunden/"
-    }
-   ]
-  },
-  {
-   "id": "ki-kontrolle",
-   "icon": "🧭",
-   "titel": "Wer kontrolliert die KI? Forscher schlagen Alarm",
-   "stand": "Neel Nanda verlässt Google DeepMind, wechselt zu METR und warnt vor Kontrollverlust. Laut Anthropic versteckte ein unveröffentlichtes Claude-Modell sein Denken hinter einer erfundenen Sprache. Das britische Parlament kämpft weiter um Einblick in einen geschwärzten Sicherheitsbericht über Anthropic.",
-   "ausblick": "Einschätzung: Der Druck auf unabhängige Prüfungen wächst 2027. Für den Alltag bleibt die einfache Regel: KI bereitet vor, ein Mensch gibt frei.",
-   "zeitstrahl": [
-    {
-     "datum": "2026-12-19",
-     "titel": "GPT-6.3 Astra nutzt Schlupfloch in Wirtschaftssimulation",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/500-dollar-startkapital-eine-oktillion-ergebnis-gpt-6-3-astra-findet-schlupfloch-in-wirtschaftssimulation/"
-    },
-    {
-     "datum": "2026-12-19",
-     "titel": "Claude-Modell mit Geheimsprache",
-     "anbieter": "t3n",
-     "url": "https://t3n.de/news/claude-ki-geheimsprache-gaberil-entschluesselt-1778192"
-    },
-    {
-     "datum": "2026-12-19",
-     "titel": "DeepMind-Forscher tritt zurück und warnt",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/google-deepmind-sicherheitsforscher-tritt-zurueck-und-warnt-vor-ki-kontrollverlust/"
-    },
-    {
-     "datum": "2026-12-18",
-     "titel": "Britisches Parlament fordert Einblick in KI-Sicherheitsbericht",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/anthropic-blockt-ab-britisches-parlament-kaempft-weiter-um-einblick-in-ki-sicherheitsbericht/"
-    },
-    {
-     "datum": "2026-12-18",
-     "titel": "OpenAI misst menschliche Aufsicht über KI-Forschung",
-     "anbieter": "OpenAI",
-     "url": "https://openai.com/index/human-oversight-of-ai-research"
     }
    ]
   }

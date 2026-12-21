@@ -7933,5 +7933,170 @@
   ],
   "am": "2026-12-20T07:03:24.000Z",
   "von": "chat"
+ },
+ "https://the-decoder.de/chinas-weltorganisation-fuer-ki-kooperation-nimmt-in-shanghai-offiziell-den-betrieb-auf/": {
+  "was": "China hat in Shanghai eine eigene Weltorganisation für KI-Zusammenarbeit gestartet, rund 300 Delegierte, kein westliches Land dabei.",
+  "warum": "China baut sich Partner im Globalen Süden auf, mit Modelltraining und offenen Modellen als Angebot.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass KI-Regeln nicht nur im Westen besprochen werden.",
+   "Ich beobachte das, für unseren Laden ändert sich nichts.",
+   "Zwei getrennte KI-Welten machen offene Standards schwerer."
+  ],
+  "am": "2026-12-21T06:58:11.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/einfache-ki-agenten-schlagen-komplexe-analysetools-bei-der-suche-nach-logikfehlern-in-software/": {
+  "was": "Laut The Decoder fanden einfache KI-Agenten mit Claude in einer Anthropic-Studie mehr Logikfehler in Software als aufwendige Prüfwerkzeuge.",
+  "warum": "Die Agenten entdeckten unbekannte Schwachstellen, etwa in macOS und im Linux-Kernel. Angreifer können das genauso nutzen.",
+  "fuerDich": "Shopsystem und Plugins zeitnah aktualisieren, Updates nicht monatelang liegen lassen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Shop",
+  "meinungen": [
+   "Wenn KI Lücken schneller findet, werden Programme sicherer.",
+   "Ich halte unsere Plugins aktuell, das ist der einfachste Schutz.",
+   "Was Verteidiger finden, finden Angreifer genauso schnell."
+  ],
+  "am": "2026-12-21T06:58:11.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/iX-Workshop-Make-com-und-n8n-Geschaeftsprozesse-mit-KI-Agenten-automatisieren-11550265.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "heise bewirbt einen iX-Workshop, in dem man mit Make und n8n KI-Agenten für Geschäftsprozesse baut, ohne zu programmieren.",
+  "warum": "Es ist ein Bezahlangebot von heise, keine Nachricht. Zeigt aber, wie gefragt Automatisierung ohne Code ist.",
+  "fuerDich": "Wenn ihr n8n oder Make nutzen wollt: erst einen kleinen Ablauf wie Bestellbestätigung an die Werkstatt selbst bauen, dann über Schulung nachdenken.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "ERP",
+  "meinungen": [
+   "Schulungen helfen, schneller sauber zu automatisieren.",
+   "Ich starte mit einem kleinen Ablauf und lerne dabei.",
+   "Ein Workshop ersetzt keine klaren Prozesse im eigenen Haus."
+  ],
+  "am": "2026-12-21T06:58:11.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/ki-soll-in-den-usa-noch-mehr-aufgaben-bei-der-flugsicherung-uebernehmen-werden-lotsen-bald-ueberfluessig-1779414": {
+  "was": "Die US-Flugsicherung will laut t3n mehr Aufgaben an KI geben, Kritiker warnen vor zu hohem Tempo.",
+  "warum": "Ein Beispiel dafür, wie KI in sicherheitskritische Arbeit kommt und wie umstritten das ist.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Moderne Technik kann veraltete Systeme sicherer machen.",
+   "Wo Fehler gefährlich sind, gehört immer ein Mensch dazu.",
+   "Tempo vor Sicherheit ist bei Flugzeugen der falsche Ansatz."
+  ],
+  "am": "2026-12-21T06:58:11.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/trotz-chipkrise-guenstig-diese-2-smartphones-sind-einen-blick-wert-1779123": {
+  "was": "t3n stellt zwei günstige Smartphones vor, weil wegen knapper Chips selbst ältere Modelle teurer geworden sind.",
+  "warum": "Die Chipknappheit durch den KI-Boom erreicht laut t3n jetzt auch normale Geräte.",
+  "fuerDich": "Neue Diensthandys oder Kassen-Tablets früh einplanen, Preise können weiter steigen.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass es noch bezahlbare Geräte gibt.",
+   "Ich plane Ersatzgeräte für Laden und Werkstatt lieber früher.",
+   "Der KI-Boom macht Alltagstechnik teurer, das zahlen am Ende alle."
+  ],
+  "am": "2026-12-21T06:58:11.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/digitale-souveraenitaet-europa-1778422": {
+  "was": "t3n beschreibt, wie abhängig Europa von AWS, Azure und Google ist, die zusammen über 70 Prozent Marktanteil haben, und stellt eine DSGVO-freundliche Alternative für KI-Agenten vor.",
+  "warum": "Laut dem Text bergen Agenten Risiken wie Datenlecks und ungewollte Zahlungen, gerade wenn alles bei wenigen US-Anbietern liegt.",
+  "fuerDich": "Prüfen, wo Shop, Warenwirtschaft und KI-Werkzeuge ihre Daten speichern, und bei neuen Tools nach EU-Hosting fragen.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "ERP",
+  "meinungen": [
+   "Europäische Anbieter verdienen eine ehrliche Chance.",
+   "Ich prüfe bei jedem neuen Tool, wo die Daten liegen.",
+   "Komplett ohne US-Cloud wird es für kleine Händler kaum gehen."
+  ],
+  "am": "2026-12-21T06:58:11.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/": {
+  "was": "Meta nutzt laut The Decoder Interessen aus Chats mit dem Muse-Assistenten für Werbung auf Instagram und Facebook. Für neue Nutzer ist das an, es lässt sich ausschalten.",
+  "warum": "Werbung wird noch genauer, Chats werden zur Datenquelle. Ob das in der EU gilt, ist offen.",
+  "fuerDich": "Für eure Anzeigen kann das Reichweite bei passenden Interessen bringen. Privat und im Team die Einstellung prüfen.",
+  "quelle": "presse",
+  "relevanz": 4,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Passendere Anzeigen sind für Händler wie uns ein Vorteil.",
+   "Ich schaue mir die Einstellung an und erkläre sie dem Team.",
+   "Was ich einem Assistenten erzähle, sollte nicht automatisch Werbung steuern."
+  ],
+  "am": "2026-12-21T06:58:11.000Z",
+  "von": "chat"
+ },
+ "https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus": {
+  "was": "Anthropic sperrt laut TNW sein nächstes Opus-Modell für Forschung am Training großer Sprachmodelle. Solche Anfragen landen bei Opus 5.5.",
+  "warum": "Ein Anbieter beschränkt selbst, wofür sein Modell genutzt wird. Nvidia und Elon Musk kritisieren das.",
+  "fuerDich": "Kein Handlungsbedarf, Texte, Daten und Shop-Aufgaben sind nicht betroffen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass ein Anbieter Grenzen zieht, bevor etwas passiert.",
+   "Für meine Arbeit ändert sich nichts, ich beobachte es.",
+   "Wenn Anbieter entscheiden, was erlaubt ist, kann es auch Falsche treffen."
+  ],
+  "am": "2026-12-21T06:58:11.000Z",
+  "von": "chat"
+ },
+ "https://thenextweb.com/news/anthropic-2-trillion-market-cap-nasdaq-100-daniela-amodei-richest-self-made-woman": {
+  "was": "Anthropic war laut TNW am Freitag erstmals über 2 Billionen Dollar wert und gehört ab 21.12. zum Nasdaq-100.",
+  "warum": "Der Claude-Anbieter ist jetzt ein Börsenschwergewicht, Indexfonds kaufen die Aktie automatisch.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ein stabiler Anbieter ist gut für alle, die Claude nutzen.",
+   "Für meine Toolwahl zählt die Leistung, nicht der Börsenwert.",
+   "So viel Geld weckt Erwartungen, die Preise steigen lassen könnten."
+  ],
+  "am": "2026-12-21T06:58:11.000Z",
+  "von": "chat"
+ },
+ "https://www.digitaltrends.com/computing/chatgpt-skydive-is-watching-your-whole-screen-live-leaving-zero-room-for-private-tabs/": {
+  "was": "Laut Digital Trends kommt OpenAIs Skydive bei einer Axios-Recherche an Bot-Prüfungen von Banken und Händlern vorbei, weil der Agent mit dem Login des Nutzers arbeitet.",
+  "warum": "Für Shops sieht ein solcher Agent aus wie ein echter Kunde. Bot-Schutz erkennt ihn nicht zuverlässig.",
+  "fuerDich": "Shop-Statistik auf ungewöhnliche Muster beobachten und Bestellungen mit auffälligen Abläufen nicht pauschal sperren.",
+  "quelle": "presse",
+  "relevanz": 4,
+  "bereich": "Shop",
+  "meinungen": [
+   "Wenn Kunden Agenten einkaufen lassen, muss mein Shop das können.",
+   "Ich beobachte die Zahlen und ändere den Bot-Schutz erst bei Problemen.",
+   "Ein Agent mit fremdem Login ist auch ein Einfallstor für Betrug."
+  ],
+  "am": "2026-12-21T06:58:11.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/": {
+  "was": "OpenAI sagt laut The Decoder, ein internes Modell habe einen Teil der Birch-Swinnerton-Dyer-Vermutung bewiesen, eines der großen offenen Mathe-Probleme. Begutachtet ist das noch nicht.",
+  "warum": "Wenn es stimmt, löst KI jetzt Aufgaben, an denen Fachleute jahrzehntelang saßen.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Beeindruckend, wenn KI echte Forschung voranbringt.",
+   "Ich warte ab, was Fachleute zur Prüfung sagen.",
+   "Ohne Begutachtung ist das erst einmal eine Ankündigung."
+  ],
+  "am": "2026-12-21T06:58:11.000Z",
+  "von": "chat"
  }
 }
