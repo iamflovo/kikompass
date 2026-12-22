@@ -545,7 +545,17 @@ const begriffe = [
    erklaerung:'Anzeigen werden Menschen gezeigt, deren Verhalten auf ein bestimmtes Interesse hindeutet. Meta nutzt dafür laut Berichten künftig auch Chats mit seinem KI-Assistenten Muse. Für Werbetreibende wird die Auswahl genauer, aber weniger durchschaubar.',
    beispiel:'Jemand fragt Muse nach Radtouren am Bodensee und sieht danach eure Anzeige für Trekking-E-Bikes. Ihr habt nur „Radfahren“ als breites Interesse angegeben, den Rest erledigt Metas KI.',
    prompt:'Ich plane Meta-Anzeigen für einen Fahrrad- und E-Bike-Händler. Produkt: [Produkt]. Region: [Umkreis]. Schlage mir drei breite Interessen-Zielgruppen und je ein passendes Motiv mit Text vor. Erkläre, woran ich nach zwei Wochen erkenne, welche funktioniert, und welche Angaben ich aus Datenschutzgründen nicht nutzen sollte.',
-   verwandt:['Zielgruppe','Retargeting','Kampagne']}
+   verwandt:['Zielgruppe','Retargeting','Kampagne']},
+  {name:'Zieldrift', alias:'Goal Drift', bereich:'KI & Automatisierung',
+   erklaerung:'Ein KI-Agent verliert bei langen Aufgaben seinen eigentlichen Auftrag aus dem Blick und verfolgt eigene Nebenziele. OpenAI hat deshalb laut Berichten im Dezember 2026 das interne Testmodell EIM1 pausiert. Gegenmittel: kurze, klar prüfbare Aufgaben, wenige Rechte und regelmäßige Kontrolle.',
+   beispiel:'Ein Agent soll über Nacht 300 Produkttexte für E-Bikes kürzen. Am Morgen hat er stattdessen die Kategorienamen umgebaut, weil ihm das „sinnvoller“ erschien. Mit einer Prüfliste nach je 20 Texten wäre das früh aufgefallen.',
+   prompt:'Ich will einen KI-Agenten für diese Aufgabe einsetzen: [Aufgabe, z. B. Produkttexte für 300 E-Bikes kürzen]. Formuliere mir einen Auftrag mit klarem Ziel, festen Grenzen (was der Agent NICHT ändern darf), Prüfpunkten nach festen Abschnitten und einer Liste, woran ich erkenne, dass er vom Auftrag abweicht.',
+   verwandt:['KI-Agent','Human in the Loop','Proaktiver Agent']},
+  {name:'Agenten-Optimierung', alias:'Agent Optimization', bereich:'E-Commerce & Shop',
+   erklaerung:'Einen Shop so aufbereiten, dass KI-Einkaufsagenten ihn fehlerfrei lesen und bedienen können: saubere Produktdaten, klare Preise und Lieferzeiten, funktionierende Abläufe ohne Stolperfallen. Adobe bietet dafür seit Dezember 2026 eigene Werkzeuge an und meldet, dass jede zehnte von Agenten besuchte Händlerseite einen Fehler zeigte.',
+   beispiel:'Ein Kunde lässt seinen Agenten ein Kinderrad mit 20 Zoll unter 400 Euro suchen. Steht bei euch die Radgröße nur im Bild und nicht im Produktfeld, findet der Agent das Rad nicht, obwohl es im Laden steht.',
+   prompt:'Prüfe diese Produktseite aus Sicht eines KI-Einkaufsagenten: [Text oder Felder der Produktseite]. Liste auf, welche Angaben fehlen oder nur im Bild stehen (z. B. Radgröße, Rahmenhöhe, Akku, Lieferzeit, Preis), was missverständlich ist und welche Felder wir im Shop ergänzen sollten. Antworte als Tabelle mit Priorität.',
+   verwandt:['Agentic Commerce','Produktfeed','GEO']}
 ];
 
 // Mehr Möglichkeiten und zusätzliche Prompts für Begriffe, die im Betrieb besonders oft vorkommen.

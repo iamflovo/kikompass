@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-21T06:58:11.000Z",
+ "erstellt": "2026-12-22T06:54:01.000Z",
  "termine": [
   {
    "datum": "2026-12-23",
@@ -7,13 +7,6 @@
    "text": "GPT-5.6 Sol fällt laut Borncity aus Chat, Work und Codex, Terra aus Work und Codex. Feste Prompts vorher mit dem Nachfolger testen.",
    "art": "Frist",
    "url": "https://borncity.com/news/gpt-5-6-sol-und-terra-openai-schaltet-modelle-am-23-dezember-ab/"
-  },
-  {
-   "datum": "2026-12-31",
-   "titel": "Aktionspreis für Copilot Business endet",
-   "text": "Microsoft 365 Copilot Business kostet bis Jahresende 15,60 statt 18,20 Euro je Nutzer und Monat, im Jahresabo und im ersten Jahr. Nur buchen, wenn ihr es wirklich nutzt.",
-   "art": "Frist",
-   "url": "https://www.microsoft.com/de-de/microsoft-365-copilot/pricing"
   },
   {
    "datum": "2027-01",
@@ -28,6 +21,13 @@
    "text": "Die Aktion endet laut OpenAI um 19 Uhr deutscher Zeit. Danach braucht es Pro oder einen Premium-Platz in ChatGPT Business.",
    "art": "Frist",
    "url": "https://help.openai.com/de-de/articles/20001753-skydive-holiday-promo"
+  },
+  {
+   "datum": "2027-01-03",
+   "titel": "Claude: doppelte Nutzungslimits enden",
+   "text": "Anthropic erhöht vom 21.12. bis 3.1. die Limits in berechtigten bezahlten Tarifen auf bis zu das Doppelte. Gut für größere Aufgaben vor dem Jahreswechsel.",
+   "art": "Frist",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
   },
   {
    "datum": "2027-01-06",

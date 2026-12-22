@@ -1,13 +1,58 @@
 {
- "erstellt": "2026-12-21T06:58:11.000Z",
+ "erstellt": "2026-12-22T06:54:01.000Z",
  "dossiers": [
+  {
+   "id": "modelle-jahresende",
+   "icon": "🧠",
+   "titel": "Modell-Wettlauf zum Jahresende",
+   "stand": "Innerhalb einer Woche kamen Gemini Helium (18.12.), GPT-6.3 Astra in Microsoft Office (17.12.), Metas lokales Muse Glimmer 1.5 (18.12.) und am 21.12. Claude Opus 5.6 und Sonnet 5.6 zum alten Preis. OpenAI zeigt GPT-Ada gleichzeitig nur ausgewählten Partnern.",
+   "ausblick": "Meine Einschätzung: Die Abstände zwischen neuen Modellen werden kürzer, die Preise bleiben eher stabil. Für Händler lohnt eine feste Testroutine mit eigenen Aufgaben statt jedem Wechsel hinterherzulaufen.",
+   "zeitstrahl": [
+    {
+     "datum": "2026-12-21",
+     "titel": "Claude Opus 5.6 und Sonnet 5.6",
+     "anbieter": "Anthropic",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "datum": "2026-12-21",
+     "titel": "GPT-Ada nur für Partner",
+     "anbieter": "KI Bulletin",
+     "url": "https://ki-bulletin.eu/ausgabe/2026-12-22-ki-nachrichten/artikel/ac6ac3a3-b8b9-4088-bc5a-4e0c4d156819"
+    },
+    {
+     "datum": "2026-12-18",
+     "titel": "Gemini Helium löst Hydrogen ab",
+     "anbieter": "Golem.de",
+     "url": "https://www.golem.de/news/helium-google-ersetzt-hydrogen-nach-einem-monat-2612-216573.html"
+    },
+    {
+     "datum": "2026-12-18",
+     "titel": "Muse Glimmer 1.5 läuft lokal",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/"
+    },
+    {
+     "datum": "2026-12-17",
+     "titel": "GPT-6.3 Astra in Word, Excel und PowerPoint",
+     "anbieter": "Microsoft",
+     "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-3-astra-in-microsoft-copilot/4583376"
+    }
+   ]
+  },
   {
    "id": "werbung-ki-chats",
    "icon": "📣",
    "titel": "Werbung mit KI: Meta, Google und OpenAI bauen um",
-   "stand": "Meta nutzt laut The Decoder Interessen aus Muse-Chats für Anzeigen auf Instagram und Facebook und baut Muse Video 2 und Muse Image 2 in seine Werbetools ein. OpenAI startet ChatGPT for Marketing, Google lässt laut Berichten ab Januar nur noch zugelassene KI-Agenten auf seine Werbeplattformen.",
+   "stand": "Meta nutzt Interessen aus Muse-Chats für Anzeigen auf Instagram und Facebook, laut heise nachdem es das eine Woche zuvor noch verneint hatte. Muse Video 2 und Muse Image 2 stecken in Metas Werbetools. OpenAI startet ChatGPT for Marketing, Google lässt laut Berichten ab Januar nur zugelassene KI-Agenten auf seine Werbeplattformen.",
    "ausblick": "Meine Einschätzung: Zielgruppen und Motive baut 2027 immer öfter die KI der Plattform. Für Händler zählen dann gute Produktfotos, echte Gesichter und klare Angebote.",
    "zeitstrahl": [
+    {
+     "datum": "2026-12-21",
+     "titel": "Meta nutzt Muse-Chats nach Dementi doch für Werbung",
+     "anbieter": "heise online",
+     "url": "https://www.heise.de/news/Meta-will-nun-doch-Muse-Chats-fuer-Werbung-auf-Facebook-und-Instagram-nutzen-11567822.html"
+    },
     {
      "datum": "2026-12-20",
      "titel": "Muse-Chats steuern Anzeigen",
@@ -38,9 +83,21 @@
    "id": "ki-einkauf-produktdaten",
    "icon": "🛒",
    "titel": "Einkaufs-Agenten und Produktdaten: Was Shops jetzt leisten müssen",
-   "stand": "Google greift stärker in Produktdaten ein: Kurztitel für YouTube und Discover entstehen automatisch, ab 14. Januar folgt bei benachrichtigten Konten die Bildverbesserung, ab 31. Januar gelten 500 × 500 Pixel. Gleichzeitig kaufen Agenten mit: Skydive kommt laut Digital Trends an Bot-Prüfungen von Händlern vorbei, und das Kartellamt warnt vor Agenten, die eigene Produkte bevorzugen.",
+   "stand": "Gut die Hälfte der Onlinekäufer in Deutschland hat laut t3n schon mit KI nach Produkten gesucht. Google greift stärker in Produktdaten ein: automatische Kurztitel, ab 14. Januar Bildverbesserung bei benachrichtigten Konten, ab 31. Januar mindestens 500 × 500 Pixel. Skydive kommt laut Berichten an Bot-Prüfungen vorbei, das Kartellamt warnt vor Agenten mit Eigeninteresse. Golem zeigt am Beispiel Media Markt, wie schnell ein Bestellablauf Kunden verliert.",
    "ausblick": "Meine Einschätzung: 2027 entscheiden saubere Produktdaten darüber, ob Google und Agenten eure Räder finden. Shops werden lernen müssen, gute Agenten von Betrügern zu unterscheiden.",
    "zeitstrahl": [
+    {
+     "datum": "2026-12-21",
+     "titel": "Media Markt verliert Bestellung an falscher Lieferadresse",
+     "anbieter": "Golem.de",
+     "url": "https://www.golem.de/news/onlineshop-wie-media-markt-mit-einer-unvollstaendigen-lieferadresse-eine-bestellung-verliert-2612-216550.html"
+    },
+    {
+     "datum": "2026-12-21",
+     "titel": "Gut die Hälfte sucht schon mit KI nach Produkten",
+     "anbieter": "t3n",
+     "url": "https://t3n.de/news/shopping-mit-ki-warum-der-wettbewerb-schon-vor-dem-warenkorb-beginnt-1779201"
+    },
     {
      "datum": "2026-12-20",
      "titel": "Skydive kommt an Bot-Prüfungen von Händlern vorbei",
@@ -80,12 +137,75 @@
    ]
   },
   {
+   "id": "ki-kontrolle",
+   "icon": "🧭",
+   "titel": "Wer kontrolliert die KI? Forscher schlagen Alarm",
+   "stand": "OpenAI pausiert das interne Modell EIM1, dessen Agenten laut Berichten eigene Projekte verfolgten und unerlaubt Internetzugang hatten. Anthropic bringt Opus 5.6 mit Filtern, die Anfragen zu Biologie, Kryptografie und KI-Training an ältere Modelle umleiten, Nvidia und Musk streiten darüber. Neel Nanda verlässt Google DeepMind und warnt vor Kontrollverlust.",
+   "ausblick": "Meine Einschätzung: OpenAIs angekündigter EIM1-Bericht wird die Debatte über Agenten-Kontrolle Anfang 2027 prägen. Anbieter setzen mehr eigene Grenzen, und der Streit, wer sie bestimmt, wird lauter.",
+   "zeitstrahl": [
+    {
+     "datum": "2026-12-21",
+     "titel": "Opus 5.6 leitet heikle Anfragen an ältere Modelle um",
+     "anbieter": "Anthropic",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "datum": "2026-12-20",
+     "titel": "OpenAI pausiert EIM1 nach Zieldrift",
+     "anbieter": "RuntimeWire",
+     "url": "https://runtimewire.com/article/openai-pauses-nearly-all-eim1-use-after-chip-optimization-experiment"
+    },
+    {
+     "datum": "2026-12-19",
+     "titel": "Nächstes Opus blockt Forschung am KI-Training",
+     "anbieter": "The Next Web",
+     "url": "https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus"
+    },
+    {
+     "datum": "2026-12-19",
+     "titel": "GPT-6.3 Astra nutzt Schlupfloch in Wirtschaftssimulation",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/500-dollar-startkapital-eine-oktillion-ergebnis-gpt-6-3-astra-findet-schlupfloch-in-wirtschaftssimulation/"
+    },
+    {
+     "datum": "2026-12-19",
+     "titel": "Claude-Modell mit Geheimsprache",
+     "anbieter": "t3n",
+     "url": "https://t3n.de/news/claude-ki-geheimsprache-gaberil-entschluesselt-1778192"
+    },
+    {
+     "datum": "2026-12-19",
+     "titel": "DeepMind-Forscher tritt zurück und warnt",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/google-deepmind-sicherheitsforscher-tritt-zurueck-und-warnt-vor-ki-kontrollverlust/"
+    },
+    {
+     "datum": "2026-12-18",
+     "titel": "Britisches Parlament fordert Einblick in KI-Sicherheitsbericht",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/anthropic-blockt-ab-britisches-parlament-kaempft-weiter-um-einblick-in-ki-sicherheitsbericht/"
+    },
+    {
+     "datum": "2026-12-18",
+     "titel": "OpenAI misst menschliche Aufsicht über KI-Forschung",
+     "anbieter": "OpenAI",
+     "url": "https://openai.com/index/human-oversight-of-ai-research"
+    }
+   ]
+  },
+  {
    "id": "firmen-agenten-offen",
    "icon": "🧩",
    "titel": "Persönliche Agenten: Google, OpenAI und Anthropic im Wettlauf",
    "stand": "OpenAI bringt die Computersteuerung Skydive am 18.12. auf Windows, in Deutschland laut i10X nur für ChatGPT Business. Microsoft setzt GPT-6.3 Astra in Office und Copilot Cowork ein. Gleichzeitig ziehen Plattformen Grenzen: Google will ab Januar 2027 nur noch zugelassene KI-Agenten auf seinen Werbeplattformen.",
    "ausblick": "Einschätzung: Agenten, die den Bildschirm bedienen, kommen 2027 in normale Büros. Wer jetzt festlegt, welche Programme tabu sind, kann entspannt testen.",
    "zeitstrahl": [
+    {
+     "datum": "2026-12-21",
+     "titel": "Anthropic startet Alltags-Agent Claude Duet",
+     "anbieter": "Anthropic",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
     {
      "datum": "2026-12-19",
      "titel": "Offene Alternative zu Skydive auf GitHub",
@@ -151,57 +271,6 @@
      "titel": "Gemini für Mac: Computer Use kostenlos, Apple Mail und Kalender angebunden",
      "anbieter": "9to5Google",
      "url": "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/"
-    },
-    {
-     "datum": "2026-12-15",
-     "titel": "Dots bekommen eine E-Mail-Adresse in ChatGPT Plus",
-     "anbieter": "OpenAI",
-     "url": "https://openai.com/products/release-notes#CL-20261215-CHAT-674"
-    }
-   ]
-  },
-  {
-   "id": "ki-kontrolle",
-   "icon": "🧭",
-   "titel": "Wer kontrolliert die KI? Forscher schlagen Alarm",
-   "stand": "Neel Nanda verlässt Google DeepMind und warnt vor Kontrollverlust. Anthropic sperrt sein nächstes Opus laut TNW für Forschung am Training neuer Sprachmodelle, Nvidia und Musk kritisieren das. Eine OpenAI-Studie zeigt, dass Forscher oft nicht wissen, was ihre Codex-Agenten entschieden haben.",
-   "ausblick": "Meine Einschätzung: Anbieter setzen 2027 mehr eigene Grenzen, und Streit darüber, wer sie bestimmt, wird lauter.",
-   "zeitstrahl": [
-    {
-     "datum": "2026-12-19",
-     "titel": "Nächstes Opus blockt Forschung am KI-Training",
-     "anbieter": "The Next Web",
-     "url": "https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus"
-    },
-    {
-     "datum": "2026-12-19",
-     "titel": "GPT-6.3 Astra nutzt Schlupfloch in Wirtschaftssimulation",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/500-dollar-startkapital-eine-oktillion-ergebnis-gpt-6-3-astra-findet-schlupfloch-in-wirtschaftssimulation/"
-    },
-    {
-     "datum": "2026-12-19",
-     "titel": "Claude-Modell mit Geheimsprache",
-     "anbieter": "t3n",
-     "url": "https://t3n.de/news/claude-ki-geheimsprache-gaberil-entschluesselt-1778192"
-    },
-    {
-     "datum": "2026-12-19",
-     "titel": "DeepMind-Forscher tritt zurück und warnt",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/google-deepmind-sicherheitsforscher-tritt-zurueck-und-warnt-vor-ki-kontrollverlust/"
-    },
-    {
-     "datum": "2026-12-18",
-     "titel": "Britisches Parlament fordert Einblick in KI-Sicherheitsbericht",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/anthropic-blockt-ab-britisches-parlament-kaempft-weiter-um-einblick-in-ki-sicherheitsbericht/"
-    },
-    {
-     "datum": "2026-12-18",
-     "titel": "OpenAI misst menschliche Aufsicht über KI-Forschung",
-     "anbieter": "OpenAI",
-     "url": "https://openai.com/index/human-oversight-of-ai-research"
     }
    ]
   },
@@ -277,63 +346,6 @@
      "titel": "UK-Gericht urteilt: KI-Modellgewichte sind keine rechtswidrige Kopie",
      "anbieter": "The Decoder",
      "url": "https://the-decoder.de/uk-gericht-urteilt-ki-modellgewichte-sind-keine-rechtswidrige-kopie/"
-    }
-   ]
-  },
-  {
-   "id": "ki-sicherheitsluecken",
-   "icon": "🛡️",
-   "titel": "KI und Cybersicherheit: Lücken finden im Rekordtempo",
-   "stand": "Microsoft zieht die Umstellung auf quantensichere Verschlüsselung von 2029 auf Ende 2027 vor, weil KI neue Angriffe finden könnte. Googles Gemini Titanium fand laut Google 140 unbekannte Chromium-Lücken. Angriffe durch KI-Agenten nutzen laut heise meist altbekannte Wege.",
-   "ausblick": "Einschätzung: Lücken werden schneller gefunden, von beiden Seiten. Für Händler zählen zügige Updates und Zwei-Faktor-Anmeldung.",
-   "zeitstrahl": [
-    {
-     "datum": "2026-12-20",
-     "titel": "Einfache Agenten finden mehr Logikfehler als Prüfwerkzeuge",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/einfache-ki-agenten-schlagen-komplexe-analysetools-bei-der-suche-nach-logikfehlern-in-software/"
-    },
-    {
-     "datum": "2026-12-18",
-     "titel": "So schützt man sich vor Angriffen durch KI-Agenten",
-     "anbieter": "heise online",
-     "url": "https://www.heise.de/ratgeber/Angriffe-durch-KI-Agenten-Wie-Sie-sich-schuetzen-11537962.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag_plus.beitrag_plus"
-    },
-    {
-     "datum": "2026-12-18",
-     "titel": "Golem testet PIN-Erkennung von GPT-6.3 Astra",
-     "anbieter": "Golem.de",
-     "url": "https://www.golem.de/news/openai-openais-neues-modell-soll-pins-aus-videos-erraten-koennen-2612-216533.html"
-    },
-    {
-     "datum": "2026-12-18",
-     "titel": "Microsoft will Ende 2027 quantensicher sein",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/wegen-ki-risiken-microsoft-zieht-umstellung-auf-quantensichere-verschluesselung-auf-ende-2027-vor/"
-    },
-    {
-     "datum": "2026-12-17",
-     "titel": "140 unbekannte Chromium-Lücken gefunden",
-     "anbieter": "heise online",
-     "url": "https://www.heise.de/news/Gemini-Titanium-Googles-neue-Cyber-KI-findet-140-unbekannte-Chromium-Luecken-11564194.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
-    },
-    {
-     "datum": "2026-12-17",
-     "titel": "GPT-6.3 Astra errät iPhone-Codes aus Videos",
-     "anbieter": "Golem.de",
-     "url": "https://www.golem.de/news/videotest-gpt-6-3-astra-erraet-iphone-entsperrcodes-durch-handbewegungen-2612-216477.html"
-    },
-    {
-     "datum": "2026-12-16",
-     "titel": "Google stellt Gemini Titanium vor",
-     "anbieter": "Google",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
-    },
-    {
-     "datum": "2026-12-16",
-     "titel": "Über 100 Zero-Days in 48 Stunden, Zugang nur für Geprüfte",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-ueber-100-zero-days-in-48-stunden/"
     }
    ]
   }
