@@ -2,6 +2,10 @@
 
 Neueste Einträge oben. Einträge, die älter als 30 Tage sind, werden zusammengefasst.
 
+## 2026-12-23 (im Chat, Stimme)
+**Umgesetzt auf Florians Wunsch („Alles anpassen“):** Briefing-Stimme neu eingestellt. Ursache des Roboter-Klangs: keine deutsche Klangvorlage, jeder Satz einzeln, Zahlen und Kürzel roh. Jetzt Vorlage `stimme/vorlage.wav` (Thorsten-Voice, CC0), Aussprache in `scripts/sprechtext.py`, längere Sprechstücke mit Pausen, Gegenhören per Whisper mit bis zu 3 Versuchen, sechs Rechner parallel. App: Tempo-Regler unter „⚙︎ Stimme“ (`kira-tempo`), Kennung gegen alte Aufnahmen im Zwischenspeicher.
+**Für neue Kürzel oder Namen:** Liest die Stimme etwas falsch, in `scripts/sprechtext.py` unter `FEST` ergänzen, danach `python3 scripts/sprechtext.py --test`.
+
 ## 2026-12-22
 **Geprüft:** Workflow-Läufe (letzte 10 ohne Fehler, ein überholter Lauf vom 21.12. abgebrochen; der geplante Feed-Abruf von heute früh lief bis 7:41 Uhr noch nicht, Rohdaten Stand 21.12., 12:49 Uhr), 37 Tests, Build mit Rohdaten vom Zweig `daten` plus chat/, Startseite, alle 10 Radar-Ansichten, alle 20 Bereiche, LinkedIn (Post bauen → „Heute & neu“ mit „Neues Modell: sofort wechseln?“ → Deine Meinung mit den drei Haltungen → Mit Flovo-Bot), Begriffe („Zieldrift“ gefunden), Suche („Opus 5.6“) bei 390 × 844 und 1280 × 800. Keine Seitenfehler, 0 Mutationen in 3 s Ruhe, kein waagrechtes Überlaufen. Konsole nur: Google Fonts blockiert und radar-briefing.json fehlt (beides nur im lokalen Test).
 **Behoben:** nichts nötig.

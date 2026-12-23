@@ -8,9 +8,9 @@ import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sprechtext import sprechbar, stuecke
 
-WERTE = {'exaggeration':float(os.environ.get('AUSDRUCK', 0.5)), 'cfg_weight':float(os.environ.get('CFG', 0.5)), 'temperature':float(os.environ.get('TEMPERATUR', 0.7))}
+WERTE = {'exaggeration':float(os.environ.get('AUSDRUCK', 0.5)), 'cfg_weight':float(os.environ.get('CFG', 0.3)), 'temperature':float(os.environ.get('TEMPERATUR', 0.6))}
 VORLAGE = os.environ.get('VORLAGE', 'stimme/vorlage.wav')
-MIN_TREFFER, VERSUCHE = 0.86, 3
+MIN_TREFFER, VERSUCHE = 0.9, 3
 
 def nackt(s): return re.sub(r'[^a-zäöüß]', '', sprechbar(s).lower())
 def treffer(soll, ist): return difflib.SequenceMatcher(None, nackt(soll), nackt(ist), autojunk=False).ratio()
@@ -40,7 +40,7 @@ def teil(datei, ordner, nr, anzahl):
             x = beschneide(m.generate(text, language_id='de', **WERTE).squeeze(0).numpy().astype('float32'), m.sr)
             gehoert = ' '.join(s.text for s in ohr.transcribe(librosa.resample(x, orig_sr=m.sr, target_sr=16000), language='de', beam_size=3)[0]).strip()
             tempo = len(text) / (len(x) / m.sr)
-            wert = treffer(text, gehoert) - (0.15 if not 10 <= tempo <= 22 else 0)
+            wert = treffer(text, gehoert) - (0.15 if not 10 <= tempo <= 18.5 else 0)
             print(f'[{i}] Versuch {v + 1}: Treffer {wert:.2f}, {tempo:.1f} Zeichen/s, {time.time() - t:.0f} s | {gehoert}', flush=True)
             if best is None or wert > best[0]: best = (wert, x, gehoert, tempo)
             if wert >= MIN_TREFFER: break
@@ -52,6 +52,8 @@ def fuegen(ordner, ziel):
     infos = [json.load(open(f)) for f in sorted(glob.glob(ordner + '/**/*.json', recursive=True), key=os.path.basename)]
     wege = {os.path.basename(f)[:3]:f for f in glob.glob(ordner + '/**/*.wav', recursive=True)}
     assert infos and [x['nr'] for x in infos] == list(range(len(infos))), 'Es fehlen Stücke: ' + str([x['nr'] for x in infos])
+    schnitt = float(np.mean([x['treffer'] for x in infos]))
+    if schnitt < 0.8: sys.exit(f'Zu undeutlich ({schnitt:.2f}), Aufnahme wird nicht veröffentlicht')
     teile, sr = [], None
     for x in infos:
         d, sr = sf.read(wege[f"{x['nr']:03d}"], dtype='float32')

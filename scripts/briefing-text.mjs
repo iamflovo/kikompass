@@ -18,7 +18,7 @@ if (d.kompass) {
   absatz('Der Kompass zeigt diese Woche auf ' + NAMEN[fuehrt] + '.', d.kompass.satz);
 }
 absatz(d.satz);
-const UEBER = ['Los geht es mit dem Thema %.', 'Weiter geht es mit dem Thema %.', 'Das nächste Thema: %.', 'Dann zum Thema %.', 'Auch wichtig ist das Thema %.', 'Und noch kurz zum Thema %.'];
+const UEBER = ['Los geht es mit dem Thema %.', 'Weiter geht es mit dem Thema %.', 'Das nächste Thema heißt %.', 'Dann zum Thema %.', 'Auch wichtig ist das Thema %.', 'Und noch kurz zum Thema %.'];
 d.kacheln.forEach((k, i) => absatz(UEBER[Math.min(i, UEBER.length - 1)].replace('%', thema(k)), ...k.punkte.map(punkt)));
 if (d.heiss?.length) {
   absatz('Und das ist gerade besonders heiß.');

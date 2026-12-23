@@ -775,21 +775,24 @@ function briefingAbspielen(knopf) {
   if (!hinweis) { hinweis = element('p',null,'uv-ton'); hinweis.id = 'uv-ton'; hinweis.setAttribute('role','status'); knopf.parentElement.after(hinweis); }
   const zeige = t => { hinweis.textContent = t; hinweis.hidden = !t; };
   if (!briefingAudio) {
-    briefingAudio = new Audio('radar-briefing.mp3?v=' + encodeURIComponent(audioInfo.erstellt));
+    briefingAudio = new Audio('radar-briefing.mp3?v=' + encodeURIComponent(audioInfo.datei || audioInfo.erstellt));
     briefingAudio.preload = 'auto';
     const zeit = s => Math.floor(s/60) + ':' + String(Math.floor(s%60)).padStart(2,'0');
-    briefingAudio.addEventListener('timeupdate',()=>{ if (!briefingAudio.paused && isFinite(briefingAudio.duration)) zeige('🔊 ' + zeit(briefingAudio.currentTime) + ' / ' + zeit(briefingAudio.duration)); });
+    briefingAudio.addEventListener('timeupdate',()=>{ if (!briefingAudio.paused && isFinite(briefingAudio.duration)) zeige('🔊 ' + zeit(briefingAudio.currentTime) + ' / ' + zeit(briefingAudio.duration) + (audioInfo?.stimme === 'schnell' ? ' · Vorab-Stimme, die natürliche folgt in etwa einer halben Stunde' : '')); });
     briefingAudio.addEventListener('ended',()=>{ knopf.textContent = '▶︎ Anhören'; zeige(''); briefingAudio.currentTime = 0; });
     briefingAudio.addEventListener('error',()=>{ knopf.textContent = '▶︎ Anhören'; audioInfo = null; briefingAudio = null; zeige('Die Sprachdatei lädt nicht – ich nehme die Stimme deines Geräts.'); briefingVorlesen(knopf); });
   }
   if (!briefingAudio.paused) { briefingAudio.pause(); knopf.textContent = '▶︎ Weiter'; return true; }
   knopf.textContent = '⏸ Pause'; zeige('Lädt …');
+  briefingAudio.defaultPlaybackRate = briefingAudio.playbackRate = sprechTempo();
   briefingAudio.play().catch(()=>{ knopf.textContent = '▶︎ Anhören'; zeige('Abspielen blockiert – bitte noch einmal tippen.'); });
   if ('mediaSession' in navigator) try { navigator.mediaSession.metadata = new MediaMetadata({title:'KI-Briefing', artist:'KIRA'}); } catch {}
   return true;
 }
 // ===== Stimme wählen: Sprachdatei von KIRA oder die Stimme des iPhones (z. B. „Anna (Premium)“) =====
-const STIMME_KEY = 'kira-stimme';
+const STIMME_KEY = 'kira-stimme', TEMPO_KEY = 'kira-tempo';
+const TEMPI = [[0.9,'Ruhiger'],[1,'Normal'],[1.15,'Flotter'],[1.3,'Schnell']];
+const sprechTempo = () => { try { const t = Number(localStorage.getItem(TEMPO_KEY)); return TEMPI.some(([x])=>x===t) ? t : 1; } catch { return 1; } };
 const stimmeWahl = () => { try { return JSON.parse(localStorage.getItem(STIMME_KEY) || '{}'); } catch { return {}; } };
 const speichereStimme = w => { try { localStorage.setItem(STIMME_KEY, JSON.stringify(w)); } catch {} };
 const deutscheStimmen = () => (window.speechSynthesis?.getVoices() || []).filter(v => /^de/i.test(v.lang));
@@ -837,7 +840,7 @@ function briefingVorlesen(knopf, nurIphone = false) {
   let gestartet = false;
   warteschlange = saetze.map((s, i) => {
     const u = new SpeechSynthesisUtterance(s);
-    u.lang = stimme?.lang || 'de-DE'; if (stimme) u.voice = stimme; u.rate = 1;
+    u.lang = stimme?.lang || 'de-DE'; if (stimme) u.voice = stimme; u.rate = sprechTempo();
     u.onstart = () => { if (lauf !== sprechLauf) return; gestartet = true; zeige('🔊 ' + (stimme ? stimme.name : 'Gerätestimme') + ' · Satz ' + (i + 1) + ' von ' + saetze.length); };
     if (i === saetze.length - 1) u.onend = () => { if (lauf === sprechLauf) ende(); };
     u.onerror = e => { if (lauf === sprechLauf && !['interrupted', 'canceled'].includes(e.error)) ende('Vorlesen abgebrochen (' + (e.error || 'Fehler') + ').'); };
@@ -880,7 +883,7 @@ function stimmeDialog(knopf) {
   const synth = window.speechSynthesis;
   const w = stimmeWahl();
   const teile = [dialogKopf('Briefing anhören','⚙︎ Stimme wählen')];
-  const info = element('p','„KIRA-Sprachdatei“ spielt immer, klingt aber etwas technisch. Die iPhone-Stimmen klingen am natürlichsten – am besten eine mit „Premium“ oder „Erweitert“.','begriff-lead');
+  const info = element('p','„KIRA-Sprachdatei“ ist die natürliche Stimme und spielt am zuverlässigsten. Das Tempo gilt für sie und für die iPhone-Stimmen.','begriff-lead');
   teile.push(info);
   const liste = element('div',null,'stimm-liste');
   const zeichne = () => {
@@ -906,7 +909,14 @@ function stimmeDialog(knopf) {
   const status = element('p','','stimm-status'); status.setAttribute('role','status'); status.hidden = true;
   zeichne();
   synth?.addEventListener?.('voiceschanged', zeichne, {once:true});
-  teile.push(status, liste);
+  const tempo = element('div',null,'chip-row stimm-tempo');
+  const zeichneTempo = () => tempo.replaceChildren(element('b','Tempo'),...TEMPI.map(([x,name])=>{
+    const c = element('button',name,'chip' + (sprechTempo()===x ? ' on' : '')); c.type = 'button'; c.setAttribute('aria-pressed',String(sprechTempo()===x));
+    c.addEventListener('click',()=>{ try { localStorage.setItem(TEMPO_KEY,String(x)); } catch {} if (briefingAudio) briefingAudio.playbackRate = x; zeichneTempo(); });
+    return c;
+  }));
+  zeichneTempo();
+  teile.push(tempo, status, liste);
   const tipp = element('details',null,'stimm-tipp');
   tipp.append(element('summary','So holst du dir die beste iPhone-Stimme'));
   const ol = element('ol');

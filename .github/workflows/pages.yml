@@ -46,16 +46,19 @@ jobs:
             [ -f stimme.onnx ] || curl -sSfL "$V.onnx" -o stimme.onnx
             [ -f stimme.onnx.json ] || curl -sSfL "$V.onnx.json" -o stimme.onnx.json
             cd "$GITHUB_WORKSPACE"
-            python3 -m piper -m /tmp/stimme/stimme.onnx -f /tmp/briefing.wav --sentence-silence 0.35 < dist/site/briefing.txt
+            grep -v '^$' dist/site/briefing.txt > /tmp/briefing-piper.txt
+            python3 -m piper -m /tmp/stimme/stimme.onnx -f /tmp/briefing.wav --sentence-silence 0.35 < /tmp/briefing-piper.txt
             pip install -q lameenc
             python3 -c "import wave,lameenc;w=wave.open('/tmp/briefing.wav');e=lameenc.Encoder();e.set_bit_rate(48);e.set_in_sample_rate(w.getframerate());e.set_channels(w.getnchannels());e.set_quality(2);open('dist/site/radar-briefing.mp3','wb').write(e.encode(w.readframes(w.getnframes()))+e.flush())"
             ls -la dist/site/radar-briefing.mp3
             # Gibt es schon die natürliche Stimme (Chatterbox) für genau dieses Briefing, nimm die
             if git fetch -q origin +stimme:refs/remotes/origin/stimme 2>/dev/null; then
               if [ "$(git show origin/stimme:hash.txt)" = "$(sha256sum dist/site/briefing.txt | cut -c1-16)" ]; then
-                git show origin/stimme:radar-briefing-natur.mp3 > dist/site/radar-briefing.mp3 && echo "Natürliche Stimme übernommen"
+                git show origin/stimme:radar-briefing-natur.mp3 > dist/site/radar-briefing.mp3 && echo "Natürliche Stimme übernommen" && export STIMME=natur
               fi
             fi
+            # Kennung der Datei, damit das Handy nach dem Stimmwechsel nicht die alte Aufnahme aus dem Zwischenspeicher spielt
+            python3 -c "import json,hashlib,os;p='dist/site/radar-briefing.json';d=json.load(open(p));d.update(datei=hashlib.sha256(open('dist/site/radar-briefing.mp3','rb').read()).hexdigest()[:12],stimme=os.environ.get('STIMME','schnell'));json.dump(d,open(p,'w'))"
           fi
       # Rohdaten in den Zweig „daten“ legen, damit Claude sie im Chat aufbereiten kann (ohne API-Guthaben)
       - name: Daten für die Chat-Aufbereitung sichern

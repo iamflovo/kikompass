@@ -2231,3 +2231,6 @@ html.st-offen{overflow:hidden}
 .bc-mass { font:800 .84rem/1.2 Manrope,sans-serif; font-variant-numeric:tabular-nums; }
 .bc-row.good .bc-mass { color:#3ddc97; } .bc-row.mid .bc-mass { color:#ffc24a; } .bc-row.bad .bc-mass { color:#ff7a86; }
 .bc-link { color:var(--z-hi); font-size:.82rem; font-weight:700; padding:10px 2px; white-space:nowrap; }
+
+.stimm-tempo{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0}
+.stimm-tempo b{font-size:.88rem;margin-right:2px}

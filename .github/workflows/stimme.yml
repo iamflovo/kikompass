@@ -1,5 +1,5 @@
 name: Natürliche Briefing-Stimme
-# Nach jeder Veröffentlichung: Hat sich das Briefing geändert, liest Chatterbox es neu ein (dauert ca. 45 Minuten),
+# Nach jeder Veröffentlichung: Hat sich das Briefing geändert, liest Chatterbox es neu ein (sechs Rechner parallel),
 # legt die Datei im Zweig „stimme“ ab und veröffentlicht die App erneut. Bis dahin spielt die schnelle Piper-Stimme.
 on:
   workflow_run:
@@ -13,46 +13,69 @@ concurrency:
   group: stimme
   cancel-in-progress: true
 jobs:
-  stimme:
+  pruef:
     if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    outputs:
+      neu: ${{ steps.pruef.outputs.neu }}
     steps:
       - uses: actions/checkout@v4
       - name: Briefing-Text holen und prüfen
         id: pruef
         run: |
+          mkdir -p t
           git fetch -q origin +daten:refs/remotes/origin/daten
-          git show origin/daten:briefing.txt > /tmp/briefing.txt 2>/dev/null || { echo "neu=nein" >> $GITHUB_OUTPUT; exit 0; }
-          git show origin/daten:radar-briefing.json > /tmp/briefing.json
-          HASH=$(sha256sum /tmp/briefing.txt | cut -c1-16)
-          ALT=$(git fetch -q origin +stimme:refs/remotes/origin/stimme 2>/dev/null && git show origin/stimme:hash.txt 2>/dev/null || echo none)
-          echo "hash=$HASH" >> $GITHUB_OUTPUT
-          if [ "$HASH" = "$ALT" ]; then echo "neu=nein" >> $GITHUB_OUTPUT; echo "Stimme ist aktuell"; else echo "neu=ja" >> $GITHUB_OUTPUT; fi
+          git show origin/daten:briefing.txt > t/briefing.txt 2>/dev/null || { echo "neu=nein" >> $GITHUB_OUTPUT; exit 0; }
+          git show origin/daten:radar-briefing.json > t/radar-briefing-natur.json
+          sha256sum t/briefing.txt | cut -c1-16 | tr -d '\n' > t/hash.txt
+          cat scripts/stimme-natur.py scripts/sprechtext.py stimme/vorlage.wav | sha256sum | cut -c1-16 | tr -d '\n' > t/fassung.txt
+          ALT=none; git fetch -q origin +stimme:refs/remotes/origin/stimme 2>/dev/null && ALT="$(git show origin/stimme:hash.txt 2>/dev/null)-$(git show origin/stimme:fassung.txt 2>/dev/null)"
+          if [ "$(cat t/hash.txt)-$(cat t/fassung.txt)" = "$ALT" ]; then echo "neu=nein" >> $GITHUB_OUTPUT; echo "Stimme ist aktuell"; else echo "neu=ja" >> $GITHUB_OUTPUT; fi
+      - uses: actions/upload-artifact@v4
+        if: steps.pruef.outputs.neu == 'ja'
+        with: {name: text, path: t}
+  teil:
+    needs: pruef
+    if: needs.pruef.outputs.neu == 'ja'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      matrix:
+        nr: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {name: text, path: t}
       - uses: actions/setup-python@v5
-        if: steps.pruef.outputs.neu == 'ja'
-        with:
-          python-version: '3.11'
+        with: {python-version: '3.11'}
       - uses: actions/cache@v4
-        if: steps.pruef.outputs.neu == 'ja'
         with:
           path: ~/.cache/huggingface
-          key: chatterbox-multilingual-v1
-      - name: Chatterbox installieren
-        if: steps.pruef.outputs.neu == 'ja'
-        run: pip install -q chatterbox-tts lameenc
-      - name: Briefing einsprechen
-        if: steps.pruef.outputs.neu == 'ja'
-        run: python3 scripts/stimme-natur.py /tmp/briefing.txt /tmp/radar-briefing-natur.mp3
-      - name: Ablegen und App neu veröffentlichen
-        if: steps.pruef.outputs.neu == 'ja'
+          key: stimme-modelle-v2
+      - name: Sprachmodelle installieren
+        run: pip install -q chatterbox-tts lameenc num2words faster-whisper soundfile
+      - name: Einsprechen und gegenhören
+        run: python3 scripts/stimme-natur.py teil t/briefing.txt teile ${{ matrix.nr }} 6
+      - uses: actions/upload-artifact@v4
+        with: {name: 'teil-${{ matrix.nr }}', path: teile}
+  zusammen:
+    needs: teil
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {name: text, path: t}
+      - uses: actions/download-artifact@v4
+        with: {pattern: 'teil-*', path: teile}
+      - name: Zusammensetzen
         run: |
-          mkdir -p /tmp/stimme && cd /tmp/stimme
-          cp /tmp/radar-briefing-natur.mp3 . && cp /tmp/briefing.json radar-briefing-natur.json && echo -n "${{ steps.pruef.outputs.hash }}" > hash.txt
-          git init -q -b stimme && git add -A
+          pip install -q --break-system-packages numpy soundfile lameenc num2words
+          python3 scripts/stimme-natur.py fuegen teile t/radar-briefing-natur.mp3 | tee t/bericht.txt
+      - name: Ablegen und App neu veröffentlichen
+        run: |
+          cd t && git init -q -b stimme && git add -A
           git -c user.name=kira-bot -c user.email=kira-bot@users.noreply.github.com commit -qm "Stimme $(date -u +%FT%TZ)"
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" stimme
-          cd "$GITHUB_WORKSPACE"
-          gh workflow run pages.yml --ref main
+          cd "$GITHUB_WORKSPACE" && gh workflow run pages.yml --ref main
         env:
           GH_TOKEN: ${{ github.token }}

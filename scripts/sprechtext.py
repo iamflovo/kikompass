@@ -51,6 +51,7 @@ def sprechbar(s):
     s = re.sub(r'\b(\d+)\.(?=\s)', lambda m: ordn(int(m.group(1)), 'en'), s) if re.search(r'\d+\.\s[a-zäöü]', s) else s
     s = re.sub(r'\d+', lambda m: wort(int(m.group(0))), s)
     s = re.sub(r'\s*[–—]\s*', ', ', s)
+    s = re.sub(r':\s+(?=[A-ZÄÖÜ][^.!?]{30,})', '. ', s)     # nach Doppelpunkt neu ansetzen, sonst verschluckt die Stimme den nächsten Namen
     s = re.sub(r'\s+([,.!?:])', r'\1', s); s = re.sub(r'([,.!?:]){2,}', r'\1', s)
     return re.sub(r'\s+', ' ', s).strip()
 
