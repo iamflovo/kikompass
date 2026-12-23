@@ -11,7 +11,7 @@ ALS_WORT = {'NASA','IKEA','DAX','SAP','ASUS','UND','FLUX','CUDA','ID','NEU','JA'
 VIER = {'DSGVO','HTML','ZDNET','GPTS','CDU','CSU','BMWK','USB'}                            # längere, die doch buchstabiert werden
 FEST = [(r'\bz\. ?B\.', 'zum Beispiel'), (r'\bd\. ?h\.', 'das heißt'), (r'\bu\. ?a\.', 'unter anderem'), (r'\bca\.', 'circa'),
         (r'\bMrd\.?', 'Milliarden'), (r'\bMio\.?', 'Millionen'), (r'\binkl\.', 'inklusive'), (r'\bbzw\.', 'beziehungsweise'), (r'\bNr\.', 'Nummer'),
-        (r'\bvs\.?\b', 'gegen'), (r'\biOS\b', 'ei-O-Es'), (r'\bmacOS\b', 'Mac-O-Es'), (r'\bt3n\b', 'Te-drei-En'), (r'\bn8n\b', 'En-acht-En'), (r'\bE-Mail', 'Ihmehl')]
+        (r'\bvs\.?\b', 'gegen'), (r'\bChatGPT\b', 'Tschätt-Ge-Pe-Te'), (r'\bOpenAI', 'Open-Äi-Ai'), (r'\biOS\b', 'ei-O-Es'), (r'\bmacOS\b', 'Mac-O-Es'), (r'\bt3n\b', 'Te-drei-En'), (r'\bn8n\b', 'En-acht-En'), (r'\bE-Mail', 'Ihmehl')]
 wort = lambda n: num2words(n, lang='de')
 ordn = lambda n, endung: num2words(n, lang='de', to='ordinal').rstrip('e') + endung
 PREP = r'(?:am|ab|vom|bis|bis zum|zum|seit|seit dem|dem|den|im|nach dem|vor dem|und|des)'
@@ -73,7 +73,7 @@ if __name__ == '__main__':
     if '--test' in sys.argv:
         for a, b in [('am 21.12. Claude Opus 5.6', 'am einundzwanzigsten Dezember Claude Opus fünf Punkt sechs'), ('61.435 Mal', 'einundsechzigtausendvierhundertfünfunddreißig Mal'),
                      ('unter 500 × 500 Pixeln', 'unter fünfhundert mal fünfhundert Pixeln'), ('Ab 31. Januar 2027 gilt', 'Ab dem einunddreißigsten Januar zweitausendsiebenundzwanzig gilt'),
-                     ('GPT-5.6 kostet 1,5 Mrd. €', 'Ge-Pe-Te fünf Punkt sechs kostet eins Komma fünf Milliarden Euro'), ('Opus 5.6 und Sonnet 5.6. Dein', 'Opus fünf Punkt sechs und Sonnet fünf Punkt sechs. Dein'), ('EIM1 pausiert', 'E-I-Em eins pausiert'), ('EU und AMD', 'E-U und A-Em-De'), ('Midjourney V9', 'Midjourney V neun')]:
+                     ('GPT-5.6 kostet 1,5 Mrd. €', 'Ge-Pe-Te fünf Punkt sechs kostet eins Komma fünf Milliarden Euro'), ('Opus 5.6 und Sonnet 5.6. Dein', 'Opus fünf Punkt sechs und Sonnet fünf Punkt sechs. Dein'), ('EIM1 pausiert', 'E-I-Em eins pausiert'), ('ChatGPT von OpenAI', 'Tschätt-Ge-Pe-Te von Open-Äi-Ai'), ('EU und AMD', 'E-U und A-Em-De'), ('Midjourney V9', 'Midjourney V neun')]:
             r = sprechbar(a)
             assert r == b, f'{r!r} statt {b!r}'
         print('Aussprache-Test ok')
