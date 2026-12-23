@@ -1,0 +1,32 @@
+>> KI | KI | Viele Kunden suchen heute mit Kinas Produkten. | 4.7 s
+>> KI | KI | Viele Kunden suchen heute mit Key-Nachprodukten. | 3.4 s
+>> KI | Ka-I | Viele Kunden suchen heute mit KI nach Produkten. | 4.5 s
+>> KI | Ka-I | Viele Kunden suchen heute mit KI nach Produkten. | 3.9 s
+>> KI | Ka I | Viele Kunden suchen heute mit K-Inaßprodukten. | 3.9 s
+>> KI | Ka I | Viele Kunden suchen heute mit K-Inaßprodukten. | 3.7 s
+>> KI | Kah-Ih | Viele Kunden suchen heute mit KI-Nachprodukten. | 5.0 s
+>> KI | Kah-Ih | Viele Kunden suchen heute mit KI NAS Produkten. | 4.0 s
+>> KI | Ka-ih | Viele Kunden suchen heute mit KI nach Produkten. | 4.1 s
+>> KI | Ka-ih | Viele Kunden suchen heute mit KI-Nas-Produkten. | 4.3 s
+>> GPT | GPT | OpenEYE zeigt GEAT 5.6 nur Partner. | 4.1 s
+>> GPT | GPT | OpenAI zeigt GPIT 5.6 nur Partnern. | 4.2 s
+>> GPT | Ge-Pe-Te | OpenEye zeigt GPT 5.6 nur Partner. | 4.9 s
+>> GPT | Ge-Pe-Te | OpenEye zeigte PT5.6 nur Partnern, ein Herr Heinz an. | 6.2 s
+>> GPT | Geh-Peh-Teh | OpenEye zeigt GPT 5.60 Partnern. | 5.6 s
+>> GPT | Geh-Peh-Teh | OpenEye zeigt GPT 5.6 nur Partner. | 4.7 s
+>> t3n | t3n | was berichtet rein in einem Artikel. | 3.3 s
+>> t3n | t3n | das berichtet, treien in einem Artikel, wer? | 4.2 s
+>> t3n | Te-drei-En | was berichtet zu drei Ehen in einem Artikel. | 3.1 s
+>> t3n | Te-drei-En | das berichtet zu drei Ehen in einem Artikel. | 3.8 s
+>> t3n | T drei N | was berichtet 3in in einem Artikel. | 3.3 s
+>> t3n | T drei N | Das berichtet drei ihn in einem Artikel. Sperz, Fertig, Feuler, De Meer, das Serz haust aus. | 9.0 s
+>> AMD | AMD | Hartene sind Shopify und amt aus Amerika. | 4.4 s
+>> AMD | AMD | Hardner sind Shopify und Amt aus Amerika. | 4.4 s
+>> AMD | A-Em-De | Hardener sind choppy-fy und AMD aus Amerika. | 3.9 s
+>> AMD | A-Em-De | Hardner sind Shopify und AMD aus Amerika. | 4.9 s
+>> Claude | Claude | Anthropik bringt Cloud Opus auf den Markt. | 4.4 s
+>> Claude | Claude | Anthropik besingt Cloud Opus auf den Markt. | 3.4 s
+>> Claude | Klohd | Anthropik bringt Claude Opus auf den Markt. | 3.4 s
+>> Claude | Klohd | Antropik bringt Clotopus auf den Markt. | 3.4 s
+>> Claude | Klood | Anthropik bringt Cloth Opus auf den Markt. Auf den Markt. | 4.6 s
+>> Claude | Klood | Anthropik bringt Claude Opus auf den Markt. | 3.2 s
