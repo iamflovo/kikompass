@@ -2,6 +2,15 @@
 
 Neueste Einträge oben. Einträge, die älter als 30 Tage sind, werden zusammengefasst.
 
+## 2026-12-23
+**Geprüft:** Workflow-Läufe (letzte 10: ein fehlgeschlagener Stimm-Lauf um 5:10 Uhr, danach von „erster Lauf ohne Vergleichsdatei“ behoben und grün), 37 Tests, Build mit Rohdaten vom Zweig `daten` (Stand 23.12. früh) plus chat/, Startseite, alle 10 Radar-Ansichten, alle Bereiche, LinkedIn (Post bauen → neues Thema „Weniger Klicks aus Google“ → Deine Meinung mit drei Haltungen → Mit Flovo-Bot), Begriffe („Zero-Click-Suche“ gefunden), Suche („Pigment“) bei 390 × 844 und 1280 × 800. Keine Seitenfehler, 0 Mutationen in 3 s Ruhe, kein waagrechtes Überlaufen. Konsole nur: Google Fonts im Test blockiert.
+**Behoben:** nichts nötig.
+**Inhalt:** 45 Kurz-Erklärungen, Briefing neu (7 heiß), 4 ausführliche Erklärungen (Google-Klicks, Amazon/Instinct, SAP/Pigment, GPT-6.2 Cyber) und Steckbriefe GPT-6.2 Cyber und Kimi K3.2 Flash, Dossiers (Cybersicherheit wieder aufgenommen, Werbung mit KI pausiert), Ausblick aufgeräumt. 4 Meldungen (Google-Beitrag zu weniger Klicks, SAP/Pigment, Amazon/Instinct, GPT-6.2 Cyber), Begriffe „Zero-Click-Suche“ und „Conversational Commerce“, LinkedIn-Thema „Weniger Klicks aus Google: und jetzt?“.
+**Artifact:** Fünfter Tag in Folge war um 7:02 Uhr eine Fassung mit Inhaltsstand 4.12. live. Darauf 59 Meldungen, 27 Begriffe und 11 LinkedIn-Themen seit 5.12. ergänzt, sonst nichts geändert, bei 400 px ohne Seitenfehler und ohne Überlaufen. Die bekannte Endlosschleife bei den Merk-Sternen besteht dort weiter.
+**Nicht geprüft:** The Verge, The Decoder, Golem, heise, t3n und OpenAI (Abruf ohne Freigabe). Gelesen nur Search Engine Roundtable zum Google-Beitrag. Übrige Meldungen als „laut …“ gekennzeichnet; Claude 3D Builds und ChatGPT-Verlauf für Office nur aus Posts auf X, deshalb weggelassen.
+
+**Next Level (vorgeschlagen):** „Klick-Wächter“ im Bereich Marketing: Florian fügt einmal im Monat den Export aus der Search Console ein (Seite, Klicks, Impressionen, Vorjahr). KIRA zeigt, welche Seiten am stärksten Klicks verlieren, trennt Ratgeber- von Produktseiten und baut zu den fünf größten Verlierern einen Prompt, um sie zitierfähig für KI-Antworten umzuschreiben. Nur lokal gespeichert.
+
 ## 2026-12-23 (im Chat, Stimme)
 **Umgesetzt auf Florians Wunsch („Alles anpassen“):** Briefing-Stimme neu eingestellt. Ursache des Roboter-Klangs: keine deutsche Klangvorlage, jeder Satz einzeln, Zahlen und Kürzel roh. Jetzt Vorlage `stimme/vorlage.wav` (Thorsten-Voice, CC0), Aussprache in `scripts/sprechtext.py`, längere Sprechstücke mit Pausen, Gegenhören per Whisper mit bis zu 3 Versuchen, sechs Rechner parallel. App: Tempo-Regler unter „⚙︎ Stimme“ (`kira-tempo`), Kennung gegen alte Aufnahmen im Zwischenspeicher.
 **Für neue Kürzel oder Namen:** Liest die Stimme etwas falsch, in `scripts/sprechtext.py` unter `FEST` ergänzen, danach `python3 scripts/sprechtext.py --test`.

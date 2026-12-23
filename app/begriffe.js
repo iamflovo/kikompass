@@ -555,7 +555,17 @@ const begriffe = [
    erklaerung:'Einen Shop so aufbereiten, dass KI-Einkaufsagenten ihn fehlerfrei lesen und bedienen können: saubere Produktdaten, klare Preise und Lieferzeiten, funktionierende Abläufe ohne Stolperfallen. Adobe bietet dafür seit Dezember 2026 eigene Werkzeuge an und meldet, dass jede zehnte von Agenten besuchte Händlerseite einen Fehler zeigte.',
    beispiel:'Ein Kunde lässt seinen Agenten ein Kinderrad mit 20 Zoll unter 400 Euro suchen. Steht bei euch die Radgröße nur im Bild und nicht im Produktfeld, findet der Agent das Rad nicht, obwohl es im Laden steht.',
    prompt:'Prüfe diese Produktseite aus Sicht eines KI-Einkaufsagenten: [Text oder Felder der Produktseite]. Liste auf, welche Angaben fehlen oder nur im Bild stehen (z. B. Radgröße, Rahmenhöhe, Akku, Lieferzeit, Preis), was missverständlich ist und welche Felder wir im Shop ergänzen sollten. Antworte als Tabelle mit Priorität.',
-   verwandt:['Agentic Commerce','Produktfeed','GEO']}
+   verwandt:['Agentic Commerce','Produktfeed','GEO']},
+  {name:'Zero-Click-Suche', alias:'Suche ohne Klick', bereich:'E-Commerce & Shop',
+   erklaerung:'Die Suchmaschine oder ein KI-Assistent beantwortet die Frage direkt, die Nutzer klicken gar nicht mehr auf eine Website. In einem inzwischen gelöschten Beitrag im Google-Cloud-Blog hieß es im Dezember 2026, bei KI-Antworten klickten „weitaus weniger Menschen“ zur Quelle durch.',
+   beispiel:'Jemand fragt „Welcher Akku hält bei einem Pendler-E-Bike länger?“ und bekommt die Antwort direkt in der Google-Übersicht. Wird euer Ratgeber darin als Quelle genannt, bleibt wenigstens der Name hängen, auch ohne Klick.',
+   prompt:'Hier ist ein Ratgebertext aus unserem Fahrrad-Shop: [Text einfügen]. Prüfe, ob eine KI-Suche daraus klare, zitierfähige Antworten ziehen kann. Schlage 5 kurze Frage-Antwort-Abschnitte mit konkreten Fakten vor und nenne, wo der Text zu werblich oder zu ungenau ist.',
+   verwandt:['GEO','SEO','CTR']},
+  {name:'Conversational Commerce', alias:'Einkaufen im Chat', bereich:'E-Commerce & Shop',
+   erklaerung:'Kaufen und beraten im Chat statt im Shop: Kunden schreiben per Messenger oder mit einem KI-Assistenten, bekommen Produktvorschläge und landen erst zum Bezahlen im Shop. Im Dezember 2026 hat Amazon dafür laut Berichten seinen Katalog für den Messenger-Assistenten Instinct geöffnet.',
+   beispiel:'Eine Kundin schreibt per WhatsApp „Kinderhelm für meine Tochter, Kopfumfang 52 cm, bis 50 Euro“. Statt Links zu schicken, zeigt der Chat zwei passende Helme mit Bestand in der Filiale und einen Link zur Reservierung.',
+   prompt:'Wir sind ein Fahrrad- und E-Bike-Händler mit Onlineshop und Filialen. Entwirf 5 typische Kundenanfragen für einen Beratungschat (WhatsApp oder Website) und schreibe je eine gute Antwort mit Rückfrage, Produktvorschlag und nächstem Schritt. Markiere, welche Produktdaten wir dafür im Shop sauber brauchen.',
+   verwandt:['Agentic Commerce','Chatbot','Produktfeed']}
 ];
 
 // Mehr Möglichkeiten und zusätzliche Prompts für Begriffe, die im Betrieb besonders oft vorkommen.

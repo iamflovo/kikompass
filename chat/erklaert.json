@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-22T06:54:01.000Z",
+ "erstellt": "2026-12-23T06:51:42.000Z",
  "news": {
   "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09": {
    "titel": "Claude Managed Agents: Berechtigungsregeln für eigene Tools",
@@ -1869,6 +1869,123 @@
     }
    ],
    "erstellt": "2026-12-22T06:54:01.000Z"
+  },
+  "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites": {
+   "titel": "Google: KI-Suche bringt weniger Klicks",
+   "kurz": "Ein Google-Beitrag räumte ein, dass bei KI-Antworten weitaus weniger Menschen auf die Quelle klicken. Google löschte ihn und sprach von einem Fehler.",
+   "worum": "Im Google-Cloud-Blog erschien ein Beitrag zweier Google-Mitarbeiter darüber, wie Websites für KI-Crawler lesbar werden. Darin hieß es, bei KI-Suchfunktionen klickten „weitaus weniger Menschen“ zur Quelle durch, der alte Deal zwischen Websites und Crawlern breche.",
+   "hintergrund": "Laut Search Engine Roundtable (20.12.) wurde der Beitrag kurz darauf entfernt. Ein Google-Sprecher sagte laut TechCrunch, er sei zu weit gefasst und entspreche nicht der Linie der Google-Suche, man entschuldige sich für einen redaktionellen Fehler. Offiziell betont Google bisher, die Klicks seien stabil.",
+   "wichtig": "Es ist das bisher deutlichste Eingeständnis aus dem Hause Google, auch wenn es zurückgezogen wurde. Zahlen nannte der Beitrag nicht. Für Shops mit Ratgeberinhalten heißt das: Besucher aus der Suche sind nicht mehr selbstverständlich.",
+   "fuerDich": [
+    "Klicks in der Search Console im Januar mit dem Vorjahr vergleichen, getrennt nach Ratgeber- und Produktseiten.",
+    "Ratgeber mit klaren, zitierfähigen Fakten schreiben, damit KI-Antworten euch als Quelle nennen.",
+    "Eigene Kanäle wie Newsletter und WhatsApp stärken."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Zero-Click-Suche",
+     "erklaerung": "Die Suche beantwortet die Frage direkt, ohne dass jemand auf eine Website klickt."
+    }
+   ],
+   "offen": "Den gelöschten Originalbeitrag und den Artikel von The Verge habe ich nicht selbst gelesen, die Angaben stammen von Search Engine Roundtable.",
+   "quellen": [
+    {
+     "titel": "Search Engine Roundtable",
+     "url": "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html"
+    },
+    {
+     "titel": "The Verge",
+     "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+    }
+   ],
+   "erstellt": "2026-12-23T06:51:42.000Z"
+  },
+  "https://the-decoder.de/amazon-oeffnet-seinen-produktkatalog-fuer-den-ki-assistenten-instinct/": {
+   "titel": "Amazon-Katalog im Messenger-Assistenten Instinct",
+   "kurz": "Ein US-Start-up bringt Amazons Einkaufs-KI in iMessage und RCS, Empfehlungen kommen direkt im Chat.",
+   "worum": "Laut The Decoder bindet das Start-up Instinct Amazons KI-Dienst „Alexa for Shopping“ in iMessage und RCS ein. Wer dort schreibt, bekommt Produktvorschläge aus dem Amazon-Katalog im Chat. Angaben wie Budget und Vorlieben fließen ein.",
+   "hintergrund": "Amazon lässt laut eigener Mitteilung seit November auch selbst per Textnachricht mit Alexa for Shopping einkaufen, zunächst auf Einladung. Mit Instinct geht der Katalog nun auch an einen fremden Assistenten.",
+   "wichtig": "Laut Berichten erscheinen im Chat auch Werbeanzeigen. Der Kauf selbst läuft weiter außerhalb des Chats. Ein Start in Deutschland ist nicht genannt.",
+   "fuerDich": [
+    "Jetzt kein Handlungsbedarf in Deutschland.",
+    "Produktdaten bei Google Shopping und Marktplätzen vollständig halten, denn Chat-Assistenten greifen zuerst auf große Kataloge zu."
+   ],
+   "begriffe": [
+    {
+     "begriff": "RCS",
+     "erklaerung": "Moderner Nachfolger der SMS mit Bildern und Knöpfen, auf Android und inzwischen auch auf iPhones."
+    }
+   ],
+   "offen": "Den Originalartikel habe ich nicht selbst gelesen, die Angaben stammen aus der Zusammenfassung von The Decoder und einer Amazon-Mitteilung vom November.",
+   "quellen": [
+    {
+     "titel": "The Decoder",
+     "url": "https://the-decoder.de/amazon-oeffnet-seinen-produktkatalog-fuer-den-ki-assistenten-instinct/"
+    },
+    {
+     "titel": "Amazon: Alexa for Shopping per Textnachricht",
+     "url": "https://aboutamazon.com/news/retail/alexa-for-shopping-text-to-shop"
+    }
+   ],
+   "erstellt": "2026-12-23T06:51:42.000Z"
+  },
+  "https://www.golem.de/news/ki-unternehmensplanung-sap-will-in-milliardenuebernahme-pigment-kaufen-2612-216647.html": {
+   "titel": "SAP will Pigment kaufen",
+   "kurz": "SAP plant laut Golem eine Milliardenübernahme der KI-Planungsplattform Pigment.",
+   "worum": "Pigment ist eine KI-native Plattform für Unternehmensplanung. Sie führt per Agenten und MCP-Server auch Daten aus Systemen außerhalb von SAP zusammen.",
+   "hintergrund": "SAP hat 2026 bereits mehrere KI-Firmen gekauft, darunter laut Berichten Prior Labs und Dremio. Planung, Prognose und Datenzugriff per Agenten werden so Teil des ERP.",
+   "wichtig": "Große ERP-Anbieter rüsten ihre Planung mit Agenten auf. Kleinere Anbieter werden nachziehen müssen.",
+   "fuerDich": [
+    "Beim eigenen ERP-Anbieter fragen, ob KI-Planung und MCP-Schnittstellen geplant sind.",
+    "Absatzplanung für E-Bikes 2027 als möglichen ersten Anwendungsfall notieren."
+   ],
+   "begriffe": [
+    {
+     "begriff": "MCP-Server",
+     "erklaerung": "Standard-Schnittstelle, über die KI-Assistenten Daten und Funktionen anderer Programme nutzen."
+    }
+   ],
+   "offen": "Kaufpreis und Abschlusstermin habe ich nicht selbst geprüft, die Golem-Seite ließ sich nicht öffnen.",
+   "quellen": [
+    {
+     "titel": "Golem.de",
+     "url": "https://www.golem.de/news/ki-unternehmensplanung-sap-will-in-milliardenuebernahme-pigment-kaufen-2612-216647.html"
+    }
+   ],
+   "erstellt": "2026-12-23T06:51:42.000Z"
+  },
+  "https://openai.com/products/release-notes#CL-20261221-APIP-685": {
+   "titel": "GPT-6.2 Cyber für Sicherheitsteams",
+   "kurz": "OpenAIs Sicherheitsmodell findet und schließt Lücken weitgehend selbstständig, Zugang nur für ausgewählte Firmen.",
+   "worum": "Laut OpenAI kann GPT-6.2 Cyber über die Responses API Schwachstellen in Code und Binärdateien untersuchen und Patches prüfen. Laut heise und The Decoder findet und behebt es Lücken in fertiger Software und Firmware, teils ohne lesbaren Quellcode.",
+   "hintergrund": "Der Zugang läuft über OpenAIs Sicherheitsprogramm Daybreak. Wer GPT-6 Cyber nutzt, soll vor dem Wechsel prüfen, ob er Zugang zum neuen Modell hat. Google zeigte mit Gemini Titanium kurz zuvor Ähnliches.",
+   "wichtig": "Lücken werden schneller gefunden, von Verteidigern und Angreifern. Firmen wie Signal Iduna nehmen über die Feiertage vorsorglich Systeme vom Netz.",
+   "fuerDich": [
+    "Shop-Plugins, Kassensystem und Router vor den Feiertagen aktualisieren.",
+    "Klären, wer beim Shop-Dienstleister zwischen den Jahren erreichbar ist."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Firmware",
+     "erklaerung": "Fest eingebaute Software in Geräten wie Routern, Kassen oder E-Bike-Displays."
+    }
+   ],
+   "offen": "Die heise- und The-Decoder-Artikel habe ich nicht selbst gelesen, nur deren Zusammenfassung im Feed.",
+   "quellen": [
+    {
+     "titel": "OpenAI Release Notes",
+     "url": "https://openai.com/products/release-notes#CL-20261221-APIP-685"
+    },
+    {
+     "titel": "heise online",
+     "url": "https://www.heise.de/news/OpenAI-GPT-6-2-Cyber-findet-und-schliesst-Luecken-auch-ohne-Quellcode-11569329.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+    },
+    {
+     "titel": "The Decoder",
+     "url": "https://the-decoder.de/openais-gpt-6-2-cyber-findet-sicherheitsluecken-in-fertiger-software-und-firmware-weitgehend-selbststaendig/"
+    }
+   ],
+   "erstellt": "2026-12-23T06:51:42.000Z"
   }
  },
  "modelle": {
@@ -2528,6 +2645,62 @@
     }
    ],
    "erstellt": "2026-12-22T06:54:01.000Z"
+  },
+  "gpt-6.2-cyber": {
+   "name": "GPT-6.2 Cyber",
+   "anbieter": "OpenAI",
+   "kurz": "Sicherheitsmodell von OpenAI, das Lücken in Software findet und Patches prüft.",
+   "was": "Ein spezialisiertes Modell, das Code, Binärdateien und Firmware auf Schwachstellen untersucht und Korrekturen vorschlägt.",
+   "staerken": [
+    "Arbeitet laut Berichten auch ohne lesbaren Quellcode",
+    "Prüft Patches über die Responses API"
+   ],
+   "grenzen": [
+    "Nur für ausgewählte Firmen über Daybreak",
+    "Kein öffentlicher Preis"
+   ],
+   "wofuer": [
+    "Für Händler nicht direkt nutzbar, eher für Sicherheitsdienstleister"
+   ],
+   "zugang": "Responses API, nur mit Freigabe im Programm Daybreak.",
+   "vergleich": "Nachfolger von GPT-6 Cyber, ähnlich Googles Gemini Titanium.",
+   "quellen": [
+    {
+     "titel": "OpenAI Release Notes",
+     "url": "https://openai.com/products/release-notes#CL-20261221-APIP-685"
+    },
+    {
+     "titel": "heise online",
+     "url": "https://www.heise.de/news/OpenAI-GPT-6-2-Cyber-findet-und-schliesst-Luecken-auch-ohne-Quellcode-11569329.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+    }
+   ],
+   "erstellt": "2026-12-23T06:51:42.000Z"
+  },
+  "kimi-k3.2-flash": {
+   "name": "Kimi K3.2 Flash",
+   "anbieter": "Moonshot AI",
+   "kurz": "Günstiges Modell aus China mit Pro-Niveau in Tests, aber hohem Token-Verbrauch.",
+   "was": "Schnelles, günstiges Sprachmodell von Moonshot AI.",
+   "staerken": [
+    "Laut The Decoder 43 Punkte im Intelligence Index, auf Höhe des hauseigenen Pro-Modells",
+    "Listenpreis 0,30 Dollar je Million Eingabe-Token"
+   ],
+   "grenzen": [
+    "Braucht pro Aufgabe sehr viele Ausgabe-Token, das schmälert den Preisvorteil",
+    "Anbieter aus China, Datenschutz vorher prüfen"
+   ],
+   "wofuer": [
+    "Tests für günstige Massenaufgaben, aber nicht mit Kundendaten"
+   ],
+   "zugang": "Über die Moonshot-API, Details zur Verfügbarkeit in Deutschland nicht genannt.",
+   "vergleich": "Günstiger Listenpreis als westliche Modelle, die Kosten pro Aufgabe liegen laut The Decoder aber näher beieinander.",
+   "quellen": [
+    {
+     "titel": "The Decoder",
+     "url": "https://the-decoder.de/moonshots-kimi-k3-2-flash-erreicht-in-benchmarks-pro-niveau-verbraucht-aber-viel-mehr-token/"
+    }
+   ],
+   "erstellt": "2026-12-23T06:51:42.000Z"
   }
  }
 }

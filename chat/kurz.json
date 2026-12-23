@@ -9628,5 +9628,680 @@
   ],
   "am": "2026-12-22T07:05:58.000Z",
   "von": "chat"
+ },
+ "https://code.claude.com/docs/en/changelog#2-1-356": {
+  "was": "Anthropic hat Claude Code in Version 2.1.356 mit kleineren Verbesserungen und Fehlerbehebungen veröffentlicht.",
+  "warum": "Routine-Update des Programmier-Werkzeugs.",
+  "fuerDich": "Kein Handlungsbedarf, Claude Code aktualisiert sich selbst.",
+  "quelle": "offiziell",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass laufend gepflegt wird.",
+   "Ich lese nur die großen Versionen.",
+   "So viele Versionen sind schwer zu verfolgen."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/Mittwoch-Datenraub-gefaehrdet-Journalisten-historischer-Erfolg-fuer-Starship-11570165.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "heise fasst am 23.12. die Tagesthemen zusammen, darunter Österreichs KI-Regulierung und Schutzmaßnahmen gegen KI-Angriffe.",
+  "warum": "Überblick, keine eigene neue Meldung.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Praktischer Tagesüberblick.",
+   "Ich lese nur die Einzelmeldungen, die mich betreffen.",
+   "Zu bunt gemischt für meine Arbeit."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://platform.claude.com/docs/en/release-notes/overview#2026-12-22": {
+  "was": "In den Kosten- und Nutzungsberichten von Claude Enterprise können die Felder Modell, Produkt und context_window ab Daten vom 1. November 2026 leer sein.",
+  "warum": "Wichtig nur für Firmen, die Claude-Kosten automatisch auswerten.",
+  "fuerDich": "Falls ihr Claude Enterprise per API abrechnet: Auswertung auf leere Felder prüfen.",
+  "quelle": "offiziell",
+  "relevanz": 1,
+  "bereich": "ERP",
+  "meinungen": [
+   "Gut, dass sie es ankündigen.",
+   "Ich prüfe kurz unsere Auswertung.",
+   "Leere Felder machen Kostenberichte unzuverlässig."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/": {
+  "was": "Google erklärt in einem Interview, wie das Gemini-Team nach dem Training seine Modelle verbessert hat, unter anderem mit Tests durch Tausende Google-Mitarbeiter.",
+  "warum": "Blick hinter die Kulissen, keine neue Funktion.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "offiziell",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Spannend, wie viel Handarbeit drinsteckt.",
+   "Lese ich bei Gelegenheit.",
+   "Vor allem Eigenwerbung."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://openai.com/index/chatgpt-financial-services-updates": {
+  "was": "OpenAI bringt GPT-6.3 Astra in ChatGPT für Finanzdienstleister, mit besserer Finanzsuche, Firmen-Screening und mehr Finanzdaten.",
+  "warum": "Branchen-Versionen von ChatGPT werden häufiger.",
+  "fuerDich": "Kein Handlungsbedarf, Angebot richtet sich an Banken und Finanzfirmen.",
+  "quelle": "offiziell",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Branchenlösungen sind der richtige Weg.",
+   "Für uns kein Thema, vielleicht kommt Handel später.",
+   "Noch ein Tarif mehr im Dschungel."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://openai.com/index/openai-safety-cases-update": {
+  "was": "OpenAI erklärt, wie es mit sogenannten Sicherheitsfällen entscheidet, ob ein Trainingslauf startet oder pausiert, und dabei Ausrichtung, Eindämmung und Überwachung bewertet.",
+  "warum": "Zeigt, wie Anbieter Risiken ihrer Modelle prüfen.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "offiziell",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass OpenAI das offenlegt.",
+   "Interessant, ändert aber meinen Alltag nicht.",
+   "Selbstkontrolle ersetzt keine unabhängige Prüfung."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://openai.com/index/opening-an-openai-office-in-canada": {
+  "was": "OpenAI eröffnet ein Büro in Toronto und stellt dort ein.",
+  "warum": "Unternehmensnachricht ohne Bezug zum deutschen Handel.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "offiziell",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Wachstum in weiteren Ländern ist logisch.",
+   "Für uns egal.",
+   "Wann kommt mehr Präsenz in Europa?"
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/": {
+  "was": "Google DeepMind stellt einen Überwachungsagenten vor, der KI-Agenten bei der Arbeit in Echtzeit auf Sicherheitsprobleme prüft.",
+  "warum": "Agenten bekommen Aufpasser, ein Baustein für sicheren Einsatz.",
+  "fuerDich": "Beim Einsatz eigener Agenten immer eine Kontrolle oder Freigabe einbauen.",
+  "quelle": "offiziell",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Genau so etwas braucht es für Agenten.",
+   "Ich setze vorerst auf menschliche Freigaben.",
+   "Ein KI-Aufpasser für KI klingt nach Kreislauf."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/": {
+  "was": "GitHub erkennt beim Geheimnis-Scan jetzt auch Zugangsschlüssel des Datendienstes Confluent.",
+  "warum": "Hilft, versehentlich veröffentlichte Passwörter zu finden.",
+  "fuerDich": "Kein Handlungsbedarf, außer ihr nutzt Confluent.",
+  "quelle": "offiziell",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gute Sicherheitsfunktion.",
+   "Betrifft uns nicht.",
+   "Schlüssel gehören gar nicht erst in Code."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/": {
+  "was": "GitHub warnt in der öffentlichen Überwachung jetzt auch vor allgemeinen Geheimnissen wie privaten Schlüsseln und Datenbank-Zugangsdaten.",
+  "warum": "Weniger Risiko durch versehentlich veröffentlichte Zugangsdaten.",
+  "fuerDich": "Wer eigene Skripte auf GitHub hat: prüfen, ob dort Zugangsdaten stehen.",
+  "quelle": "offiziell",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Sehr sinnvoll.",
+   "Ich schaue einmal in unsere Repos.",
+   "Warnungen helfen erst, wenn jemand sie liest."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/ezb-meldet-deutlichen-anstieg-gemeldeter-banken-cybervorfaelle-seit-april-2026/": {
+  "was": "Laut EZB hat sich die Zahl gemeldeter Cybervorfälle bei Banken 2026 auf 90 verdoppelt, besonders seit April. Die Aufseherin Anneli Tuominen fordert eine EU-Behörde dafür.",
+  "warum": "Cyberangriffe nehmen zu, auch Zahlungsdienste können ausfallen.",
+  "fuerDich": "Notfallplan prüfen: Wie kassiert die Filiale, wenn Kartenzahlung ausfällt?",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Vertrieb",
+  "meinungen": [
+   "Gut, dass die EZB warnt.",
+   "Ich kläre den Plan für Kartenausfall.",
+   "Eine neue Behörde löst das Problem nicht."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/ki-entwickelt-ki-bei-anthropic-laeuft-die-haelfte-der-forschungsarbeit-auf-hoher-automatisierungsstufe/": {
+  "was": "Laut The Decoder übernehmen bei Anthropic KI-Agenten rund die Hälfte der Forschungsarbeit, die Codeproduktion pro Person stieg auf das 150-Fache.",
+  "warum": "Zeigt, wie stark KI-Firmen selbst schon automatisieren.",
+  "fuerDich": "Kein Handlungsbedarf, aber guter Gesprächsstoff zur eigenen Automatisierung.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Beeindruckendes Tempo.",
+   "Spannend, für uns aber weit weg.",
+   "Wer prüft so viel Code noch?"
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/openais-gpt-6-2-cyber-findet-sicherheitsluecken-in-fertiger-software-und-firmware-weitgehend-selbststaendig/": {
+  "was": "Laut The Decoder findet und behebt GPT-6.2 Cyber Sicherheitslücken in fertiger Software und Firmware weitgehend selbstständig, Zugang nur über OpenAIs Programm Daybreak.",
+  "warum": "Lücken werden schneller gefunden, von Verteidigern und Angreifern.",
+  "fuerDich": "Shop-Plugins und Systeme zügig aktualisieren.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Shop",
+  "meinungen": [
+   "Gut für die Verteidiger.",
+   "Ich achte auf schnelle Updates.",
+   "Dieselbe Technik hilft auch Angreifern."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/claude-firma-anthropic-entfernt-kritische-inhalte-ueber-sich-selbst-aus-den-ki-trainingsdaten/": {
+  "was": "Laut The Decoder filtert Anthropic Trainingsdaten, die Claude gegen Anthropic aufbringen könnten. Ein Anthropic-Forscher sagt, gemeint seien KI-erzeugte Manipulationsversuche, nicht menschliche Kritik.",
+  "warum": "Wirft die Frage auf, wie neutral KI-Assistenten über ihre Hersteller sprechen.",
+  "fuerDich": "Bei Vergleichen von KI-Anbietern nicht nur den Assistenten selbst fragen.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Schutz vor Manipulation ist legitim.",
+   "Ich vergleiche Anbieter ohnehin mit mehreren Quellen.",
+   "Das riecht nach Selbstschutz."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/amazon-oeffnet-seinen-produktkatalog-fuer-den-ki-assistenten-instinct/": {
+  "was": "Das US-Start-up Instinct bindet laut The Decoder Amazons Einkaufs-KI in iMessage und RCS ein. Empfehlungen kommen im Chat, bezahlt wird außerhalb.",
+  "warum": "Einkaufen wandert in Messenger, die großen Kataloge sind zuerst da.",
+  "fuerDich": "Produktdaten in Google Shopping und Marktplätzen vollständig halten.",
+  "quelle": "presse",
+  "relevanz": 4,
+  "bereich": "Shop",
+  "meinungen": [
+   "Chat-Shopping kommt, und zwar schnell.",
+   "Wir beobachten, ob es nach Europa kommt.",
+   "Werbung im Chat untergräbt das Vertrauen."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/moonshots-kimi-k3-2-flash-erreicht-in-benchmarks-pro-niveau-verbraucht-aber-viel-mehr-token/": {
+  "was": "Moonshots Kimi K3.2 Flash erreicht laut The Decoder 43 Punkte im Intelligence Index bei 0,30 Dollar je Million Eingabe-Token, verbraucht aber sehr viele Token pro Aufgabe.",
+  "warum": "Günstiger Listenpreis heißt nicht günstige Rechnung.",
+  "fuerDich": "Bei Modellpreisen immer die Kosten pro erledigter Aufgabe vergleichen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Starkes Preis-Leistungs-Verhältnis.",
+   "Ich rechne mit echten Aufgaben nach.",
+   "Token-Hunger frisst den Preisvorteil."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/anthropics-prompting-tipps-fuer-opus-5-6-setzen-auf-klare-ziele-und-offene-loesungswege/": {
+  "was": "Anthropic rät laut The Decoder, Opus 5.6 klare Ziele statt fester Lösungswege zu geben. Das Modell testet mehr und braucht bei kleinen Aufgaben dadurch länger.",
+  "warum": "Prompts für neue Modelle müssen teils angepasst werden.",
+  "fuerDich": "Bei Opus 5.6 das Ziel klar nennen und kleine Aufgaben lieber an Sonnet geben.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gute, praktische Tipps.",
+   "Ich teste unsere Standard-Prompts damit.",
+   "Jedes Modell will anders gefragt werden, das nervt."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/100-prozent-ki-code-claude-code-erfinder-boris-cherny-sieht-die-software-singularitaet-erreicht/": {
+  "was": "Claude-Code-Erfinder Boris Cherny sagt laut The Decoder, bei Anthropic schreibe KI fast 100 Prozent des Codes, langfristige Produktpläne gebe es nicht mehr.",
+  "warum": "Zeigt, wie stark sich Softwareentwicklung verändert.",
+  "fuerDich": "Kein Handlungsbedarf, kleine Tools für den Shop lassen sich aber schneller bauen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Die Grenze ist jetzt die Idee, nicht der Code.",
+   "Für kleine Helfer nutze ich das schon.",
+   "Ohne Produktplan wird es schnell chaotisch."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/Oesterreich-reguliert-KI-mit-vielen-Behoerden-11569030.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Österreich legt laut heise fest, welche Behörden die KI-Regeln überwachen, mit einer überraschend breiten Behördenstruktur.",
+  "warum": "Zeigt, wie EU-Länder den AI Act umsetzen.",
+  "fuerDich": "Kein Handlungsbedarf, Deutschland regelt das eigenständig.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Klare Zuständigkeiten sind gut.",
+   "Ich warte auf die deutsche Lösung.",
+   "Viele Behörden heißt viel Bürokratie."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/USA-beschraenken-Nvidia-Exporte-nach-China-Intel-nutzt-die-Chance-mit-GPU-D270-11569526.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Intel will laut heise Hunderttausende KI-Chips vom Typ Crescent Island an chinesische Firmen liefern, schärfere US-Exportregeln drohen.",
+  "warum": "Weltpolitik um KI-Chips, ohne direkten Bezug zum Handel.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Spannender Machtkampf.",
+   "Für uns weit weg.",
+   "Exportstreit kann Preise treiben."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/OOP-Konferenz-2027-Jenseits-des-Hypes-worauf-es-wirklich-ankommt-11569048.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Die Konferenz OOP 2027 widmet sich moderner Softwarearchitektur und dem echten Nutzen von KI.",
+  "warum": "Veranstaltungshinweis für Softwareentwickler.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Klingt nach nüchternem Blick.",
+   "Für mich zu technisch.",
+   "Noch eine Konferenz zum Hype."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/Apple-plant-wohl-neue-KI-Funktionen-bei-Music-und-App-Store-samt-Datensammlung-11568762.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Apple plant laut heise Chatbot-artige Suchen in Apple Music und im App Store und will dafür offenbar Daten sammeln.",
+  "warum": "Auch Apple baut Suche auf KI um.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Logischer Schritt.",
+   "Abwarten, was in Europa kommt.",
+   "Mehr Datensammlung passt nicht zu Apples Versprechen."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/ratgeber/Familienfotos-Tipps-fuer-stimmungsvolle-Winter-und-Weihnachtsbilder-11567870.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag_plus.beitrag_plus": {
+  "was": "heise gibt Tipps für Winter- und Weihnachtsfotos mit Kamera und Smartphone.",
+  "warum": "Allgemeiner Foto-Ratgeber.",
+  "fuerDich": "Ein paar Tricks passen für winterliche Produktfotos im Laden.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Nette Tipps zur Saison.",
+   "Vielleicht für Social-Media-Bilder.",
+   "Kein KI-Thema."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/OpenAI-GPT-6-2-Cyber-findet-und-schliesst-Luecken-auch-ohne-Quellcode-11569329.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "OpenAIs GPT-6.2 Cyber soll laut heise Sicherheitslücken weitgehend selbstständig finden und schließen, auch ohne Quellcode.",
+  "warum": "Software-Sicherheit wird schneller, für beide Seiten.",
+  "fuerDich": "Updates für Shop und Kassensystem nicht aufschieben.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Shop",
+  "meinungen": [
+   "Gut für die Sicherheit.",
+   "Ich frage unseren Dienstleister nach dem Update-Plan.",
+   "Das wird auch Angriffe beschleunigen."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/IT-Psychologie-im-Change-Management-wie-Technologie-Verhalten-praegt-11548309.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "heise wirbt für einen Kurs zu IT-Psychologie im Change-Management bei KI-Einführungen.",
+  "warum": "Werbeangebot, keine Nachricht.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Das Thema Mensch wird unterschätzt.",
+   "Interessant, aber kein Budget dafür.",
+   "Reine Werbung."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/ftc-verklagt-roblox-1779828": {
+  "was": "Die US-Verbraucherschutzbehörde FTC verklagt Roblox und dessen Chef, weil Kinder nicht ausreichend geschützt und Eltern getäuscht worden sein sollen.",
+  "warum": "Plattformen haften stärker für Schutzversprechen.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Wichtiges Signal für Plattformen.",
+   "Für unseren Handel ohne Bezug.",
+   "Kommt spät."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/genervt-von-googles-ki-zusammenfassungen-diese-erweiterung-macht-schluss-damit-1779733": {
+  "was": "Laut t3n blendet eine neue Browser-Erweiterung Googles KI-Zusammenfassungen in der Suche aus.",
+  "warum": "Zeigt Unmut über KI-Antworten in der Suche.",
+  "fuerDich": "Kein Handlungsbedarf, die meisten Kunden sehen die KI-Antworten weiter.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Verständlich, manche wollen Links.",
+   "Nur eine kleine Gruppe nutzt so etwas.",
+   "Google sollte das selbst anbieten."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/smartphone-vibe-coding-violet-phone-1779714": {
+  "was": "Das Violet Phone soll laut t3n für 99 Dollar ohne Android und iOS auskommen und Apps per KI selbst erzeugen.",
+  "warum": "Experiment, wie Smartphones mit KI aussehen könnten.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Mutiger Ansatz.",
+   "Spannend zum Beobachten.",
+   "Ohne bekannte Apps kaum alltagstauglich."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/mehr-schaden-als-nutzen-microsoft-ceo-warnt-vor-folgen-des-ki-fortschritts-1779736": {
+  "was": "Microsoft-Chef Satya Nadella warnt laut t3n, KI könne Angreifern mehr nützen als Verteidigern, und schlägt drei Gegenmaßnahmen vor.",
+  "warum": "Auch große Anbieter warnen vor KI-gestützten Angriffen.",
+  "fuerDich": "Zwei-Faktor-Anmeldung für Shop, Mail und ERP prüfen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ehrliche Warnung.",
+   "Ich prüfe unsere Anmeldungen.",
+   "Die Branche verkauft erst das Problem, dann die Lösung."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/google-bringt-antigravity-aufs-smartphone-wie-entwickler-ihre-projekte-jetzt-auch-von-unterwegs-steuern-1779723": {
+  "was": "Google bringt seine Agenten-Entwicklungsumgebung Antigravity laut t3n als App auf iOS und Android, die Arbeit läuft weiter auf dem Computer.",
+  "warum": "Agenten lassen sich von unterwegs steuern.",
+  "fuerDich": "Kein Handlungsbedarf, richtet sich an Entwickler.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Praktisch für Entwickler.",
+   "Für mich nicht relevant.",
+   "Noch eine App, die ständig Aufmerksamkeit will."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/ki-hat-robotern-unsere-welt-erklaert-jetzt-muessen-die-maschinen-in-bewegung-kommen-1779171": {
+  "was": "t3n beschreibt, dass Roboter dank KI zwar Befehle verstehen, aber die Ausführung mit dem eigenen Körper das Problem bleibt.",
+  "warum": "Hintergrund zur Robotik.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Spannender Hintergrund.",
+   "Für Lager und Werkstatt noch weit weg.",
+   "Robotik bleibt ein Versprechen."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/opus-5-6-und-sonnet-5-6-sind-da-fuer-wen-sich-die-neuen-claude-modelle-lohnen-1779694": {
+  "was": "t3n vergleicht Claude Opus 5.6 und Sonnet 5.6: laut unabhängigen Tests sehr leistungsfähig, aber langsam und ausführlich.",
+  "warum": "Hilft bei der Wahl zwischen den neuen Claude-Modellen.",
+  "fuerDich": "Für schnelle Alltagsaufgaben Sonnet nutzen, für schwierige Opus.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Starke Modelle zum alten Preis.",
+   "Ich teile Aufgaben nach Tempo und Schwierigkeit auf.",
+   "Langsam und ausführlich kostet Zeit."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/ezb-aufseherin-warnt-bankkunden-muessen-mit-ausfaellen-rechnen-1779682": {
+  "was": "Eine EZB-Aufseherin warnt laut t3n wegen verdoppelter Cyberangriffe vor häufigeren Bankausfällen und rät zu etwas Bargeld zu Hause.",
+  "warum": "Zahlungsausfälle können auch Läden treffen.",
+  "fuerDich": "Klären, wie die Filiale bei Ausfall von Kartenzahlung weiterverkauft.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Vertrieb",
+  "meinungen": [
+   "Gut, dass offen gewarnt wird.",
+   "Ein kurzer Notfallplan reicht.",
+   "Panikmache vor Weihnachten."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement": {
+  "was": "Grammarly legt laut The Verge eine Klage bei, weil seine KI-Funktion Expert Review Namen von Experten ohne Erlaubnis nutzte.",
+  "warum": "Zeigt, dass Namen echter Personen in KI-Funktionen teuer werden können.",
+  "fuerDich": "Keine echten Namen oder Kundenstimmen in KI-Texte packen, ohne Zustimmung.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Richtig so.",
+   "Ich achte bei KI-Texten auf echte Namen.",
+   "Hätte nie gebaut werden dürfen."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": {
+  "was": "Mathematiker fordern laut The Verge, dass OpenAI und Anthropic ihre Behauptungen zu gelösten Mathe-Problemen offenlegen und prüfen lassen.",
+  "warum": "Große KI-Erfolge brauchen unabhängige Prüfung.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gesunde Skepsis.",
+   "Ich warte auf die Prüfung.",
+   "Marketing mit Mathe-Beweisen ist heikel."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites": {
+  "was": "Google hat laut The Verge eingeräumt, dass KI-Suchfunktionen deutlich weniger Menschen auf Websites bringen. Der Blogbeitrag dazu wurde wieder gelöscht.",
+  "warum": "Weniger Klicks aus Google treffen auch Shops und Ratgeber.",
+  "fuerDich": "Search-Console-Klicks im Januar mit dem Vorjahr vergleichen und Ratgeber zitierfähig machen.",
+  "quelle": "presse",
+  "relevanz": 5,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Endlich sagt es mal jemand.",
+   "Ich prüfe unsere Zahlen und baue eigene Kanäle aus.",
+   "Google nimmt sich die Inhalte und gibt wenig zurück."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces": {
+  "was": "Meta lässt seine Muse-Agenten laut The Verge miteinander sprechen und an gemeinsamen Zielen arbeiten.",
+  "warum": "Agenten arbeiten künftig zusammen statt allein.",
+  "fuerDich": "Kein Handlungsbedarf, in Europa noch offen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Spannender nächster Schritt.",
+   "Ich beobachte, was davon in Europa ankommt.",
+   "Agenten unter sich sind schwer zu kontrollieren."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/": {
+  "was": "Der US-Kongress hat laut Ars Technica ein sehr strenges Paket für Chip-Exporte beschlossen, China spricht von Zwang.",
+  "warum": "Handelsstreit um KI-Chips verschärft sich.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Wichtige Weltpolitik.",
+   "Für unseren Alltag weit weg.",
+   "Kann Hardware verteuern."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/": {
+  "was": "MIT Technology Review beantwortet fünf Grundfragen zu KI in der Wissenschaft.",
+  "warum": "Hintergrundstück ohne Bezug zum Handel.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Lesenswert.",
+   "Mal am Wochenende.",
+   "Zu weit weg von meiner Arbeit."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/ki-chips-intel-sichert-sich-milliarden-zusagen-fuer-crescent-island-in-china-2612-216679.html": {
+  "was": "Chinesische Cloud-Anbieter sollen laut Golem den Kauf von über 2 Millionen Intel-Chips vom Typ Crescent Island zugesagt haben, der US-Kongress könnte das stoppen.",
+  "warum": "Chip-Geschäfte hängen an der Politik.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Großes Geschäft für Intel.",
+   "Für uns nicht relevant.",
+   "Politisch wackelig."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/playstation-sony-will-die-controller-latenz-mit-ki-austricksen-2612-216663.html": {
+  "was": "Sony will laut Golem mit KI vorhersagen, welche Taste ein Spieler drückt, um Controller-Verzögerung zu verringern.",
+  "warum": "KI-Anwendung im Gaming.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Clevere Idee.",
+   "Für uns ohne Bezug.",
+   "Was, wenn die Vorhersage falsch liegt?"
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/sorge-vor-ki-angriffen-signal-iduna-nimmt-zum-jahreswechsel-kundenportal-offline-2612-216651.html": {
+  "was": "Die Versicherung Signal Iduna nimmt laut Golem über den Jahreswechsel aus Sorge vor KI-Angriffen Systeme vorsorglich offline.",
+  "warum": "Firmen nehmen KI-Angriffe über die Feiertage ernst.",
+  "fuerDich": "Vor Weihnachten Notfall-Kontakte und Backups prüfen, wer im Shop-Notfall erreichbar ist.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Shop",
+  "meinungen": [
+   "Vorsicht ist besser als Nachsicht.",
+   "Ich kläre die Feiertags-Erreichbarkeit.",
+   "Für einen Shop ist offline keine Option."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/ki-unternehmensplanung-sap-will-in-milliardenuebernahme-pigment-kaufen-2612-216647.html": {
+  "was": "SAP will laut Golem Pigment kaufen, eine KI-Plattform für Unternehmensplanung, die per Agenten und MCP-Server auch Daten außerhalb von SAP zusammenführt.",
+  "warum": "Planung mit KI-Agenten wird Teil großer ERP-Systeme.",
+  "fuerDich": "Beim eigenen ERP-Anbieter nach KI-Planung und MCP-Schnittstellen fragen.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "ERP",
+  "meinungen": [
+   "Starker Zukauf für SAP.",
+   "Ich frage unseren ERP-Anbieter nach Plänen.",
+   "Noch mehr Abhängigkeit von großen Anbietern."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://openai.com/products/release-notes#CL-20261221-APIP-685": {
+  "was": "GPT-6.2 Cyber kann laut OpenAI über die Responses API Schwachstellen in Code und Binärdateien untersuchen und Patches prüfen. Nutzer von GPT-6 Cyber sollen vor dem Wechsel den Zugang prüfen.",
+  "warum": "Sicherheitsmodelle werden für ausgewählte Firmen breiter nutzbar.",
+  "fuerDich": "Kein Handlungsbedarf, nur für Sicherheitsteams mit Zugang.",
+  "quelle": "offiziell",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut für Sicherheitsteams.",
+   "Für uns nicht nutzbar.",
+   "Zugang nur für Ausgewählte ist nachvollziehbar, aber exklusiv."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
+ },
+ "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html": {
+  "was": "Ein Beitrag im Google-Cloud-Blog schrieb, bei KI-Antworten klickten „weitaus weniger Menschen“ zur Quelle durch. Google löschte ihn und sprach von einem redaktionellen Fehler.",
+  "warum": "Weniger Besucher aus der Suche treffen Shops und Ratgeber direkt.",
+  "fuerDich": "Klicks in der Search Console im Januar mit dem Vorjahr vergleichen und Ratgeber zitierfähig machen.",
+  "quelle": "presse",
+  "relevanz": 5,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Endlich ausgesprochen, jetzt kann man ehrlich planen.",
+   "Ich prüfe unsere Zahlen und stärke eigene Kanäle.",
+   "Google nutzt Inhalte und gibt immer weniger zurück."
+  ],
+  "am": "2026-12-23T06:51:42.000Z",
+  "von": "chat"
  }
 }
