@@ -1,35 +1,106 @@
 name: Stimmproben fürs Briefing
+# Vergleicht Einstellungen der Briefing-Stimme; Ergebnis im Zweig „stimmtest“
 on: workflow_dispatch
 permissions:
   contents: write
 jobs:
+  vorlagen:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deutsche Sprechvorlagen holen (Thorsten-Voice, CC0)
+        run: |
+          pip install -q soundfile numpy requests
+          python3 - <<'PY'
+          import requests, soundfile as sf, numpy as np, io, os, json
+          os.makedirs('v', exist_ok=True)
+          DS='Thorsten-Voice/TV-44kHz-Full'; B='https://datasets-server.huggingface.co'
+          print(requests.get(f'{B}/splits?dataset={DS}',timeout=60).text[:900])
+          def zeilen(cfg, off, n=40):
+              r=requests.get(f'{B}/rows',params=dict(dataset=DS,config=cfg,split='train',offset=off,length=n),timeout=120); print(cfg,r.status_code,r.text[:300] if r.status_code!=200 else ''); return r.json().get('rows',[])
+          def bau(name, cfg, off, wahl):
+              teile, texte = [], []
+              for z in zeilen(cfg, off, 60):
+                  row=z['row']; 
+                  if not wahl(row): continue
+                  a=row['audio']; src=a[0]['src'] if isinstance(a,list) else a['src']
+                  x,sr=sf.read(io.BytesIO(requests.get(src,timeout=60).content)); x=x if x.ndim==1 else x.mean(1)
+                  if not 2.5<len(x)/sr<7: continue
+                  teile+=[x,np.zeros(int(.25*sr))]; texte.append({k:v for k,v in row.items() if k!='audio'})
+                  if sum(map(len,teile))/sr>9.5: break
+              if teile:
+                  y=np.concatenate(teile); y=y/np.abs(y).max()*.8; sf.write(f'v/{name}.wav',y,sr,subtype='PCM_16'); print(name,len(y)/sr,'s',json.dumps(texte,ensure_ascii=False)[:900])
+          for args in [('neutral','TV-2022.10-Neutral',3000,lambda r:len(r.get('text',''))>45),('lebhaft','TV-2021.06-Emotional',0,lambda r:'amused' in json.dumps({k:v for k,v in r.items() if k!='audio'}).lower())]:
+              try: bau(*args)
+              except Exception as e: print(args[0],'FEHLER',repr(e))
+          PY
+          curl -sSfL https://storage.googleapis.com/chatterbox-demo-samples/mtl_prompts/de_f1.flac -o v/demo-frau.flac || echo "keine Demo-Vorlage"
+          ls -la v
+      - uses: actions/upload-artifact@v4
+        with: {name: vorlagen, path: v}
   probe:
+    needs: vorlagen
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {name: 1-bisher,          vorlage: keine,           a: '0.45', c: '0.5', t: '0.8'}
+          - {name: 2-neutral-ruhig,   vorlage: neutral.wav,     a: '0.5',  c: '0.5', t: '0.7'}
+          - {name: 3-neutral-lebendig, vorlage: neutral.wav,    a: '0.65', c: '0.35', t: '0.7'}
+          - {name: 4-neutral-locker,  vorlage: neutral.wav,     a: '0.5',  c: '0.3', t: '0.6'}
+          - {name: 5-frau-ruhig,      vorlage: demo-frau.flac,  a: '0.5',  c: '0.5', t: '0.7'}
+          - {name: 6-frau-lebendig,   vorlage: demo-frau.flac,  a: '0.6',  c: '0.35', t: '0.7'}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {name: vorlagen, path: v}
       - uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-      - name: Text holen
-        run: |
-          curl -sSfL https://iamflovo.github.io/kikompass/radar-digest.json -o /tmp/d.json
-          python3 -c "
-          import json;d=json.load(open('/tmp/d.json'))
-          t=['Dein Ka I Briefing.', d['satz']]+d['kacheln'][0]['punkte'][:2]+['Für dich: '+d.get('fazit','')]
-          open('/tmp/probe.txt','w').write('\n'.join(t))"
-          cat /tmp/probe.txt
-      - name: Stimmen installieren
-        run: |
-          pip install -q piper-tts lameenc
-          pip install -q chatterbox-tts || pip install -q git+https://github.com/resemble-ai/chatterbox.git
-          mkdir -p /tmp/stimme
-          V=https://huggingface.co/rhasspy/piper-voices/resolve/main/de/de_DE/thorsten/high/de_DE-thorsten-high
-          curl -sSfL "$V.onnx" -o /tmp/stimme/stimme.onnx; curl -sSfL "$V.onnx.json" -o /tmp/stimme/stimme.onnx.json
-      - name: Proben erzeugen
-        run: python3 scripts/stimmprobe.py /tmp/probe.txt
-      - name: Proben ablegen
-        run: |
-          git add app/stimmproben
-          git -c user.name=kira-bot -c user.email=kira-bot@users.noreply.github.com commit -qm "Stimmproben fürs Briefing"
-          git pull -q --rebase && git push -q
+        with: {python-version: '3.11'}
+      - run: pip install -q chatterbox-tts lameenc num2words faster-whisper soundfile
+      - run: |
+          python3 scripts/stimme-natur.py teil stimme/probe.txt teile 0 1 2>&1 | grep -E "^\[|Error|Trace|error" || true
+          python3 scripts/stimme-natur.py fuegen teile "${{ matrix.name }}.mp3" | tee "${{ matrix.name }}.txt"
+          cat teile/*.json >> "${{ matrix.name }}.txt"
+        env: {VORLAGE: 'v/${{ matrix.vorlage }}', AUSDRUCK: '${{ matrix.a }}', CFG: '${{ matrix.c }}', TEMPERATUR: '${{ matrix.t }}'}
+      - uses: actions/upload-artifact@v4
+        with: {name: 'probe-${{ matrix.name }}', path: '${{ matrix.name }}.*'}
+  aussprache:
+    runs-on: ubuntu-latest
+    needs: vorlagen
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {name: vorlagen, path: v}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install -q chatterbox-tts num2words faster-whisper soundfile
+      - run: |
+          python3 - <<'PY' 2>&1 | grep -E "^>>|Error" | tee aussprache.txt
+          import torch, librosa, os
+          from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+          from faster_whisper import WhisperModel
+          m=ChatterboxMultilingualTTS.from_pretrained(device='cpu')
+          if os.path.exists('v/neutral.wav'): m.prepare_conditionals('v/neutral.wav',exaggeration=.5)
+          o=WhisperModel('small',device='cpu',compute_type='int8')
+          T={'KI':('Viele Kunden suchen heute mit % nach Produkten.',['KI','Ka-I','Ka I','Kah-Ih','Ka-ih']),'GPT':('OpenAI zeigt % fünf Punkt sechs nur Partnern.',['GPT','Ge-Pe-Te','Geh-Peh-Teh']),'t3n':('Das berichtet % in einem Artikel.',['t3n','Te-drei-En','T drei N']),'AMD':('Partner sind Shopify und % aus Amerika.',['AMD','A-Em-De']),'Claude':('Anthropic bringt % Opus auf den Markt.',['Claude','Klohd','Klood'])}
+          for k,(s,v) in T.items():
+              for x in v:
+                  for seed in (1,2):
+                      torch.manual_seed(seed); w=m.generate(s.replace('%',x),language_id='de',exaggeration=.5,cfg_weight=.5,temperature=.7).squeeze(0).numpy()
+                      print('>>',k,'|',x,'|',''.join(q.text for q in o.transcribe(librosa.resample(w,orig_sr=m.sr,target_sr=16000),language='de')[0]).strip(),'|',round(len(w)/m.sr,1),'s',flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        with: {name: probe-aussprache, path: aussprache.txt}
+  ablegen:
+    needs: [probe, aussprache]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {path: p, merge-multiple: true}
+      - run: |
+          cd p && ls -la && git init -q -b stimmtest && git add -A
+          git -c user.name=kira-bot -c user.email=kira-bot@users.noreply.github.com commit -qm "Stimmproben"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" stimmtest
