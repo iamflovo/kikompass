@@ -29,7 +29,7 @@ jobs:
           git show origin/daten:radar-briefing.json > t/radar-briefing-natur.json
           sha256sum t/briefing.txt | cut -c1-16 | tr -d '\n' > t/hash.txt
           cat scripts/stimme-natur.py scripts/sprechtext.py stimme/vorlage.wav | sha256sum | cut -c1-16 | tr -d '\n' > t/fassung.txt
-          ALT=none; git fetch -q origin +stimme:refs/remotes/origin/stimme 2>/dev/null && ALT="$(git show origin/stimme:hash.txt 2>/dev/null)-$(git show origin/stimme:fassung.txt 2>/dev/null)"
+          ALT=none; git fetch -q origin +stimme:refs/remotes/origin/stimme 2>/dev/null || true; ALT="$(git show origin/stimme:hash.txt 2>/dev/null || true)-$(git show origin/stimme:fassung.txt 2>/dev/null || true)"
           if [ "$(cat t/hash.txt)-$(cat t/fassung.txt)" = "$ALT" ]; then echo "neu=nein" >> $GITHUB_OUTPUT; echo "Stimme ist aktuell"; else echo "neu=ja" >> $GITHUB_OUTPUT; fi
       - uses: actions/upload-artifact@v4
         if: steps.pruef.outputs.neu == 'ja'
