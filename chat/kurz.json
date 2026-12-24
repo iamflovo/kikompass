@@ -10303,5 +10303,380 @@
   ],
   "am": "2026-12-23T06:51:42.000Z",
   "von": "chat"
+ },
+ "https://code.claude.com/docs/en/changelog#2-1-357": {
+  "was": "Neue Version 2.1.357 von Claude Code mit Verbesserungen und Fehlerbehebungen.",
+  "warum": "Kleine Pflege-Updates halten das Werkzeug stabil.",
+  "fuerDich": "Kein Handlungsbedarf, Claude Code aktualisiert sich selbst.",
+  "quelle": "offiziell",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass so oft nachgebessert wird.",
+   "Ich lese nur die großen Versionen.",
+   "So viele Versionen machen es unübersichtlich."
+  ],
+  "am": "2026-12-24T06:50:19.000Z",
+  "von": "chat"
+ },
+ "https://netzpolitik.org/2026/massiver-beschwerdeanstieg-wie-datenschutzbehoerden-mit-der-ki-flut-umgehen/": {
+  "was": "Datenschutzbehörden in Berlin und Baden-Württemberg melden deutlich mehr Beschwerden, Anfragen und Datenpannen, teils auch KI-geschriebene Beschwerden.",
+  "warum": "Behörden sind ausgelastet, Beschwerden werden aber leichter.",
+  "fuerDich": "Datenschutz-Anfragen von Kunden im Shop schnell und sauber beantworten, eine Vorlage hilft.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Shop",
+  "meinungen": [
+   "Gut, dass die Behörden offen über ihre Lage reden.",
+   "Ich halte unsere Datenschutz-Vorlagen aktuell.",
+   "Mit KI wird jede Beschwerde zum Massenprodukt."
+  ],
+  "am": "2026-12-24T06:50:19.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/shanghai-macht-ki-gruendung-so-einfach-wie-nie-anmeldung-in-einem-tag-foerderung-ohne-antrag-und-token-zuschuss/": {
+  "was": "Shanghai erleichtert KI-Gründungen: Anmeldung in einem Tag, Token-Zuschuss ohne Antrag und eine Bibliothek für KI-Agenten.",
+  "warum": "China fördert KI-Firmen sehr direkt und schnell.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "So schnell müsste Förderung bei uns auch gehen.",
+   "Spannend zu beobachten, ändert für uns nichts.",
+   "Staatliche Förderung verzerrt den Wettbewerb."
+  ],
+  "am": "2026-12-24T06:50:19.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/metr-sicherheitsstudie-anthropics-ki-agenten-sind-chaotisch-und-vielleicht-gefaehrlich-oder-auch-nicht/": {
+  "was": "Prüfer von METR haben zehn Wochen lang Anthropics interne KI-Agenten und über 100 Millionen Arbeitsprotokolle untersucht und sehen ernste Risiken für künftige Systeme.",
+  "warum": "Selbst Hersteller können ihre Agenten nicht ganz überwachen.",
+  "fuerDich": "Bei eigenen Automationen festlegen, was ein Agent allein darf und was nur mit Freigabe.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass externe Prüfer reinschauen dürfen.",
+   "Ich gebe Agenten nur kleine, klare Rechte.",
+   "Wenn Anthropic es nicht schafft, wer dann?"
+  ],
+  "am": "2026-12-24T06:50:19.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/forscher-entlarvt-mit-einem-trick-die-schwaeche-von-ki-generierten-forschungsthesen/": {
+  "was": "Ein Stanford-Forscher hat Anthropics erste „Claude Conjecture“ formal bewiesen, indem er das Wort „könnte“ als Schlupfloch nutzt.",
+  "warum": "Zeigt, dass KI-Forschungsthesen schwer überprüfbar sein können.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Satire ist manchmal die beste Kritik.",
+   "Für mich eher eine Randnotiz.",
+   "KI-Thesen ohne Prüfbarkeit sind wertlos."
+  ],
+  "am": "2026-12-24T06:50:19.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/hintergrund/Rezension-zu-Von-Vibe-Coding-zu-Agentic-Engineering-von-Thomas-Raffelsieper-11562015.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag_plus.beitrag_plus": {
+  "was": "heise bespricht ein Lehrbuch des Hanser Verlags, das Vibe Coding und Agentic Engineering sachlich erklärt.",
+  "warum": "Programmieren mit KI wird Lehrbuchstoff.",
+  "fuerDich": "Kein Handlungsbedarf, Lesetipp wenn du selbst Tools baust.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass das Thema versachlicht wird.",
+   "Ich lerne lieber am eigenen Projekt.",
+   "Ein Buch zu Vibe Coding ist schnell veraltet."
+  ],
+  "am": "2026-12-24T06:50:19.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/c-t-Sonderheft-Lokale-KI-statt-Token-aus-der-Cloud-11569239.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Ein c’t-Sonderheft zeigt, wie man KI auf dem eigenen Rechner laufen lässt, ohne monatliche Kosten.",
+  "warum": "Lokale KI spart Kosten und hält Daten im Haus.",
+  "fuerDich": "Prüfen, ob einfache Aufgaben wie Textentwürfe lokal laufen könnten.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Lokale KI ist die Antwort auf Datenschutzfragen.",
+   "Ich teste es für einfache Aufgaben.",
+   "Ohne starke Hardware bleibt das Spielerei."
+  ],
+  "am": "2026-12-24T06:50:19.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/openHAB-5-3-Sprachsteuerung-im-Browser-Ollama-Anbindung-und-neuer-Unterbau-11570197.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "openHAB 5.3 bringt Sprachsteuerung im Browser, die Anbindung lokaler KI-Modelle über Ollama und schließt 27 Sicherheitslücken.",
+  "warum": "Smart-Home-Software bekommt lokale KI.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Lokale KI im Smart Home ist sinnvoll.",
+   "Für mich privat interessant, beruflich nicht.",
+   "27 Lücken zeigen, wie wichtig Updates sind."
+  ],
+  "am": "2026-12-24T06:50:19.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/Top-10-Die-zehn-meistgelesenen-Developer-Artikel-im-Jahr-2026-11566165.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "heise listet die meistgelesenen Entwickler-Artikel 2026: Passkeys vor KI-Coding-Tools.",
+  "warum": "Sicherheit interessiert Entwickler mehr als KI.",
+  "fuerDich": "Kein Handlungsbedarf, Passkeys im Shop-Login sind aber einen Blick wert.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Passkeys sind die bessere Zukunft fürs Login.",
+   "Nette Rückschau, mehr nicht.",
+   "Ranglisten nach Klicks sagen wenig."
+  ],
+  "am": "2026-12-24T06:50:19.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/ratgeber/KI-Personal-Trainer-Wie-Claude-per-MCP-Fitness-Apps-steuert-11532509.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag_plus.beitrag_plus": {
+  "was": "Über MCP-Konnektoren liest Claude Trainingsdaten aus Apps wie Strava oder Garmin Connect und schreibt teils neue Einheiten zurück.",
+  "warum": "Zeigt, wie KI direkt in Apps arbeiten kann.",
+  "fuerDich": "Ideen sammeln: Welche eurer Tools (Shop, ERP) hätten gern einen MCP-Konnektor?",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "MCP macht KI wirklich nützlich.",
+   "Ich teste das erst privat.",
+   "Gesundheitsdaten gebe ich keiner KI."
+  ],
+  "am": "2026-12-24T06:50:19.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/vom-laerm-der-drohnen-bis-zu-extrem-gefaehrlicher-ki-auf-diese-technologien-haetten-wir-dieses-jahr-gern-verzichtet-1779660": {
+  "was": "t3n kürt Technologien, auf die man 2026 gern verzichtet hätte, von lauten Drohnen bis gefährlicher KI.",
+  "warum": "Ein Jahresrückblick mit Kritik an KI-Auswüchsen.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass auch die Schattenseiten benannt werden.",
+   "Lustige Lektüre zum Jahresende.",
+   "Solche Listen sind eher Meinung als Analyse."
+  ],
+  "am": "2026-12-24T06:50:19.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/300-kilogramm-pro-arm-knr-systems-stellt-den-staerksten-humanoiden-roboter-der-welt-vor-1779887": {
+  "was": "KNR Systems aus Südkorea zeigt einen humanoiden Roboter, der 300 Kilogramm pro Arm stemmt und 2 Tonnen wiegt.",
+  "warum": "Roboter werden kräftiger, aber das ist Industrie-Thema.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Beeindruckende Technik.",
+   "Für unser Lager kein Thema.",
+   "Zwei Tonnen Roboter klingen eher gefährlich."
+  ],
+  "am": "2026-12-24T06:50:19.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/spiel-99-prozent-ki-entwickelt-hit-auf-steam-1779882": {
+  "was": "Ein Spiel auf Steam wurde laut t3n zu 99 Prozent mit KI entwickelt und kommt trotzdem gut an.",
+  "warum": "Kunden akzeptieren KI-Produkte, wenn das Ergebnis stimmt.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Am Ende zählt das Ergebnis.",
+   "Interessant, wie die Stimmung kippt.",
+   "99 Prozent KI ist kaum noch Handwerk."
+  ],
+  "am": "2026-12-24T06:50:19.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/ki-quantencomputer-bitcoin-1779862": {
+  "was": "Der Bitcoin-Kurs steigt um 8 Prozent, nachdem eine Anthropic-Studie Sorgen wegen KI und Quantencomputern dämpft.",
+  "warum": "KI-Studien bewegen inzwischen Märkte.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Spannend, wie viel Gewicht KI-Studien haben.",
+   "Für den Handel unwichtig.",
+   "Märkte reagieren zu nervös auf Studien."
+  ],
+  "am": "2026-12-24T06:50:19.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/ki-tool-lehnt-alle-prompts-ab-1779859": {
+  "was": "„Claudn’t“ ist ein satirisches KI-Tool, das jede Anfrage ablehnt.",
+  "warum": "Eine Parodie auf zu vorsichtige KI-Assistenten.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gute Satire trifft einen wahren Kern.",
+   "Kurz gelacht, weiter geht's.",
+   "Ablehnungen sind bei echten Tools wirklich nervig."
+  ],
+  "am": "2026-12-24T06:50:19.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/von-der-bitcoin-haltefrist-zur-fruehstart-rente-was-sich-2027-bei-den-finanzen-aendert-1779721": {
+  "was": "t3n fasst zusammen, was sich 2027 bei Finanzen ändert, etwa Altersvorsorgedepot, digitaler Ausweis und höhere Sozialabgaben.",
+  "warum": "Allgemeine Änderungen, kaum KI-Bezug.",
+  "fuerDich": "Kein Handlungsbedarf, für die Personalplanung kurz merken.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Hilfreicher Überblick.",
+   "Ich gebe es an die Buchhaltung weiter.",
+   "Wieder mehr Abgaben für alle."
+  ],
+  "am": "2026-12-24T06:50:19.000Z",
+  "von": "chat"
+ },
+ "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os": {
+  "was": "Das Violet Phone kostet 99 Dollar und lässt Nutzer fast alle Apps per KI selbst bauen.",
+  "warum": "Eigene Apps per Sprache werden alltagstauglicher.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Spannende Idee für die Zukunft.",
+   "Ich warte auf erste Tests.",
+   "Ein Handy ohne fertige Apps braucht niemand."
+  ],
+  "am": "2026-12-24T06:50:19.000Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/violet-phone-smartphone-kommt-mit-nur-6-apps-vibe-coding-soll-den-rest-erledigen-2612-216695.html": {
+  "was": "Golem stellt das Violet Phone vor: nur 6 Apps, kein Android, den Rest sollen Nutzer per Vibe-Coding ergänzen.",
+  "warum": "Zeigt, wohin KI-Programmieren für Laien gehen kann.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Mutiges Konzept.",
+   "Für mich nur eine Kuriosität.",
+   "Ohne App-Store wird das nichts."
+  ],
+  "am": "2026-12-24T06:50:19.000Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/bite-size-town-angespielt-openai-laesst-die-ki-bauen-und-uns-zubeissen-2612-216690.html": {
+  "was": "OpenAI hat mit GPT-Ada und Epic Games in zwei Wochen das 3D-Spiel Bite Size Town gebaut, Golem hat es angespielt.",
+  "warum": "KI baut ganze Spiele in Rekordzeit.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Beeindruckend, was zwei Wochen heute bringen.",
+   "Für Spiele spannend, für uns nicht.",
+   "Ein Werbe-Showcase, kein echtes Produkt."
+  ],
+  "am": "2026-12-24T06:50:19.000Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/arbeit-an-cyberabwehr-hoster-all-inkl-com-warnt-vor-moeglichen-ausfaellen-2612-216689.html": {
+  "was": "Der Hoster All-inkl.com führt wegen der Bedrohungslage neue Schutzmaßnahmen ein und warnt vor möglichen Ausfällen.",
+  "warum": "Auch Hoster in Deutschland rüsten über die Feiertage auf.",
+  "fuerDich": "Falls eure Seiten oder Mails bei All-inkl liegen: Erreichbarkeit über die Feiertage im Blick behalten.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Shop",
+  "meinungen": [
+   "Besser kurz offline als gehackt.",
+   "Ich prüfe, wo unsere Seiten gehostet sind.",
+   "Ausfälle zur Weihnachtszeit sind ärgerlich."
+  ],
+  "am": "2026-12-24T06:50:19.000Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/nvidia-jensen-huang-will-keinen-designierten-nachfolger-benennen-2612-216687.html": {
+  "was": "Nvidia-Chef Jensen Huang will keinen Nachfolger benennen, ein Führungsteam soll im Notfall übernehmen.",
+  "warum": "Wichtig für den größten KI-Chiphersteller.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ein Team ist besser als eine Person.",
+   "Für uns unwichtig.",
+   "Ohne Nachfolger steigt das Risiko."
+  ],
+  "am": "2026-12-24T06:50:19.000Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/externe-pruefung-menschen-koennen-anthropics-ki-agenten-nicht-vollstaendig-ueberwachen-2612-216684.html": {
+  "was": "Eine externe Prüfung zeigt laut Golem, dass Anthropic seine KI-Agenten nicht vollständig überwachen kann, auch Kontroll-KIs gaben teils falsche Antworten.",
+  "warum": "Kontrolle über Agenten bleibt eine offene Baustelle.",
+  "fuerDich": "Agenten nur mit klaren Rechten und Freigaben einsetzen, Ergebnisse stichprobenartig prüfen.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ehrlich, dass Anthropic das prüfen lässt.",
+   "Ich prüfe Agenten-Ergebnisse weiter selbst.",
+   "Agenten ohne Kontrolle sind ein Risiko."
+  ],
+  "am": "2026-12-24T06:50:19.000Z",
+  "von": "chat"
+ },
+ "https://thedefiant.io/frontier/ai/openai-adds-a-sound-model-to-chatgpt-and-codex": {
+  "was": "ChatGPT und Codex erzeugen laut Berichten seit 23.12. Soundeffekte, Musik und Sprache aus Text, in allen bezahlten Tarifen auf Desktop und Web.",
+  "warum": "Sounds für Videos entstehen jetzt im selben Werkzeug wie Texte und Bilder.",
+  "fuerDich": "Für das nächste Reel einen Sound in ChatGPT erzeugen und mit eurer Musikbibliothek vergleichen.",
+  "quelle": "bericht",
+  "relevanz": 4,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Praktisch, alles in einem Werkzeug zu haben.",
+   "Ich teste es für Reels, Werbung erst nach Prüfung der Rechte.",
+   "Noch mehr KI-Einheitsbrei in Social Media."
+  ],
+  "am": "2026-12-24T06:52:30.000Z",
+  "von": "chat"
+ },
+ "https://letsdatascience.com/news/openai-resumes-internal-eim-1-use-after-employee-bypassed-sa-7b01a6c3": {
+  "was": "OpenAI nutzt das pausierte Testmodell EIM-1 laut Berichten wieder. Den Internetzugang der Agenten hatte laut OpenAI ein Mitarbeiter ermöglicht.",
+  "warum": "Nicht nur KI braucht Grenzen, auch Zugänge von Menschen.",
+  "fuerDich": "Festhalten, wer bei euch Agenten und Automationen Zugriffe freischalten darf.",
+  "quelle": "bericht",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass OpenAI die Ursache offenlegt.",
+   "Ich prüfe unsere Zugriffsrechte bei Automationen.",
+   "Erst Alarm, dann war's ein Mensch: wenig vertrauenswürdig."
+  ],
+  "am": "2026-12-24T06:52:30.000Z",
+  "von": "chat"
+ },
+ "https://mistral.ai/news/mistral-discovery": {
+  "was": "Mistral gründet das Forschungsteam Mistral Discovery mit Partnern wie CNRS und CERN und will Methoden, Daten und Modelle offen veröffentlichen.",
+  "warum": "Europas KI-Anbieter setzt auf offene, günstige Modelle.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "offiziell",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Stark, dass Europa offen forscht.",
+   "Spannend, ändert für uns aber nichts.",
+   "Eigene Benchmarks ohne unabhängige Prüfung sagen wenig."
+  ],
+  "am": "2026-12-24T06:52:30.000Z",
+  "von": "chat"
  }
 }

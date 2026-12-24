@@ -1,13 +1,6 @@
 {
- "erstellt": "2026-12-23T06:51:42.000Z",
+ "erstellt": "2026-12-24T06:52:16.000Z",
  "termine": [
-  {
-   "datum": "2026-12-23",
-   "titel": "GPT-5.6 verschwindet aus ChatGPT",
-   "text": "GPT-5.6 Sol fällt laut Borncity aus Chat, Work und Codex, Terra aus Work und Codex. Feste Prompts vorher mit dem Nachfolger testen.",
-   "art": "Frist",
-   "url": "https://borncity.com/news/gpt-5-6-sol-und-terra-openai-schaltet-modelle-am-23-dezember-ab/"
-  },
   {
    "datum": "2027-01",
    "titel": "Google: KI-Agenten brauchen Erlaubnis für Werbeplattformen",
@@ -77,6 +70,13 @@
    "text": "E-Commerce-Messe in Berlin mit Schwerpunkten wie KI im Shop und Agentic Commerce. Ein Tag reicht für einen Marktüberblick.",
    "art": "Event",
    "url": "https://www.visitberlin.de/de/event/e-commerce-berlin-expo-2027"
+  },
+  {
+   "datum": "2027-03-01",
+   "titel": "MWC Barcelona (1.–4.3.)",
+   "text": "Größte Mobilfunkmesse, viele Neuheiten zu KI auf dem Handy und vernetzter Mobilität. Gut für Ideen, was Kunden bald auf dem Smartphone erwarten.",
+   "art": "Event",
+   "url": "https://elreferente.es/evento/mwc-barcelona-2027-regresa-a-barcelona-del-1-al-4-de-marzo/"
   },
   {
    "datum": "2027-03-12",

@@ -565,7 +565,17 @@ const begriffe = [
    erklaerung:'Kaufen und beraten im Chat statt im Shop: Kunden schreiben per Messenger oder mit einem KI-Assistenten, bekommen Produktvorschläge und landen erst zum Bezahlen im Shop. Im Dezember 2026 hat Amazon dafür laut Berichten seinen Katalog für den Messenger-Assistenten Instinct geöffnet.',
    beispiel:'Eine Kundin schreibt per WhatsApp „Kinderhelm für meine Tochter, Kopfumfang 52 cm, bis 50 Euro“. Statt Links zu schicken, zeigt der Chat zwei passende Helme mit Bestand in der Filiale und einen Link zur Reservierung.',
    prompt:'Wir sind ein Fahrrad- und E-Bike-Händler mit Onlineshop und Filialen. Entwirf 5 typische Kundenanfragen für einen Beratungschat (WhatsApp oder Website) und schreibe je eine gute Antwort mit Rückfrage, Produktvorschlag und nächstem Schritt. Markiere, welche Produktdaten wir dafür im Shop sauber brauchen.',
-   verwandt:['Agentic Commerce','Chatbot','Produktfeed']}
+   verwandt:['Agentic Commerce','Chatbot','Produktfeed']},
+  {name:'Text-to-Audio', alias:'KI-Sounds aus Text', bereich:'KI & Automatisierung',
+   erklaerung:'KI erzeugt aus einer Beschreibung Geräusche, Musik oder Sprache, etwa „Kette rastet ein, dann leises Surren eines E-Bike-Motors“. Seit Dezember 2026 kann das laut Berichten auch ChatGPT in den bezahlten Tarifen. Die Clips tragen oft ein unhörbares Wasserzeichen, damit man KI-Ton erkennt.',
+   beispiel:'Für ein 15-Sekunden-Reel zum neuen Lastenrad lässt du dir Straßengeräusche, ein Klingeln und eine kurze ruhige Melodie erzeugen, statt in einer Sound-Bibliothek zu suchen. Den Sprechertext schreibst du selbst.',
+   prompt:'Wir sind ein Fahrrad- und E-Bike-Händler. Schreibe 5 kurze Sound-Beschreibungen für Instagram-Reels zu [Produkt, z. B. E-Lastenrad im Stadtverkehr]: je Geräusche, Stimmung, Tempo und Länge in Sekunden. Keine bekannten Songs nachahmen. Markiere, wo ein gesprochener Text passt, und lass dafür einen [Platzhalter].',
+   verwandt:['Stems','Content Credentials','Content-Lizenz']},
+  {name:'Safety Case', alias:'Sicherheitsnachweis', bereich:'KI & Automatisierung',
+   erklaerung:'Ein schriftlicher Nachweis, warum ein KI-System oder Agent sicher genug ist, bevor er laufen darf: welche Risiken es gibt, welche Grenzen gelten und wie man Fehler bemerkt. OpenAI verlangt so etwas laut Berichten inzwischen für interne Forschungsläufe.',
+   beispiel:'Bevor ein KI-Agent im Shop automatisch Preise für Restposten-E-Bikes senken darf, hältst du auf einer Seite fest: Untergrenze pro Modell, höchstens 15 Prozent Nachlass, tägliche Liste an dich und ein Stopp-Knopf.',
+   prompt:'Wir wollen bei unserem Fahrrad- und E-Bike-Händler diese Automation mit KI einführen: [Aufgabe, z. B. Antworten auf Werkstatt-Anfragen]. Schreibe einen kurzen Sicherheitsnachweis: Was darf die KI allein, was nur mit Freigabe, was nie? Welche Fehler sind möglich, wie bemerken wir sie, wer stoppt sie? Als Tabelle, höchstens eine Seite.',
+   verwandt:['Human in the Loop','Zieldrift','KI-Agent']}
 ];
 
 // Mehr Möglichkeiten und zusätzliche Prompts für Begriffe, die im Betrieb besonders oft vorkommen.

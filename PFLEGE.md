@@ -2,6 +2,15 @@
 
 Neueste Einträge oben. Einträge, die älter als 30 Tage sind, werden zusammengefasst.
 
+## 2026-12-24
+**Geprüft:** Workflow-Läufe (letzte 10 grün; der geplante Feed-Abruf von heute früh lief bis 7:41 Uhr noch nicht, Rohdaten Stand 23.12.), 37 Tests, Build mit Rohdaten vom Zweig `daten` plus chat/, Startseite, alle 10 Radar-Ansichten, alle 20 Bereiche, LinkedIn (Post bauen → Deine Meinung → Mit Flovo-Bot), Begriffe („Safety Case“ gefunden), Suche („Mistral Discovery“) bei 390 × 844 und 1280 × 800. Keine Seitenfehler, 0 Mutationen in 3 s Ruhe, kein waagrechtes Überlaufen. Konsole nur: Google Fonts im Test blockiert.
+**Behoben:** nichts nötig.
+**Inhalt:** 25 Kurz-Erklärungen, Briefing neu (8 heiß), ausführliche Erklärung zur METR-Prüfung bei Anthropic, Dossiers fortgeführt (Wer kontrolliert die KI, Cybersicherheit, Modell-Wettlauf), Ausblick ohne das abgelaufene GPT-5.6-Ende, neu MWC 1.–4.3. 3 Meldungen (Sound-Modell in ChatGPT/Codex, Mistral Discovery, EIM-1 wieder in Betrieb), Begriffe „Text-to-Audio“ und „Safety Case“, LinkedIn-Thema „Wer passt auf die KI-Agenten auf?“.
+**Artifact:** Sechster Tag in Folge war eine Fassung mit Inhaltsstand 4.12. live. Darauf 63 Meldungen, 29 Begriffe und 12 LinkedIn-Themen seit 5.12. ergänzt, sonst nichts geändert, bei 400 px ohne neue Fehler und ohne Überlaufen.
+**Nicht geprüft:** OpenAI-Systemkarte zum Sound-Modell, OpenAI-Update zu Sicherheitsnachweisen, METR-Bericht, Golem und The Decoder (Abruf ohne Freigabe). Sound-Modell und EIM-1 deshalb als „laut …“ aus The Defiant, TokenPost und Let's Data Science; zu All-inkl und den Sicherheitsnachweisen keine ausführliche Erklärung.
+
+**Next Level (vorgeschlagen):** „Feiertags-Notfallkarte“ im Bereich Betrieb: Florian trägt einmal Hoster, Shop-Dienstleister, Zahlungsanbieter und Warenwirtschaft mit Notfallkontakt und Link zur Statusseite ein. Vor Feiertagen und langen Wochenenden zeigt die Startseite die Karte mit drei Fragen (Updates eingespielt? Wer ist erreichbar? Backup frisch?), dazu passende Sicherheitsmeldungen aus dem Radar. Nur lokal gespeichert.
+
 ## 2026-12-23
 **Geprüft:** Workflow-Läufe (letzte 10: ein fehlgeschlagener Stimm-Lauf um 5:10 Uhr, danach von „erster Lauf ohne Vergleichsdatei“ behoben und grün), 37 Tests, Build mit Rohdaten vom Zweig `daten` (Stand 23.12. früh) plus chat/, Startseite, alle 10 Radar-Ansichten, alle Bereiche, LinkedIn (Post bauen → neues Thema „Weniger Klicks aus Google“ → Deine Meinung mit drei Haltungen → Mit Flovo-Bot), Begriffe („Zero-Click-Suche“ gefunden), Suche („Pigment“) bei 390 × 844 und 1280 × 800. Keine Seitenfehler, 0 Mutationen in 3 s Ruhe, kein waagrechtes Überlaufen. Konsole nur: Google Fonts im Test blockiert.
 **Behoben:** nichts nötig.
