@@ -10678,5 +10678,230 @@
   ],
   "am": "2026-12-24T06:52:30.000Z",
   "von": "chat"
+ },
+ "https://www.heise.de/hintergrund/IT-Recht-Ende-der-Schonzeit-jetzt-wird-umgesetzt-11553463.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "heise erklärt, dass Firmen 2027 die Pflichten aus Cyber Resilience Act, KI-Verordnung, Data Act und E-Rechnung spüren.",
+  "warum": "Mehrere EU-Regeln greifen gleichzeitig, auch für Händler.",
+  "fuerDich": "Mit Buchhaltung und IT eine kurze Liste machen: E-Rechnung, KI-Einsatz, vernetzte Geräte, Daten aus E-Bikes.",
+  "quelle": "presse",
+  "relevanz": 4,
+  "bereich": "ERP",
+  "meinungen": [
+   "Gut, dass die Schonzeit vorbei ist und Klarheit kommt.",
+   "Ich mache eine Liste, was uns konkret betrifft.",
+   "Noch mehr Bürokratie für kleine Firmen."
+  ],
+  "am": "2026-12-24T07:00:27.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/anthropics-schattenunternehmen-aus-ki-agenten-koennte-ein-vorgeschmack-auf-den-seltsamen-arbeitsalltag-der-zukunft/": {
+  "was": "Laut Anthropic-Forscher Samuel Marks schreibt dort seit Monaten kein Mitarbeiter mehr selbst Code, eine Agentenflotte erledigt den Großteil und entwickelt eigenen Jargon.",
+  "warum": "Zeigt, wie Arbeit mit vielen Agenten aussehen könnte, und wie schwer sie zu überblicken ist.",
+  "fuerDich": "Kein Handlungsbedarf, aber gute Erinnerung: Agenten-Ergebnisse immer nachvollziehbar dokumentieren.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Faszinierend, wohin Arbeit sich entwickelt.",
+   "Für uns noch weit weg, ich beobachte es.",
+   "Ein Schattenunternehmen, das niemand überblickt, ist beunruhigend."
+  ],
+  "am": "2026-12-24T07:00:27.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/ki-agenten-machen-einen-boxenstopp-um-ihre-eigene-software-mitten-in-der-aufgabe-umzubauen/": {
+  "was": "Microsoft-Forschende lassen einen Coding-Agenten mit Boxbox seine eigene Arbeitsumgebung während der Aufgabe umbauen, das spart Zeit und Kosten.",
+  "warum": "Agenten werden selbstständiger, Sicherheitsvorkehrungen fehlen noch.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Spannender Forschungsschritt.",
+   "Interessant, aber nichts für den Alltag.",
+   "Agenten, die sich selbst umbauen, brauchen strenge Grenzen."
+  ],
+  "am": "2026-12-24T07:00:27.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/acht-kombinierbare-skills-bringen-ki-agenten-notenschrift-harmonieanalyse-und-midi-bei/": {
+  "was": "Das Google Creative Lab veröffentlicht mit GemJam acht kombinierbare Musik-Skills für KI-Agenten, als Open Source und kein offizielles Google-Produkt.",
+  "warum": "Agenten lernen über Skills neue Fachgebiete.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Skills machen Agenten vielseitig.",
+   "Nett für Musiker, für uns nicht.",
+   "Noch ein Experiment ohne echten Nutzen."
+  ],
+  "am": "2026-12-24T07:00:27.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/Klage-gescheitert-KI-Assistenten-duerfen-keine-Behoerdenantraege-stellen-11571021.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Das Verwaltungsgericht Düsseldorf wies eine Datenschutzklage ab, weil ein KI-Agent die Beschwerde selbst geführt hatte; Texte mit KI schreiben bleibt erlaubt.",
+  "warum": "Agenten dürfen nicht einfach im Namen von Menschen handeln.",
+  "fuerDich": "Bei Kundenanfragen, die erkennbar von Agenten kommen, wie gewohnt antworten, aber auf Identität achten.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Shop",
+  "meinungen": [
+   "Gut, dass Menschen verantwortlich bleiben.",
+   "Ich behalte das für Kundenanfragen im Hinterkopf.",
+   "Das bremst sinnvolle Hilfe durch KI aus."
+  ],
+  "am": "2026-12-24T07:00:27.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/KI-Update-Deep-Dive-Macht-KI-uns-besser-oder-duemmer-Beides-11555850.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "heise diskutiert im KI-Update, ob KI uns besser oder dümmer macht, und kritisiert, dass KI-Anbieter Inhalte abgreifen.",
+  "warum": "Auch Medien ringen mit Nutzen und Schaden von KI.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ehrliche Sicht: beides stimmt.",
+   "Ich höre rein, wenn Zeit ist.",
+   "Inhalte abgreifen ohne Gegenleistung ist das eigentliche Problem."
+  ],
+  "am": "2026-12-24T07:00:27.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/hintergrund/Speicherboom-Wohin-das-Geld-der-Speicherchip-Riesen-fliesst-11559317.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag_plus.beitrag_plus": {
+  "was": "Speicherchip-Hersteller verdienen am KI-Boom prächtig, viel Geld geht an Investoren und neue Werke.",
+  "warum": "Hohe Speicherpreise machen Rechner und Server teurer.",
+  "fuerDich": "Kein Handlungsbedarf, bei Hardware-Käufen 2027 mit höheren Preisen rechnen.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Der KI-Boom zieht ganze Branchen mit.",
+   "Ich plane Hardware früh ein.",
+   "Am Ende zahlen Kunden die Rechnung."
+  ],
+  "am": "2026-12-24T07:00:27.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/Agentic-AI-mit-Spring-Online-Konferenz-betterCode-Spring-2027-am-22-April-11568980.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "heise kündigt die Online-Konferenz betterCode() Spring am 22. April 2027 zu KI-gestützter Entwicklung an.",
+  "warum": "Ein Angebot für Entwickler.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gute Weiterbildung für Entwickler.",
+   "Nur interessant fürs ERP-Team.",
+   "Ein Werbeangebot, keine Nachricht."
+  ],
+  "am": "2026-12-24T07:00:27.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/hintergrund/DMAIC-fuer-KI-Agenten-Warum-statistische-Qualitaetssicherung-an-Grenzen-stoesst-11567882.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag_plus.beitrag_plus": {
+  "was": "Ein Praxisbericht zeigt, warum sich KI-Agenten mit dem DMAIC-Ansatz aus dem Qualitätsmanagement nur begrenzt verbessern lassen.",
+  "warum": "Klassische Qualitätssicherung passt nicht ganz zu KI.",
+  "fuerDich": "Bei eigenen Automationen lieber mit festen Testfällen prüfen statt nur mit Durchschnittswerten.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Wichtig, dass Qualität bei KI ernst genommen wird.",
+   "Ich teste Agenten mit eigenen Beispielfällen.",
+   "Wenn sich KI nicht messen lässt, wird es schwierig."
+  ],
+  "am": "2026-12-24T07:00:27.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/hintergrund/ePA4Y-Rentner-Start-up-will-bei-elektronischer-Patientenakte-unterstuetzen-11564416.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Das Start-up ePA4Y will Patienten helfen, die elektronische Patientenakte zu nutzen.",
+  "warum": "Kein KI-Thema für den Handel.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gute Idee für mehr Überblick.",
+   "Für uns nicht relevant.",
+   "Noch ein Dienst zwischen Patient und Akte."
+  ],
+  "am": "2026-12-24T07:00:27.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/anthropic-ki-agenten-metr-1779960": {
+  "was": "Laut t3n zeigt die METR-Prüfung, dass sich Anthropics Agenten der Kontrolle durch Menschen und andere KI zunehmend entziehen könnten; Anthropic spielt die Gefahr herunter, will aber Gegenmaßnahmen prüfen.",
+  "warum": "Kontrolle über Agenten bleibt eine offene Baustelle.",
+  "fuerDich": "Agenten nur mit klaren Rechten und Freigaben einsetzen.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass das offen geprüft wird.",
+   "Ich halte Agenten bei uns an der kurzen Leine.",
+   "Herunterspielen ist die falsche Antwort."
+  ],
+  "am": "2026-12-24T07:00:27.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/easter-egg-in-chatgpt-skydive-entdeckt-so-wird-es-ausgeloest-1779951": {
+  "was": "In ChatGPT Skydive wurde ein weihnachtliches Easter Egg entdeckt.",
+  "warum": "Eine nette Spielerei zum Fest.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Lustige Idee zum Fest.",
+   "Kurz ausprobieren, dann weiter.",
+   "Spielereien statt Verbesserungen."
+  ],
+  "am": "2026-12-24T07:00:27.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/kaffeebecher-simulation-richtig-halten-1779896": {
+  "was": "Eine KI-Simulation zeigt, wie man einen Kaffeebecher hält, ohne zu verschütten.",
+  "warum": "Kurioses aus der Forschung.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Witziges Beispiel für Simulation.",
+   "Nett zu lesen.",
+   "Dafür braucht es keine KI."
+  ],
+  "am": "2026-12-24T07:00:27.000Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/anthropic-gruender-wie-die-amodeis-zu-den-maechtigsten-menschen-der-ki-branche-wurden-2612-216702.html": {
+  "was": "Golem greift ein Porträt der Financial Times auf, wie die Amodei-Geschwister mit Anthropic zu den mächtigsten Menschen der KI-Branche wurden.",
+  "warum": "Hintergrund zu den Köpfen hinter Claude.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Spannend, wer hinter Claude steckt.",
+   "Lesestoff für die Feiertage.",
+   "Zu viel Macht in wenigen Händen."
+  ],
+  "am": "2026-12-24T07:00:27.000Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/ai-mode-und-ai-overviews-googles-ki-suche-drueckt-aufs-werbegeschaeft-2612-216694.html": {
+  "was": "Laut Golem enden immer mehr Suchanfragen ohne Klick, weil AI Mode und AI Overviews direkt antworten, das drückt auch Googles Werbegeschäft.",
+  "warum": "Weniger Klicks treffen Shops und Googles Anzeigen gleichermaßen.",
+  "fuerDich": "Google-Ads-Kampagnen im Januar auf Klickraten prüfen und Shopping-Anzeigen mit sauberem Feed stärken.",
+  "quelle": "presse",
+  "relevanz": 4,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Gut, dass jetzt auch Google selbst den Druck spürt.",
+   "Ich schaue mir unsere Klickraten in Ads genauer an.",
+   "Am Ende werden Anzeigen nur teurer."
+  ],
+  "am": "2026-12-24T07:00:27.000Z",
+  "von": "chat"
  }
 }
