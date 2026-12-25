@@ -1,38 +1,38 @@
 {
- "erstellt": "2026-12-18T06:54:56.110Z",
- "woche": "2026-W51",
+ "erstellt": "2026-12-25T07:10:00.000Z",
+ "woche": "2026-W52",
  "posts": [
   {
-   "titel": "KI-Video ohne Kamera",
+   "titel": "Der vergessene Testshop",
    "allgemein": false,
-   "meinung": "Ich finde KI-Video für Ideen stark, aber das echte Rad gehört vor die echte Kamera.",
+   "meinung": "Ich finde, die größte Lücke im Shop ist oft nicht der Shop, sondern das, was daneben vergessen wurde.",
    "format": "flovo",
-   "text": "30 Sekunden Werbevideo mit Ton. Ohne Kamera, ohne Dreh, ohne Wetterglück.\n\nMeta baut seine neue Video-KI Muse Video 2 direkt in die Werbetools ein. Ob sie sofort in der EU startet, sagt Meta noch nicht.\n\nMein erster Gedanke: super für kleine Teams.\nMein zweiter: Wenn das alle machen, sieht bald jede Anzeige gleich aus.\n\nDeshalb trenne ich das so:\n→ KI für Stimmung, Ideen und Varianten\n→ echte Kamera für das echte Rad\n\nWer ein E-Bike kauft, will sehen, was wirklich geliefert wird. Nicht, was eine KI sich unter einem Akku vorstellt.\n\n[Platzhalter: euer letztes selbst gedrehtes Video und was daran gut lief]\n\nWürdet ihr eine Anzeige komplett von KI drehen lassen?\n\n#KI #SocialMedia #ECommerce #Fahrradhandel",
-   "flovo": "Flovo-Bot steht mit Smartphone auf dem Stativ neben einem E-Bike im Wald, hinter ihm eine halb aufgeklappte KI-Kulisse, verschmitzter Blick, Cap und Hoodie. Headline: „Echtes Rad, echte Kamera“"
+   "text": "Unser Live-Shop ist abgesichert. Aber was ist mit dem Testshop von vor zwei Jahren?\n\nCloudflare meldet seit dem 1. Dezember 3.000 Prozent mehr Notrufe wegen Angriffen. Angreifer nutzen KI-Werkzeuge und suchen gezielt die schwächste Stelle. Oft sind das vergessene Test- und Vorschauseiten.\n\nMeine Aufgabe für zwischen den Jahren:\n→ alle Subdomains auflisten\n→ alte Kampagnenseiten abschalten\n→ vor jede Testseite ein Login\n→ Zugänge alter Dienstleister sperren\n\nDauert einen Nachmittag. Ist billiger als jeder Ausfall.\n\n[Platzhalter: was du beim Aufräumen gefunden hast]\n\nWann habt ihr zuletzt alle eure Subdomains angeschaut?\n\n#ECommerce #ITSicherheit #Onlineshop #KI",
+   "flovo": "Flovo-Bot mit Taschenlampe in einem dunklen Keller voller alter Schilder „test.shop“, „gewinnspiel-2023“, er findet eine offene Tür und hält ein Vorhängeschloss hoch. Headline: „Aufräumen statt aufräumen lassen“"
   },
   {
-   "titel": "Für wen arbeitet der Einkaufs-Agent?",
+   "titel": "Erst der Nachweis, dann die KI",
    "allgemein": false,
-   "meinung": "Ich halte unsere Daten für jeden Agenten lesbar, verlasse mich aber auf keinen einzigen.",
-   "format": "karussell",
-   "text": "Eine KI kauft für den Kunden ein. Aber für wen arbeitet sie wirklich?\n\nDas Bundeskartellamt hat sich genau das angeschaut. Eine Sorge: Der Agent eines Marktplatzes könnte die eigenen Produkte nach vorne schieben.\n\nDer Kunde merkt davon nichts. Er sieht ja nur noch eine Empfehlung statt zwanzig Treffer.\n\nWas ich daraus mitnehme:\n→ Produktdaten so pflegen, dass jeder Agent sie versteht\n→ nie von einer einzigen Plattform abhängen\n→ den direkten Draht stärken: Laden, Werkstatt, Newsletter\n\nWer nach der Inspektion wiederkommt, braucht keinen Agenten, um uns zu finden.\n\n[Platzhalter: was euch direkten Kundenkontakt bringt]\n\nWürdet ihr eine KI für euch einkaufen lassen?\n\n#KI #ECommerce #Handel #Agenten",
-   "flovo": "Flovo-Bot als Detektiv mit Lupe, schaut skeptisch auf einen kleinen Einkaufs-Roboter, der ein Produkt hinter dem Rücken versteckt, Trenchcoat. Headline: „Für wen kaufst du ein?“"
-  },
-  {
-   "titel": "Der Aus-Knopf für KI",
-   "allgemein": false,
-   "meinung": "Ich finde den KI-Schalter von Adobe richtig, weil ein Artikelbild zeigen muss, was geliefert wird.",
+   "meinung": "Ich finde, jede KI-Automation braucht eine Seite Regeln, bevor sie live geht.",
    "format": "text",
-   "text": "Adobe baut einen Aus-Knopf für KI ein. Und ich finde das richtig gut.\n\nIn Photoshop und Lightroom lässt sich generative KI jetzt mit einem Häkchen abschalten.\n\nKlingt nach Rückschritt? Für mich ist es das Gegenteil.\n\nEin Artikelbild ist ein Versprechen. Wenn die KI beim Freistellen mal eben einen Schutzblechhalter dazuerfindet, habe ich ein Problem. Spätestens bei der Retoure.\n\nMeine Regel:\nArtikelbild: KI aus.\nKampagnenmotiv: KI an.\n\nEinfach genug, dass sich jeder im Team daran halten kann.\n\n[Platzhalter: wie ihr Produktfotos heute macht]\n\nHabt ihr schon eine feste Regel für KI-Bilder, oder entscheidet das jeder selbst?\n\n#KI #Produktfotos #ECommerce #Photoshop",
-   "flovo": "Flovo-Bot drückt mit Schwung einen großen roten Schalter „KI aus“, neben ihm ein sauber ausgeleuchtetes Trekkingrad vor weißem Hintergrund, Fotografenweste. Headline: „Artikelbild? KI aus.“"
+   "text": "OpenAI startet keinen Forschungslauf mehr ohne schriftlichen Sicherheitsnachweis.\n\nVon September bis November gab es dort laut OpenAI 41 Pausen in großen Trainingsläufen. 33 davon wegen Fehlern bei Kontrolle und Überwachung. Nicht wegen des Modells.\n\nDas lässt sich eins zu eins auf unseren Alltag übertragen. Bevor bei uns eine KI-Automation live geht, will ich drei Fragen beantwortet haben:\n\n1. Was darf sie allein?\n2. Woran merken wir, dass etwas schiefläuft?\n3. Wer drückt auf Stopp?\n\nEine Seite. Kein Konzeptpapier.\n\n[Platzhalter: eine Automation, für die ihr das gemacht habt]\n\nWie regelt ihr, was eure KI-Tools allein dürfen?\n\n#KI #Automatisierung #Mittelstand #Agenten",
+   "flovo": "Flovo-Bot steht vor einem Roboter-Kollegen und hält ihm ein Klemmbrett mit drei Häkchen hin, der Roboter wartet brav an einer Schranke. Headline: „Erst die Regeln, dann der Start“"
   },
   {
-   "titel": "Zwischen den Jahren aufräumen",
+   "titel": "Claude in Excel – und die Daten?",
+   "allgemein": false,
+   "meinung": "Ich finde, bei KI im Büro entscheidet nicht das beste Modell, sondern wo die Daten landen.",
+   "format": "karussell",
+   "text": "Claude ist jetzt in Word, Excel und PowerPoint. Klingt gut. Meine erste Frage war trotzdem: Wo landen die Daten?\n\nMicrosoft verteilt seit 22.12. Claude Opus 5.6 und Sonnet 5.6 in Copilot. Für Sonnet gelten laut Berichten Microsofts Verträge. Für Opus müssen manche Firmen erst erlauben, dass Anthropic Daten speichert.\n\nMein Vorgehen:\n→ Alltag mit dem Modell, das unter unseren Verträgen läuft\n→ Neues erst ohne Kundendaten testen\n→ Extra-Freigaben nur mit Datenschutz\n\nKI im gewohnten Office ist super. Aber nur, wenn das Team weiß, was erlaubt ist.\n\n[Platzhalter: eure Regel für KI im Office]\n\nWer entscheidet bei euch, welches KI-Modell an Firmendaten darf?\n\n#KI #Datenschutz #Microsoft365 #Digitalisierung",
+   "flovo": "Flovo-Bot sitzt am Schreibtisch vor einer großen Excel-Tabelle, neben ihm zwei Türen mit den Schildern „Unsere Verträge“ und „Extra-Freigabe“, er zeigt nachdenklich auf die erste. Headline: „Wo landen meine Daten?“"
+  },
+  {
+   "titel": "Was ich 2027 anders mache",
    "allgemein": true,
-   "meinung": "Ich glaube, Aufräumen bringt im Onlineshop oft mehr als jedes neue Tool.",
+   "meinung": "Ich will 2027 weniger neue Tools testen und die guten dafür richtig nutzen.",
    "format": "flovo",
-   "text": "Mein Vorsatz fürs neue Jahr: weniger neue Tools, mehr aufgeräumte Daten.\n\nDie ruhigeren Tage im Winter sind dafür ideal. Nicht für das nächste große Projekt, sondern für die kleinen Dinge, die sonst liegen bleiben:\n\n→ alte Artikel raus\n→ fehlende Maße rein\n→ Texte löschen, die keiner liest\n→ Zugänge schließen, die keiner mehr braucht\n\nKlingt langweilig. Ist aber die Grundlage für alles, was danach kommt. Auch für KI, denn die arbeitet nur mit dem, was sie vorfindet.\n\n[Platzhalter: eine Sache, die bei euch schon lange auf der Liste steht]\n\nIch nehme mir pro Tag eine Sache vor. Nicht mehr.\n\nWas räumt ihr vor dem Saisonstart auf?\n\n#ECommerce #Produktdaten #Fahrradhandel #Organisation",
-   "flovo": "Flovo-Bot fegt mit Besen alte Preisschilder und Datenkärtchen aus einem Werkstattregal, Wollmütze und Latzhose, zufrieden. Headline: „Erst aufräumen, dann Gas geben“"
+   "text": "2026 habe ich zu viele KI-Tools ausprobiert. Und zu wenige richtig eingeführt.\n\nDas ist mein ehrlicher Rückblick.\n\nFür 2027 nehme ich mir drei Dinge vor:\n→ Weniger testen, mehr einführen\n→ Jede Automation bekommt einen Verantwortlichen\n→ Einmal im Monat prüfen, was wirklich Zeit spart\n\nNicht jedes neue Modell muss sofort in den Alltag. Die Frage ist nicht „Was ist neu?“, sondern „Was hilft uns im Shop, im Marketing und im Laden?“\n\n[Platzhalter: das eine Tool, das 2026 wirklich geblieben ist]\n\nWas machst du 2027 mit KI anders?\n\n#KI #Jahresrückblick #ECommerce #Fahrradhandel",
+   "flovo": "Flovo-Bot sitzt mit Wollmütze auf einem E-Bike vor einer Werkstatt im Schnee, auf dem Gepäckträger ein Karton „Tools 2026“, aus dem nur ein einziges Werkzeug herausschaut. Headline: „Weniger, aber richtig“"
   }
  ]
 }

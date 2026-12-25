@@ -1,12 +1,12 @@
 {
- "erstellt": "2026-12-24T06:52:16.000Z",
+ "erstellt": "2026-12-25T07:10:00.000Z",
  "termine": [
   {
    "datum": "2027-01",
-   "titel": "Google: KI-Agenten brauchen Erlaubnis für Werbeplattformen",
-   "text": "Laut Berichten ab Januar, ein genauer Tag fehlt und Googles Hilfeseiten nennen es nicht. Agentur fragen, welche Tools auf eure Konten zugreifen.",
-   "art": "Gerücht",
-   "url": "https://news.sulat.com/2026/12/18/google-ad-platform-ai-agents/"
+   "titel": "Google: KI-Agenten brauchen Erlaubnis für Ad Manager und Co.",
+   "text": "Laut einer Google-E-Mail ab Januar 2027 für Ad Manager, Search Ads 360, Display & Video 360, Campaign Manager 360 und Authorized Buyers. Google Ads ist laut Search Engine Roundtable nicht betroffen. Genauer Tag offen.",
+   "art": "Frist",
+   "url": "https://www.seroundtable.com/google-ads-ai-agents-block-42835.html"
   },
   {
    "datum": "2027-01-02",

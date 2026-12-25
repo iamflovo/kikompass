@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-24T06:52:16.000Z",
+ "erstellt": "2026-12-25T07:10:00.000Z",
  "news": {
   "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09": {
    "titel": "Claude Managed Agents: Berechtigungsregeln für eigene Tools",
@@ -2019,6 +2019,193 @@
     }
    ],
    "erstellt": "2026-12-24T06:52:16.000Z"
+  },
+  "https://openai.com/index/openai-safety-cases-update": {
+   "titel": "OpenAI: Kein Forschungslauf ohne Sicherheitsnachweis",
+   "kurz": "OpenAI lässt interne Forschungsjobs mit Modellen nur noch mit genehmigtem Safety Case laufen.",
+   "worum": "In einem Beitrag vom 22.12. schreibt OpenAI: Jeder Forschungsjob, bei dem ein Modell rechnet, braucht vorher einen genehmigten Sicherheitsnachweis. Ein zentrales System namens Control Room behält alle Modell-Arbeiten im Blick und setzt die Regel automatisch durch.",
+   "hintergrund": "Ein Safety Case beantwortet drei Fragen: Wie gut ist das Modell ausgerichtet? Ist es nach außen abgeschottet, damit nichts unkontrolliert ins Netz gelangt? Lässt sich sein Verhalten während der Arbeit überwachen? Als Beispiel veröffentlicht OpenAI einen geschwärzten Nachweis für das interne Modell IM2: Ein ungeklärter Alarm der höchsten Stufe muss dort innerhalb von 30 Minuten automatisch die Ausgabe des Modells pausieren.",
+   "wichtig": "Von September bis November dokumentierte OpenAI mindestens 41 Pausen in großen Trainingsläufen, 33 davon wegen Fehlern bei Überwachung oder Kontrollen. Das zeigt: Auch die großen Labore stoppen oft, und meist hakt es an der Kontrolle, nicht am Modell.",
+   "fuerDich": [
+    "Vor jeder neuen KI-Automation eine Seite schreiben: Was darf sie allein, wie merkt ihr Fehler, wer stoppt sie?",
+    "Einen Stopp-Weg festlegen, etwa den Zugang in n8n oder Make sofort abschalten können."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Safety Case",
+     "erklaerung": "Ein schriftlicher Nachweis, warum ein KI-System sicher genug ist, bevor es laufen darf."
+    },
+    {
+     "begriff": "Containment",
+     "erklaerung": "Abschottung: Das Modell kommt nicht unkontrolliert an Internet oder fremde Systeme."
+    }
+   ],
+   "offen": "Seit wann genau die Regel für alle Forschungsjobs gilt, nennt OpenAI nicht. Den geschwärzten IM2-Nachweis habe ich nicht selbst gelesen.",
+   "quellen": [
+    {
+     "titel": "OpenAI: An update on our approach to safety cases",
+     "url": "https://openai.com/index/openai-safety-cases-update"
+    },
+    {
+     "titel": "Let's Data Science",
+     "url": "https://letsdatascience.com/news/openai-details-safety-case-process-gating-its-training-runs-341b4fc2"
+    }
+   ],
+   "erstellt": "2026-12-25T07:10:00.000Z"
+  },
+  "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/": {
+   "titel": "Cloudflare: Welle von KI-Angriffen im Dezember",
+   "kurz": "Cloudflare meldet seit 1.12. 3.000 Prozent mehr Notrufe, Angreifer nutzen autonome KI-Werkzeuge.",
+   "worum": "Laut TechCrunch vom 23.12. sind die Anrufe bei Cloudflares Notfallteam für Cyberangriffe seit dem 1. Dezember um 3.000 Prozent gestiegen. Hinter den Angriffen stehen laut Cloudflare verschiedene Gruppen, auch staatliche, die zunehmend autonome Angriffswerkzeuge mit KI einsetzen.",
+   "hintergrund": "KI-gestützte Angriffe testen zuerst die schwächsten Stellen. Laut Let's Data Science nennt Cloudflare drei: Test-, Staging- und Vorschauseiten, massenhaft gestohlene Zugangsdaten und Logikfehler in Web-Anwendungen. In einem anonymisierten Fall erriet ein Angreifer nummerierte Vorschau-Adressen und kam an über 4.200 Testberichte, später über eine ungeschützte Standardadresse an 141 Nutzersitzungen.",
+   "wichtig": "Die 3.000 Prozent sind Cloudflares eigene Zahl ohne Vergleichsbasis. Die Empfehlung ist trotzdem klar: Nicht-Produktivsysteme brauchen denselben Schutz wie der Live-Shop oder einen Login davor.",
+   "fuerDich": [
+    "Alle Domains, Subdomains und Schnittstellen auflisten, auch alte Gewinnspiel- und Kampagnenseiten.",
+    "Test- und Staging-Shops mit Login schützen oder abschalten, keine echten Kundendaten darauf.",
+    "Alte Zugänge und API-Schlüssel von früheren Dienstleistern sperren."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Staging-Umgebung",
+     "erklaerung": "Eine Kopie von Shop oder Website zum Testen vor dem Livegang, oft schwächer geschützt."
+    }
+   ],
+   "offen": "Den Original-Blogbeitrag von Cloudflare habe ich nicht selbst gelesen, die Angaben stammen aus TechCrunch und Let's Data Science.",
+   "quellen": [
+    {
+     "titel": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+    },
+    {
+     "titel": "Let's Data Science",
+     "url": "https://letsdatascience.com/news/cloudflare-reports-3000-rise-in-incident-calls-from-ai-drive-bd5fde11"
+    }
+   ],
+   "erstellt": "2026-12-25T07:10:00.000Z"
+  },
+  "https://the-decoder.de/google-veroeffentlicht-gemini-helium-for-cyber-als-neues-ki-modell-fuer-die-cyberabwehr/": {
+   "titel": "Gemini Helium for cyber",
+   "kurz": "Googles günstigeres Modell für Cyberabwehr, nur für geprüfte Sicherheitsteams.",
+   "worum": "Google hat Gemini Helium for cyber laut MLQ am 23.12. für freigeschaltete Konten im Fairwind-Programm geöffnet. Es läuft nur über die Gemini-API mit vorheriger Freigabe und soll große Sicherheitsaufgaben schnell erledigen, indem es mehrere Unteragenten parallel steuert.",
+   "hintergrund": "Beim Schreiben von Patches erreicht das Modell laut Google im CWE-Bench v2 70,5 Prozent, das größere Gemini Neon 70,7 Prozent, bei halben Kosten. Beim Finden von Lücken in Web-Anwendungen sind es 47,2 Prozent. Für geprüfte Abwehrarbeit lockert Google einige Sperren, verlangt aber 30 Tage Protokollierung gegen Missbrauch.",
+   "wichtig": "Nach OpenAIs GPT-6.2 Cyber zeigt auch Google: Werkzeuge zum Finden und Schließen von Lücken werden schneller und günstiger. Die Zahlen stammen von Google selbst und sind nicht unabhängig geprüft.",
+   "fuerDich": [
+    "Beim Shop-Dienstleister fragen, ob und wie er KI für Sicherheitsprüfungen einsetzt.",
+    "Updates für Shop-Plugins und Server auch über die Feiertage einspielen lassen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Patch",
+     "erklaerung": "Eine Korrektur, die eine Sicherheitslücke in Software schließt."
+    }
+   ],
+   "offen": "Preise in Euro oder Dollar und eine Verfügbarkeit in der EU nennt keine Quelle. Die Datenverarbeitung läuft laut Let's Data Science in den USA.",
+   "quellen": [
+    {
+     "titel": "The Decoder",
+     "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/"
+    },
+    {
+     "titel": "MLQ",
+     "url": "https://mlq.ai/news/google-opens-gemini-helium-for-cyber-to-vetted-defenders-scoring-705/"
+    },
+    {
+     "titel": "Let's Data Science",
+     "url": "https://letsdatascience.com/news/google-releases-gemini-helium-for-cyber-to-allowlisted-defen-b6645e19"
+    }
+   ],
+   "erstellt": "2026-12-25T07:10:00.000Z"
+  },
+  "https://www.neowin.net/news/claude-opus-56-and-sonnet-56-are-now-available-in-microsoft-copilot/": {
+   "titel": "Claude 5.6 in Microsoft Copilot",
+   "kurz": "Claude Opus 5.6 und Sonnet 5.6 kommen in Copilot und Office, für Opus braucht es teils eine Extra-Freigabe zur Datenspeicherung.",
+   "worum": "Microsoft verteilt seit 22.12. die neuen Anthropic-Modelle in Copilot Chat, Word, Excel, PowerPoint, Copilot Studio und Copilot Cowork, schrittweise und je nach Firma und Region. Admins legen fest, ob Anthropic-Modelle in der Auswahl erscheinen.",
+   "hintergrund": "Laut WindowsForum und TutKit läuft Sonnet 5.6 mit Anthropic als Unterauftragsverarbeiter unter Microsofts Verträgen. Für Opus 5.6 gilt das nur bei Firmen, die Microsofts Bedingungen erfüllen. Alle anderen müssen erst ausdrücklich erlauben, dass Anthropic Daten speichert. Der Schalter ist standardmäßig aus. Danach gelten laut TutKit Anthropics Bedingungen mit meist bis zu 30 Tagen Speicherung.",
+   "wichtig": "Für die EU-Datengrenze hat Microsoft laut den Berichten bisher nur Opus 5.5 und Sonnet 5.5 genannt, nicht die 5.6-Modelle. Neowin schreibt allgemein, Anthropic behalte keine Daten, das widerspricht den genaueren Berichten zu Opus.",
+   "fuerDich": [
+    "Mit IT und Datenschutz klären, ob die Datenspeicherung für Opus 5.6 freigeschaltet wird.",
+    "Für Alltagsaufgaben in Word und Excel zuerst Sonnet 5.6 testen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Unterauftragsverarbeiter",
+     "erklaerung": "Ein Dienstleister, den dein Anbieter für deine Daten einschaltet; dann gelten die Verträge des Hauptanbieters."
+    }
+   ],
+   "offen": "Microsofts eigene Ankündigung und die Hilfeseite habe ich nicht selbst gelesen. Die Angabe von bis zu zwei Jahren Speicherung bei Verdacht auf Missbrauch nennt nur TutKit.",
+   "quellen": [
+    {
+     "titel": "Neowin",
+     "url": "https://www.neowin.net/news/claude-opus-56-and-sonnet-56-are-now-available-in-microsoft-copilot/"
+    },
+    {
+     "titel": "WindowsForum",
+     "url": "https://windowsforum.com/news/claude-opus-5-6-and-sonnet-5-6-roll-out-to-microsoft-copilot-with-opus-data-retention-terms-to-review.458106/"
+    },
+    {
+     "titel": "TutKit",
+     "url": "https://www.tutkit.com/en/news/1543-claude-5-6-copilot-data-storage"
+    }
+   ],
+   "erstellt": "2026-12-25T07:10:00.000Z"
+  },
+  "https://www.seroundtable.com/google-ads-ai-agents-block-42835.html": {
+   "titel": "Googles Agenten-Sperre: Ad Manager ja, Google Ads noch nicht",
+   "kurz": "Ab Januar 2027 brauchen KI-Agenten eine Erlaubnis für mehrere Google-Werbeplattformen, Google Ads ist laut Bericht nicht dabei.",
+   "worum": "Laut Search Engine Roundtable vom 23.12. hat Google per E-Mail angekündigt, im Januar 2027 seine Plattformprogramm-Regeln zu ändern: Autonome Browser, KI-Agenten und agentische Browser dürfen die Oberflächen nur noch mit ausdrücklicher Erlaubnis bedienen.",
+   "hintergrund": "Genannt werden Google Ad Manager, Ad Manager 360, Search Ads 360, Display & Video 360, Campaign Manager 360 und Authorized Buyers. Gerüchte, dass Google Ads KI-Agenten blockiert, stimmen laut dem Bericht nicht. Für automatisierte Abläufe empfiehlt Google die offiziellen Schnittstellen der Google Marketing Platform.",
+   "wichtig": "Damit ist die Meldung vom 18.12. genauer: Betroffen sind vor allem Werkzeuge großer Werbekunden und Publisher. Eine offizielle Richtlinienseite mit dem neuen Text gibt es laut den Berichten noch nicht, nur die E-Mail.",
+   "fuerDich": [
+    "Für eure Google-Ads-Kampagnen nichts tun, aber KI-Browser nicht unbeaufsichtigt in Werbekonten arbeiten lassen.",
+    "Arbeitet eure Agentur mit Search Ads 360 oder Display & Video 360, nach der offiziellen Schnittstelle fragen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Agentischer Browser",
+     "erklaerung": "Ein Browser, in dem eine KI selbst klickt, tippt und Seiten bedient."
+    }
+   ],
+   "offen": "Der genaue Starttag im Januar ist nicht genannt, die Angaben beruhen auf einer weitergeleiteten Google-E-Mail.",
+   "quellen": [
+    {
+     "titel": "Search Engine Roundtable",
+     "url": "https://www.seroundtable.com/google-ads-ai-agents-block-42835.html"
+    },
+    {
+     "titel": "Let's Data Science",
+     "url": "https://letsdatascience.com/news/google-to-ban-ai-agents-from-its-ad-platforms-from-january-2-36cec848"
+    }
+   ],
+   "erstellt": "2026-12-25T07:10:00.000Z"
+  },
+  "https://the-decoder.de/chatgpt-wird-zum-tonstudio-geraeusche-und-musik-entstehen-jetzt-per-texteingabe/": {
+   "titel": "ChatGPT wird zum Tonstudio",
+   "kurz": "ChatGPT und Codex erzeugen jetzt Soundeffekte, Geräusche, Instrumentalmusik und Sprache aus Text.",
+   "worum": "Laut The Decoder erzeugen ChatGPT und Codex per Texteingabe Stereo-Tonspuren mit Soundeffekten, Umgebungsgeräuschen, Instrumentalmusik und synthetischer Sprache für Videos, Spiele oder Animationen. Timing und Lautstärke lassen sich direkt im Prompt steuern.",
+   "hintergrund": "Laut The Defiant und TokenPost kam das Sound-Modell am 23.12. für bezahlte ChatGPT-Tarife. Songs mit Gesang und das Klonen von Stimmen sind laut The Decoder ausgeschlossen. Jeder Clip trägt laut Berichten ein unhörbares Wasserzeichen.",
+   "wichtig": "Für kleine Social-Media-Teams fällt damit eine Hürde: Hintergrundsounds und kurze Musik für Reels entstehen ohne Musikarchiv. Rechte und Nutzungsbedingungen für Werbung sollte man trotzdem prüfen.",
+   "fuerDich": [
+    "Einen kurzen Werkstatt-Sound oder eine Intro-Musik für ein Reel testen.",
+    "Gesprochene Texte selbst schreiben und vor Werbe-Einsatz die Bedingungen von OpenAI lesen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Text-to-Audio",
+     "erklaerung": "Eine KI erzeugt Geräusche, Musik oder Sprache aus einer Textbeschreibung."
+    }
+   ],
+   "offen": "Die Systemkarte von OpenAI und die Bedingungen für kommerzielle Nutzung habe ich nicht selbst gelesen.",
+   "quellen": [
+    {
+     "titel": "The Decoder",
+     "url": "https://the-decoder.de/chatgpt-wird-zum-tonstudio-geraeusche-und-musik-entstehen-jetzt-per-texteingabe/"
+    },
+    {
+     "titel": "The Defiant",
+     "url": "https://thedefiant.io/frontier/ai/openai-adds-a-sound-model-to-chatgpt-and-codex"
+    }
+   ],
+   "erstellt": "2026-12-25T07:10:00.000Z"
   }
  },
  "modelle": {
@@ -2734,6 +2921,38 @@
     }
    ],
    "erstellt": "2026-12-23T06:51:42.000Z"
+  },
+  "gemini-helium-for-cyber": {
+   "name": "Gemini Helium for cyber",
+   "anbieter": "Google",
+   "kurz": "Sicherheitsmodell von Google, fast so stark wie Neon beim Patchen, zu halben Kosten.",
+   "was": "Eine Variante von Gemini Helium für Cyberabwehr, die Lücken findet, Patches schreibt und mehrere Unteragenten parallel steuert.",
+   "staerken": [
+    "70,5 Prozent im CWE-Bench v2 beim Schreiben von Patches, laut Google knapp hinter Neon",
+    "Laut Google halb so teuer wie Gemini Neon for cyber",
+    "Prompt-Injection-Angriffe gelangen laut Google nur in 1,3 Prozent der Fälle"
+   ],
+   "grenzen": [
+    "Nur für freigeschaltete Konten im Fairwind-Programm",
+    "30 Tage Protokollierung verpflichtend, Datenverarbeitung in den USA",
+    "Zahlen von Google, nicht unabhängig geprüft"
+   ],
+   "wofuer": [
+    "Sicherheitsteams großer Firmen und Dienstleister, nicht für Händler direkt"
+   ],
+   "zugang": "Nur über die Gemini-API mit Freigabe im Fairwind-Programm, Endpunkte global und USA. Eine EU-Verfügbarkeit nennt keine Quelle.",
+   "vergleich": "Günstiger als Gemini Neon for cyber, ähnlich wie OpenAIs GPT-6.2 Cyber nur für ausgewählte Firmen.",
+   "quellen": [
+    {
+     "titel": "The Decoder",
+     "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/"
+    },
+    {
+     "titel": "MLQ",
+     "url": "https://mlq.ai/news/google-opens-gemini-helium-for-cyber-to-vetted-defenders-scoring-705/"
+    }
+   ],
+   "erstellt": "2026-12-25T07:10:00.000Z"
   }
  }
 }

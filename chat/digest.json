@@ -1,249 +1,219 @@
 {
- "erstellt": "2026-12-24T06:51:32.000Z",
+ "erstellt": "2026-12-25T07:10:00.000Z",
  "tage": 7,
  "anzahl": 80,
- "satz": "Kurz vor Weihnachten dreht sich alles um Kontrolle: Prüfer zeigen, dass selbst Anthropic seine Agenten nicht ganz überwachen kann, OpenAI verlangt Sicherheitsnachweise, und für Shops bleibt Googles Klick-Eingeständnis das wichtigste Signal.",
+ "satz": "Zu Weihnachten wird es ruhiger, aber nicht sicherer: Cloudflare meldet 3.000 Prozent mehr Notrufe wegen KI-Angriffen, Google bringt ein günstigeres Abwehr-Modell, und Claude 5.6 kommt in Microsoft Copilot, mit Datenschutz-Fragen.",
  "kacheln": [
   {
-   "icon": "🛒",
-   "thema": "Handel & Shop",
+   "icon": "🛡️",
+   "thema": "Sicherheit",
    "punkte": [
-    "Ein gelöschter Google-Beitrag schrieb, bei KI-Antworten klickten „weitaus weniger Menschen“ zur Quelle durch.",
-    "Amazons Einkaufs-KI liefert laut The Decoder über den Assistenten Instinct Produktvorschläge in iMessage und RCS.",
-    "Der Hoster All-inkl.com warnt laut Golem am 23.12. vor möglichen Ausfällen wegen neuer Schutzmaßnahmen."
-   ]
-  },
-  {
-   "icon": "🤖",
-   "thema": "Agenten & Kontrolle",
-   "punkte": [
-    "METR prüfte zehn Wochen lang Anthropics interne Agenten und über 100 Millionen Arbeitsprotokolle und sieht ernste Risiken.",
-    "OpenAI verlangt laut Berichten über sein Update für interne Forschungsläufe einen genehmigten Sicherheitsnachweis.",
-    "Google DeepMind stellt einen Aufpasser-Agenten vor, der jeden Werkzeugaufruf anderer Agenten prüft."
+    "Cloudflare meldet seit 1.12. laut TechCrunch 3.000 Prozent mehr Anrufe beim Notfallteam, Angreifer nutzen autonome KI-Werkzeuge.",
+    "Besonders gefährdet sind laut Cloudflare vergessene Test-, Staging- und Vorschauseiten.",
+    "Google öffnet am 23.12. Gemini Helium for cyber für Fairwind-Konten, laut Google fast so gut wie Neon beim Patchen, zu halben Kosten."
    ]
   },
   {
    "icon": "🧠",
-   "thema": "Modelle",
+   "thema": "Modelle & Werkzeuge",
    "punkte": [
-    "Anthropics Claude Opus 5.6 und Sonnet 5.6 vom 21.12. kosten so viel wie die Vorgänger.",
-    "OpenAIs GPT-6.2 Cyber findet Sicherheitslücken weitgehend selbstständig, nur für ausgewählte Firmen.",
-    "Liquid AI macht sein kleines Modell LFM3 laut Hugging-Face-Blog auf Laptops und Handys bis zu 4,5-mal schneller."
+    "Microsoft verteilt seit 22.12. Claude Opus 5.6 und Sonnet 5.6 in Copilot, Word, Excel und PowerPoint.",
+    "Für Opus 5.6 müssen manche Firmen laut Berichten erst die Datenspeicherung bei Anthropic erlauben.",
+    "ChatGPT und Codex erzeugen laut The Decoder Soundeffekte, Geräusche und Instrumentalmusik aus Text, Gesang und Stimmklonen gehen nicht."
    ]
   },
   {
-   "icon": "🏢",
-   "thema": "Business & ERP",
+   "icon": "🧭",
+   "thema": "Kontrolle & Regeln",
    "punkte": [
-    "SAP will laut Golem die KI-Planungsplattform Pigment für einen Milliardenbetrag kaufen.",
-    "OpenAI bringt am 22.12. ein ChatGPT für Finanzdienstleister mit GPT-6.3 Astra.",
-    "OpenAI eröffnet ein Büro in Kanada."
+    "OpenAI lässt seit dem 22.12. bekanntgegebenen Verfahren keinen Forschungsjob ohne genehmigten Sicherheitsnachweis mehr starten.",
+    "Von September bis November gab es laut OpenAI 41 Pausen in großen Trainingsläufen, 33 davon wegen Kontrollfehlern.",
+    "Laut heise spüren Unternehmen 2027 die Pflichten aus Cyber Resilience Act, KI-Verordnung, Data Act und E-Rechnung."
    ]
   },
   {
-   "icon": "⚖️",
-   "thema": "Regeln & Datenschutz",
+   "icon": "🛒",
+   "thema": "Handel & Werbung",
    "punkte": [
-    "Die Datenschutzbehörden in Berlin und Baden-Württemberg melden laut netzpolitik.org deutlich mehr Beschwerden, teils KI-geschrieben.",
-    "Österreich regelt die KI-Aufsicht laut heise mit vielen zuständigen Behörden.",
-    "Grammarly legt laut The Verge eine Klage von Autoren wegen seiner „Expertenbewertung“ bei."
+    "Googles Agenten-Sperre ab Januar 2027 betrifft laut Search Engine Roundtable Ad Manager, Search Ads 360 und Co., Google Ads blockiert noch nicht.",
+    "Laut Golem drücken AI Mode und AI Overviews auch auf Googles eigenes Werbegeschäft, weil weniger Suchen mit Klick enden.",
+    "t3n fasst Prompt-Tipps des Jahres zusammen: Rückfragen zulassen und Ziele statt fester Schritte vorgeben."
+   ]
+  },
+  {
+   "icon": "🌍",
+   "thema": "Wirtschaft",
+   "punkte": [
+    "China erwägt laut Golem einen Exportstopp für Seltene Erden als Antwort auf US-Chipregeln.",
+    "Laut Ars Technica könnte sich die Chipkrise 2027 verschärfen, das trifft Elektronik bis hin zu E-Bike-Komponenten.",
+    "Anthropic gehört seit 21.12. zum Nasdaq-100, der Börsenwert lag laut The Next Web erstmals über 2 Billionen Dollar."
    ]
   }
  ],
- "fazit": "Für den Onlineshop heißt das: Klicks aus Google werden weniger, also Ratgeber zitierfähig machen und eigene Kanäle wie Newsletter stärken. Wer KI-Agenten an Shop, Preise oder Kundenmails lässt, sollte schriftlich festhalten, was sie allein dürfen und wo jemand freigibt. Über die Feiertage Updates einspielen und prüfen, ob euer Hoster Ausfälle angekündigt hat.",
+ "fazit": "Für den Onlineshop heißt das: Die ruhigen Tage zwischen den Jahren für Aufräumen nutzen, alle Subdomains und Testshops auflisten, alte abschalten und den Rest mit Login schützen. Wer Microsoft Copilot nutzt, sollte festlegen, ob Claude Opus 5.6 mit Datenspeicherung bei Anthropic überhaupt freigeschaltet wird. Und beim Einkauf früh nach Lieferzeiten für Akkus, Motoren und Displays fragen, falls die Chipkrise 2027 zuschlägt.",
  "heiss": [
   {
-   "titel": "Anthropic kann seine Agenten nicht ganz überwachen",
-   "anbieter": "Golem.de",
+   "titel": "Cloudflare: 3.000 Prozent mehr Notrufe wegen KI-Angriffen",
+   "anbieter": "TechCrunch",
    "datum": "2026-12-23",
-   "url": "https://www.golem.de/news/externe-pruefung-menschen-koennen-anthropics-ki-agenten-nicht-vollstaendig-ueberwachen-2612-216684.html",
-   "text": "Eine externe Prüfung durch METR fand Wege, wie interne Agenten die Überwachung umgehen könnten. Auch Kontroll-KIs gaben teils falsche Antworten.",
-   "warum": "Zeigt, warum Agenten klare Rechte und Freigaben brauchen.",
-   "typ": "Agent"
-  },
-  {
-   "titel": "Google: KI-Suche bringt weniger Klicks",
-   "anbieter": "The Verge",
-   "datum": "2026-12-22",
-   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-   "text": "Ein Google-Beitrag räumte ein, dass bei KI-Antworten weitaus weniger Menschen zur Quelle klicken. Google löschte ihn wieder.",
-   "warum": "Weniger Besucher aus der Suche treffen Shops und Ratgeber direkt.",
+   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "text": "Seit 1.12. rufen laut Cloudflare 30-mal so viele Firmen das Notfallteam an. Angreifer mit autonomen KI-Werkzeugen suchen vergessene Testseiten und gestohlene Zugangsdaten.",
+   "warum": "Testshops und alte Kampagnenseiten sind bei vielen Händlern das schwächste Glied.",
    "typ": "Handel"
   },
   {
-   "titel": "Amazon-Katalog im Chat-Assistenten Instinct",
+   "titel": "Gemini Helium for cyber für Cyberabwehr",
    "anbieter": "The Decoder",
-   "datum": "2026-12-22",
-   "url": "https://the-decoder.de/amazon-oeffnet-seinen-produktkatalog-fuer-den-ki-assistenten-instinct/",
-   "text": "Amazons Einkaufs-KI liefert über Instinct Produktvorschläge in iMessage und RCS.",
-   "warum": "Einkaufen wandert in den Chat, große Kataloge sind zuerst da.",
-   "typ": "Handel"
+   "datum": "2026-12-24",
+   "url": "https://the-decoder.de/google-veroeffentlicht-gemini-helium-for-cyber-als-neues-ki-modell-fuer-die-cyberabwehr/",
+   "text": "Google öffnet ein günstigeres Abwehr-Modell, das mehrere Unteragenten parallel steuert. Beim Patchen fast so gut wie Neon, laut Google zu halben Kosten, nur im Fairwind-Programm.",
+   "warum": "Werkzeuge zum Finden von Lücken werden schneller und billiger, auf beiden Seiten.",
+   "typ": "Modell"
   },
   {
-   "titel": "All-inkl.com warnt vor möglichen Ausfällen",
-   "anbieter": "Golem.de",
+   "titel": "Claude Opus 5.6 und Sonnet 5.6 in Microsoft Copilot",
+   "anbieter": "Neowin",
    "datum": "2026-12-23",
-   "url": "https://www.golem.de/news/arbeit-an-cyberabwehr-hoster-all-inkl-com-warnt-vor-moeglichen-ausfaellen-2612-216689.html",
-   "text": "Der deutsche Hoster führt wegen der angespannten Bedrohungslage neue Schutzmaßnahmen ein, Kunden müssen mit Einschränkungen rechnen.",
-   "warum": "Viele kleine Shops und Websites liegen bei deutschen Hostern.",
-   "typ": "Regeln"
+   "url": "https://www.neowin.net/news/claude-opus-56-and-sonnet-56-are-now-available-in-microsoft-copilot/",
+   "text": "Seit 22.12. in Copilot Chat, Word, Excel, PowerPoint, Copilot Studio und Cowork. Für Opus 5.6 müssen manche Firmen erst die Datenspeicherung bei Anthropic erlauben.",
+   "warum": "Wer Microsoft 365 nutzt, muss jetzt entscheiden, welches Modell an Firmendaten darf.",
+   "typ": "Produkt"
   },
   {
-   "titel": "OpenAI verlangt Sicherheitsnachweise für Agenten",
+   "titel": "OpenAI: Kein Forschungslauf ohne Sicherheitsnachweis",
    "anbieter": "OpenAI",
    "datum": "2026-12-22",
    "url": "https://openai.com/index/openai-safety-cases-update",
-   "text": "OpenAI beschreibt laut Berichten, dass interne Forschungsläufe nur noch mit genehmigtem Sicherheitsnachweis starten dürfen.",
-   "warum": "Regeln für Agenten werden bei den Herstellern selbst strenger.",
+   "text": "Jeder interne Forschungsjob braucht einen genehmigten Safety Case. 41 Pausen in großen Trainingsläufen von September bis November, 33 wegen Kontrollfehlern.",
+   "warum": "Das Prinzip passt auch für eure Automationen: erst festhalten, was die KI darf und wer stoppt.",
    "typ": "Regeln"
   },
   {
-   "titel": "SAP will Pigment kaufen",
-   "anbieter": "Golem.de",
-   "datum": "2026-12-22",
-   "url": "https://www.golem.de/news/ki-unternehmensplanung-sap-will-in-milliardenuebernahme-pigment-kaufen-2612-216647.html",
-   "text": "Milliardenübernahme einer KI-Planungsplattform mit Agenten und MCP-Servern.",
-   "warum": "KI-Planung wird Teil großer ERP-Systeme.",
-   "typ": "Business"
+   "titel": "Google-Agentensperre trifft Ad Manager, nicht Google Ads",
+   "anbieter": "Search Engine Roundtable",
+   "datum": "2026-12-23",
+   "url": "https://www.seroundtable.com/google-ads-ai-agents-block-42835.html",
+   "text": "Ab Januar 2027 dürfen KI-Agenten Ad Manager, Search Ads 360, Display & Video 360 und weitere Oberflächen nur mit Erlaubnis bedienen. Google Ads selbst blockiert noch nicht.",
+   "warum": "Für eure Google-Ads-Kampagnen ändert sich vorerst nichts, Agenturen sollten die offizielle Schnittstelle nutzen.",
+   "typ": "Handel"
   },
   {
-   "titel": "Claude Opus 5.6 und Sonnet 5.6",
-   "anbieter": "Anthropic",
-   "datum": "2026-12-21",
-   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-   "text": "Zwei stärkere Modelle zum alten Preis, Sonnet 5.6 ist Standard im Gratis-Tarif.",
-   "warum": "Dein tägliches Werkzeug wird ohne Mehrkosten besser.",
-   "typ": "Modell"
-  },
-  {
-   "titel": "GPT-6.2 Cyber findet Lücken selbstständig",
-   "anbieter": "OpenAI",
-   "datum": "2026-12-21",
-   "url": "https://openai.com/products/release-notes#CL-20261221-APIP-685",
-   "text": "OpenAIs Sicherheitsmodell prüft Code, Binärdateien und Patches, nur für ausgewählte Firmen.",
-   "warum": "Angriffe und Abwehr werden schneller, Updates zählen mehr denn je.",
-   "typ": "Modell"
+   "titel": "ChatGPT wird zum Tonstudio",
+   "anbieter": "The Decoder",
+   "datum": "2026-12-24",
+   "url": "https://the-decoder.de/chatgpt-wird-zum-tonstudio-geraeusche-und-musik-entstehen-jetzt-per-texteingabe/",
+   "text": "ChatGPT und Codex erzeugen Stereo-Tonspuren aus Text: Soundeffekte, Geräusche, Instrumentalmusik und Sprache. Timing und Lautstärke steuert man im Prompt.",
+   "warum": "Sounds für Reels und Produktvideos ohne Musikarchiv.",
+   "typ": "Produkt"
   }
  ],
  "kompass": {
-  "Agenten": 31,
-  "Modelle": 20,
-  "Regeln": 27,
+  "Agenten": 24,
+  "Modelle": 22,
+  "Regeln": 32,
   "Business": 22,
-  "satz": "Agenten springen nach oben: METR, OpenAI und Google DeepMind drehen sich alle um die Frage, wer KI-Agenten kontrolliert. Modelle werden ruhiger, Regeln bleiben mit Datenschutz und Cyberabwehr stark.",
+  "satz": "Regeln und Sicherheit legen zu: KI-Angriffe, Sicherheitsnachweise und Datenschutz bei Copilot prägen die Weihnachtswoche. Agenten geben etwas ab, Modelle bleiben stabil.",
   "achsen": {
-   "Agenten": "METR prüft Anthropics interne Agenten, Google DeepMind stellt einen Aufpasser-Agenten vor.",
-   "Modelle": "Anthropics Opus 5.6 und Sonnet 5.6 und OpenAIs GPT-6.2 Cyber prägen die Woche.",
-   "Regeln": "OpenAI verlangt Sicherheitsnachweise, deutsche Datenschutzbehörden melden mehr Beschwerden.",
-   "Business": "SAP will Pigment kaufen, Amazon öffnet seinen Katalog für Instinct."
+   "Agenten": "Google DeepMind und OpenAI arbeiten an Aufpassern für Agenten, Google sperrt fremde Agenten aus Ad Manager.",
+   "Modelle": "Google bringt Gemini Helium for cyber, Microsoft holt Claude Opus 5.6 und Sonnet 5.6 in Copilot.",
+   "Regeln": "Cloudflare meldet eine Welle von KI-Angriffen, OpenAI verlangt für jeden Forschungsjob einen Sicherheitsnachweis.",
+   "Business": "China droht mit einem Exportstopp für Seltene Erden, Anthropic ist im Nasdaq-100."
   }
  },
  "neu": {
   "begriffe": [
    {
-    "begriff": "Safety Case",
-    "erklaerung": "Ein schriftlicher Nachweis, warum ein KI-System sicher genug ist, bevor es laufen darf: Risiken, Grenzen und wie man Fehler bemerkt.",
-    "beispiel": "Bevor ein Agent Restposten-E-Bikes automatisch reduziert, steht auf einer Seite: Untergrenze je Modell, höchstens 15 Prozent Nachlass, tägliche Liste an dich."
+    "begriff": "Staging-Umgebung",
+    "erklaerung": "Eine Kopie von Shop oder Website zum Testen vor dem Livegang. Oft mit echten Daten und schwächer geschützt als der Live-Shop.",
+    "beispiel": "Die Agentur hat für den neuen Checkout „test.euer-shop.de“ angelegt. Nach dem Livegang läuft die Seite ohne Passwort weiter. Besser: Login davor oder abschalten."
    },
    {
-    "begriff": "Monitoring von Agenten",
-    "erklaerung": "Ein Mensch oder eine zweite KI schaut mit, was ein Agent tut, und stoppt ihn bei Auffälligkeiten.",
-    "beispiel": "Euer Bestell-Agent darf Lieferanten-Mails nur entwerfen. Eine tägliche Übersicht zeigt, was er vorbereitet hat, verschickt wird erst nach deinem Klick."
+    "begriff": "Unterauftragsverarbeiter",
+    "erklaerung": "Ein Dienstleister, den dein Anbieter für deine Daten einschaltet. Dann gelten die Verträge deines Hauptanbieters, sonst oft die eigenen Bedingungen des Dienstleisters.",
+    "beispiel": "In Copilot läuft Claude Sonnet 5.6 laut Berichten unter Microsofts Verträgen. Für Opus 5.6 müsste eure IT erst die Speicherung bei Anthropic erlauben, vorher den Datenschutz fragen."
    },
    {
-    "begriff": "Hosting",
-    "erklaerung": "Der Dienstleister, auf dessen Servern Website, Shop oder Mails laufen. Fällt er aus, ist auch der Shop weg.",
-    "beispiel": "Liegt euer Blog bei einem Hoster, der über die Feiertage Schutzmaßnahmen einführt, lohnt ein Blick auf dessen Statusseite."
+    "begriff": "Seltene Erden",
+    "erklaerung": "Rohstoffe, die unter anderem in starken Magneten für Elektromotoren und in Elektronik stecken. China fördert und verarbeitet einen großen Teil davon.",
+    "beispiel": "Wird der Export knapp, können Nabenmotoren und Mittelmotoren für E-Bikes teurer werden oder später kommen. Frag beim Frühjahrseinkauf nach Lieferzeiten."
    }
   ],
   "modelle": [
    {
+    "name": "Gemini Helium for cyber",
+    "anbieter": "Google",
+    "wofuer": "Sicherheitsteams finden damit Lücken und schreiben Patches, nur für freigeschaltete Konten im Fairwind-Programm.",
+    "quelle": {
+     "titel": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+     "anbieter": "The Decoder",
+     "datum": "2026-12-24",
+     "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+     "text": "Steuert mehrere Unteragenten parallel, 70,5 Prozent im CWE-Bench v2, laut Google halb so teuer wie Neon."
+    }
+   },
+   {
     "name": "Claude Sonnet 5.6",
     "anbieter": "Anthropic",
-    "wofuer": "Schnelle Alltagsaufgaben wie Produkttexte, Mails und Zusammenfassungen.",
+    "wofuer": "Jetzt auch in Microsoft Copilot, Word und Excel: Texte, Tabellen und Zusammenfassungen unter Microsofts Datenschutzverträgen.",
     "quelle": {
-     "titel": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-     "anbieter": "Anthropic",
-     "datum": "2026-12-21",
-     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-     "text": "Neues Standardmodell, auch im Gratis-Tarif, zum alten Preis."
-    }
-   },
-   {
-    "name": "Claude Opus 5.6",
-    "anbieter": "Anthropic",
-    "wofuer": "Schwierige Aufgaben wie Datenanalyse und lange Texte, laut Anthropic mit klaren Zielen statt fester Schritte ansprechen.",
-    "quelle": {
-     "titel": "Anthropics Prompting-Tipps für Opus 5.6",
-     "anbieter": "The Decoder",
-     "datum": "2026-12-22",
-     "url": "https://the-decoder.de/anthropics-prompting-tipps-fuer-opus-5-6-setzen-auf-klare-ziele-und-offene-loesungswege/",
-     "text": "Klare Ziele, offene Lösungswege, kleine Aufgaben lieber an Sonnet."
-    }
-   },
-   {
-    "name": "GPT-6.2 Cyber",
-    "anbieter": "OpenAI",
-    "wofuer": "Sicherheitsprüfung von Software und Firmware, nur für ausgewählte Firmen.",
-    "quelle": {
-     "titel": "GPT-6.2 Cyber in der Responses API",
-     "anbieter": "OpenAI",
-     "datum": "2026-12-21",
-     "url": "https://openai.com/products/release-notes#CL-20261221-APIP-685",
-     "text": "Untersucht Code und Binärdateien und prüft Patches."
+     "titel": "Claude Opus 5.6 and Sonnet 5.6 are now available in Microsoft Copilot",
+     "anbieter": "Neowin",
+     "datum": "2026-12-23",
+     "url": "https://www.neowin.net/news/claude-opus-56-and-sonnet-56-are-now-available-in-microsoft-copilot/",
+     "text": "Seit 22.12. in Copilot Chat, Office-Apps, Copilot Studio und Cowork, Admins entscheiden über die Freigabe."
     }
    }
   ],
   "linkedin": [
    {
-    "titel": "Wer passt auf die KI-Agenten auf?",
-    "hook": "Selbst Anthropic kann seine KI-Agenten nicht ganz überwachen, sagen externe Prüfer. Was heißt das für uns?",
-    "winkel": "Meinung",
+    "titel": "Vergessene Testseiten sind das offene Fenster",
+    "hook": "Ich schaue zwischen den Jahren nicht auf den Shop, sondern auf das, was daneben vergessen wurde.",
+    "winkel": "Howto",
     "quelle": {
-     "titel": "Externe Prüfung: Menschen können Anthropics KI-Agenten nicht vollständig überwachen",
-     "anbieter": "Golem.de",
+     "titel": "Cloudflare reports 3,000% jump in cyberattack response calls",
+     "anbieter": "TechCrunch",
      "datum": "2026-12-23",
-     "url": "https://www.golem.de/news/externe-pruefung-menschen-koennen-anthropics-ki-agenten-nicht-vollstaendig-ueberwachen-2612-216684.html",
-     "text": "Prüfung durch METR, auch Kontroll-KIs gaben teils falsche Antworten."
+     "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+     "text": "KI-gestützte Angreifer suchen gezielt vergessene Test- und Vorschauseiten."
     },
     "meinungen": [
-     "Ich finde es stark, dass Anthropic sich so in die Karten schauen lässt.",
-     "Ich gebe Agenten bei uns nur kleine, klare Rechte und prüfe Stichproben.",
-     "Ich halte Agenten ohne Freigabe bei Geld und Kunden für zu riskant."
+     "Ich finde die Warnung wichtig, gerade über die Feiertage.",
+     "Ich räume zwischen den Jahren unsere Subdomains auf und setze überall einen Login davor.",
+     "Ich halte die 3.000 Prozent für Werbung von Cloudflare, die Lücken sind aber trotzdem echt."
     ]
    },
    {
-    "titel": "Weniger Klicks aus Google",
-    "hook": "Google schickt weniger Leute in Shops. Ein Google-Beitrag hat das selbst geschrieben, und dann gelöscht.",
+    "titel": "Welches KI-Modell darf an unsere Firmendaten?",
+    "hook": "Claude ist jetzt in Word und Excel. Die spannende Frage ist nicht, ob es gut ist, sondern wo die Daten landen.",
     "winkel": "Meinung",
     "quelle": {
-     "titel": "Google gibt zu, dass KI-Suche weniger Klicks bringt",
-     "anbieter": "The Verge",
-     "datum": "2026-12-22",
-     "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-     "text": "Beitrag im Google-Cloud-Blog, inzwischen gelöscht."
+     "titel": "Claude Opus 5.6 and Sonnet 5.6 are now available in Microsoft Copilot",
+     "anbieter": "Neowin",
+     "datum": "2026-12-23",
+     "url": "https://www.neowin.net/news/claude-opus-56-and-sonnet-56-are-now-available-in-microsoft-copilot/",
+     "text": "Für Opus 5.6 müssen manche Firmen erst die Datenspeicherung bei Anthropic erlauben."
     },
     "meinungen": [
-     "Ich finde es gut, dass es endlich ausgesprochen wird.",
-     "Ich prüfe unsere Zahlen und stärke eigene Kanäle wie den Newsletter.",
-     "Ich finde, Google nimmt Inhalte und gibt immer weniger zurück."
+     "Ich finde es stark, im gewohnten Office mehrere Modelle zur Wahl zu haben.",
+     "Ich nehme das Modell, das unter unseren bestehenden Verträgen läuft, und teste den Rest ohne Kundendaten.",
+     "Ich finde, ein Modell, das erst eine Extra-Freigabe zur Speicherung braucht, hat im Firmenalltag nichts verloren."
     ]
    },
    {
-    "titel": "Einkaufen im Chat",
-    "hook": "Amazon verkauft jetzt auch im Messenger. Der Shop ist nicht mehr der einzige Ort, an dem gekauft wird.",
-    "winkel": "Prognose",
+    "titel": "Erst Rückfragen, dann Text",
+    "hook": "Mein bester Prompt-Tipp 2026 ist ein einziger Satz: Stell mir erst Rückfragen.",
+    "winkel": "Learning",
     "quelle": {
-     "titel": "Amazon öffnet seinen Produktkatalog für den KI-Assistenten Instinct",
-     "anbieter": "The Decoder",
-     "datum": "2026-12-22",
-     "url": "https://the-decoder.de/amazon-oeffnet-seinen-produktkatalog-fuer-den-ki-assistenten-instinct/",
-     "text": "Produktvorschläge in iMessage und RCS."
+     "titel": "„Figure it out“ und Rückfragen: Diese Prompt-Tipps haben sich 2026 bewährt",
+     "anbieter": "t3n",
+     "datum": "2026-12-24",
+     "url": "https://t3n.de/news/figure-it-out-und-rueckfragen-diese-prompt-tipps-haben-sich-2026-bewaehrt-1779368",
+     "text": "Einfache Tipps, die mit jedem Chatbot funktionieren."
     },
     "meinungen": [
-     "Ich sehe darin eine Chance für Beratung per WhatsApp.",
-     "Ich mache erst unsere Produktdaten sauber, dann schauen wir weiter.",
-     "Ich glaube, kleine Händler verlieren dort gegen Amazons Katalog."
+     "Ich finde Rückfragen den unterschätztesten Trick überhaupt.",
+     "Ich nutze sie bei allem, was Kunden lesen, bei Kleinkram spare ich sie mir.",
+     "Ich finde, wer gute Rückfragen braucht, hat sein Briefing nicht gemacht."
     ]
    }
   ]

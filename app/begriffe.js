@@ -575,7 +575,17 @@ const begriffe = [
    erklaerung:'Ein schriftlicher Nachweis, warum ein KI-System oder Agent sicher genug ist, bevor er laufen darf: welche Risiken es gibt, welche Grenzen gelten und wie man Fehler bemerkt. OpenAI verlangt so etwas laut Berichten inzwischen für interne Forschungsläufe.',
    beispiel:'Bevor ein KI-Agent im Shop automatisch Preise für Restposten-E-Bikes senken darf, hältst du auf einer Seite fest: Untergrenze pro Modell, höchstens 15 Prozent Nachlass, tägliche Liste an dich und ein Stopp-Knopf.',
    prompt:'Wir wollen bei unserem Fahrrad- und E-Bike-Händler diese Automation mit KI einführen: [Aufgabe, z. B. Antworten auf Werkstatt-Anfragen]. Schreibe einen kurzen Sicherheitsnachweis: Was darf die KI allein, was nur mit Freigabe, was nie? Welche Fehler sind möglich, wie bemerken wir sie, wer stoppt sie? Als Tabelle, höchstens eine Seite.',
-   verwandt:['Human in the Loop','Zieldrift','KI-Agent']}
+   verwandt:['Human in the Loop','Zieldrift','KI-Agent']},
+  {name:'Staging-Umgebung', alias:'Testshop / Vorschauseite', bereich:'E-Commerce & Shop',
+   erklaerung:'Eine Kopie von Shop oder Website, auf der Änderungen vor dem Livegang getestet werden. Oft mit echten Daten und schwächer geschützt als der Live-Shop. Laut Cloudflare suchen KI-gestützte Angreifer gezielt nach solchen vergessenen Testseiten.',
+   beispiel:'Die Agentur hat für das neue Checkout-Design „test.euer-shop.de“ angelegt. Nach dem Livegang läuft die Seite weiter, ohne Passwort und mit Kundendaten aus dem Export. Besser: Login davor oder nach dem Projekt abschalten.',
+   prompt:'Ich bin für den Onlineshop eines Fahrrad- und E-Bike-Händlers verantwortlich. Erstelle mir eine Checkliste, um vergessene Test-, Staging- und Kampagnenseiten zu finden und abzusichern: Wo finde ich alle Subdomains, welche Fragen stelle ich der Agentur, was gehört vor jede Testseite (Login, keine echten Kundendaten) und wann wird sie abgeschaltet? Als Tabelle mit Verantwortlichem.',
+   verwandt:['Landingpage','DSGVO','Bot-Schutz']},
+  {name:'Unterauftragsverarbeiter', alias:'Subprocessor', bereich:'KI & Automatisierung',
+   erklaerung:'Ein Dienstleister, den dein Anbieter einschaltet, um deine Daten zu verarbeiten, etwa Anthropic für Claude in Microsoft Copilot. Dann gelten die Verträge deines Hauptanbieters. Wird ein Anbieter nicht als Unterauftragsverarbeiter geführt, gelten oft dessen eigene Bedingungen, zum Beispiel zur Speicherdauer.',
+   beispiel:'In Copilot läuft Claude Sonnet 5.6 laut Berichten als Unterauftragsverarbeiter von Microsoft. Für Opus 5.6 müssen manche Firmen erst die Datenspeicherung bei Anthropic erlauben. Bevor du das freischaltest, fragst du beim Datenschutz nach.',
+   prompt:'Wir nutzen bei unserem Fahrrad- und E-Bike-Händler das KI-Tool [Name]. Erkläre mir in einfachen Worten, welche Unterauftragsverarbeiter dort typischerweise beteiligt sind und welche fünf Fragen ich dem Anbieter stellen sollte (Speicherort, Speicherdauer, Training mit unseren Daten, Auftragsverarbeitungsvertrag, EU-Datengrenze). Markiere, was ich selbst in den Vertragsunterlagen nachlesen muss.',
+   verwandt:['DSGVO','Zero Data Retention','Anonymisierung']}
 ];
 
 // Mehr Möglichkeiten und zusätzliche Prompts für Begriffe, die im Betrieb besonders oft vorkommen.
