@@ -11398,5 +11398,320 @@
   ],
   "am": "2026-12-25T07:12:00.000Z",
   "von": "chat"
+ },
+ "https://netzpolitik.org/2026/im-livestream-oder-vor-ort-17-spannende-vortraege-auf-dem-chaos-communication-congress/": {
+  "was": "Netzpolitik.org stellt 17 Vorträge vom Chaos Communication Congress vor, darunter einer zu Betriebsräten im Kampf gegen KI; viele laufen im Livestream.",
+  "warum": "Der Kongress zeigt, wie kritisch die Tech-Szene KI im Arbeitsalltag sieht.",
+  "fuerDich": "Wer zwischen den Jahren Zeit hat, kann Vorträge zu KI am Arbeitsplatz im Stream ansehen.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass es kritische Stimmen zu KI am Arbeitsplatz gibt.",
+   "Ich schaue mir höchstens einen Vortrag zum Thema an.",
+   "Hackerkongress ist für unseren Alltag im Handel zu weit weg."
+  ],
+  "am": "2026-12-26T07:05:00.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/nach-dem-meeting-muessen-menschen-der-ki-noch-erklaeren-was-zu-tun-ist/": {
+  "was": "Alibaba-Forscher testen mit Omni-CoWork, ob KI-Agenten nach einer Besprechung die besprochenen Dateiänderungen selbst umsetzen; selbst die besten Modelle scheitern fast immer.",
+  "warum": "Agenten, die Meetings selbstständig abarbeiten, sind laut der Studie noch weit weg.",
+  "fuerDich": "Protokoll und To-dos aus Meetings weiter selbst festhalten, KI höchstens für Zusammenfassungen nutzen.",
+  "quelle": "bericht",
+  "relevanz": 3,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut zu wissen, wo die Grenzen gerade liegen.",
+   "Ich nutze KI fürs Protokoll, die Aufgaben verteile ich selbst.",
+   "Wenn Agenten schon daran scheitern, ist der Hype übertrieben."
+  ],
+  "am": "2026-12-26T07:05:00.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/prose-und-ecohuman-1-sollen-ki-texte-so-umschreiben-dass-detektoren-sie-fuer-menschlich-halten/": {
+  "was": "Slashy Labs und EcoGPT bringen Modelle, die KI-Texte menschlicher klingen lassen oder KI-Texte erkennen sollen; die Belege der Anbieter sind laut The Decoder dünn.",
+  "warum": "KI-Detektoren bleiben unzuverlässig, das Wettrüsten geht weiter.",
+  "fuerDich": "Produkt- und Ratgebertexte nicht auf Detektoren optimieren, sondern auf echten Nutzen und eigene Fakten.",
+  "quelle": "bericht",
+  "relevanz": 2,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Spannend, wie schnell sich das Katz-und-Maus-Spiel dreht.",
+   "Ich verlasse mich weder auf Detektoren noch auf Vermenschlicher.",
+   "Texte zu tarnen, statt sie besser zu machen, finde ich unehrlich."
+  ],
+  "am": "2026-12-26T07:05:00.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/selbst-die-besten-ki-assistenten-scheitern-laut-neuem-deepmind-benchmark-an-fast-jeder-dritten-alltagsaufgabe/": {
+  "was": "Google Deepminds Benchmark MultiVerse lässt zwölf KI-Modelle Aufgaben in nachgebauten Diensten wie Gmail und Slack erledigen; das beste schafft rund 70 Prozent, oft fragen Agenten nicht nach.",
+  "warum": "Selbst Spitzenagenten scheitern an fast jeder dritten Alltagsaufgabe.",
+  "fuerDich": "Agenten im Alltag nur mit Rückfragen und Freigaben einsetzen, Ergebnisse prüfen.",
+  "quelle": "bericht",
+  "relevanz": 4,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass es endlich realistische Tests gibt.",
+   "Ich lasse Agenten nur Entwürfe machen und prüfe selbst.",
+   "70 Prozent reichen für Kundenkontakt nicht."
+  ],
+  "am": "2026-12-26T07:05:00.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/zur-ueberwachung-von-ki-openai-ceo-sam-altman-schlaegt-neue-bundesbehoerde-vor-1779983": {
+  "was": "OpenAI-Chef Sam Altman schlägt eine US-Bundesbehörde vor, die die leistungsfähigsten KI-Systeme überwacht; t3n fragt, wie ernst OpenAI das meint.",
+  "warum": "Die großen Labore rufen nun selbst nach Aufsicht, die Regeln für KI könnten strenger werden.",
+  "fuerDich": "Für euch ändert sich nichts direkt; die EU-KI-Verordnung bleibt der Rahmen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass auch OpenAI Aufsicht will.",
+   "Ich warte ab, was davon wirklich Gesetz wird.",
+   "Wer die Regeln mitschreibt, schützt vor allem sich selbst."
+  ],
+  "am": "2026-12-26T07:05:00.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/frustrierende-jobsuche-laut-diesem-startup-gruender-sind-etablierte-karriereplattformen-ein-teil-des-problems-1779979": {
+  "was": "Ein Startup-Gründer meint laut t3n, etablierte Jobbörsen seien mitschuld am Frust vieler Arbeitssuchender.",
+  "warum": "Recruiting über klassische Jobbörsen wird kritischer gesehen.",
+  "fuerDich": "Bei der nächsten Stelle prüfen, ob eigene Kanäle wie LinkedIn oder die Website mehr bringen.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Klingt plausibel, viele Börsen sind unübersichtlich.",
+   "Ich teile Stellen zusätzlich selbst auf LinkedIn.",
+   "Ein Gründer mit eigener Plattform ist kein neutraler Zeuge."
+  ],
+  "am": "2026-12-26T07:05:00.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/ki-model-routing-ai-1753742": {
+  "was": "t3n erklärt Model-Routing: Eine Software entscheidet automatisch, welche Aufgabe ein teures Top-Modell bekommt und welche ein günstiges.",
+  "warum": "So lassen sich KI-Kosten deutlich senken, ohne überall auf Qualität zu verzichten.",
+  "fuerDich": "Bei Automationen in Make oder n8n einfache Aufgaben wie Kategorisieren auf günstige Modelle legen.",
+  "quelle": "presse",
+  "relevanz": 4,
+  "bereich": "ERP",
+  "meinungen": [
+   "Gute Idee, nicht für alles das teuerste Modell zu nehmen.",
+   "Ich teste das zuerst bei Produkttext-Entwürfen.",
+   "Mehr Logik heißt auch mehr Fehlerquellen."
+  ],
+  "am": "2026-12-26T07:05:00.000Z",
+  "von": "chat"
+ },
+ "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/": {
+  "was": "GitHub Copilot für JetBrains bekommt Automatisierungen mit Zeitplan (Cron), Übergabe aus dem Inline-Chat und neue Wege, Remote-Sitzungen zu starten.",
+  "warum": "Coding-Agenten laufen zunehmend zeitgesteuert ohne Zutun.",
+  "fuerDich": "Nur relevant, wenn euer Shop-Team mit JetBrains entwickelt.",
+  "quelle": "offiziell",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Praktisch für Entwickler-Teams.",
+   "Ich gebe das an unsere Shop-Agentur weiter.",
+   "Für uns ohne eigene Entwickler kaum relevant."
+  ],
+  "am": "2026-12-26T07:05:00.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/ki-programmiert-zunehmend-allein-claude-code-erfinder-teilt-aktuelle-tipps-zur-optimalen-nutzung-des-ki-coding-tools/": {
+  "was": "Claude-Code-Erfinder Boris Cherny verteilt laut The Decoder 95 Prozent seiner Arbeit auf Cloud-Sitzungen im Automodus und delegiert ganze Arbeitsblöcke.",
+  "warum": "Programmieren verschiebt sich vom Tippen zum Planen und Prüfen.",
+  "fuerDich": "Bei Shop-Projekten mehr Zeit in klare Anforderungen stecken, das spart später Korrekturen.",
+  "quelle": "bericht",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Beeindruckend, wie weit das schon geht.",
+   "Ich nehme mit: klare Aufgabenbeschreibung ist alles.",
+   "Ein Anthropic-Mitarbeiter wirbt natürlich für Claude."
+  ],
+  "am": "2026-12-26T07:05:00.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/meinung/Kommentar-zur-KI-Kryptoanalyse-Nichts-Genaues-weiss-man-immer-noch-nicht-11570649.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Ein heise-Kommentar kritisiert zwei KI-generierte Fachartikel, die Gerüchte über gebrochene Verschlüsselung (ECC) befeuern, ohne Belege zu liefern.",
+  "warum": "KI-generierte Forschung kann Verwirrung stiften, Belege fehlen.",
+  "fuerDich": "Nichts tun: Laut Kommentar ist nichts bestätigt, Verschlüsselung im Shop bleibt sicher.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass jemand Ordnung reinbringt.",
+   "Ich warte auf echte Fachprüfung.",
+   "KI-Paper ohne Prüfung sollten gar nicht erst Schlagzeilen machen."
+  ],
+  "am": "2026-12-26T07:05:00.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/OpenAI-Chef-will-US-Behoerde-zur-KI-Regulierung-11571543.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "OpenAI-Chef Sam Altman fordert laut heise eine US-Behörde, die Entwicklern der stärksten KI-Modelle Grenzen setzt.",
+  "warum": "Die Debatte über Regeln für Spitzen-KI erreicht Washington.",
+  "fuerDich": "Kein Handlungsbedarf; im Blick behalten, ob ähnliche Ideen in die EU kommen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ein überraschender Schritt von OpenAI.",
+   "Ich beobachte, ob daraus wirklich ein Gesetz wird.",
+   "Klingt nach Imagepflege nach dem EIM-1-Vorfall."
+  ],
+  "am": "2026-12-26T07:05:00.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/die-offenheit-gegenueber-ki-inhalten-nimmt-zu-die-ablehnung-waechst-allerdings-noch-staerker-1779973": {
+  "was": "Laut t3n wächst die Offenheit für KI-Inhalte, aber die Ablehnung wächst stärker, vor allem bei Jüngeren.",
+  "warum": "Viele Menschen wollen bewusst keine KI-Inhalte sehen.",
+  "fuerDich": "KI-Bilder und -Videos in Werbung sparsam und offen einsetzen, echte Fotos aus Laden und Werkstatt bleiben wertvoll.",
+  "quelle": "presse",
+  "relevanz": 4,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Passt zu meinem Gefühl in den Kommentaren.",
+   "Ich setze bei Social Media weiter auf echte Fotos.",
+   "Die Umfrage sagt wenig darüber, was am Ende gekauft wird."
+  ],
+  "am": "2026-12-26T07:05:00.000Z",
+  "von": "chat"
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update": {
+  "was": "Rabbit bringt für das KI-Gerät R1 die Software OS3, ein „agentisches Betriebssystem“, und spricht von einer Wiedergeburt.",
+  "warum": "KI-Gadgets suchen weiter ihren Platz neben dem Smartphone.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Nett, dass alte Geräte ein Update bekommen.",
+   "Ich bleibe beim Handy.",
+   "Das Gerät war schon beim Start überflüssig."
+  ],
+  "am": "2026-12-26T07:05:00.000Z",
+  "von": "chat"
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes": {
+  "was": "In einer Gerichtsakte zum Streit zwischen Entrepreneur und Meta zitieren Meta-Mitarbeiter das Risiko, dass KI-Antworten Besucher von Verlagsseiten abziehen.",
+  "warum": "Auch Meta weiß intern, dass KI-Antworten Klicks kosten, wie bei Google.",
+  "fuerDich": "Inhalte so bauen, dass sie in KI-Antworten genannt werden, und Kanäle ohne Plattform-Abhängigkeit stärken (Newsletter, Shop).",
+  "quelle": "presse",
+  "relevanz": 4,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Gut, dass das öffentlich wird.",
+   "Ich plane mit weniger Klicks aus Plattformen und stärke den Newsletter.",
+   "Erst Inhalte nehmen, dann Klicks behalten, das ist unfair."
+  ],
+  "am": "2026-12-26T07:05:00.000Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/romane-filme-serien-wir-leben-laengst-in-der-zukunft-die-sich-science-fiction-autoren-ausmalten-2612-216703.html": {
+  "was": "Golem verweist auf eine Financial-Times-Geschichte, welche Zukunftsvisionen aus Romanen und Filmen längst Alltag sind.",
+  "warum": "Lesestoff für die Feiertage, ohne neue Nachricht.",
+  "fuerDich": "Kein Handlungsbedarf.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Schöner Feiertagslesestoff.",
+   "Ich lese es, wenn Zeit ist.",
+   "Rückblicke bringen mir für die Arbeit nichts."
+  ],
+  "am": "2026-12-26T07:05:00.000Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/anthropic-claude-code-planen-dauert-bald-laenger-als-programmieren-2612-216711.html": {
+  "was": "Boris Cherny von Anthropic meint laut Golem, dass bald die Frage, was gebaut werden soll, länger dauert als das Programmieren selbst.",
+  "warum": "Gute Anforderungen werden wichtiger als Programmierzeit.",
+  "fuerDich": "Shop-Wünsche an Agentur oder Entwickler klar mit Ziel, Beispiel und Abnahmekriterien beschreiben.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Shop",
+  "meinungen": [
+   "Spannender Gedanke für jedes Projekt.",
+   "Ich schreibe Anforderungen künftig noch genauer.",
+   "Planen dauerte schon immer länger, das ist nichts Neues."
+  ],
+  "am": "2026-12-26T07:05:00.000Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/nachwuchs-in-der-softwareentwicklung-wie-junior-entwickler-trotz-ki-ihr-handwerk-lernen-2612-216642.html": {
+  "was": "Ein Golem-Ratgeber zeigt, wie Junior-Entwickler mit KI lernen können, ohne dass sie ihnen alles abnimmt.",
+  "warum": "Wer nur KI machen lässt, lernt das Handwerk nicht.",
+  "fuerDich": "Auch Azubis im Marketing KI als Lernhilfe geben, nicht als Abkürzung.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Wichtiges Thema für den Nachwuchs.",
+   "Ich lasse Azubis erst selbst machen, dann mit KI vergleichen.",
+   "Wer KI verbietet, bereitet nicht auf die Realität vor."
+  ],
+  "am": "2026-12-26T07:05:00.000Z",
+  "von": "chat"
+ },
+ "https://notebookcheck.com/Ray-Ban-Meta-Niederlande-stoppen-Verkauf-was-in-Deutschland-gilt.1488338.0.html": {
+  "was": "Ein Gericht in Amsterdam verbietet Meta im Eilverfahren, Kamerabrillen in den Niederlanden anzubieten; ab 18.1. drohen 100.000 Euro pro Tag.",
+  "warum": "Umstehende merken laut Gericht kaum, wenn gefilmt wird, das Thema kommt auch nach Deutschland.",
+  "fuerDich": "Eine kurze Teamregel für Kunden mit Kamerabrille in Laden und Werkstatt festlegen.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Vertrieb",
+  "meinungen": [
+   "Richtig so, Umstehende müssen Aufnahmen bemerken.",
+   "Ich lege eine Teamregel fest, statt aufs Gesetz zu warten.",
+   "Ein Verkaufsverbot halte ich für übertrieben."
+  ],
+  "am": "2026-12-26T07:10:00.000Z",
+  "von": "chat"
+ },
+ "https://securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner": {
+  "was": "Anthropics kostenloser OSS Scanner hat in knapp 600 Open-Source-Projekten über 85.000 Probleme gemeldet, über 21.000 sind behoben.",
+  "warum": "KI findet Lücken in hohem Tempo, das heißt mehr Sicherheitsupdates.",
+  "fuerDich": "Updates für Shop, Plugins und Server über die Feiertage einspielen.",
+  "quelle": "presse",
+  "relevanz": 4,
+  "bereich": "Shop",
+  "meinungen": [
+   "Gut, wenn KI hilft, Lücken zu schließen.",
+   "Ich spiele Updates jetzt zügiger ein.",
+   "Viele Meldungen sind laut curl Fehlalarme, das bindet Entwickler."
+  ],
+  "am": "2026-12-26T07:10:00.000Z",
+  "von": "chat"
+ },
+ "https://www.anthropic.com/news/piloting-a-speed-limit": {
+  "was": "Anthropic hat sein Model 8 14 Tage lang nicht für Forschung an Nachfolgern eingesetzt; der Anteil fiel laut Anthropic von 12 auf 0,3 Prozent.",
+  "warum": "Wartefristen für neue Modelle könnten Gesetz werden.",
+  "fuerDich": "Kein Handlungsbedarf, mit ruhigeren Modellwechseln rechnen.",
+  "quelle": "offiziell",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass ein Labor freiwillig bremst.",
+   "Ich teste neue Werkzeuge auch erst eine Weile.",
+   "Zwei Wochen Pause klingen eher nach Symbolpolitik."
+  ],
+  "am": "2026-12-26T07:10:00.000Z",
+  "von": "chat"
+ },
+ "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/": {
+  "was": "Palo Alto Networks kauft Terra Security, dessen KI-Agenten Systeme zum Test angreifen, laut Calcalist für rund 550 Millionen Dollar.",
+  "warum": "Automatische Angriffstests werden Standard bei Sicherheitsdienstleistern.",
+  "fuerDich": "Beim Hoster fragen, ob und wie oft der Shop auf Lücken getestet wird.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Shop",
+  "meinungen": [
+   "Sinnvoll, Angreifer mit ihren eigenen Mitteln zu schlagen.",
+   "Ich frage beim nächsten Gespräch mit dem Hoster nach.",
+   "Für kleine Händler ist das noch zu teuer."
+  ],
+  "am": "2026-12-26T07:10:00.000Z",
+  "von": "chat"
  }
 }

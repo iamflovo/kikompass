@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-25T07:10:00.000Z",
+ "erstellt": "2026-12-26T07:10:00.000Z",
  "termine": [
   {
    "datum": "2027-01",
@@ -51,6 +51,13 @@
    "url": "https://ppc.land/cloudflare-opts-every-site-into-ai-page-sharing-from-january-15/"
   },
   {
+   "datum": "2027-01-18",
+   "titel": "Meta-Kamerabrillen: Zwangsgeld in den Niederlanden",
+   "text": "Ab 18.1. drohen Meta laut Notebookcheck 100.000 Euro pro Tag, wenn es die Brillen dort weiter anbietet. Meta will Berufung einlegen, in Deutschland bleibt der Verkauf erlaubt.",
+   "art": "Frist",
+   "url": "https://notebookcheck.com/Ray-Ban-Meta-Niederlande-stoppen-Verkauf-was-in-Deutschland-gilt.1488338.0.html"
+  },
+  {
    "datum": "2027-01-31",
    "titel": "Merchant Center: Bilder mindestens 500 × 500 Pixel",
    "text": "Kleinere Produktbilder lehnt Google ab, empfohlen sind 1.500 × 1.500. Mit dem Bilder-Check in KIRA jetzt prüfen.",
@@ -70,13 +77,6 @@
    "text": "E-Commerce-Messe in Berlin mit Schwerpunkten wie KI im Shop und Agentic Commerce. Ein Tag reicht für einen Marktüberblick.",
    "art": "Event",
    "url": "https://www.visitberlin.de/de/event/e-commerce-berlin-expo-2027"
-  },
-  {
-   "datum": "2027-03-01",
-   "titel": "MWC Barcelona (1.–4.3.)",
-   "text": "Größte Mobilfunkmesse, viele Neuheiten zu KI auf dem Handy und vernetzter Mobilität. Gut für Ideen, was Kunden bald auf dem Smartphone erwarten.",
-   "art": "Event",
-   "url": "https://elreferente.es/evento/mwc-barcelona-2027-regresa-a-barcelona-del-1-al-4-de-marzo/"
   },
   {
    "datum": "2027-03-12",

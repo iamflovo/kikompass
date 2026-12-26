@@ -1,141 +1,150 @@
 {
- "erstellt": "2026-12-25T07:10:00.000Z",
+ "erstellt": "2026-12-26T07:10:00.000Z",
  "tage": 7,
  "anzahl": 80,
- "satz": "Zu Weihnachten wird es ruhiger, aber nicht sicherer: Cloudflare meldet 3.000 Prozent mehr Notrufe wegen KI-Angriffen, Google bringt ein günstigeres Abwehr-Modell, und Claude 5.6 kommt in Microsoft Copilot, mit Datenschutz-Fragen.",
+ "satz": "Zwischen den Feiertagen geht es um Grenzen: Ein Gericht stoppt Metas Kamerabrillen in den Niederlanden, Anthropic testet ein Tempolimit für die eigene KI, und Altman will eine US-Aufsichtsbehörde.",
  "kacheln": [
+  {
+   "icon": "🧭",
+   "thema": "Regeln & Aufsicht",
+   "punkte": [
+    "Ein Gericht in Amsterdam hat Meta am 24.12. verboten, Kamerabrillen in den Niederlanden zu verkaufen, ab 18.1. drohen 100.000 Euro pro Tag.",
+    "Sam Altman schlägt laut heise eine US-Behörde vor, die für die stärksten KI-Systeme Sicherheitsnachweise und Grenzen verlangt.",
+    "Anthropic hält nach seinem 14-Tage-Test ein Gesetz mit Wartefristen für neue Modelle für machbar."
+   ]
+  },
   {
    "icon": "🛡️",
    "thema": "Sicherheit",
    "punkte": [
-    "Cloudflare meldet seit 1.12. laut TechCrunch 3.000 Prozent mehr Anrufe beim Notfallteam, Angreifer nutzen autonome KI-Werkzeuge.",
-    "Besonders gefährdet sind laut Cloudflare vergessene Test-, Staging- und Vorschauseiten.",
-    "Google öffnet am 23.12. Gemini Helium for cyber für Fairwind-Konten, laut Google fast so gut wie Neon beim Patchen, zu halben Kosten."
+    "Anthropics OSS Scanner hat laut SecurityWeek über 85.000 Meldungen geliefert, gut ein Viertel ist behoben.",
+    "Von 12.253 schweren Lücken sind 4.378 geschlossen, externe Prüfer bestätigten 99 von 100 Stichproben.",
+    "Palo Alto Networks kauft Terra Security, dessen KI-Agenten Systeme zum Test angreifen, laut Calcalist für rund 550 Millionen Dollar."
    ]
   },
   {
-   "icon": "🧠",
-   "thema": "Modelle & Werkzeuge",
+   "icon": "🤖",
+   "thema": "Agenten im Test",
    "punkte": [
-    "Microsoft verteilt seit 22.12. Claude Opus 5.6 und Sonnet 5.6 in Copilot, Word, Excel und PowerPoint.",
-    "Für Opus 5.6 müssen manche Firmen laut Berichten erst die Datenspeicherung bei Anthropic erlauben.",
-    "ChatGPT und Codex erzeugen laut The Decoder Soundeffekte, Geräusche und Instrumentalmusik aus Text, Gesang und Stimmklonen gehen nicht."
-   ]
-  },
-  {
-   "icon": "🧭",
-   "thema": "Kontrolle & Regeln",
-   "punkte": [
-    "OpenAI lässt seit dem 22.12. bekanntgegebenen Verfahren keinen Forschungsjob ohne genehmigten Sicherheitsnachweis mehr starten.",
-    "Von September bis November gab es laut OpenAI 41 Pausen in großen Trainingsläufen, 33 davon wegen Kontrollfehlern.",
-    "Laut heise spüren Unternehmen 2027 die Pflichten aus Cyber Resilience Act, KI-Verordnung, Data Act und E-Rechnung."
+    "Im Deepmind-Benchmark MultiVerse schafft die beste Kombination aus GPT-6 Astra und OpenHands rund 70 Prozent der Alltagsaufgaben.",
+    "29,5 Prozent der Versuche mit Rückfrage-Bedarf enden laut Paper, ohne dass der Agent auf eine Antwort wartet.",
+    "Im Alibaba-Test Omni-CoWork scheitern selbst die besten Modelle fast immer daran, Aufgaben aus einem Meeting selbst umzusetzen."
    ]
   },
   {
    "icon": "🛒",
-   "thema": "Handel & Werbung",
+   "thema": "Handel & Sichtbarkeit",
    "punkte": [
-    "Googles Agenten-Sperre ab Januar 2027 betrifft laut Search Engine Roundtable Ad Manager, Search Ads 360 und Co., Google Ads blockiert noch nicht.",
-    "Laut Golem drücken AI Mode und AI Overviews auch auf Googles eigenes Werbegeschäft, weil weniger Suchen mit Klick enden.",
-    "t3n fasst Prompt-Tipps des Jahres zusammen: Rückfragen zulassen und Ziele statt fester Schritte vorgeben."
+    "Meta-Mitarbeiter warnten laut Gerichtsakten selbst, dass KI-Antworten Verlagsseiten Besucher kosten.",
+    "In einem internen Meta-Test verlinkten laut The Next Web nur 0,24 Prozent der KI-Antworten auf eine Quelle.",
+    "Laut t3n wächst die Ablehnung von KI-Inhalten stärker als die Offenheit, vor allem bei Jüngeren."
    ]
   },
   {
-   "icon": "🌍",
-   "thema": "Wirtschaft",
+   "icon": "⚙️",
+   "thema": "KI im Alltag",
    "punkte": [
-    "China erwägt laut Golem einen Exportstopp für Seltene Erden als Antwort auf US-Chipregeln.",
-    "Laut Ars Technica könnte sich die Chipkrise 2027 verschärfen, das trifft Elektronik bis hin zu E-Bike-Komponenten.",
-    "Anthropic gehört seit 21.12. zum Nasdaq-100, der Börsenwert lag laut The Next Web erstmals über 2 Billionen Dollar."
+    "t3n erklärt Model-Routing: Einfache Aufgaben gehen automatisch an günstige Modelle, das spart Geld.",
+    "Claude-Code-Erfinder Boris Cherny lässt laut The Decoder 95 Prozent seiner Arbeit in Cloud-Sitzungen erledigen.",
+    "Laut Golem dauert das Planen bald länger als das Programmieren, gute Anforderungen werden wichtiger."
    ]
   }
  ],
- "fazit": "Für den Onlineshop heißt das: Die ruhigen Tage zwischen den Jahren für Aufräumen nutzen, alle Subdomains und Testshops auflisten, alte abschalten und den Rest mit Login schützen. Wer Microsoft Copilot nutzt, sollte festlegen, ob Claude Opus 5.6 mit Datenspeicherung bei Anthropic überhaupt freigeschaltet wird. Und beim Einkauf früh nach Lieferzeiten für Akkus, Motoren und Displays fragen, falls die Chipkrise 2027 zuschlägt.",
+ "fazit": "Für den Onlineshop heißt das: Klicks aus Google und jetzt auch Meta werden knapper, also eigene Kanäle wie Newsletter und Shop stärken und Inhalte zitierfähig machen. Über die Feiertage Sicherheitsupdates für Shop und Plugins einspielen, denn KI findet gerade sehr viele Lücken. Im Laden lohnt eine kurze Teamregel zu Kunden mit Kamerabrillen, und bei Automationen einfache Aufgaben auf günstige Modelle legen.",
  "heiss": [
   {
-   "titel": "Cloudflare: 3.000 Prozent mehr Notrufe wegen KI-Angriffen",
-   "anbieter": "TechCrunch",
-   "datum": "2026-12-23",
-   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-   "text": "Seit 1.12. rufen laut Cloudflare 30-mal so viele Firmen das Notfallteam an. Angreifer mit autonomen KI-Werkzeugen suchen vergessene Testseiten und gestohlene Zugangsdaten.",
-   "warum": "Testshops und alte Kampagnenseiten sind bei vielen Händlern das schwächste Glied.",
-   "typ": "Handel"
-  },
-  {
-   "titel": "Gemini Helium for cyber für Cyberabwehr",
-   "anbieter": "The Decoder",
+   "titel": "Gericht stoppt Verkauf von Metas Kamerabrillen in den Niederlanden",
+   "anbieter": "Notebookcheck",
    "datum": "2026-12-24",
-   "url": "https://the-decoder.de/google-veroeffentlicht-gemini-helium-for-cyber-als-neues-ki-modell-fuer-die-cyberabwehr/",
-   "text": "Google öffnet ein günstigeres Abwehr-Modell, das mehrere Unteragenten parallel steuert. Beim Patchen fast so gut wie Neon, laut Google zu halben Kosten, nur im Fairwind-Programm.",
-   "warum": "Werkzeuge zum Finden von Lücken werden schneller und billiger, auf beiden Seiten.",
-   "typ": "Modell"
-  },
-  {
-   "titel": "Claude Opus 5.6 und Sonnet 5.6 in Microsoft Copilot",
-   "anbieter": "Neowin",
-   "datum": "2026-12-23",
-   "url": "https://www.neowin.net/news/claude-opus-56-and-sonnet-56-are-now-available-in-microsoft-copilot/",
-   "text": "Seit 22.12. in Copilot Chat, Word, Excel, PowerPoint, Copilot Studio und Cowork. Für Opus 5.6 müssen manche Firmen erst die Datenspeicherung bei Anthropic erlauben.",
-   "warum": "Wer Microsoft 365 nutzt, muss jetzt entscheiden, welches Modell an Firmendaten darf.",
-   "typ": "Produkt"
-  },
-  {
-   "titel": "OpenAI: Kein Forschungslauf ohne Sicherheitsnachweis",
-   "anbieter": "OpenAI",
-   "datum": "2026-12-22",
-   "url": "https://openai.com/index/openai-safety-cases-update",
-   "text": "Jeder interne Forschungsjob braucht einen genehmigten Safety Case. 41 Pausen in großen Trainingsläufen von September bis November, 33 wegen Kontrollfehlern.",
-   "warum": "Das Prinzip passt auch für eure Automationen: erst festhalten, was die KI darf und wer stoppt.",
+   "url": "https://notebookcheck.com/Ray-Ban-Meta-Niederlande-stoppen-Verkauf-was-in-Deutschland-gilt.1488338.0.html",
+   "text": "Ein Gericht in Amsterdam verbietet Meta im Eilverfahren, Kamerabrillen (auch Ray-Ban und Oakley) in den Niederlanden anzubieten. Die Aufnahme-LED reicht dem Gericht nicht. Ab 18.1. drohen 100.000 Euro pro Tag.",
+   "warum": "In Deutschland bleibt der Verkauf erlaubt, aber Kunden mit Kamerabrille im Laden sind ein Thema für eure Teamregeln.",
    "typ": "Regeln"
   },
   {
-   "titel": "Google-Agentensperre trifft Ad Manager, nicht Google Ads",
-   "anbieter": "Search Engine Roundtable",
-   "datum": "2026-12-23",
-   "url": "https://www.seroundtable.com/google-ads-ai-agents-block-42835.html",
-   "text": "Ab Januar 2027 dürfen KI-Agenten Ad Manager, Search Ads 360, Display & Video 360 und weitere Oberflächen nur mit Erlaubnis bedienen. Google Ads selbst blockiert noch nicht.",
-   "warum": "Für eure Google-Ads-Kampagnen ändert sich vorerst nichts, Agenturen sollten die offizielle Schnittstelle nutzen.",
+   "titel": "Anthropics KI-Scanner: über 21.000 Lücken in Open Source geschlossen",
+   "anbieter": "SecurityWeek",
+   "datum": "2026-12-24",
+   "url": "https://securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner",
+   "text": "Knapp 600 Projekte, über 85.000 Meldungen, 4.378 von 12.253 schweren Lücken behoben. Externe Prüfer bestätigten 99 von 100 schweren Funden, curl kritisiert viele Fehlalarme.",
+   "warum": "Shop-Systeme und Plugins bauen auf Open Source: mehr gefundene Lücken heißt mehr Updates.",
+   "typ": "Produkt"
+  },
+  {
+   "titel": "Anthropic testet ein Tempolimit für KI-Selbstverbesserung",
+   "anbieter": "Anthropic",
+   "datum": "2026-12-21",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "text": "Das neue Model 8 durfte 14 Tage lang nicht an stärkeren Nachfolgern forschen. Der Anteil solcher Arbeit fiel laut Anthropic von 12 auf 0,3 Prozent der Rechenleistung.",
+   "warum": "Wartefristen für neue Modelle könnten Gesetz werden, Neuerscheinungen kommen dann gebremster.",
+   "typ": "Regeln"
+  },
+  {
+   "titel": "Altman will US-Behörde für die stärkste KI",
+   "anbieter": "heise online",
+   "datum": "2026-12-24",
+   "url": "https://www.heise.de/news/OpenAI-Chef-will-US-Behoerde-zur-KI-Regulierung-11571543.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "text": "OpenAI-Chef Sam Altman schlägt eine Bundesbehörde vor, die für die leistungsfähigsten Systeme Sicherheitsnachweise und Fähigkeitsgrenzen vorgibt.",
+   "warum": "Die großen Labore rufen selbst nach Aufsicht, das prägt die Regeldebatte 2027 auch in Europa.",
+   "typ": "Regeln"
+  },
+  {
+   "titel": "Deepmind-Test: Beste KI-Agenten scheitern an fast jeder dritten Aufgabe",
+   "anbieter": "The Decoder",
+   "datum": "2026-12-25",
+   "url": "https://the-decoder.de/selbst-die-besten-ki-assistenten-scheitern-laut-neuem-deepmind-benchmark-an-fast-jeder-dritten-alltagsaufgabe/",
+   "text": "Im Benchmark MultiVerse mit 35 nachgebauten Diensten wie Gmail und Slack schafft die beste Kombination rund 70 Prozent. Oft fragen Agenten nicht nach, wenn Infos fehlen.",
+   "warum": "Agenten im Kundenkontakt brauchen weiter Rückfragen und Freigaben.",
+   "typ": "Agent"
+  },
+  {
+   "titel": "Meta wusste: KI-Antworten kosten Verlagen Besucher",
+   "anbieter": "The Verge",
+   "datum": "2026-12-24",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "text": "Ungeschwärzte Gerichtsakten im Streit mit Entrepreneur zeigen Meta-Mitarbeiter, die vor weniger Klicks für Websites warnten. In einem internen Test verlinkten nur 0,24 Prozent der Antworten von Meta AI auf Quellen.",
+   "warum": "Nach Google nun auch Meta: Klicks aus Plattformen werden knapper, eigene Kanäle wichtiger.",
    "typ": "Handel"
   },
   {
-   "titel": "ChatGPT wird zum Tonstudio",
-   "anbieter": "The Decoder",
-   "datum": "2026-12-24",
-   "url": "https://the-decoder.de/chatgpt-wird-zum-tonstudio-geraeusche-und-musik-entstehen-jetzt-per-texteingabe/",
-   "text": "ChatGPT und Codex erzeugen Stereo-Tonspuren aus Text: Soundeffekte, Geräusche, Instrumentalmusik und Sprache. Timing und Lautstärke steuert man im Prompt.",
-   "warum": "Sounds für Reels und Produktvideos ohne Musikarchiv.",
-   "typ": "Produkt"
+   "titel": "Palo Alto kauft Terra Security für KI-Angriffstests",
+   "anbieter": "CyberScoop",
+   "datum": "2026-12-23",
+   "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
+   "text": "KI-Agenten von Terra greifen Web-Anwendungen, Schnittstellen und Cloud im Auftrag an und zeigen, welche Lücken wirklich ausnutzbar sind. Preis laut Calcalist rund 550 Millionen Dollar.",
+   "warum": "Automatische Angriffstests werden Standard, fragt Hoster und Agentur danach.",
+   "typ": "Business"
   }
  ],
  "kompass": {
   "Agenten": 24,
-  "Modelle": 22,
-  "Regeln": 32,
-  "Business": 22,
-  "satz": "Regeln und Sicherheit legen zu: KI-Angriffe, Sicherheitsnachweise und Datenschutz bei Copilot prägen die Weihnachtswoche. Agenten geben etwas ab, Modelle bleiben stabil.",
+  "Modelle": 14,
+  "Regeln": 38,
+  "Business": 24,
+  "satz": "Regeln legen weiter zu: Gericht, Tempolimit und Behördenpläne prägen die Feiertage. Neue Modelle bleiben aus, Agenten zeigen im Test klare Grenzen.",
   "achsen": {
-   "Agenten": "Google DeepMind und OpenAI arbeiten an Aufpassern für Agenten, Google sperrt fremde Agenten aus Ad Manager.",
-   "Modelle": "Google bringt Gemini Helium for cyber, Microsoft holt Claude Opus 5.6 und Sonnet 5.6 in Copilot.",
-   "Regeln": "Cloudflare meldet eine Welle von KI-Angriffen, OpenAI verlangt für jeden Forschungsjob einen Sicherheitsnachweis.",
-   "Business": "China droht mit einem Exportstopp für Seltene Erden, Anthropic ist im Nasdaq-100."
+   "Agenten": "Google Deepmind zeigt mit MultiVerse, dass selbst die besten Agenten an fast jeder dritten Aufgabe scheitern.",
+   "Modelle": "Kaum neue Modelle über Weihnachten, Anthropic hält sein Model 8 bewusst 14 Tage von Forschung am Nachfolger fern.",
+   "Regeln": "Ein Gericht in Amsterdam stoppt Metas Kamerabrillen, Sam Altman will eine US-Aufsichtsbehörde.",
+   "Business": "Palo Alto Networks kauft Terra Security, Meta streitet mit Entrepreneur über KI-Antworten und Klicks."
   }
  },
  "neu": {
   "begriffe": [
    {
-    "begriff": "Staging-Umgebung",
-    "erklaerung": "Eine Kopie von Shop oder Website zum Testen vor dem Livegang. Oft mit echten Daten und schwächer geschützt als der Live-Shop.",
-    "beispiel": "Die Agentur hat für den neuen Checkout „test.euer-shop.de“ angelegt. Nach dem Livegang läuft die Seite ohne Passwort weiter. Besser: Login davor oder abschalten."
+    "begriff": "Kamerabrille",
+    "erklaerung": "Eine Brille mit Kamera, Mikrofon und KI-Assistent, etwa von Meta mit Ray-Ban. Umstehende merken oft nicht, dass gefilmt wird.",
+    "beispiel": "Ein Kunde trägt beim Beratungsgespräch eine Kamerabrille. Eine kurze Teamregel hilft: freundlich fragen, ob gefilmt wird, und Bildschirme mit Kundendaten nicht zeigen."
    },
    {
-    "begriff": "Unterauftragsverarbeiter",
-    "erklaerung": "Ein Dienstleister, den dein Anbieter für deine Daten einschaltet. Dann gelten die Verträge deines Hauptanbieters, sonst oft die eigenen Bedingungen des Dienstleisters.",
-    "beispiel": "In Copilot läuft Claude Sonnet 5.6 laut Berichten unter Microsofts Verträgen. Für Opus 5.6 müsste eure IT erst die Speicherung bei Anthropic erlauben, vorher den Datenschutz fragen."
+    "begriff": "Penetrationstest",
+    "erklaerung": "Ein erlaubter Angriff auf die eigenen Systeme, um Lücken vor Kriminellen zu finden. Zunehmend erledigen das KI-Agenten laufend.",
+    "beispiel": "Vor dem Shop-Relaunch wird getestet, ob man über das Kundenkonto an fremde Bestellungen kommt oder Gutscheine mehrfach einlösen kann."
    },
    {
-    "begriff": "Seltene Erden",
-    "erklaerung": "Rohstoffe, die unter anderem in starken Magneten für Elektromotoren und in Elektronik stecken. China fördert und verarbeitet einen großen Teil davon.",
-    "beispiel": "Wird der Export knapp, können Nabenmotoren und Mittelmotoren für E-Bikes teurer werden oder später kommen. Frag beim Frühjahrseinkauf nach Lieferzeiten."
+    "begriff": "Model-Routing",
+    "erklaerung": "Eine Software entscheidet automatisch, welches KI-Modell eine Aufgabe bekommt: einfache an günstige, schwierige an teure Modelle.",
+    "beispiel": "In der n8n-Automation sortiert ein günstiges Modell Kundenanfragen nach Werkstatt, Bestellung und Beratung, nur knifflige Antworten schreibt das Top-Modell."
    }
   ],
   "modelle": [
@@ -148,72 +157,72 @@
      "anbieter": "The Decoder",
      "datum": "2026-12-24",
      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
-     "text": "Steuert mehrere Unteragenten parallel, 70,5 Prozent im CWE-Bench v2, laut Google halb so teuer wie Neon."
+     "text": "70,5 Prozent im CWE-Bench v2, laut Google halb so teuer wie Gemini Neon."
     }
    },
    {
-    "name": "Claude Sonnet 5.6",
+    "name": "Claude Opus 5.6",
     "anbieter": "Anthropic",
-    "wofuer": "Jetzt auch in Microsoft Copilot, Word und Excel: Texte, Tabellen und Zusammenfassungen unter Microsofts Datenschutzverträgen.",
+    "wofuer": "Anspruchsvolle Texte, Analysen und Programmierung, jetzt auch in Microsoft Copilot, dort mit Extra-Freigabe zur Datenspeicherung.",
     "quelle": {
      "titel": "Claude Opus 5.6 and Sonnet 5.6 are now available in Microsoft Copilot",
      "anbieter": "Neowin",
      "datum": "2026-12-23",
      "url": "https://www.neowin.net/news/claude-opus-56-and-sonnet-56-are-now-available-in-microsoft-copilot/",
-     "text": "Seit 22.12. in Copilot Chat, Office-Apps, Copilot Studio und Cowork, Admins entscheiden über die Freigabe."
+     "text": "Seit 22.12. in Copilot Chat, Office-Apps, Copilot Studio und Cowork."
     }
    }
   ],
   "linkedin": [
    {
-    "titel": "Vergessene Testseiten sind das offene Fenster",
-    "hook": "Ich schaue zwischen den Jahren nicht auf den Shop, sondern auf das, was daneben vergessen wurde.",
+    "titel": "Kamerabrillen im Laden: und jetzt?",
+    "hook": "Wenn ein Kunde im Laden eine Kamerabrille trägt, weiß ich nicht, ob er gerade filmt.",
+    "winkel": "These",
+    "quelle": {
+     "titel": "Ray-Ban Meta: Niederlande stoppen Verkauf, was in Deutschland gilt",
+     "anbieter": "Notebookcheck",
+     "datum": "2026-12-25",
+     "url": "https://notebookcheck.com/Ray-Ban-Meta-Niederlande-stoppen-Verkauf-was-in-Deutschland-gilt.1488338.0.html",
+     "text": "Gericht in Amsterdam verbietet den Verkauf, in Deutschland bleibt er vorerst erlaubt."
+    },
+    "meinungen": [
+     "Ich finde das Urteil richtig, Umstehende müssen merken, wenn gefilmt wird.",
+     "Ich schreibe für unser Team eine kurze Regel, statt auf Gesetze zu warten.",
+     "Ich halte ein Verkaufsverbot für übertrieben, Missbrauch ist das Problem, nicht die Brille."
+    ]
+   },
+   {
+    "titel": "Weniger Klicks von Plattformen: mein Plan B",
+    "hook": "Ich plane 2027 mit weniger Besuchern aus Google und Meta. Nicht aus Angst, sondern weil es die Plattformen selbst sagen.",
     "winkel": "Howto",
     "quelle": {
-     "titel": "Cloudflare reports 3,000% jump in cyberattack response calls",
-     "anbieter": "TechCrunch",
-     "datum": "2026-12-23",
-     "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-     "text": "KI-gestützte Angreifer suchen gezielt vergessene Test- und Vorschauseiten."
+     "titel": "Meta-Mitarbeiter wussten, dass KI-Antworten den Traffic von den Verlagen ablenken könnten",
+     "anbieter": "The Verge",
+     "datum": "2026-12-24",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+     "text": "Gerichtsakten zeigen interne Warnungen vor weniger Klicks für Websites."
     },
     "meinungen": [
-     "Ich finde die Warnung wichtig, gerade über die Feiertage.",
-     "Ich räume zwischen den Jahren unsere Subdomains auf und setze überall einen Login davor.",
-     "Ich halte die 3.000 Prozent für Werbung von Cloudflare, die Lücken sind aber trotzdem echt."
+     "Ich finde es gut, dass das jetzt offen auf dem Tisch liegt.",
+     "Ich stärke Newsletter und Shop-Inhalte, statt mich auf Plattform-Klicks zu verlassen.",
+     "Ich finde es unfair, dass Plattformen Inhalte nutzen und die Klicks behalten."
     ]
    },
    {
-    "titel": "Welches KI-Modell darf an unsere Firmendaten?",
-    "hook": "Claude ist jetzt in Word und Excel. Die spannende Frage ist nicht, ob es gut ist, sondern wo die Daten landen.",
-    "winkel": "Meinung",
-    "quelle": {
-     "titel": "Claude Opus 5.6 and Sonnet 5.6 are now available in Microsoft Copilot",
-     "anbieter": "Neowin",
-     "datum": "2026-12-23",
-     "url": "https://www.neowin.net/news/claude-opus-56-and-sonnet-56-are-now-available-in-microsoft-copilot/",
-     "text": "Für Opus 5.6 müssen manche Firmen erst die Datenspeicherung bei Anthropic erlauben."
-    },
-    "meinungen": [
-     "Ich finde es stark, im gewohnten Office mehrere Modelle zur Wahl zu haben.",
-     "Ich nehme das Modell, das unter unseren bestehenden Verträgen läuft, und teste den Rest ohne Kundendaten.",
-     "Ich finde, ein Modell, das erst eine Extra-Freigabe zur Speicherung braucht, hat im Firmenalltag nichts verloren."
-    ]
-   },
-   {
-    "titel": "Erst Rückfragen, dann Text",
-    "hook": "Mein bester Prompt-Tipp 2026 ist ein einziger Satz: Stell mir erst Rückfragen.",
+    "titel": "Model-Routing: nicht jede Aufgabe braucht das teuerste Modell",
+    "hook": "Ich habe aufgehört, für jede KI-Aufgabe das stärkste Modell zu nehmen.",
     "winkel": "Learning",
     "quelle": {
-     "titel": "„Figure it out“ und Rückfragen: Diese Prompt-Tipps haben sich 2026 bewährt",
+     "titel": "Model-Routing erklärt: Wie automatisierte KI-Wahl bares Geld einspart",
      "anbieter": "t3n",
-     "datum": "2026-12-24",
-     "url": "https://t3n.de/news/figure-it-out-und-rueckfragen-diese-prompt-tipps-haben-sich-2026-bewaehrt-1779368",
-     "text": "Einfache Tipps, die mit jedem Chatbot funktionieren."
+     "datum": "2026-12-25",
+     "url": "https://t3n.de/news/ki-model-routing-ai-1753742",
+     "text": "Einfache Aufgaben gehen automatisch an günstige Modelle, schwierige an Top-Modelle."
     },
     "meinungen": [
-     "Ich finde Rückfragen den unterschätztesten Trick überhaupt.",
-     "Ich nutze sie bei allem, was Kunden lesen, bei Kleinkram spare ich sie mir.",
-     "Ich finde, wer gute Rückfragen braucht, hat sein Briefing nicht gemacht."
+     "Ich finde Model-Routing einen logischen Schritt, um Kosten zu sparen.",
+     "Ich teste es zuerst bei Produkttext-Entwürfen und vergleiche die Qualität.",
+     "Ich fürchte, dass mehr Logik auch mehr Fehlerquellen bringt."
     ]
    }
   ]

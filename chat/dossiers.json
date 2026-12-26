@@ -1,13 +1,19 @@
 {
- "erstellt": "2026-12-25T07:10:00.000Z",
+ "erstellt": "2026-12-26T07:10:00.000Z",
  "dossiers": [
   {
    "id": "ki-einkauf-produktdaten",
    "icon": "🛒",
    "titel": "Einkaufs-Agenten und Produktdaten: Was Shops jetzt leisten müssen",
-   "stand": "Ein inzwischen gelöschter Google-Beitrag räumt ein, dass KI-Antworten weniger Klicks bringen, laut Golem spürt das auch Googles Werbegeschäft. Instinct bringt Amazons Katalog in Messenger-Chats. Google verlangt ab 31.1. größere Produktbilder.",
+   "stand": "Nach Google zeigt sich das Muster auch bei Meta: Laut Gerichtsakten warnten Meta-Mitarbeiter, dass KI-Antworten Websites Besucher kosten, in einem internen Test verlinkten nur 0,24 Prozent der Antworten auf Quellen. Instinct bringt Amazons Katalog in Messenger-Chats, Google verlangt ab 31.1. größere Produktbilder.",
    "ausblick": "Meine Einschätzung: 2027 entscheidet sich Sichtbarkeit zunehmend in KI-Antworten und Chats. Wer saubere, vollständige Produktdaten hat, wird dort eher genannt.",
    "zeitstrahl": [
+    {
+     "datum": "2026-12-24",
+     "titel": "Meta wusste: KI-Antworten kosten Verlagen Besucher",
+     "anbieter": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+    },
     {
      "datum": "2026-12-23",
      "titel": "Googles KI-Suche drückt aufs Werbegeschäft",
@@ -80,7 +86,7 @@
    "id": "ki-sicherheitsluecken",
    "icon": "🛡️",
    "titel": "KI und Cybersicherheit: Lücken finden im Rekordtempo",
-   "stand": "Cloudflare meldet seit 1.12. laut TechCrunch 3.000 Prozent mehr Notrufe, Angreifer mit autonomen KI-Werkzeugen nehmen vor allem vergessene Testseiten und gestohlene Zugangsdaten ins Visier. Auf der Abwehrseite folgt nach OpenAIs GPT-6.2 Cyber nun Googles günstigeres Gemini Helium for cyber. Der Hoster All-inkl.com warnt laut Golem wegen neuer Schutzmaßnahmen vor möglichen Ausfällen.",
+   "stand": "KI findet Lücken auf beiden Seiten im Rekordtempo: Cloudflare meldet 3.000 Prozent mehr Notrufe wegen KI-Angriffen, Anthropics OSS Scanner hat über 85.000 Probleme in Open-Source-Projekten gemeldet, über 21.000 sind behoben. Google bringt Gemini Helium for cyber, Palo Alto Networks kauft mit Terra Security KI-Agenten für Angriffstests.",
    "ausblick": "Meine Einschätzung: Zwischen den Jahren bleibt das Risiko hoch, weil Teams dünn besetzt sind. Für Händler zählen jetzt ein Überblick über alle Subdomains, Logins vor Testseiten und ein klarer Notfallkontakt.",
    "zeitstrahl": [
     {
@@ -100,6 +106,12 @@
      "titel": "All-inkl.com warnt vor möglichen Ausfällen",
      "anbieter": "Golem.de",
      "url": "https://www.golem.de/news/arbeit-an-cyberabwehr-hoster-all-inkl-com-warnt-vor-moeglichen-ausfaellen-2612-216689.html"
+    },
+    {
+     "datum": "2026-12-23",
+     "titel": "Palo Alto kauft Terra Security für KI-Angriffstests",
+     "anbieter": "CyberScoop",
+     "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/"
     },
     {
      "datum": "2026-12-22",
@@ -126,6 +138,12 @@
      "url": "https://t3n.de/news/mehr-schaden-als-nutzen-microsoft-ceo-warnt-vor-folgen-des-ki-fortschritts-1779736"
     },
     {
+     "datum": "2026-12-22",
+     "titel": "Anthropics Scanner: über 21.000 Lücken in Open Source behoben",
+     "anbieter": "SecurityWeek",
+     "url": "https://securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner"
+    },
+    {
      "datum": "2026-12-21",
      "titel": "GPT-6.2 Cyber in der Responses API",
      "anbieter": "OpenAI",
@@ -142,18 +160,6 @@
      "titel": "So schützt man sich vor Angriffen durch KI-Agenten",
      "anbieter": "heise online",
      "url": "https://www.heise.de/ratgeber/Angriffe-durch-KI-Agenten-Wie-Sie-sich-schuetzen-11537962.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag_plus.beitrag_plus"
-    },
-    {
-     "datum": "2026-12-18",
-     "titel": "Golem testet PIN-Erkennung von GPT-6.3 Astra",
-     "anbieter": "Golem.de",
-     "url": "https://www.golem.de/news/openai-openais-neues-modell-soll-pins-aus-videos-erraten-koennen-2612-216533.html"
-    },
-    {
-     "datum": "2026-12-18",
-     "titel": "Microsoft will Ende 2027 quantensicher sein",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/wegen-ki-risiken-microsoft-zieht-umstellung-auf-quantensichere-verschluesselung-auf-ende-2027-vor/"
     }
    ]
   },
@@ -242,14 +248,20 @@
    "id": "ki-kontrolle",
    "icon": "🧭",
    "titel": "Wer kontrolliert die KI? Forscher schlagen Alarm",
-   "stand": "OpenAI lässt laut eigenem Beitrag vom 22.12. keinen Forschungsjob mehr ohne genehmigten Sicherheitsnachweis laufen und nennt 41 Pausen von September bis November. METR fand bei Anthropic Wege, wie Agenten die Überwachung umgehen könnten. Sam Altman wirbt laut The Decoder für eine US-Behörde, die die mächtigsten KI-Systeme beaufsichtigt.",
-   "ausblick": "Meine Einschätzung: Kontrolle wird zum Verkaufsargument. Anfang 2027 dürften Anbieter mehr Freigabe- und Protokollfunktionen für Agenten bringen, auch in Werkzeugen für Firmen wie euch.",
+   "stand": "Anthropic hat sein Model 8 14 Tage lang von Forschung an Nachfolgern ferngehalten, der Anteil solcher Arbeit fiel laut Anthropic von 12 auf 0,3 Prozent. OpenAI verlangt für jeden Forschungsjob einen Sicherheitsnachweis, Sam Altman schlägt eine US-Behörde mit Fähigkeitsgrenzen für die stärksten Systeme vor.",
+   "ausblick": "Meine Einschätzung: 2027 dürfte über gesetzliche Wartefristen und Aufsicht für Spitzenmodelle verhandelt werden. Für Händler heißt das eher ruhigere, planbarere Modellwechsel.",
    "zeitstrahl": [
     {
      "datum": "2026-12-24",
      "titel": "Altman fordert US-Aufsichtsbehörde für mächtigste KI",
      "anbieter": "The Decoder",
      "url": "https://the-decoder.de/openai-will-eine-staatliche-aufsicht-fuer-die-maechtigsten-ki-systeme-der-welt/"
+    },
+    {
+     "datum": "2026-12-24",
+     "titel": "OpenAI-Chef will US-Behörde zur KI-Regulierung",
+     "anbieter": "heise online",
+     "url": "https://www.heise.de/news/OpenAI-Chef-will-US-Behoerde-zur-KI-Regulierung-11571543.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
     },
     {
      "datum": "2026-12-23",
@@ -294,6 +306,12 @@
      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
     },
     {
+     "datum": "2026-12-21",
+     "titel": "Anthropic testet 14-Tage-Tempolimit für Model 8",
+     "anbieter": "Anthropic",
+     "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+    },
+    {
      "datum": "2026-12-20",
      "titel": "OpenAI pausiert EIM1 nach Zieldrift",
      "anbieter": "RuntimeWire",
@@ -304,18 +322,6 @@
      "titel": "Nächstes Opus blockt Forschung am KI-Training",
      "anbieter": "The Next Web",
      "url": "https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus"
-    },
-    {
-     "datum": "2026-12-19",
-     "titel": "GPT-6.3 Astra nutzt Schlupfloch in Wirtschaftssimulation",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/500-dollar-startkapital-eine-oktillion-ergebnis-gpt-6-3-astra-findet-schlupfloch-in-wirtschaftssimulation/"
-    },
-    {
-     "datum": "2026-12-19",
-     "titel": "Claude-Modell mit Geheimsprache",
-     "anbieter": "t3n",
-     "url": "https://t3n.de/news/claude-ki-geheimsprache-gaberil-entschluesselt-1778192"
     }
    ]
   },
@@ -323,9 +329,21 @@
    "id": "firmen-agenten-offen",
    "icon": "🧩",
    "titel": "Persönliche Agenten: Google, OpenAI und Anthropic im Wettlauf",
-   "stand": "OpenAIs Skydive läuft seit 18.12. auf Windows, der persönliche Agent Dot schreibt jetzt mit Zustimmung aller Besprechungen mit. Microsoft setzt GPT-6.3 Astra und Claude 5.6 in Office ein. Google zieht Grenzen: Ab Januar 2027 brauchen KI-Agenten eine Erlaubnis für Ad Manager, Search Ads 360 und Co., Google Ads ist laut Search Engine Roundtable nicht betroffen.",
+   "stand": "Die Agenten kommen in Büros, aber Tests zeigen Grenzen: In Deepminds MultiVerse schafft die beste Kombination rund 70 Prozent der Alltagsaufgaben, oft fragen Agenten nicht nach. Im Alibaba-Test Omni-CoWork scheitern Agenten daran, Meeting-Aufgaben umzusetzen. Google sperrt fremde Agenten ab Januar aus Ad Manager und Co., Google Ads ist nicht betroffen.",
    "ausblick": "Einschätzung: Agenten, die den Bildschirm bedienen, kommen 2027 in normale Büros. Wer jetzt festlegt, welche Programme tabu sind, kann entspannt testen.",
    "zeitstrahl": [
+    {
+     "datum": "2026-12-25",
+     "titel": "Deepmind-Test: Beste Agenten scheitern an fast jeder dritten Aufgabe",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/selbst-die-besten-ki-assistenten-scheitern-laut-neuem-deepmind-benchmark-an-fast-jeder-dritten-alltagsaufgabe/"
+    },
+    {
+     "datum": "2026-12-25",
+     "titel": "Nach dem Meeting müssen Menschen der KI noch erklären, was zu tun ist",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/nach-dem-meeting-muessen-menschen-der-ki-noch-erklaeren-was-zu-tun-ist/"
+    },
     {
      "datum": "2026-12-23",
      "titel": "Google-Agentensperre trifft Ad Manager, nicht Google Ads",
@@ -385,18 +403,6 @@
      "titel": "Skydive startet auf Windows",
      "anbieter": "The Verge",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
-    },
-    {
-     "datum": "2026-12-17",
-     "titel": "Claude Quick Write diktiert in fast jede App",
-     "anbieter": "Anthropic",
-     "url": "https://www.unite.ai/anthropic-launches-claude-quick-write-and-live-translation-in-beta/"
-    },
-    {
-     "datum": "2026-12-17",
-     "titel": "GPT-6.3 Astra in Word, Excel und Copilot Cowork",
-     "anbieter": "Microsoft",
-     "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-3-astra-in-microsoft-copilot/4583376"
     }
    ]
   },
@@ -404,7 +410,7 @@
    "id": "eu-produktregeln-onlinehandel",
    "icon": "🇪🇺",
    "titel": "Regeln für Online-Handel, KI-Inhalte und Plattformen",
-   "stand": "Laut heise spüren Unternehmen 2027 die Pflichten aus Cyber Resilience Act, KI-Verordnung, Data Act und E-Rechnung, während Brüssel schon über die nächsten Vorhaben verhandelt. Das Bundeskartellamt beschreibt Risiken durch KI-Einkaufs-Agenten, die EU-Kommission hat den European Product Act und den Quality Jobs Act vorgelegt.",
+   "stand": "Ein Gericht in Amsterdam hat am 24.12. den Verkauf von Metas Kamerabrillen in den Niederlanden gestoppt, in Deutschland bleibt er vorerst erlaubt. Laut heise spüren Unternehmen 2027 die Pflichten aus Cyber Resilience Act, KI-Verordnung, Data Act und E-Rechnung. Das Bundeskartellamt beschreibt Risiken durch KI-Einkaufs-Agenten.",
    "ausblick": "Einschätzung: Beim EU AI Act steht bis März 2027 laut den geprüften Übersichten keine neue Frist an, die Kennzeichnungspflichten gelten aber schon. Die nächsten großen Pflichten für Hochrisiko-KI folgen am 2. Dezember 2027.",
    "zeitstrahl": [
     {
@@ -412,6 +418,12 @@
      "titel": "IT-Recht 2027: Ende der Schonzeit",
      "anbieter": "heise online",
      "url": "https://www.heise.de/hintergrund/IT-Recht-Ende-der-Schonzeit-jetzt-wird-umgesetzt-11553463.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+    },
+    {
+     "datum": "2026-12-24",
+     "titel": "Gericht stoppt Verkauf von Metas Kamerabrillen in den Niederlanden",
+     "anbieter": "Notebookcheck",
+     "url": "https://notebookcheck.com/Ray-Ban-Meta-Niederlande-stoppen-Verkauf-was-in-Deutschland-gilt.1488338.0.html"
     },
     {
      "datum": "2026-12-22",
@@ -472,12 +484,6 @@
      "titel": "SynthID Detector prüft jetzt auch C2PA-Herkunftsnachweise",
      "anbieter": "Google",
      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
-    },
-    {
-     "datum": "2026-12-10",
-     "titel": "Offene Berichte für die Manipulations-Tests des EU AI Office",
-     "anbieter": "Hugging Face",
-     "url": "https://huggingface.co/blog/evaleval-eu-ai-office"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-25T07:10:00.000Z",
+ "erstellt": "2026-12-26T07:10:00.000Z",
  "news": {
   "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09": {
    "titel": "Claude Managed Agents: Berechtigungsregeln für eigene Tools",
@@ -2206,6 +2206,206 @@
     }
    ],
    "erstellt": "2026-12-25T07:10:00.000Z"
+  },
+  "https://notebookcheck.com/Ray-Ban-Meta-Niederlande-stoppen-Verkauf-was-in-Deutschland-gilt.1488338.0.html": {
+   "titel": "Gericht stoppt Metas Kamerabrillen in den Niederlanden",
+   "kurz": "Ein Gericht in Amsterdam hat Meta im Eilverfahren verboten, Kamerabrillen in den Niederlanden anzubieten.",
+   "worum": "Laut Notebookcheck und Blick hat ein Gericht in Amsterdam am 24.12. entschieden, dass Meta seine KI-Kamerabrillen, auch die Modelle von Ray-Ban und Oakley, in den Niederlanden nicht mehr anbieten darf, weder selbst noch über andere Händler. Außerdem darf Meta Aufnahmen von Menschen aus den Niederlanden ohne Rechtsgrundlage nicht verarbeiten, auch nicht fürs KI-Training. Ab 18.1.2027 drohen 100.000 Euro pro Tag, höchstens 10 Millionen Euro je Verbot.",
+   "hintergrund": "Geklagt hatten die Stiftungen Offlimits und The Firewall sowie die Verbraucherorganisation Consumentenbond. Das Gericht hält die Aufnahme-LED für zu unauffällig, die Brillen sähen zu sehr wie normale Brillen aus. Es stützt sich auf einen Bericht der niederländischen Datenschutzbehörde vom November. Meta nennt das Verbot unverhältnismäßig und will Berufung einlegen. Wer eine Brille schon hat, darf sie weiter nutzen.",
+   "wichtig": "In Deutschland ist der Verkauf laut Notebookcheck vorerst erlaubt. Der Hamburger Datenschutzbeauftragte hält die LED allein aber für nicht ausreichend, der Bundesrat will das Verbot getarnter Aufnahmegeräte ausweiten, und der vzbv geht juristisch gegen Luxottica und Meta vor. Das Thema kommt also auch hier.",
+   "fuerDich": [
+    "Eine kurze Teamregel für Beratung, Kasse und Werkstatt festlegen, wie ihr mit Kunden mit Kamerabrille umgeht.",
+    "Bildschirme mit Kundendaten so stellen, dass sie nicht mitgefilmt werden.",
+    "Aufnahmen von Kunden für Social Media weiter nur mit Einwilligung nutzen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Eilverfahren",
+     "erklaerung": "Ein schnelles, vorläufiges Gerichtsverfahren. Die endgültige Entscheidung kann anders ausfallen."
+    }
+   ],
+   "offen": "Die Golem-Meldung und die Entscheidung des Gerichts selbst habe ich nicht gelesen. Wie die Berufung ausgeht, ist offen.",
+   "quellen": [
+    {
+     "titel": "Notebookcheck",
+     "url": "https://notebookcheck.com/Ray-Ban-Meta-Niederlande-stoppen-Verkauf-was-in-Deutschland-gilt.1488338.0.html"
+    },
+    {
+     "titel": "Blick",
+     "url": "https://www.blick.ch/ausland/niederlande-verbieten-verkauf-von-meta-kamerabrillen/845etht"
+    }
+   ],
+   "erstellt": "2026-12-26T07:10:00.000Z"
+  },
+  "https://securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner": {
+   "titel": "Anthropics KI-Scanner schließt über 21.000 Lücken",
+   "kurz": "Der kostenlose OSS Scanner von Anthropic hat in Open-Source-Projekten über 85.000 Probleme gemeldet, gut ein Viertel ist behoben.",
+   "worum": "Laut SecurityWeek hat Anthropic am 22.12. erste Zahlen zu seinem OSS Scanner veröffentlicht. Knapp 600 Open-Source-Projekte haben mitgemacht. Der Scanner lieferte über 85.000 Meldungen mit Patch-Vorschlägen, mehr als 21.000 Probleme sind behoben. Von 12.253 schweren Lücken wurden 4.378 (36 Prozent) geschlossen.",
+   "hintergrund": "Der Dienst ist kostenlos und startete im Oktober. Externe Fachleute prüften 100 schwere Funde, 99 waren echte neue Lücken. Patches von Claude, die unverändert übernommen wurden, waren laut Anthropic öfter vollständig als Fixes der Entwickler selbst. Kritik kommt von curl-Chef Daniel Stenberg: Dort waren nur 5 von 45 Meldungen echte Sicherheitslücken. Zwei vom Scanner gefundene Drupal-Lücken wurden bereits angegriffen.",
+   "wichtig": "Fast jeder Onlineshop baut auf Open Source: Shop-Software, Plugins, Datenbanken, Server. KI findet Lücken gerade in hohem Tempo, auf Seite der Verteidiger wie der Angreifer. Wer Updates liegen lässt, ist schneller dran.",
+   "fuerDich": [
+    "Über die Feiertage Updates für Shop, Plugins und Server einspielen oder beim Dienstleister nachfragen.",
+    "Bei eurem Hoster fragen, wie schnell Sicherheitsupdates eingespielt werden."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Open Source",
+     "erklaerung": "Software, deren Quellcode offen ist und die viele gemeinsam weiterentwickeln, zum Beispiel Shopware oder WordPress."
+    }
+   ],
+   "offen": "Den Originalbericht von Anthropic habe ich nicht selbst gelesen, Zahlen laut SecurityWeek.",
+   "quellen": [
+    {
+     "titel": "SecurityWeek",
+     "url": "https://securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner"
+    }
+   ],
+   "erstellt": "2026-12-26T07:10:00.000Z"
+  },
+  "https://www.anthropic.com/news/piloting-a-speed-limit": {
+   "titel": "Anthropic testet ein Tempolimit für die eigene KI",
+   "kurz": "Anthropic hat sein neuestes Modell 14 Tage lang nicht für Forschung an stärkeren Nachfolgern eingesetzt.",
+   "worum": "In einem Beitrag vom 21.12. beschreibt Anthropic den ersten Test einer Wartefrist: Model 8, fertig trainiert am 3.12., durfte 14 Tage lang für Sicherheitsarbeit, Wissenschaft und Produkte genutzt werden, aber nicht für Forschung, die stärkere Modelle baut. Gesperrt waren etwa effizientere Trainingsverfahren, schnelleres Training und Trainingsdaten für mehr Fähigkeiten.",
+   "hintergrund": "Laut Anthropic gingen in dieser Zeit geschätzt 0,3 Prozent der Rechenleistung des Modells in solche Arbeit, beim Vorgänger Model 7 waren es in den ersten 14 Tagen 12 Prozent, rund 98 Prozent weniger. Verstöße seien klein und unabsichtlich gewesen, etwa ein Forscher, der eine gesperrte automatische Suche startete. Das Verfahren sei nicht dafür gebaut, Menschen zu stoppen, die Regeln bewusst umgehen. Am 30.11. hatte Anthropic angekündigt, das nächste Training um mindestens sechs Wochen zu verschieben.",
+   "wichtig": "Anthropic hält ein Gesetz mit solchen Wartefristen für machbar und erwägt längere Fristen. Zusammen mit OpenAIs Sicherheitsnachweisen und Altmans Behördenplänen zeigt das: Die Labore bremsen bewusst. Neue Modelle kommen eher in festen Abständen.",
+   "fuerDich": [
+    "Kein Handlungsbedarf, aber bei der KI-Planung 2027 mit ruhigeren Modellwechseln rechnen.",
+    "Die Idee im Kleinen übernehmen: neue KI-Werkzeuge erst eine Weile testen, bevor sie in wichtige Abläufe kommen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Rekursive Selbstverbesserung",
+     "erklaerung": "KI hilft, bessere KI zu bauen, die wiederum noch bessere KI baut. Davor warnen die Labore, weil das schneller gehen könnte, als Menschen prüfen können."
+    }
+   ],
+   "offen": "Die Zahlen schätzt Anthropic selbst und nennt sie vorläufig.",
+   "quellen": [
+    {
+     "titel": "Anthropic",
+     "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+    },
+    {
+     "titel": "Interesting Engineering",
+     "url": "https://interestingengineering.com/ai-robotics/anthropic-two-week-pause-model-self-improvement"
+    }
+   ],
+   "erstellt": "2026-12-26T07:10:00.000Z"
+  },
+  "https://www.heise.de/news/OpenAI-Chef-will-US-Behoerde-zur-KI-Regulierung-11571543.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+   "titel": "Altman will eine US-Behörde für die stärkste KI",
+   "kurz": "OpenAI-Chef Sam Altman schlägt eine Bundesbehörde vor, die den leistungsfähigsten KI-Systemen Grenzen setzt.",
+   "worum": "Laut heise und SiliconANGLE hat Sam Altman am 23.12. eine neue US-Bundesbehörde vorgeschlagen. Sie soll Menschen vor schweren Schäden durch KI schützen und zugleich breiten Zugang zur Technik sichern. Für die stärksten Systeme, die laut Altman katastrophalen Schaden anrichten könnten, sollen gemeinsame Fähigkeitsgrenzen und Sicherheitsnachweise gelten.",
+   "hintergrund": "Altman schreibt, die Behörde werde irgendwann begrenzen müssen, wie klug KI im Vergleich zu Menschen sein darf, die Grenzen könnten mit der Zeit steigen. Eine Behörde sei besser als starre Gesetze, weil sich die Technik zu schnell ändere. Lange hatte sich OpenAI gegen staatliche Regulierung gesträubt, t3n fragt, wie ernst das gemeint ist.",
+   "wichtig": "Die Debatte prägt 2027 auch die Regeln in Europa. Für euch bleibt die EU-KI-Verordnung der Rahmen, direkte Folgen hat der Vorschlag nicht.",
+   "fuerDich": [
+    "Kein Handlungsbedarf.",
+    "Im Blick behalten, ob ähnliche Ideen in die EU-Debatte einfließen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Safety Case",
+     "erklaerung": "Ein schriftlicher Nachweis, warum ein KI-System sicher genug ist, bevor es weiterentwickelt oder eingesetzt wird."
+    }
+   ],
+   "offen": "Altmans Beitrag auf X habe ich nicht selbst gelesen. Ob der Kongress den Vorschlag aufgreift, ist offen.",
+   "quellen": [
+    {
+     "titel": "heise online",
+     "url": "https://www.heise.de/news/OpenAI-Chef-will-US-Behoerde-zur-KI-Regulierung-11571543.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+    },
+    {
+     "titel": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/"
+    }
+   ],
+   "erstellt": "2026-12-26T07:10:00.000Z"
+  },
+  "https://the-decoder.de/selbst-die-besten-ki-assistenten-scheitern-laut-neuem-deepmind-benchmark-an-fast-jeder-dritten-alltagsaufgabe/": {
+   "titel": "Deepmind-Test: KI-Agenten scheitern an fast jeder dritten Aufgabe",
+   "kurz": "Im neuen Benchmark MultiVerse von Google Deepmind schafft die beste Kombination rund 70 Prozent der Alltagsaufgaben.",
+   "worum": "MultiVerse lässt zwölf KI-Modelle in fünf Agenten-Umgebungen 796 Aufgaben in 35 nachgebauten Diensten wie Gmail, Slack, WhatsApp und Instagram erledigen. Am besten schnitt GPT-6 Astra mit der Umgebung OpenHands ab, mit 70,0 Prozent. Das beste offene Modell (Kimi K3) kam auf 52,4 Prozent.",
+   "hintergrund": "Ein Hauptproblem: In 29,5 Prozent der Versuche, bei denen Informationen fehlen, beendet der Agent seine Arbeit nach einem Schritt, ohne auf eine Antwort des Nutzers zu warten. Solche Versuche gelingen nur in 4,7 Prozent der Fälle, mit Rückfrage in 50,5 Prozent. Die meisten Fehler zeigen sich daran, dass am Ende der Dienst falsch eingestellt ist. Der Test stammt von Google Deepmind mit UCL, Uni Tel Aviv und MLCommons.",
+   "wichtig": "Agenten, die selbst Mails beantworten oder Bestellungen ändern, liegen noch oft daneben, vor allem wenn sie nicht nachfragen. Für Kundenkontakt braucht es Rückfragen und Freigaben.",
+   "fuerDich": [
+    "Agenten nur für Entwürfe oder Sortieraufgaben einsetzen und Ergebnisse prüfen.",
+    "Bei Prompts für Agenten ausdrücklich verlangen, bei fehlenden Infos nachzufragen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Benchmark",
+     "erklaerung": "Ein standardisierter Test, mit dem man KI-Modelle vergleicht."
+    }
+   ],
+   "offen": "Den deutschen Artikel von The Decoder habe ich nicht gelesen, Zahlen aus dem Paper und AlphaSignal.",
+   "quellen": [
+    {
+     "titel": "The Decoder",
+     "url": "https://the-decoder.de/selbst-die-besten-ki-assistenten-scheitern-laut-neuem-deepmind-benchmark-an-fast-jeder-dritten-alltagsaufgabe/"
+    },
+    {
+     "titel": "arXiv-Paper",
+     "url": "https://arxiv.org/pdf/2611.37957"
+    },
+    {
+     "titel": "AlphaSignal",
+     "url": "https://alphasignal.ai/repo/google-deepmind-s-multiverse-reveals-ai-agents-fail-30-of-real-world-tasks"
+    }
+   ],
+   "erstellt": "2026-12-26T07:10:00.000Z"
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes": {
+   "titel": "Meta wusste: KI-Antworten kosten Verlagen Besucher",
+   "kurz": "Gerichtsakten zeigen, dass Meta-Mitarbeiter intern vor weniger Klicks für Websites durch KI-Antworten warnten.",
+   "worum": "Im Urheberrechtsstreit zwischen dem Verlag Entrepreneur Media und Meta wurde laut The Next Web und The Verge eine weitgehend ungeschwärzte Akte öffentlich. Darin zitierte Mitarbeiter sagen etwa, Meta profitiere von fremden Inhalten, ohne die Vorteile zu teilen. In einem internen Test verlinkten nur 0,24 Prozent der Antworten von Meta AI auf eine externe Quelle.",
+   "hintergrund": "Entrepreneur wirft Meta vor, Llama mit seinen Ratgeberbüchern trainiert zu haben. Meta räumt laut TNW ein, rund 715.000 Seiten des Verlags fürs Training von Llama 4 genutzt zu haben, und beruft sich auf Fair Use. Die Anhörung ist am 25. Februar, der Prozess soll am 3. Mai beginnen.",
+   "wichtig": "Nach Googles Eingeständnis, dass KI-Suche weniger Klicks bringt, zeigt sich das Gleiche bei Meta. Für Händler heißt das: Reichweite aus Plattformen wird knapper, eigene Kanäle werden wichtiger.",
+   "fuerDich": [
+    "Newsletter und Kundenkonto als eigene Kanäle stärken.",
+    "Ratgeber-Inhalte so schreiben, dass KI-Antworten sie zitieren: klare Fakten, Marke, Fragen und Antworten."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Fair Use",
+     "erklaerung": "US-Regel, nach der fremde Werke ohne Erlaubnis in engen Grenzen genutzt werden dürfen. Ob KI-Training darunter fällt, ist umstritten."
+    }
+   ],
+   "offen": "Die Akte selbst und den Verge-Artikel habe ich nicht gelesen. Ein Urteil gibt es noch nicht.",
+   "quellen": [
+    {
+     "titel": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+    },
+    {
+     "titel": "The Next Web",
+     "url": "https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing"
+    }
+   ],
+   "erstellt": "2026-12-26T07:10:00.000Z"
+  },
+  "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/": {
+   "titel": "Palo Alto kauft Terra Security",
+   "kurz": "Palo Alto Networks übernimmt ein Start-up, dessen KI-Agenten Systeme zum Test angreifen.",
+   "worum": "Laut CyberScoop hat Palo Alto Networks am 23.12. angekündigt, das zwei Jahre alte israelische Start-up Terra Security zu kaufen. Dessen Agenten-Schwärme greifen Web-Anwendungen, Schnittstellen, KI-Systeme, Cloud und Netzwerke an, verknüpfen Schwachstellen zu Angriffswegen und zeigen, welche wirklich ausnutzbar sind. Lücken lassen sich vorübergehend virtuell abdichten und erneut testen.",
+   "hintergrund": "Einen Preis nennen die Firmen nicht, laut Calcalist sind es rund 550 Millionen Dollar. Terra soll in die Plattform Cortex einfließen und ist schon über die Beratung Unit 42 erhältlich. Der Abschluss wird im dritten Geschäftsquartal 2027 erwartet.",
+   "wichtig": "Angreifer nutzen KI, Verteidiger jetzt auch. Laufende, automatische Angriffstests werden bei Sicherheitsdienstleistern Standard und dürften günstiger werden.",
+   "fuerDich": [
+    "Beim Hoster oder der Shop-Agentur fragen, ob und wie oft der Shop auf Lücken getestet wird.",
+    "Vor einem Relaunch einen Penetrationstest einplanen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Penetrationstest",
+     "erklaerung": "Ein erlaubter Angriff auf eigene Systeme, um Lücken vor Kriminellen zu finden."
+    }
+   ],
+   "offen": "Die Mitteilung von Palo Alto Networks habe ich nicht selbst gelesen, Angaben laut CyberScoop.",
+   "quellen": [
+    {
+     "titel": "CyberScoop",
+     "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/"
+    }
+   ],
+   "erstellt": "2026-12-26T07:10:00.000Z"
   }
  },
  "modelle": {
