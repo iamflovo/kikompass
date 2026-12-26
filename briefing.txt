@@ -1,0 +1,54 @@
+Hallo Flovo, hier ist dein KI-Briefing vom Samstag, 26. Dezember.
+
+Der Kompass zeigt diese Woche auf Regeln, Recht und Sicherheit.
+Regeln legen weiter zu: Gericht, Tempolimit und Behördenpläne prägen die Feiertage. Neue Modelle bleiben aus, Agenten zeigen im Test klare Grenzen.
+
+Zwischen den Feiertagen geht es um Grenzen: Ein Gericht stoppt Metas Kamerabrillen in den Niederlanden, Anthropic testet ein Tempolimit für die eigene KI, und Altman will eine US-Aufsichtsbehörde.
+
+Los geht es mit dem Thema Regeln und Aufsicht.
+Ein Gericht in Amsterdam hat Meta am 24.12. verboten, Kamerabrillen in den Niederlanden zu verkaufen, ab 18.1. drohen 100.000 Euro pro Tag.
+Sam Altman schlägt laut heise eine US-Behörde vor, die für die stärksten KI-Systeme Sicherheitsnachweise und Grenzen verlangt.
+Anthropic hält nach seinem 14-Tage-Test ein Gesetz mit Wartefristen für neue Modelle für machbar.
+
+Weiter geht es mit dem Thema Sicherheit.
+Anthropics OSS Scanner hat laut SecurityWeek über 85.000 Meldungen geliefert, gut ein Viertel ist behoben.
+Von 12.253 schweren Lücken sind 4.378 geschlossen, externe Prüfer bestätigten 99 von 100 Stichproben.
+Palo Alto Networks kauft Terra Security, dessen KI-Agenten Systeme zum Test angreifen, laut Calcalist für rund 550 Millionen Dollar.
+
+Das nächste Thema heißt Agenten im Test.
+Im Deepmind-Benchmark MultiVerse schafft die beste Kombination aus GPT-6 Astra und OpenHands rund 70 Prozent der Alltagsaufgaben.
+29,5 Prozent der Versuche mit Rückfrage-Bedarf enden laut Paper, ohne dass der Agent auf eine Antwort wartet.
+Im Alibaba-Test Omni-CoWork scheitern selbst die besten Modelle fast immer daran, Aufgaben aus einem Meeting selbst umzusetzen.
+
+Dann zum Thema Handel und Sichtbarkeit.
+Meta-Mitarbeiter warnten laut Gerichtsakten selbst, dass KI-Antworten Verlagsseiten Besucher kosten.
+In einem internen Meta-Test verlinkten laut The Next Web nur 0,24 Prozent der KI-Antworten auf eine Quelle.
+Laut t3n wächst die Ablehnung von KI-Inhalten stärker als die Offenheit, vor allem bei Jüngeren.
+
+Auch wichtig ist das Thema KI im Alltag.
+t3n erklärt Model-Routing: Einfache Aufgaben gehen automatisch an günstige Modelle, das spart Geld.
+Claude-Code-Erfinder Boris Cherny lässt laut The Decoder 95 Prozent seiner Arbeit in Cloud-Sitzungen erledigen.
+Laut Golem dauert das Planen bald länger als das Programmieren, gute Anforderungen werden wichtiger.
+
+Und das ist gerade besonders heiß.
+
+Erstens: Gericht stoppt Verkauf von Metas Kamerabrillen in den Niederlanden.
+In Deutschland bleibt der Verkauf erlaubt, aber Kunden mit Kamerabrille im Laden sind ein Thema für eure Teamregeln.
+
+Zweitens: Anthropics KI-Scanner: über 21.000 Lücken in Open Source geschlossen.
+Shop-Systeme und Plugins bauen auf Open Source: mehr gefundene Lücken heißt mehr Updates.
+
+Drittens: Anthropic testet ein Tempolimit für KI-Selbstverbesserung.
+Wartefristen für neue Modelle könnten Gesetz werden, Neuerscheinungen kommen dann gebremster.
+
+Viertens: Altman will US-Behörde für die stärkste KI.
+Die großen Labore rufen selbst nach Aufsicht, das prägt die Regeldebatte 2027 auch in Europa.
+
+Und was kommt als Nächstes?
+Im Januar: Google, KI-Agenten brauchen Erlaubnis für Ad Manager und Co.
+Am 2. Januar: Skydive, Gratis-Minuten enden.
+
+Was heißt das alles für dich?
+Für den Onlineshop heißt das: Klicks aus Google und jetzt auch Meta werden knapper, also eigene Kanäle wie Newsletter und Shop stärken und Inhalte zitierfähig machen. Über die Feiertage Sicherheitsupdates für Shop und Plugins einspielen, denn KI findet gerade sehr viele Lücken. Im Laden lohnt eine kurze Teamregel zu Kunden mit Kamerabrillen, und bei Automationen einfache Aufgaben auf günstige Modelle legen.
+
+Das war dein Briefing. Bis morgen!
