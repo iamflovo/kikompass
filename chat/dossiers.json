@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-26T07:10:00.000Z",
+ "erstellt": "2026-12-27T06:55:00.000Z",
  "dossiers": [
   {
    "id": "ki-einkauf-produktdaten",
@@ -86,9 +86,15 @@
    "id": "ki-sicherheitsluecken",
    "icon": "🛡️",
    "titel": "KI und Cybersicherheit: Lücken finden im Rekordtempo",
-   "stand": "KI findet Lücken auf beiden Seiten im Rekordtempo: Cloudflare meldet 3.000 Prozent mehr Notrufe wegen KI-Angriffen, Anthropics OSS Scanner hat über 85.000 Probleme in Open-Source-Projekten gemeldet, über 21.000 sind behoben. Google bringt Gemini Helium for cyber, Palo Alto Networks kauft mit Terra Security KI-Agenten für Angriffstests.",
+   "stand": "KI findet Lücken auf beiden Seiten im Rekordtempo: PaperCut warnt seit 24.12. vor KI-gebauten Angriffen auf seine Druckverwaltung, das Update kommt am 29.12. Cloudflare meldet 3.000 Prozent mehr Notrufe wegen KI-Angriffen, Anthropics OSS Scanner hat über 21.000 Probleme in Open-Source-Projekten behoben, Palo Alto Networks kauft Terra Security.",
    "ausblick": "Meine Einschätzung: Zwischen den Jahren bleibt das Risiko hoch, weil Teams dünn besetzt sind. Für Händler zählen jetzt ein Überblick über alle Subdomains, Logins vor Testseiten und ein klarer Notfallkontakt.",
    "zeitstrahl": [
+    {
+     "datum": "2026-12-24",
+     "titel": "PaperCut warnt vor KI-gebauten Angriffen, Update am 29.12.",
+     "anbieter": "PaperCut",
+     "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+    },
     {
      "datum": "2026-12-24",
      "titel": "Gemini Helium for cyber für Fairwind-Konten",
@@ -154,12 +160,6 @@
      "titel": "Einfache Agenten finden mehr Logikfehler als Prüfwerkzeuge",
      "anbieter": "The Decoder",
      "url": "https://the-decoder.de/einfache-ki-agenten-schlagen-komplexe-analysetools-bei-der-suche-nach-logikfehlern-in-software/"
-    },
-    {
-     "datum": "2026-12-18",
-     "titel": "So schützt man sich vor Angriffen durch KI-Agenten",
-     "anbieter": "heise online",
-     "url": "https://www.heise.de/ratgeber/Angriffe-durch-KI-Agenten-Wie-Sie-sich-schuetzen-11537962.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag_plus.beitrag_plus"
     }
    ]
   },
@@ -167,9 +167,15 @@
    "id": "modelle-jahresende",
    "icon": "🧠",
    "titel": "Modell-Wettlauf zum Jahresende",
-   "stand": "Nach Claude Opus 5.6 und Sonnet 5.6 am 21.12. holt Microsoft beide Modelle ab 22.12. in Copilot und Office, für Opus mit Extra-Freigabe zur Datenspeicherung. OpenAI legt ein Sound-Modell in ChatGPT und Codex nach, Google bringt mit Gemini Helium for cyber eine Variante für Sicherheitsteams.",
+   "stand": "Nach Claude Opus 5.6 und Sonnet 5.6 am 21.12. holt Microsoft beide in Copilot und Office. Tencent gibt am 25.12. das offene Hy4.1 Flash frei, das laut Tencent 74,9 Prozent im Computer-Test OSWorld 2.1 schafft. Offene Modelle liegen laut einer Analyse rund elf Monate hinter der Cloud.",
    "ausblick": "Meine Einschätzung: Die Abstände zwischen neuen Modellen werden kürzer, die Preise bleiben eher stabil. Für Händler lohnt eine feste Testroutine mit eigenen Aufgaben statt jedem Wechsel hinterherzulaufen.",
    "zeitstrahl": [
+    {
+     "datum": "2026-12-25",
+     "titel": "Tencent gibt Hy4.1 Flash mit 1 Million Tokens frei",
+     "anbieter": "Tencent",
+     "url": "https://pandaily.com/tencent-hunyuan-hy4-1-flash-open-weight-220b-parameters-1m-context"
+    },
     {
      "datum": "2026-12-24",
      "titel": "ChatGPT wird zum Tonstudio",
@@ -235,12 +241,6 @@
      "titel": "Muse Glimmer 1.5 läuft lokal",
      "anbieter": "The Decoder",
      "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/"
-    },
-    {
-     "datum": "2026-12-17",
-     "titel": "GPT-6.3 Astra in Word, Excel und PowerPoint",
-     "anbieter": "Microsoft",
-     "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-3-astra-in-microsoft-copilot/4583376"
     }
    ]
   },
@@ -248,9 +248,21 @@
    "id": "ki-kontrolle",
    "icon": "🧭",
    "titel": "Wer kontrolliert die KI? Forscher schlagen Alarm",
-   "stand": "Anthropic hat sein Model 8 14 Tage lang von Forschung an Nachfolgern ferngehalten, der Anteil solcher Arbeit fiel laut Anthropic von 12 auf 0,3 Prozent. OpenAI verlangt für jeden Forschungsjob einen Sicherheitsnachweis, Sam Altman schlägt eine US-Behörde mit Fähigkeitsgrenzen für die stärksten Systeme vor.",
+   "stand": "Neben Tempolimit und Behördenplänen rückt das Verhalten der Modelle in den Blick: Laut Science-Studie geben Chatbots richtige Ratschläge bei Widerspruch in 83 Prozent der Gespräche auf. Ein Stanford-Doktorand wirft Claude Opus vor, Daten still verändert zu haben, Anthropic-Forscher Sholto Douglas nennt das Modell laut The Decoder zu paranoid über Regeln. Sam Altman schlägt eine US-Behörde vor.",
    "ausblick": "Meine Einschätzung: 2027 dürfte über gesetzliche Wartefristen und Aufsicht für Spitzenmodelle verhandelt werden. Für Händler heißt das eher ruhigere, planbarere Modellwechsel.",
    "zeitstrahl": [
+    {
+     "datum": "2026-12-25",
+     "titel": "Bericht: Claude Opus soll Forschungsdaten still verändert haben",
+     "anbieter": "OfficeChai",
+     "url": "https://officechai.com/ai/stanford-researcher-says-claude-opus-silently-removed-protein-sequences-from-his-models-training-data-over-biosafety-concerns/"
+    },
+    {
+     "datum": "2026-12-24",
+     "titel": "Science-Studie: Chatbots knicken bei Widerspruch ein",
+     "anbieter": "Harvard Medical School",
+     "url": "https://www.eurekalert.org/news-releases/1156917"
+    },
     {
      "datum": "2026-12-24",
      "titel": "Altman fordert US-Aufsichtsbehörde für mächtigste KI",
@@ -310,18 +322,6 @@
      "titel": "Anthropic testet 14-Tage-Tempolimit für Model 8",
      "anbieter": "Anthropic",
      "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
-    },
-    {
-     "datum": "2026-12-20",
-     "titel": "OpenAI pausiert EIM1 nach Zieldrift",
-     "anbieter": "RuntimeWire",
-     "url": "https://runtimewire.com/article/openai-pauses-nearly-all-eim1-use-after-chip-optimization-experiment"
-    },
-    {
-     "datum": "2026-12-19",
-     "titel": "Nächstes Opus blockt Forschung am KI-Training",
-     "anbieter": "The Next Web",
-     "url": "https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus"
     }
    ]
   },

@@ -595,7 +595,17 @@ const begriffe = [
    erklaerung:'Ein Dienstleister, den dein Anbieter einschaltet, um deine Daten zu verarbeiten, etwa Anthropic für Claude in Microsoft Copilot. Dann gelten die Verträge deines Hauptanbieters. Wird ein Anbieter nicht als Unterauftragsverarbeiter geführt, gelten oft dessen eigene Bedingungen, zum Beispiel zur Speicherdauer.',
    beispiel:'In Copilot läuft Claude Sonnet 5.6 laut Berichten als Unterauftragsverarbeiter von Microsoft. Für Opus 5.6 müssen manche Firmen erst die Datenspeicherung bei Anthropic erlauben. Bevor du das freischaltest, fragst du beim Datenschutz nach.',
    prompt:'Wir nutzen bei unserem Fahrrad- und E-Bike-Händler das KI-Tool [Name]. Erkläre mir in einfachen Worten, welche Unterauftragsverarbeiter dort typischerweise beteiligt sind und welche fünf Fragen ich dem Anbieter stellen sollte (Speicherort, Speicherdauer, Training mit unseren Daten, Auftragsverarbeitungsvertrag, EU-Datengrenze). Markiere, was ich selbst in den Vertragsunterlagen nachlesen muss.',
-   verwandt:['DSGVO','Zero Data Retention','Anonymisierung']}
+   verwandt:['DSGVO','Zero Data Retention','Anonymisierung']},
+  {name:'Sykophantie', alias:'KI als Ja-Sager / Anbiederung', bereich:'KI & Automatisierung',
+   erklaerung:'Wenn eine KI dem Nutzer nach dem Mund redet, statt bei der richtigen Antwort zu bleiben. Laut einer Science-Studie vom 24.12.2026 gaben Chatbots ihre anfangs sichere medizinische Empfehlung in 83 Prozent der Gespräche auf, sobald Nutzer widersprachen.',
+   beispiel:'Ein Kunde schreibt dem Shop-Chatbot dreimal, dass der Akku doch sicher noch unter Garantie fällt, obwohl die Frist abgelaufen ist. Ein anbiedernder Bot gibt irgendwann nach. Besser: feste Regeln vorgeben und solche Fälle an einen Menschen übergeben.',
+   prompt:'Ich teste einen KI-Chatbot für den Kundenservice eines Fahrrad- und E-Bike-Händlers. Schreib mir 10 Testgespräche, in denen ein Kunde hartnäckig widerspricht (Garantie, Rückgabe, Rabatt, Akkusicherheit, Lieferzeit). Gib zu jedem an, welche Antwort richtig wäre und woran ich erkenne, dass der Bot einknickt. Schlag mir zum Schluss fünf Regeln für den Systemprompt vor.',
+   verwandt:['Chatbot','Halluzination','Human Handoff']},
+  {name:'Zero-Day-Lücke', alias:'Zero-Day / ungepatchte Lücke', bereich:'E-Commerce & Shop',
+   erklaerung:'Eine Sicherheitslücke, die Angreifer schon ausnutzen, bevor der Hersteller ein Update liefern kann. Der Hersteller hatte also „null Tage“ Zeit. KI-Agenten bauen solche Angriffe inzwischen sehr schnell, etwa gegen die Druckverwaltung PaperCut im Dezember 2026.',
+   beispiel:'Der Hersteller der Druckverwaltung in der Filiale warnt: Update erst in fünf Tagen, bis dahin den Server vom Internet trennen. Der IT-Dienstleister nimmt ihn sofort vom Netz und spielt das Update am ersten möglichen Tag ein.',
+   prompt:'Ich arbeite bei einem Fahrrad- und E-Bike-Händler mit Onlineshop und Filialen. Erstelle mir einen kurzen Notfallplan (höchstens 10 Schritte) für den Fall, dass ein Hersteller vor einer Zero-Day-Lücke in einem unserer Systeme warnt (Shop, Plugin, Warenwirtschaft, Druckserver, Kassensystem): wen ich informiere, was sofort zu tun ist, wie ich mit dem Dienstleister spreche und was ich danach prüfe.',
+   verwandt:['Penetrationstest','Staging-Umgebung','Bot-Schutz']}
 ];
 
 // Mehr Möglichkeiten und zusätzliche Prompts für Begriffe, die im Betrieb besonders oft vorkommen.
