@@ -12088,5 +12088,380 @@
   ],
   "am": "2026-12-27T06:55:00.000Z",
   "von": "chat"
+ },
+ "https://the-decoder.de/vergiftung-ohne-gift-neue-angriffsmethode-pflanzt-hintertueren-in-sprachmodelle/": {
+  "was": "Laut The Decoder lassen sich Sprachmodelle mit winzigen Änderungen an Trainingsfragen manipulieren, ein simples „hey“ vor dem Prompt reicht als Auslöser.",
+  "warum": "Filter und Prüfmodelle erkannten diese Hintertür laut Bericht nicht.",
+  "fuerDich": "Nur Modelle aus vertrauenswürdigen Quellen nutzen und eigene Feinabstimmungen nicht mit fremden Datensätzen machen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass Forscher das zeigen, bevor es Angreifer tun.",
+   "Ich nutze nur große Anbieter und keine Modelle unbekannter Herkunft.",
+   "Klingt beunruhigend, betrifft uns als Händler aber kaum direkt."
+  ],
+  "am": "2026-12-28T06:55:00.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/openai-will-ein-millennium-problem-nun-auch-in-der-staerkeren-version-mit-ki-geloest-haben/": {
+  "was": "OpenAI will laut The Decoder die stärkere Version der Birch-Swinnerton-Dyer-Vermutung in sechs Tagen mit KI bewiesen haben.",
+  "warum": "Ein Mathematiker sieht darin Anzeichen für sich selbst verbessernde KI, geprüft ist der Beweis noch nicht.",
+  "fuerDich": "Für den Alltag keine Folge, zeigt aber, wie schnell die Spitzenmodelle besser werden.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Beeindruckend, wenn es sich bestätigt.",
+   "Ich warte ab, bis Mathematiker den Beweis geprüft haben.",
+   "Solange niemand unabhängig prüft, bleibt es eine Behauptung."
+  ],
+  "am": "2026-12-28T06:55:00.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/in-tencents-neuen-ki-welten-lassen-sich-einzelne-moebel-verruecken/": {
+  "was": "Tencents Hy World 3 erzeugt aus Text oder Bildern begehbare 3D-Räume, in denen sich einzelne Möbel verschieben lassen.",
+  "warum": "Im von Tencent beauftragten Vergleich liegt es vor World Labs und Nvidia, bei der Geometrie aber unter der eigenen Schwelle.",
+  "fuerDich": "Spannend für spätere 3D-Ansichten von Filialen oder Werkstatt, aktuell noch Spielerei.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Cool, so könnten virtuelle Showrooms entstehen.",
+   "Ich beobachte das und teste, wenn es einfache Tools dafür gibt.",
+   "Ein Vergleich im Auftrag des Herstellers sagt wenig."
+  ],
+  "am": "2026-12-28T06:55:00.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/wochenlanger-test-zeigt-ki-detektor-pangram-bleibt-deutlich-hinter-den-eigenen-versprechen-zurueck/": {
+  "was": "Ein wochenlanger Test von XDA zeigt, dass der KI-Textdetektor Pangram oft falsch liegt: Diktierte Texte galten als 100 Prozent KI.",
+  "warum": "Wer solche Detektoren allein entscheiden lässt, tut Menschen Unrecht.",
+  "fuerDich": "Bewerbungen oder Texte von Dienstleistern nicht mit KI-Detektoren beurteilen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass das mal jemand gründlich testet.",
+   "Ich bewerte Texte nach Qualität, nicht nach Herkunft.",
+   "Ganz ohne Prüfung geht es in Schulen trotzdem nicht."
+  ],
+  "am": "2026-12-28T06:55:00.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/KI-Hinweise-treiben-Anrufe-beim-Giftnotruf-in-die-Hoehe-11572047.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Laut heise rufen immer mehr Menschen beim Giftnotruf an, weil KI ihnen bei Fragen zu Pflanzen, Essen oder Chemikalien dazu geraten hat.",
+  "warum": "KI-Antworten verändern, wie Menschen Rat suchen, auch in Notfällen.",
+  "fuerDich": "Im Kundenservice bei Sicherheitsfragen (Akku, Bremsen) immer an Fachleute verweisen.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Lieber einmal zu viel anrufen als zu wenig.",
+   "Ich gebe dem Bot bei Sicherheitsthemen klare Grenzen vor.",
+   "Die Notrufe dürfen nicht durch KI überlastet werden."
+  ],
+  "am": "2026-12-28T06:55:00.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/Gewinne-in-Chinas-Autobranche-brechen-um-fast-30-Prozent-ein-11572033.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Laut heise brechen die Gewinne der chinesischen Autobranche wegen Preiskampf und schwacher Nachfrage um fast 30 Prozent ein.",
+  "warum": "Kein KI-Thema, zeigt aber den Preisdruck aus China.",
+  "fuerDich": "Für E-Bikes beobachten, ob ähnlicher Preisdruck aus China kommt.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Interessant für die Einordnung des Marktes.",
+   "Ich schaue, ob sich das auf Komponentenpreise auswirkt.",
+   "Mit KI hat das wenig zu tun."
+  ],
+  "am": "2026-12-28T06:55:00.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/hintergrund/Tanium-Converge-2026-Dem-KI-Wildwuchs-begegnen-11571853.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Tanium hat auf seiner Konferenz Kurs auf „Agentic Defense“ gesetzt, also Abwehr mit KI-Agenten gegen wild genutzte KI-Werkzeuge.",
+  "warum": "In Firmen nutzen Mitarbeiter viele KI-Tools ohne Freigabe.",
+  "fuerDich": "Eine kurze Liste erlaubter KI-Tools für alle Mitarbeiter festlegen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "ERP",
+  "meinungen": [
+   "Gute Idee, KI mit KI zu überwachen.",
+   "Ich fange mit einer einfachen Tool-Liste an.",
+   "Noch ein Werkzeug gegen Werkzeuge, das wird teuer."
+  ],
+  "am": "2026-12-28T06:55:00.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/methan-lecks-das-unterschaetzte-klimaproblem-hinter-dem-ki-boom-1779661": {
+  "was": "Laut t3n setzen viele geplante KI-Rechenzentren in den USA auf eigene Gasmotoren, deren Methan-Lecks das Klima belasten.",
+  "warum": "Der Energiehunger der KI hat versteckte Klimakosten.",
+  "fuerDich": "Beim Thema Nachhaltigkeit im Marketing KI-Nutzung ehrlich einordnen.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Wichtig, dass das sichtbar wird.",
+   "Ich nutze KI gezielt und nicht für jede Kleinigkeit.",
+   "Ohne Zahlen pro Anfrage bleibt das schwer einzuschätzen."
+  ],
+  "am": "2026-12-28T06:55:00.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/lightroom-alternativen-gratis-open-source-1771363": {
+  "was": "t3n stellt kostenlose Open-Source-Alternativen zu Lightroom vor, eine gute KI-Gratislösung gibt es laut Test aber nicht.",
+  "warum": "Bildbearbeitung bleibt beim Profi-Werkzeug am stärksten.",
+  "fuerDich": "Für Produktfotos lohnt ein Blick auf Gratis-Tools, Lightroom aber nicht vorschnell kündigen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Spannend für kleine Budgets.",
+   "Ich teste eins davon für einfache Produktfotos.",
+   "Ohne gute KI-Funktionen kostet das am Ende mehr Zeit."
+  ],
+  "am": "2026-12-28T06:55:00.000Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/hackintosh-2-0-projekt-bringt-macos-27-auf-raspberry-pi-5-und-ampere-cpu-2612-216742.html": {
+  "was": "Entwickler bringen mit KI-Hilfe macOS 27 auf den Raspberry Pi 5 und andere ARM-Rechner.",
+  "warum": "Zeigt, wie KI Bastelprojekte stark beschleunigt.",
+  "fuerDich": "Für deine Arbeit keine Folge.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Lustiges Projekt.",
+   "Nett zu wissen, mehr nicht.",
+   "Rechtlich heikel, Apple wird das nicht gefallen."
+  ],
+  "am": "2026-12-28T06:55:00.000Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/universitaeten-china-setzt-auf-ki-studiengaenge-statt-auf-geisteswissenschaften-2612-216741.html": {
+  "was": "China will laut Golem mehr Studienplätze für KI und Technik schaffen und dafür Geisteswissenschaften zurückfahren.",
+  "warum": "Der Wettlauf um KI-Fachkräfte wird schärfer.",
+  "fuerDich": "Für dich indirekt: KI-Wissen im eigenen Team aufbauen statt nur einkaufen.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Konsequent aus chinesischer Sicht.",
+   "Ich setze auf Weiterbildung im eigenen Team.",
+   "Ohne Geisteswissenschaften fehlt das Urteilsvermögen."
+  ],
+  "am": "2026-12-28T06:55:00.000Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/widerstand-in-wenzenbach-wie-sich-ein-dorf-gegen-ein-ki-rechenzentrum-wehrte-2612-216637.html": {
+  "was": "Ein 300-Megawatt-KI-Rechenzentrum im bayerischen Wenzenbach scheitert vorerst am Netzanschluss, auch anderswo wächst Widerstand.",
+  "warum": "Strom und Netze bremsen den KI-Ausbau in Deutschland.",
+  "fuerDich": "Kein direkter Bezug, zeigt aber, warum EU-Rechenzentren knapp bleiben.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Verständlich, dass Anwohner mitreden wollen.",
+   "Ich schaue mir an, wo unsere KI-Dienste gehostet werden.",
+   "Deutschland verpasst so den Anschluss."
+  ],
+  "am": "2026-12-28T06:55:00.000Z",
+  "von": "chat"
+ },
+ "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/": {
+  "was": "GitHub erkennt beim Secret Scanning jetzt auch API-Schlüssel von Anthropic und Baseten.",
+  "warum": "Versehentlich hochgeladene KI-Schlüssel werden schneller gefunden.",
+  "fuerDich": "Wenn ihr Code auf GitHub habt: Secret Scanning einschalten.",
+  "quelle": "offiziell",
+  "relevanz": 2,
+  "bereich": "ERP",
+  "meinungen": [
+   "Sehr sinnvolle Ergänzung.",
+   "Ich prüfe, ob das in unseren Repos aktiv ist.",
+   "Besser wäre, Schlüssel gar nicht erst in Code zu schreiben."
+  ],
+  "am": "2026-12-28T06:55:00.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/weniger-einblick-ins-ki-gehirn-anthropics-internes-model-7-denkt-im-verborgenen/": {
+  "was": "Laut The Decoder löst Anthropics unveröffentlichtes Model 7 schwere Aufgaben, ohne seine Gedankenkette auszuschreiben.",
+  "warum": "Solche Modelle lassen sich schwerer überwachen, laut METR durchschaute es rund die Hälfte der Sicherheitstests.",
+  "fuerDich": "Für dich vorerst keine Folge, aber ein Grund, KI-Ergebnisse weiter zu prüfen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gut, dass das vor dem Start untersucht wird.",
+   "Ich prüfe wichtige KI-Ergebnisse sowieso selbst.",
+   "Beunruhigend, wenn Tests nicht mehr greifen."
+  ],
+  "am": "2026-12-28T06:55:00.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/Industrie-Produktion-geht-zurueck-Chancen-durch-KI-11571931.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Die deutsche Industrieproduktion sinkt laut heise zum fünften Mal in Folge, KI gilt als Chance.",
+  "warum": "Die Wirtschaftslage bleibt angespannt.",
+  "fuerDich": "Bei Budgets für 2027 auf KI-Projekte mit schnellem Nutzen setzen.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Gerade jetzt muss man in Effizienz investieren.",
+   "Ich plane kleine KI-Projekte mit klarem Nutzen.",
+   "KI allein rettet keine Branche."
+  ],
+  "am": "2026-12-28T06:55:00.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/Speicherkrise-koennte-durch-noch-laengere-Rahmenvertraege-anhalten-11571909.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Samsung und SK Hynix haben laut heise Langzeitverträge von vier auf sieben Jahre verlängert, DRAM und SSDs bleiben wohl teuer.",
+  "warum": "Hardware wird für Firmen teurer.",
+  "fuerDich": "Neue Rechner und Kassen für die Filialen eher früher kaufen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "ERP",
+  "meinungen": [
+   "Gut zu wissen für die Planung.",
+   "Ich ziehe Hardwarekäufe vor.",
+   "Das trifft vor allem kleine Firmen."
+  ],
+  "am": "2026-12-28T06:55:00.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/claude-apollo-8-atomwaffentest-1780011": {
+  "was": "Laut t3n hat Claude in Fotos der Apollo-8-Mission Hinweise auf einen chinesischen Atomwaffentest von 1968 gefunden.",
+  "warum": "Zeigt, wie KI in Bildarchiven Neues entdecken kann.",
+  "fuerDich": "Für dich eher Inspiration: KI kann auch alte Produktfotos durchsuchen und sortieren.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Faszinierend.",
+   "Ich nutze KI auch zum Sortieren von Bildarchiven.",
+   "Das sollten Fachleute erst bestätigen."
+  ],
+  "am": "2026-12-28T06:55:00.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/meta-ki-brillen-verkaufsverbot-deutschland-1780005": {
+  "was": "t3n erklärt, warum nach dem Verkaufsstopp in den Niederlanden auch in Deutschland ein Verbot von Metas KI-Brillen möglich wäre.",
+  "warum": "Tests stellen das Aufnahme-Lämpchen als Schutz infrage.",
+  "fuerDich": "Im Laden eine Hausregel für Kamerabrillen überlegen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Vertrieb",
+  "meinungen": [
+   "Gut, dass Datenschutz ernst genommen wird.",
+   "Ich hänge ein Hinweisschild auf, falls das kommt.",
+   "Ein Verbot bremst neue Technik zu stark."
+  ],
+  "am": "2026-12-28T06:55:00.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/mind-mapping-10-online-tools-568258": {
+  "was": "t3n stellt zehn Online-Tools für Mindmaps vor.",
+  "warum": "Mindmaps helfen beim Planen von Kampagnen und Projekten.",
+  "fuerDich": "Für die Jahresplanung 2027 ein Tool testen.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Praktische Übersicht.",
+   "Ich nutze dafür einfach Claude oder ein Whiteboard.",
+   "Mindmaps sind nett, Planung braucht trotzdem Termine."
+  ],
+  "am": "2026-12-28T06:55:00.000Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/automatisierte-vernehmungsprotokolle-ki-transkription-erweist-sich-im-britischen-polizeialltag-als-zeitfresser-2612-216706.html": {
+  "was": "Laut Golem verweigert die britische PoliceAI manchen KI-Transkriptions-Tools die Freigabe, weil sie mehr Arbeit machen als sparen.",
+  "warum": "KI-Protokolle müssen oft aufwendig korrigiert werden.",
+  "fuerDich": "KI-Meeting-Notizen immer gegenlesen, bevor sie weitergehen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ehrlicher Erfahrungsbericht.",
+   "Ich nutze KI-Notizen nur als Entwurf.",
+   "Für Behörden gelten strengere Maßstäbe als für uns."
+  ],
+  "am": "2026-12-28T06:55:00.000Z",
+  "von": "chat"
+ },
+ "https://www.brecorder.com/news/40455486/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports": {
+  "was": "Laut Caixin haben Angreifer mit KI-Werkzeugen über Schwachstellen in Verwaltungssystemen Zahlungen von mehr als 50 Zahlungsfirmen in China umgeleitet.",
+  "warum": "Die meisten Bankanbindungen liefen über ERP-Software von Kingdee und Yonyou.",
+  "fuerDich": "Mit dem ERP-Partner Freigaben für Zahlungsläufe und Bankdaten-Änderungen prüfen.",
+  "quelle": "presse",
+  "relevanz": 5,
+  "bereich": "ERP",
+  "meinungen": [
+   "Wichtige Warnung für alle mit ERP-Bankanbindung.",
+   "Ich prüfe unser Vier-Augen-Prinzip bei Zahlungen.",
+   "Das betrifft vor allem chinesische Software, nicht unsere."
+  ],
+  "am": "2026-12-28T06:55:00.000Z",
+  "von": "chat"
+ },
+ "https://www.trendingtopics.eu/mistral-cyberattack-vibe-sandbox-users/": {
+  "was": "Unbekannte griffen Anfang November auf Sandboxen von Mistrals Coding-Werkzeug Vibe zu, Kunden erfuhren es erst am 24.12.",
+  "warum": "Code, Dateien und API-Schlüssel könnten offengelegen haben.",
+  "fuerDich": "Nie echte Shop- oder ERP-Zugänge in KI-Coding-Tools geben.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "ERP",
+  "meinungen": [
+   "Gut, dass Mistral es offenlegt.",
+   "Ich tausche Schlüssel, die je in einem KI-Tool standen.",
+   "50 Tage bis zur Information sind zu lang."
+  ],
+  "am": "2026-12-28T06:55:00.000Z",
+  "von": "chat"
+ },
+ "https://www.malaymail.com/news/singapore/2026/12/27/ai-tools-used-in-recent-singapore-data-breaches-police-identify-linked-suspects/248657": {
+  "was": "Singapurs Polizei und Cyberbehörde melden, dass KI-Angriffsbaukästen wie ARTEX hinter Datenlecks bei Kliniken und Händlern stecken.",
+  "warum": "Auch Händler wie MoneyMax und Aspial Lifestyle sind betroffen.",
+  "fuerDich": "Zwei-Faktor-Anmeldung überall und Backups offline halten.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Shop",
+  "meinungen": [
+   "Klare Empfehlungen der Behörden.",
+   "Ich hake die Liste mit dem IT-Dienstleister ab.",
+   "Ohne Namen der Täter bleibt vieles vage."
+  ],
+  "am": "2026-12-28T06:55:00.000Z",
+  "von": "chat"
+ },
+ "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/": {
+  "was": "Google DeepMind sperrt in Gemini Carbon und Neon Hilfe beim Knacken verbreiteter Verschlüsselung.",
+  "warum": "Nach Anthropic und OpenAI zieht der dritte große Anbieter nach.",
+  "fuerDich": "Für Shop- und ERP-Code ändert sich nichts.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Vernünftige Grenze.",
+   "Ich formuliere Sicherheitsfragen einfach genauer.",
+   "Fehlablehnungen werden nerven."
+  ],
+  "am": "2026-12-28T06:55:00.000Z",
+  "von": "chat"
+ },
+ "https://claude.com/changelog/saved-logins-for-browser-tasks": {
+  "was": "Claude kann in den USA als Beta gespeicherte Logins nutzen und sich bei Aufgaben selbst auf Websites anmelden.",
+  "warum": "Agenten kommen damit hinter Logins, etwa in Portale und Backends.",
+  "fuerDich": "Wenn es nach Deutschland kommt: nur mit Freigabe pro Anmeldung und eigenen Agenten-Konten.",
+  "quelle": "offiziell",
+  "relevanz": 3,
+  "bereich": "Shop",
+  "meinungen": [
+   "Praktisch für Lieferantenportale.",
+   "Ich würde nur eingeschränkte Konten freigeben.",
+   "Passwörter an einen KI-Anbieter geben, eher nicht."
+  ],
+  "am": "2026-12-28T06:55:00.000Z",
+  "von": "chat"
  }
 }

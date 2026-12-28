@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-21T06:58:11.000Z",
+ "erstellt": "2026-12-28T06:55:00.000Z",
  "kategorien": [
   {
    "id": "text",
@@ -9,28 +9,28 @@
      "rang": 1,
      "name": "ChatGPT (GPT-6.3 Astra)",
      "anbieter": "OpenAI",
-     "warum": "Platz 1 der Text-Arena mit 1.552 Punkten (21.12.) und Platz 2 im Artificial-Analysis-Index; versteht seit 11.12. auch Ton und Video.",
+     "warum": "Platz 1 der Text-Arena mit 1.552 Punkten (Stand 25.12.), 23 Punkte vor Gemini; versteht auch Ton und Video.",
      "preis": "Plus ca. 23 €, Pro ab ca. 103 € pro Monat (laut Drittquelle)",
      "de": "ja – für Firmendaten den Business-Tarif nutzen",
-     "vorher": 3
+     "vorher": 1
     },
     {
      "rang": 2,
      "name": "Gemini 4 (Carbon / Neon)",
      "anbieter": "Google",
-     "warum": "Carbon ist Platz 2 (1.528), Neon Platz 4 (1.514) der Text-Arena; in der deutschsprachigen Arena-Wertung liegt Gemini vorn.",
+     "warum": "Carbon ist Platz 2 (1.529), Argon Platz 3 (1.523) und Neon Platz 4 (1.518) der Text-Arena (Stand 25.12.).",
      "preis": "AI Pro 21,99 € (Neon), AI Ultra ab 99,99 € (Carbon) pro Monat",
      "de": "ja – Gemini-App und Google-AI-Abo in Deutschland",
      "vorher": 2
     },
     {
      "rang": 3,
-     "name": "Claude (Opus 5.5 / Fable 5.2)",
+     "name": "Claude (Opus 5.6 / Fable 5.2)",
      "anbieter": "Anthropic",
-     "warum": "Fable 5.2 führt den Artificial-Analysis-Index (65), in der Text-Arena Platz 6 und 8; stark bei sauberen, natürlichen Texten.",
+     "warum": "Fable 5.2 ist Platz 6 der Text-Arena (1.505); seit 21.12. gibt es Opus 5.6 und Sonnet 5.6 zum gleichen Preis. Stark bei sauberen, natürlichen Texten.",
      "preis": "Pro 20 $, Max 100 $ pro Monat (offizielle Seite nur in Dollar)",
      "de": "ja – Fable in Pro nur über Nutzungsguthaben",
-     "vorher": 1
+     "vorher": 3
     }
    ]
   },
@@ -45,7 +45,7 @@
      "warum": "GPT-6.3 Astra ist Platz 2 im Artificial-Analysis-Index; OpenAI führte zuletzt die Such-Arena an (Stand Oktober, neuere Werte fehlen).",
      "preis": "Plus ca. 23 €, Pro ab ca. 103 € pro Monat (laut Drittquelle)",
      "de": "ja",
-     "vorher": 3
+     "vorher": 1
     },
     {
      "rang": 2,
@@ -54,7 +54,7 @@
      "warum": "Neon ist Platz 3 im Artificial-Analysis-Index; Gemini Notebook (früher NotebookLM) antwortet aus euren eigenen Unterlagen.",
      "preis": "Deep Research auch gratis; AI Pro 21,99 € pro Monat",
      "de": "ja",
-     "vorher": null
+     "vorher": 2
     },
     {
      "rang": 3,
@@ -63,7 +63,7 @@
      "warum": "Gut, wenn aus der Recherche gleich ein Bericht werden soll; Claude lag in der Such-Arena auf Platz 3 (Stand Oktober).",
      "preis": "Pro 20 $, Max 100 $ pro Monat (offizielle Seite nur in Dollar)",
      "de": "ja",
-     "vorher": 4
+     "vorher": 3
     },
     {
      "rang": 4,
@@ -72,7 +72,7 @@
      "warum": "Schnell und mit vielen Quellen, in der Such-Arena aber nur Platz 7 (Stand Oktober); neuere Vergleiche fehlen.",
      "preis": "Preis siehe Anbieter",
      "de": "eingeschränkt – nutzbar, aber US-Hosting; keine Kundendaten eingeben",
-     "vorher": 1
+     "vorher": 4
     }
    ]
   },
@@ -96,7 +96,7 @@
      "warum": "Seit 8.12. mit Ebenen, Hex-Farben und transparentem Hintergrund, praktisch für Freisteller; Platz 9 bei Werbedesign.",
      "preis": "Gratis in der Gemini-App mit Limits; AI Pro 21,99 € pro Monat",
      "de": "ja",
-     "vorher": null
+     "vorher": 2
     },
     {
      "rang": 3,
@@ -105,7 +105,7 @@
      "warum": "Seit etwa 11.12. mit Denkmodus, 4K-Upscaler und besserer Schrift; stark für Kampagnen-Look, nicht in der Arena gelistet.",
      "preis": "Preis siehe Anbieter",
      "de": "ja – im Web nutzbar",
-     "vorher": null
+     "vorher": 3
     },
     {
      "rang": 4,
@@ -114,7 +114,7 @@
      "warum": "Platz 4 bei Produkt- und Werbedesign (1.386, 16.12.), aber nur als Vorschau verfügbar.",
      "preis": "Noch kein Preis",
      "de": "eingeschränkt – nur Vorschau im MAI Playground",
-     "vorher": 2
+     "vorher": 4
     },
     {
      "rang": 5,
@@ -123,7 +123,7 @@
      "warum": "Platz 5 bei Fotorealismus (1.378) und Platz 7 bei Werbedesign (16.12.); steckt in Metas Werbetools.",
      "preis": "Preis siehe Anbieter",
      "de": "unklar – Verfügbarkeit in Deutschland nicht belegt",
-     "vorher": null
+     "vorher": 5
     }
    ]
   },
@@ -135,19 +135,19 @@
      "rang": 1,
      "name": "OpenAI Codex (GPT-6.3 Astra)",
      "anbieter": "OpenAI",
-     "warum": "Platz 1 der WebDev-Arena mit 1.949 Punkten (15.12.), über 130 Punkte vor Platz 2; arbeitet im Dauer-Modus stundenlang an einer Aufgabe.",
+     "warum": "Platz 1 der WebDev-Arena mit 1.938 Punkten (Stand 23.12.), 85 Punkte vor Platz 2; arbeitet im Dauer-Modus stundenlang an einer Aufgabe.",
      "preis": "Begrenzt gratis; mehr ab Plus ca. 23 € pro Monat",
      "de": "ja",
-     "vorher": 2
+     "vorher": 1
     },
     {
      "rang": 2,
-     "name": "Claude Code (Opus 5.5 / Fable 5.2)",
+     "name": "Claude Code (Opus 5.6 / Fable 5.2)",
      "anbieter": "Anthropic",
-     "warum": "Platz 2 und 3 der WebDev-Arena (1.818 und 1.817, 15.12.); Fable 5.2 führt im BenchLM-Coding-Vergleich.",
+     "warum": "Opus 5.6 ist neu auf Platz 2 der WebDev-Arena (1.853), Opus 5.5 und Fable 5.2 folgen auf 3 und 4 (Stand 23.12.).",
      "preis": "Pro 20 $, Max 100 $ pro Monat (offizielle Seite nur in Dollar)",
      "de": "ja",
-     "vorher": 1
+     "vorher": 2
     },
     {
      "rang": 3,
@@ -156,7 +156,7 @@
      "warum": "Helium kommt laut Google auf 1.755, Neon auf 1.758 Punkte in WebDev; laut 9to5Google 5 Millionen Nutzer pro Woche.",
      "preis": "Limits über AI Pro 21,99 € oder Ultra",
      "de": "ja",
-     "vorher": null
+     "vorher": 3
     },
     {
      "rang": 4,
@@ -165,7 +165,7 @@
      "warum": "Cursor heißt seit Anfang Dezember Grok Build; Claude- und Google-Modelle sind dabei, OpenAI-Modelle nicht mehr.",
      "preis": "Preis siehe Anbieter",
      "de": "ja – Verfügbarkeit nicht weiter geprüft",
-     "vorher": null
+     "vorher": 4
     }
    ]
   },
@@ -207,20 +207,24 @@
      "warum": "Gemini 4 Neon ist Platz 3 der Agenten-Arena (1.315, Stand 6.12.); Helium ist seit 18.12. das Standardmodell.",
      "preis": "AI Pro 21,99 € pro Monat",
      "de": "eingeschränkt – Gratis-Agent nicht im EWR, Pro-Zugang nicht bestätigt",
-     "vorher": null
+     "vorher": 4
     }
    ]
   }
  ],
- "fazit": "Diese Woche: GPT-6.3 Astra in ChatGPT als stärkster Allrounder und für Bilder, Claude für saubere Texte und Büroagenten, Gemini für günstige Recherche mit eigenen Unterlagen.",
+ "fazit": "Diese Woche: GPT-6.3 Astra bleibt in Text und Code vorn, Claude Opus 5.6 springt beim Programmieren auf Platz 2, Gemini bleibt die günstige Wahl für Recherche mit eigenen Unterlagen.",
  "quellen": [
   {
-   "titel": "Arena Text (21.12.2026)",
-   "url": "https://arena.ai/leaderboard/chat/text/models/claude-fable-5.2-max-n8f7"
+   "titel": "Arena Text (Stand 25.12.2026, über Vi.ki)",
+   "url": "https://ai.vi.ki/ai-leaderboards"
   },
   {
-   "titel": "Arena WebDev (15.12.2026)",
-   "url": "https://arena.ai/leaderboard/code/webdev"
+   "titel": "Arena Text (BenchLeader, 27.12.2026)",
+   "url": "https://www.benchleader.com/benchmarks/lmarena_text"
+  },
+  {
+   "titel": "Arena WebDev (Stand 23.12.2026)",
+   "url": "https://www.airadar.tv/ai-radar/boards/zz-boards-2026-12-25-1"
   },
   {
    "titel": "Arena Bild, Werbedesign (16.12.2026)",

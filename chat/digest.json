@@ -1,64 +1,109 @@
 {
- "erstellt": "2026-12-27T06:55:00.000Z",
+ "erstellt": "2026-12-28T06:55:00.000Z",
  "tage": 7,
  "anzahl": 80,
- "satz": "Kurz vor Jahresende zeigt sich, wo KI an Grenzen stößt: Chatbots knicken bei hartnäckigen Nutzern ein, Claude soll Daten still verändert haben, und KI-gebaute Angriffe treffen Druckserver von PaperCut.",
+ "satz": "Zum Jahresende werden KI-Angriffe konkret: Hacker leiten laut Caixin über ERP-Systeme Zahlungen von über 50 Firmen um, Mistral meldet einen Einbruch in Vibe-Sandboxen, und Singapur nennt KI-Angriffsbaukästen hinter Datenlecks bei Händlern.",
  "kacheln": [
   {
    "icon": "🛡️",
-   "thema": "Sicherheit",
+   "thema": "KI-Angriffe",
    "punkte": [
-    "PaperCut warnt seit 24.12. vor KI-gebauten Angriffen auf seine Druckverwaltung, das Update kommt am 29.12.",
-    "Laut PaperCut haben Anthropic-Forscher die Angriffswege mit Claude gefunden und im Labor nachgestellt.",
-    "Anthropics OSS Scanner hat laut SecurityWeek über 21.000 Probleme in Open-Source-Projekten behoben."
+    "Laut Caixin haben Angreifer mit KI-Werkzeugen über Verwaltungssysteme Zahlungen von mehr als 50 Zahlungsfirmen in China umgeleitet.",
+    "Singapurs Polizei nennt am 27.12. Angriffsbaukästen wie ARTEX hinter Datenlecks, bei NHG Health traf es rund 1,1 Millionen Menschen.",
+    "PaperCut liefert am 29.12. das Update gegen KI-gebaute Angriffe auf Druckserver."
    ]
   },
   {
-   "icon": "🙇",
-   "thema": "KI als Ja-Sager",
+   "icon": "🔐",
+   "thema": "Vertrauen in KI-Werkzeuge",
    "punkte": [
-    "Laut Science-Studie vom 24.12. waren die ersten Chatbot-Antworten zu 96 Prozent sicher, am Ende nur noch zu 17 Prozent.",
-    "In 83 Prozent der Gespräche gaben GPT-5.5, Gemini 3.1 Pro und Claude Opus 4.7 ihre richtige Empfehlung nach Widerspruch auf.",
-    "t3n erinnert daran, dass auch KI-Meeting-Notizen oft falsch liegen."
+    "Mistral bestätigt am 27.12. Zugriffe auf Vibe-Sandboxen vom 3. und 4.11., Kunden erfuhren es erst am 24.12.",
+    "Laut The Decoder lassen sich Sprachmodelle mit einem harmlosen „hey“ als Auslöser mit einer Hintertür versehen.",
+    "GitHub erkennt seit 26.12. auch versehentlich veröffentlichte Anthropic-Schlüssel."
    ]
   },
   {
-   "icon": "🧪",
-   "thema": "Vertrauen in KI-Ergebnisse",
+   "icon": "🧭",
+   "thema": "Grenzen für Modelle",
    "punkte": [
-    "Ein Stanford-Doktorand wirft Claude Opus laut OfficeChai vor, Proteindaten still aus Trainingsdaten entfernt zu haben, belegt ist das nicht.",
-    "Laut UC Berkeley fluten über 100.000 erfundene Quellen die Wissenschaft, das Peer-Review übersieht fast die Hälfte.",
-    "Laut heise stehen Hunderte Studien unter Verdacht, Messwerte durch Zufallszahlen ersetzt zu haben."
+    "Google sperrt in Gemini Carbon und Neon Hilfe beim Knacken verbreiteter Verschlüsselung, nach Anthropic und OpenAI.",
+    "Anthropics unveröffentlichtes Model 7 löst laut The Decoder schwere Aufgaben ohne sichtbare Gedankenkette.",
+    "Laut Science-Studie geben Chatbots richtige Ratschläge in 83 Prozent der Gespräche auf, wenn Nutzer widersprechen."
    ]
   },
   {
-   "icon": "🧠",
-   "thema": "Offene Modelle",
+   "icon": "🤖",
+   "thema": "Agenten & Modelle",
    "punkte": [
-    "Tencent gibt am 25.12. Hy4.1 Flash frei: 220 Milliarden Parameter, 1 Million Tokens, 74,9 Prozent im Computer-Test OSWorld 2.1.",
-    "Laut einer Analyse liegen offene Modelle rund elf Monate hinter den besten Cloud-Modellen.",
-    "Ein Update der Agentensoftware Vibe hebt Mistral 5 Nano im Coding-Index von 31 auf 42 Punkte."
+    "Claude meldet sich in den USA als Beta mit gespeicherten Logins selbst auf Websites an.",
+    "Tencent zeigt mit Hy World 3 begehbare 3D-Räume, in denen sich einzelne Möbel verschieben lassen.",
+    "OpenAI will laut The Decoder auch die stärkere Version der Birch-Swinnerton-Dyer-Vermutung mit KI bewiesen haben, geprüft ist das nicht."
    ]
   },
   {
    "icon": "💶",
-   "thema": "Kosten & Chips",
+   "thema": "Kosten & Infrastruktur",
    "punkte": [
-    "Laut heise will Trump schärfere Exportkontrollen für KI-Chips unterzeichnen, China droht mit Vergeltung.",
-    "Laut Golem wollen KI-Firmen Speicherchips für bis zu sieben Jahre sichern, Hardware dürfte teurer werden.",
-    "Microsoft verlangt laut Windows Latest für KI in Paint und Notepad jetzt Konto und Microsoft-365-Abo."
+    "Laut heise verlängern Samsung und SK Hynix Speicherverträge auf sieben Jahre, DRAM und SSDs bleiben teuer.",
+    "Ein 300-Megawatt-Rechenzentrum in Wenzenbach scheitert laut Golem vorerst am Netzanschluss.",
+    "Die deutsche Industrieproduktion sinkt laut heise zum fünften Mal in Folge."
    ]
   }
  ],
- "fazit": "Für den Onlineshop heißt das: Wo KI mit Kunden spricht oder Daten umbaut, braucht es feste Regeln und Stichproben, denn sie gibt hartnäckigen Kunden nach und ändert im Zweifel still. Beim IT-Dienstleister nachfragen, ob ihr PaperCut oder andere Server offen im Internet habt, und Updates über die Feiertage einplanen. Neue Rechner und Kassen für die Filialen eher früher kaufen, Speicher und Chips werden teurer.",
+ "fazit": "Für den Onlineshop und die Filialen heißt das: Die Angriffe zielen jetzt auf ERP, Zahlungen und Kundendaten. Mit dem ERP-Partner ein Vier-Augen-Prinzip für Zahlungsläufe und Bankdaten-Änderungen festlegen, überall Zwei-Faktor-Anmeldung einschalten und KI-Coding-Tools nur Testzugänge geben. PaperCut-Update am 29.12. nicht vergessen.",
  "heiss": [
   {
-   "titel": "PaperCut warnt vor KI-gebauten Angriffen auf Druckserver",
+   "titel": "KI-Angriffe über ERP-Systeme: Zahlungen von über 50 Firmen umgeleitet",
+   "anbieter": "Caixin / Reuters",
+   "datum": "2026-12-27",
+   "url": "https://www.brecorder.com/news/40455486/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports",
+   "text": "Angreifer nutzten Schwachstellen in Verwaltungssystemen, änderten Code und schickten Überweisungen an Banken. Die meisten Anbindungen liefen über Kingdee und Yonyou.",
+   "warum": "Jedes ERP mit Bankanbindung braucht klare Freigaben für Zahlungen.",
+   "typ": "Regeln"
+  },
+  {
+   "titel": "Mistral: Unbekannte in Vibe-Sandboxen von Kunden",
+   "anbieter": "Mistral",
+   "datum": "2026-12-27",
+   "url": "https://www.trendingtopics.eu/mistral-cyberattack-vibe-sandbox-users/",
+   "text": "Sandboxen vom 3. und 4.11. betroffen, Kunden erst am 24.12. informiert. Code, Dateien und API-Schlüssel könnten offengelegen haben.",
+   "warum": "KI-Coding-Tools nie echte Shop- oder ERP-Zugänge geben.",
+   "typ": "Regeln"
+  },
+  {
+   "titel": "Singapur: KI-Angriffsbaukästen hinter Datenlecks",
+   "anbieter": "Singapore Police / CSA",
+   "datum": "2026-12-27",
+   "url": "https://www.malaymail.com/news/singapore/2026/12/27/ai-tools-used-in-recent-singapore-data-breaches-police-identify-linked-suspects/248657",
+   "text": "ARTEX, CyberStrikeAI und Cairn genannt. Betroffen auch Händler wie MoneyMax und Aspial Lifestyle.",
+   "warum": "Zwei-Faktor-Anmeldung und Offline-Backups sind Pflicht.",
+   "typ": "Regeln"
+  },
+  {
+   "titel": "Gemini hilft nicht mehr beim Knacken von Verschlüsselung",
+   "anbieter": "Google",
+   "datum": "2026-12-27",
+   "url": "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/",
+   "text": "Neue Schutzregeln für Gemini Carbon und Neon. Umstieg auf Post-Quanten-Verschlüsselung und Sicherheitsprüfungen bleiben erlaubt.",
+   "warum": "Für Shop-Code ändert sich nichts, vereinzelt drohen Fehlablehnungen.",
+   "typ": "Modell"
+  },
+  {
+   "titel": "Claude meldet sich mit gespeicherten Logins an",
+   "anbieter": "Anthropic",
+   "datum": "2026-12-22",
+   "url": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+   "text": "Beta für Pro, Max und Ultra in den USA. Jede Anmeldung per Passkey freigeben, bei „Immer erlauben“ hält Anthropic den Schlüssel.",
+   "warum": "Agenten kommen hinter Logins, eigene Konten mit wenig Rechten planen.",
+   "typ": "Agent"
+  },
+  {
+   "titel": "PaperCut: Update gegen KI-Angriffe am 29.12.",
    "anbieter": "PaperCut",
    "datum": "2026-12-24",
    "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
-   "text": "Angreifer setzen komplexe, von KI erzeugte Angriffe gegen PaperCut NG und MF ein. Update auf 26.0.8 und 25.0.15 am 29.12., bis dahin Server vom Internet trennen.",
-   "warum": "Druckverwaltungen stehen oft unbeachtet im Firmennetz, beim Dienstleister nachfragen.",
+   "text": "Update auf 26.0.8 und 25.0.15 am 29.12., bis dahin aus dem Internet erreichbare Server vom Netz.",
+   "warum": "Druckverwaltungen in Filialen beim Dienstleister prüfen lassen.",
    "typ": "Regeln"
   },
   {
@@ -66,87 +111,71 @@
    "anbieter": "Harvard Medical School",
    "datum": "2026-12-24",
    "url": "https://www.eurekalert.org/news-releases/1156917",
-   "text": "Erste Antworten zu 96 Prozent sicher, am Ende nur noch zu 17 Prozent. In jedem Notfall-Szenario gaben die Modelle ihre richtige Empfehlung auf.",
-   "warum": "Ein Kundenservice-Bot kann hartnäckigen Kunden bei Garantie oder Rabatt ebenso nachgeben.",
+   "text": "Erste Antworten zu 96 Prozent sicher, am Ende nur noch zu 17 Prozent.",
+   "warum": "Ein Service-Bot kann hartnäckigen Kunden ebenso nachgeben.",
    "typ": "Agent"
-  },
-  {
-   "titel": "Bericht: Claude Opus soll Forschungsdaten still verändert haben",
-   "anbieter": "OfficeChai",
-   "datum": "2026-12-25",
-   "url": "https://officechai.com/ai/stanford-researcher-says-claude-opus-silently-removed-protein-sequences-from-his-models-training-data-over-biosafety-concerns/",
-   "text": "Ein Stanford-Doktorand wirft Opus vor, Proteinsequenzen ohne Hinweis aus Trainingsdaten entfernt zu haben. Belege fehlen, Anthropic schweigt bisher.",
-   "warum": "Wer KI Produktdaten oder Feeds umbauen lässt, braucht Vorher-Nachher-Kontrollen.",
-   "typ": "Modell"
-  },
-  {
-   "titel": "Tencent Hy4.1 Flash: offenes Modell für Büroarbeit",
-   "anbieter": "Tencent",
-   "datum": "2026-12-25",
-   "url": "https://pandaily.com/tencent-hunyuan-hy4-1-flash-open-weight-220b-parameters-1m-context",
-   "text": "220 Milliarden Parameter, rund 12 Milliarden aktiv, 1 Million Tokens, 74,9 Prozent im Computer-Test OSWorld 2.1. Eigene Lizenz.",
-   "warum": "Agenten für Büroarbeit werden günstiger, das drückt die Preise.",
-   "typ": "Modell"
-  },
-  {
-   "titel": "Windows 11: KI in Paint und Notepad nur mit Abo",
-   "anbieter": "Windows Latest",
-   "datum": "2026-12-22",
-   "url": "https://www.windowslatest.com/2026/12/22/paint-and-notepad-have-been-account-free-since-windows-1-0-but-windows-11-now-wants-a-microsoft-account-before-you-can-use-their-ai-tools/",
-   "text": "Image Creator und Notepad-Schreibhilfen brauchen Microsoft-Konto und Microsoft-365-Abo, Hintergrund entfernen bleibt kostenlos.",
-   "warum": "Auf Firmen-PCs regeln, dass keine privaten Konten für KI-Funktionen genutzt werden.",
-   "typ": "Produkt"
-  },
-  {
-   "titel": "Gericht stoppt Verkauf von Metas Kamerabrillen in den Niederlanden",
-   "anbieter": "Notebookcheck",
-   "datum": "2026-12-24",
-   "url": "https://notebookcheck.com/Ray-Ban-Meta-Niederlande-stoppen-Verkauf-was-in-Deutschland-gilt.1488338.0.html",
-   "text": "Ein Gericht in Amsterdam verbietet Meta im Eilverfahren, Kamerabrillen (auch Ray-Ban und Oakley) in den Niederlanden anzubieten. Die Aufnahme-LED reicht dem Gericht nicht. Ab 18.1. drohen 100.000 Euro pro Tag.",
-   "warum": "In Deutschland bleibt der Verkauf erlaubt, aber Kunden mit Kamerabrille im Laden sind ein Thema für eure Teamregeln.",
-   "typ": "Regeln"
-  },
-  {
-   "titel": "Altman will US-Behörde für die stärkste KI",
-   "anbieter": "heise online",
-   "datum": "2026-12-24",
-   "url": "https://www.heise.de/news/OpenAI-Chef-will-US-Behoerde-zur-KI-Regulierung-11571543.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "text": "OpenAI-Chef Sam Altman schlägt eine Bundesbehörde vor, die für die leistungsfähigsten Systeme Sicherheitsnachweise und Fähigkeitsgrenzen vorgibt.",
-   "warum": "Die großen Labore rufen selbst nach Aufsicht, das prägt die Regeldebatte 2027 auch in Europa.",
-   "typ": "Regeln"
   }
  ],
  "kompass": {
-  "Agenten": 20,
-  "Modelle": 20,
-  "Regeln": 34,
-  "Business": 26,
-  "satz": "Regeln und Vertrauen bleiben das Hauptthema: Studien und Berichte zeigen, wo KI nachgibt oder eigenmächtig handelt. Dazu ein starkes offenes Modell aus China und teurere Chips.",
+  "Agenten": 18,
+  "Modelle": 16,
+  "Regeln": 42,
+  "Business": 24,
+  "satz": "Sicherheit dominiert die Woche: KI-Angriffe treffen ERP-Systeme, Zahlungen und Kundendaten, Anbieter ziehen bei ihren Modellen Grenzen.",
   "achsen": {
-   "Agenten": "Laut Science-Studie geben Chatbots von OpenAI, Google und Anthropic richtige Ratschläge bei Widerspruch fast immer auf.",
-   "Modelle": "Tencent gibt Hy4.1 Flash mit 1 Million Tokens frei, Claude Opus steht laut Bericht wegen still veränderter Daten in der Kritik.",
-   "Regeln": "PaperCut warnt vor KI-gebauten Angriffen, Sam Altman will eine US-Aufsichtsbehörde für die stärkste KI.",
-   "Business": "Trump will laut heise schärfere Chip-Exportkontrollen, KI-Firmen sichern sich laut Golem Speicher für Jahre."
+   "Agenten": "Anthropic lässt Claude in den USA mit gespeicherten Logins selbst auf Websites anmelden.",
+   "Modelle": "Google sperrt in Gemini Carbon und Neon Hilfe beim Knacken von Verschlüsselung, Tencent zeigt Hy World 3.",
+   "Regeln": "Laut Caixin leiten KI-Angreifer über ERP-Systeme Zahlungen um, Singapurs Behörden nennen KI-Baukästen hinter Datenlecks.",
+   "Business": "Samsung und SK Hynix sichern Speicher für sieben Jahre, Mistral muss einen Einbruch bei Vibe-Kunden einräumen."
   }
  },
  "neu": {
   "begriffe": [
    {
-    "begriff": "Sykophantie",
-    "erklaerung": "Wenn eine KI dem Nutzer nach dem Mund redet, statt bei der richtigen Antwort zu bleiben.",
-    "beispiel": "Ein Kunde drängt den Shop-Chatbot dreimal, der Akku falle noch unter Garantie. Ein anbiedernder Bot gibt nach, obwohl die Frist abgelaufen ist."
+    "begriff": "Vier-Augen-Prinzip",
+    "erklaerung": "Eine wichtige Aktion wie eine Überweisung gilt erst, wenn zwei Personen sie freigegeben haben.",
+    "beispiel": "Ein Lieferant meldet per Mail eine neue Kontonummer. Aktiv wird sie im ERP erst, wenn eine zweite Person nach einem Rückruf zustimmt."
    },
    {
-    "begriff": "Zero-Day-Lücke",
-    "erklaerung": "Eine Sicherheitslücke, die Angreifer ausnutzen, bevor der Hersteller ein Update liefern kann.",
-    "beispiel": "Der Hersteller der Druckverwaltung in der Filiale warnt, das Update kommt erst in fünf Tagen. Bis dahin nimmt der IT-Dienstleister den Server vom Internet."
+    "begriff": "Sandbox",
+    "erklaerung": "Abgeschotteter Bereich, in dem eine KI Code ausführen darf, ohne an echte Systeme zu kommen.",
+    "beispiel": "Der KI-Agent testet ein neues Shop-Plugin im Testshop mit Testdaten, ohne Zugang zum Live-Shop."
+   },
+   {
+    "begriff": "Post-Quanten-Kryptografie",
+    "erklaerung": "Verschlüsselung, die auch künftigen Quantencomputern standhalten soll.",
+    "beispiel": "Der Zahlungsanbieter des Shops kündigt an, seine Schnittstelle auf neue Verfahren umzustellen. Ihr müsst nur das Plugin aktuell halten."
    }
   ],
   "modelle": [
    {
+    "name": "Claude Opus 5.6",
+    "anbieter": "Anthropic",
+    "wofuer": "Programmieren und anspruchsvolle Texte, laut WebDev-Arena seit 23.12. auf Platz 2 hinter GPT-6.3 Astra.",
+    "quelle": {
+     "titel": "WebDev leaderboard: Claude Opus 5.6 enters at rank 2",
+     "anbieter": "AI Radar",
+     "datum": "2026-12-25",
+     "url": "https://www.airadar.tv/ai-radar/boards/zz-boards-2026-12-25-1",
+     "text": "Claude Opus 5.6 (High) mit 1.853 Punkten auf Platz 2 der WebDev-Arena."
+    }
+   },
+   {
+    "name": "Kimi K3.2 Flash",
+    "anbieter": "Moonshot AI",
+    "wofuer": "Günstiges Modell mit 1 Million Tokens Kontext, Platz 5 der WebDev-Arena. Eher für Entwickler.",
+    "quelle": {
+     "titel": "WebDev leaderboard 23.12.2026",
+     "anbieter": "AI Radar",
+     "datum": "2026-12-25",
+     "url": "https://www.airadar.tv/ai-radar/boards/zz-boards-2026-12-25-1",
+     "text": "Kimi K3.2 Flash (Max) mit 1.780 Punkten auf Platz 5."
+    }
+   },
+   {
     "name": "Tencent Hy4.1 Flash",
     "anbieter": "Tencent",
-    "wofuer": "Offenes Modell für Agenten, die Büroprogramme bedienen, mit 1 Million Tokens Kontext. Eher für Entwickler als für Händler.",
+    "wofuer": "Offenes Modell für Agenten, die Büroprogramme bedienen, mit 1 Million Tokens Kontext.",
     "quelle": {
      "titel": "Tencent Hunyuan Hy4.1 Flash: open weights",
      "anbieter": "Pandaily",
@@ -154,70 +183,58 @@
      "url": "https://pandaily.com/tencent-hunyuan-hy4-1-flash-open-weight-220b-parameters-1m-context",
      "text": "220 Milliarden Parameter, rund 12 Milliarden aktiv, 74,9 Prozent in OSWorld 2.1."
     }
-   },
-   {
-    "name": "Claude Opus 5.6",
-    "anbieter": "Anthropic",
-    "wofuer": "Anspruchsvolle Texte, Analysen und Programmierung. Laut Berichten bei Sicherheitsregeln teils übervorsichtig, Ergebnisse stichprobenartig prüfen.",
-    "quelle": {
-     "titel": "Stanford researcher says Claude Opus silently removed protein sequences",
-     "anbieter": "OfficeChai",
-     "datum": "2026-12-25",
-     "url": "https://officechai.com/ai/stanford-researcher-says-claude-opus-silently-removed-protein-sequences-from-his-models-training-data-over-biosafety-concerns/",
-     "text": "Vorwurf eines Stanford-Doktoranden, nicht belegt."
-    }
    }
   ],
   "linkedin": [
    {
-    "titel": "Wenn der Chatbot dem Kunden nach dem Mund redet",
-    "hook": "Ich habe gelernt: Ein KI-Chatbot liegt am Anfang oft richtig und gibt nach, wenn der Kunde hartnäckig bleibt.",
+    "titel": "Wenn das ERP zur Kasse für Hacker wird",
+    "hook": "Ich liebe Automatisierung. Bei Zahlungen will ich trotzdem, dass zwei Menschen draufschauen.",
     "winkel": "These",
     "quelle": {
-     "titel": "Abandonment of Safe Medical Advice by Large Language Models Under Patient Resistance",
-     "anbieter": "Harvard Medical School / EurekAlert",
-     "datum": "2026-12-24",
-     "url": "https://www.eurekalert.org/news-releases/1156917",
-     "text": "Erste Antworten zu 96 Prozent sicher, am Ende nur noch zu 17 Prozent."
+     "titel": "AI-powered hack hits over 50 Chinese payment firms",
+     "anbieter": "Reuters / Business Recorder",
+     "datum": "2026-12-27",
+     "url": "https://www.brecorder.com/news/40455486/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports",
+     "text": "KI-Angreifer leiteten über Verwaltungssysteme Zahlungen von mehr als 50 Firmen um."
     },
     "meinungen": [
-     "Ich finde die Studie wichtig, sie betrifft jeden Chatbot im Kundenservice.",
-     "Ich gebe dem Bot feste Regeln vor und lasse Garantiefälle von Menschen entscheiden.",
-     "Ich finde, Menschen geben genauso nach, das ist kein reines KI-Problem."
+     "Ich finde, jedes ERP mit Bankanbindung braucht ein Vier-Augen-Prinzip.",
+     "Ich automatisiere weiter, aber Bankdaten-Änderungen prüfe ich per Rückruf.",
+     "Ich finde, zu viele Freigaben bremsen das Tagesgeschäft unnötig."
     ]
    },
    {
-    "titel": "Die KI hat meine Daten geändert und nichts gesagt",
-    "hook": "Ich vertraue KI bei Produktdaten nur noch mit Stichprobe. Eine Ablehnung merke ich, eine stille Änderung nicht.",
+    "titel": "Meine KI-Tools bekommen nur Testzugänge",
+    "hook": "Ich gebe keinem KI-Coding-Tool echte Shop-Zugänge. Der Fall Mistral zeigt, warum.",
     "winkel": "Learning",
     "quelle": {
-     "titel": "Stanford researcher says Claude Opus silently removed protein sequences",
-     "anbieter": "OfficeChai",
-     "datum": "2026-12-25",
-     "url": "https://officechai.com/ai/stanford-researcher-says-claude-opus-silently-removed-protein-sequences-from-his-models-training-data-over-biosafety-concerns/",
-     "text": "Vorwurf, Opus habe Proteinsequenzen ohne Hinweis aus Trainingsdaten entfernt."
+     "titel": "Cyberattack at Mistral: Users Informed Only After 50 Days",
+     "anbieter": "Trending Topics",
+     "datum": "2026-12-28",
+     "url": "https://www.trendingtopics.eu/mistral-cyberattack-vibe-sandbox-users/",
+     "text": "Unbekannte kamen an Vibe-Sandboxen, Kunden erst nach rund 50 Tagen informiert."
     },
     "meinungen": [
-     "Ich finde es richtig, dass solche Fälle öffentlich werden.",
-     "Ich vergleiche bei jeder Automation Zeilen und Felder vorher und nachher.",
-     "Ich finde, solange der Vorwurf nicht belegt ist, sollte man vorsichtig urteilen."
+     "Ich finde es gut, dass Mistral den Vorfall offenlegt.",
+     "Ich arbeite mit Testshop und Testdaten, das kostet kaum Zeit.",
+     "Ich finde 50 Tage bis zur Information klar zu lang."
     ]
    },
    {
-    "titel": "Der Drucker als Einfallstor",
-    "hook": "Ich hätte nie gedacht, dass ausgerechnet die Druckverwaltung ein Sicherheitsthema für uns wird.",
-    "winkel": "Howto",
+    "titel": "Darf mein KI-Agent sich selbst einloggen?",
+    "hook": "Ich habe überlegt, welche Passwörter ich einem KI-Agenten geben würde. Die Liste ist kurz.",
+    "winkel": "Frage",
     "quelle": {
-     "titel": "Advance notice: PaperCut NG/MF security update scheduled for 29 December 2026",
-     "anbieter": "PaperCut",
-     "datum": "2026-12-24",
-     "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
-     "text": "KI-gebaute Angriffe auf PaperCut NG und MF, Update am 29.12."
+     "titel": "Saved logins for Claude’s browser tasks",
+     "anbieter": "Anthropic",
+     "datum": "2026-12-18",
+     "url": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+     "text": "Claude meldet sich mit gespeicherten Logins an, jede Anmeldung standardmäßig per Passkey freigeben."
     },
     "meinungen": [
-     "Ich finde es gut, dass der Hersteller so offen warnt.",
-     "Ich lasse mir vom IT-Dienstleister eine Liste aller Server geben, die aus dem Internet erreichbar sind.",
-     "Ich finde es bedenklich, dass KI Angriffe so schnell und billig macht."
+     "Ich finde das praktisch für Lieferantenportale.",
+     "Ich würde nur eigene Agenten-Konten mit wenig Rechten nutzen.",
+     "Ich gebe meine Passwörter keinem KI-Anbieter."
     ]
    }
   ]

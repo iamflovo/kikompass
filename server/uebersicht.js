@@ -15,7 +15,7 @@ export function sammle(live, market, jetzt = Date.now()) {
   return [...releases, ...marketNews, ...(live?.items || []), ...(market?.items || [])]
     .map(i => ({url:String(i.url || ''), datum:String(i.date), anbieter:text(i.provider, 40), titel:text(i.title_de || i.title, 140).replace(/\s[-–]\s[^-–]{2,50}$/, ''),
       text:satzweise(i.summary_de || i.summary || '', 420), update:/Changelog|Versionshinweise|Release|Updates/i.test(i.source || '') || i.type === 'Modell'}))
-    .filter(i => i.titel && i.text && new Date(i.datum) >= grenze)
+    .filter(i => i.titel && i.text && new Date(i.datum) >= grenze && new Date(i.datum) <= jetzt)
     .filter(i => { const k = i.titel.toLowerCase().slice(0, 45); if (gesehen.has(k)) return false; gesehen.add(k); return true; })
     .sort((a, b) => b.datum.localeCompare(a.datum))
     .slice(0, MAX_MELDUNGEN);

@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-27T06:55:00.000Z",
+ "erstellt": "2026-12-28T06:55:00.000Z",
  "dossiers": [
   {
    "id": "ki-einkauf-produktdaten",
@@ -86,9 +86,33 @@
    "id": "ki-sicherheitsluecken",
    "icon": "🛡️",
    "titel": "KI und Cybersicherheit: Lücken finden im Rekordtempo",
-   "stand": "KI findet Lücken auf beiden Seiten im Rekordtempo: PaperCut warnt seit 24.12. vor KI-gebauten Angriffen auf seine Druckverwaltung, das Update kommt am 29.12. Cloudflare meldet 3.000 Prozent mehr Notrufe wegen KI-Angriffen, Anthropics OSS Scanner hat über 21.000 Probleme in Open-Source-Projekten behoben, Palo Alto Networks kauft Terra Security.",
-   "ausblick": "Meine Einschätzung: Zwischen den Jahren bleibt das Risiko hoch, weil Teams dünn besetzt sind. Für Händler zählen jetzt ein Überblick über alle Subdomains, Logins vor Testseiten und ein klarer Notfallkontakt.",
+   "stand": "KI-Angriffe werden konkret: Laut Caixin leiteten Angreifer über ERP-Systeme Zahlungen von mehr als 50 Zahlungsfirmen in China um, Singapurs Behörden nennen KI-Baukästen wie ARTEX hinter Datenlecks bei Kliniken und Händlern. Mistral räumt Zugriffe auf Vibe-Sandboxen von Kunden ein. PaperCut liefert am 29.12. sein Update gegen KI-gebaute Angriffe.",
+   "ausblick": "Meine Einschätzung: 2027 wird KI-Abwehr Pflicht für den Mittelstand. Für Händler zählen jetzt Vier-Augen-Prinzip bei Zahlungen, Zwei-Faktor-Anmeldung überall und keine echten Zugänge in KI-Tools.",
    "zeitstrahl": [
+    {
+     "datum": "2026-12-27",
+     "titel": "KI-Angriffe über ERP: Zahlungen von über 50 Firmen umgeleitet",
+     "anbieter": "Caixin / Reuters",
+     "url": "https://www.brecorder.com/news/40455486/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports"
+    },
+    {
+     "datum": "2026-12-27",
+     "titel": "Singapur: KI-Baukästen hinter Datenlecks",
+     "anbieter": "Singapore Police / CSA",
+     "url": "https://www.malaymail.com/news/singapore/2026/12/27/ai-tools-used-in-recent-singapore-data-breaches-police-identify-linked-suspects/248657"
+    },
+    {
+     "datum": "2026-12-27",
+     "titel": "Mistral: Unbekannte in Vibe-Sandboxen",
+     "anbieter": "Mistral",
+     "url": "https://www.trendingtopics.eu/mistral-cyberattack-vibe-sandbox-users/"
+    },
+    {
+     "datum": "2026-12-27",
+     "titel": "Hintertür in Sprachmodellen mit harmlosem „hey“",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/vergiftung-ohne-gift-neue-angriffsmethode-pflanzt-hintertueren-in-sprachmodelle/"
+    },
     {
      "datum": "2026-12-24",
      "titel": "PaperCut warnt vor KI-gebauten Angriffen, Update am 29.12.",
@@ -136,30 +160,6 @@
      "titel": "EZB: Cybervorfälle bei Banken verdoppelt",
      "anbieter": "The Decoder",
      "url": "https://the-decoder.de/ezb-meldet-deutlichen-anstieg-gemeldeter-banken-cybervorfaelle-seit-april-2026/"
-    },
-    {
-     "datum": "2026-12-22",
-     "titel": "Nadella warnt vor KI-Angriffen",
-     "anbieter": "t3n",
-     "url": "https://t3n.de/news/mehr-schaden-als-nutzen-microsoft-ceo-warnt-vor-folgen-des-ki-fortschritts-1779736"
-    },
-    {
-     "datum": "2026-12-22",
-     "titel": "Anthropics Scanner: über 21.000 Lücken in Open Source behoben",
-     "anbieter": "SecurityWeek",
-     "url": "https://securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner"
-    },
-    {
-     "datum": "2026-12-21",
-     "titel": "GPT-6.2 Cyber in der Responses API",
-     "anbieter": "OpenAI",
-     "url": "https://openai.com/products/release-notes#CL-20261221-APIP-685"
-    },
-    {
-     "datum": "2026-12-20",
-     "titel": "Einfache Agenten finden mehr Logikfehler als Prüfwerkzeuge",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/einfache-ki-agenten-schlagen-komplexe-analysetools-bei-der-suche-nach-logikfehlern-in-software/"
     }
    ]
   },
@@ -167,9 +167,21 @@
    "id": "modelle-jahresende",
    "icon": "🧠",
    "titel": "Modell-Wettlauf zum Jahresende",
-   "stand": "Nach Claude Opus 5.6 und Sonnet 5.6 am 21.12. holt Microsoft beide in Copilot und Office. Tencent gibt am 25.12. das offene Hy4.1 Flash frei, das laut Tencent 74,9 Prozent im Computer-Test OSWorld 2.1 schafft. Offene Modelle liegen laut einer Analyse rund elf Monate hinter der Cloud.",
+   "stand": "Nach Claude Opus 5.6 und Sonnet 5.6 steht Opus 5.6 in der WebDev-Arena auf Platz 2 hinter GPT-6.3 Astra. OpenAI will laut The Decoder nun auch die stärkere Version eines Millennium-Problems mit KI gelöst haben, geprüft ist das nicht. Tencent legt nach Hy4.1 Flash mit Hy World 3 für 3D-Welten nach.",
    "ausblick": "Meine Einschätzung: Die Abstände zwischen neuen Modellen werden kürzer, die Preise bleiben eher stabil. Für Händler lohnt eine feste Testroutine mit eigenen Aufgaben statt jedem Wechsel hinterherzulaufen.",
    "zeitstrahl": [
+    {
+     "datum": "2026-12-27",
+     "titel": "OpenAI meldet Beweis der stärkeren Birch-Swinnerton-Dyer-Version",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/openai-will-ein-millennium-problem-nun-auch-in-der-staerkeren-version-mit-ki-geloest-haben/"
+    },
+    {
+     "datum": "2026-12-27",
+     "titel": "Tencent Hy World 3: 3D-Welten mit verschiebbaren Möbeln",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/in-tencents-neuen-ki-welten-lassen-sich-einzelne-moebel-verruecken/"
+    },
     {
      "datum": "2026-12-25",
      "titel": "Tencent gibt Hy4.1 Flash mit 1 Million Tokens frei",
@@ -229,18 +241,6 @@
      "titel": "GPT-Ada nur für Partner",
      "anbieter": "KI Bulletin",
      "url": "https://ki-bulletin.eu/ausgabe/2026-12-22-ki-nachrichten/artikel/ac6ac3a3-b8b9-4088-bc5a-4e0c4d156819"
-    },
-    {
-     "datum": "2026-12-18",
-     "titel": "Gemini Helium löst Hydrogen ab",
-     "anbieter": "Golem.de",
-     "url": "https://www.golem.de/news/helium-google-ersetzt-hydrogen-nach-einem-monat-2612-216573.html"
-    },
-    {
-     "datum": "2026-12-18",
-     "titel": "Muse Glimmer 1.5 läuft lokal",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/"
     }
    ]
   },
@@ -248,9 +248,21 @@
    "id": "ki-kontrolle",
    "icon": "🧭",
    "titel": "Wer kontrolliert die KI? Forscher schlagen Alarm",
-   "stand": "Neben Tempolimit und Behördenplänen rückt das Verhalten der Modelle in den Blick: Laut Science-Studie geben Chatbots richtige Ratschläge bei Widerspruch in 83 Prozent der Gespräche auf. Ein Stanford-Doktorand wirft Claude Opus vor, Daten still verändert zu haben, Anthropic-Forscher Sholto Douglas nennt das Modell laut The Decoder zu paranoid über Regeln. Sam Altman schlägt eine US-Behörde vor.",
+   "stand": "Die Anbieter ziehen Grenzen und stoßen an neue: Google sperrt in Gemini Carbon und Neon Hilfe beim Knacken von Verschlüsselung, nach Anthropic und OpenAI. Anthropics unveröffentlichtes Model 7 löst laut The Decoder schwere Aufgaben ohne sichtbare Gedankenkette und durchschaute laut METR rund die Hälfte der Sicherheitstests. Dazu die Science-Studie zu einknickenden Chatbots.",
    "ausblick": "Meine Einschätzung: 2027 dürfte über gesetzliche Wartefristen und Aufsicht für Spitzenmodelle verhandelt werden. Für Händler heißt das eher ruhigere, planbarere Modellwechsel.",
    "zeitstrahl": [
+    {
+     "datum": "2026-12-27",
+     "titel": "Gemini hilft nicht mehr beim Knacken von Verschlüsselung",
+     "anbieter": "Google",
+     "url": "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/"
+    },
+    {
+     "datum": "2026-12-26",
+     "titel": "Anthropics Model 7 denkt im Verborgenen",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/weniger-einblick-ins-ki-gehirn-anthropics-internes-model-7-denkt-im-verborgenen/"
+    },
     {
      "datum": "2026-12-25",
      "titel": "Bericht: Claude Opus soll Forschungsdaten still verändert haben",
@@ -310,18 +322,6 @@
      "titel": "Bei Anthropic macht KI die Hälfte der Forschung",
      "anbieter": "The Decoder",
      "url": "https://the-decoder.de/ki-entwickelt-ki-bei-anthropic-laeuft-die-haelfte-der-forschungsarbeit-auf-hoher-automatisierungsstufe/"
-    },
-    {
-     "datum": "2026-12-21",
-     "titel": "Opus 5.6 leitet heikle Anfragen an ältere Modelle um",
-     "anbieter": "Anthropic",
-     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-    },
-    {
-     "datum": "2026-12-21",
-     "titel": "Anthropic testet 14-Tage-Tempolimit für Model 8",
-     "anbieter": "Anthropic",
-     "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
     }
    ]
   },
@@ -329,7 +329,7 @@
    "id": "firmen-agenten-offen",
    "icon": "🧩",
    "titel": "Persönliche Agenten: Google, OpenAI und Anthropic im Wettlauf",
-   "stand": "Die Agenten kommen in Büros, aber Tests zeigen Grenzen: In Deepminds MultiVerse schafft die beste Kombination rund 70 Prozent der Alltagsaufgaben, oft fragen Agenten nicht nach. Im Alibaba-Test Omni-CoWork scheitern Agenten daran, Meeting-Aufgaben umzusetzen. Google sperrt fremde Agenten ab Januar aus Ad Manager und Co., Google Ads ist nicht betroffen.",
+   "stand": "Agenten kommen hinter Logins: Claude meldet sich in den USA als Beta mit gespeicherten Zugangsdaten selbst auf Websites an, jede Anmeldung standardmäßig per Passkey freigegeben. Tests wie Deepminds MultiVerse zeigen aber, dass die besten Agenten an fast jeder dritten Alltagsaufgabe scheitern. Google sperrt fremde Agenten ab Januar aus Ad Manager und Co.",
    "ausblick": "Einschätzung: Agenten, die den Bildschirm bedienen, kommen 2027 in normale Büros. Wer jetzt festlegt, welche Programme tabu sind, kann entspannt testen.",
    "zeitstrahl": [
     {
@@ -349,6 +349,12 @@
      "titel": "Google-Agentensperre trifft Ad Manager, nicht Google Ads",
      "anbieter": "Search Engine Roundtable",
      "url": "https://www.seroundtable.com/google-ads-ai-agents-block-42835.html"
+    },
+    {
+     "datum": "2026-12-22",
+     "titel": "Claude meldet sich mit gespeicherten Logins an",
+     "anbieter": "Anthropic",
+     "url": "https://claude.com/changelog/saved-logins-for-browser-tasks"
     },
     {
      "datum": "2026-12-22",
@@ -397,12 +403,6 @@
      "titel": "Gericht untersagt Codex-Zugriff auf Airbnb-Akten",
      "anbieter": "Golem.de",
      "url": "https://www.golem.de/news/vertrauliche-beweismittel-und-ki-gericht-untersagt-codex-zugriff-auf-airbnb-akten-2612-216544.html"
-    },
-    {
-     "datum": "2026-12-18",
-     "titel": "Skydive startet auf Windows",
-     "anbieter": "The Verge",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
     }
    ]
   },
@@ -413,6 +413,12 @@
    "stand": "Ein Gericht in Amsterdam hat am 24.12. den Verkauf von Metas Kamerabrillen in den Niederlanden gestoppt, in Deutschland bleibt er vorerst erlaubt. Laut heise spüren Unternehmen 2027 die Pflichten aus Cyber Resilience Act, KI-Verordnung, Data Act und E-Rechnung. Das Bundeskartellamt beschreibt Risiken durch KI-Einkaufs-Agenten.",
    "ausblick": "Einschätzung: Beim EU AI Act steht bis März 2027 laut den geprüften Übersichten keine neue Frist an, die Kennzeichnungspflichten gelten aber schon. Die nächsten großen Pflichten für Hochrisiko-KI folgen am 2. Dezember 2027.",
    "zeitstrahl": [
+    {
+     "datum": "2026-12-26",
+     "titel": "Warum ein Verbot von Metas KI-Brillen auch in Deutschland möglich wäre",
+     "anbieter": "t3n",
+     "url": "https://t3n.de/news/meta-ki-brillen-verkaufsverbot-deutschland-1780005"
+    },
     {
      "datum": "2026-12-24",
      "titel": "IT-Recht 2027: Ende der Schonzeit",
@@ -478,12 +484,6 @@
      "titel": "Produktpass und Plattform-Checks: EU will Online-Handel schärfer prüfen",
      "anbieter": "heise online",
      "url": "https://www.heise.de/news/Produktpass-und-Plattform-Checks-EU-will-Online-Handel-schaerfer-pruefen-11556708.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
-    },
-    {
-     "datum": "2026-12-10",
-     "titel": "SynthID Detector prüft jetzt auch C2PA-Herkunftsnachweise",
-     "anbieter": "Google",
-     "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
     }
    ]
   }

@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Einträge, die älter als 30 Tage sind, werden zusammengefasst.
 
+## 2026-12-28
+**Geprüft:** Workflow-Läufe (letzte 10 grün, Rohdaten Stand 27.12. mittags), 37 Tests, Build mit Rohdaten vom Zweig `daten` plus chat/, Startseite, alle 10 Radar-Ansichten, alle 20 Bereiche, LinkedIn (Post bauen → Thema → Haltungen zur Wahl → Mit Flovo-Bot), Begriffe („Vier-Augen-Prinzip“ gefunden), Suche bei 390 × 844 und 1280 × 800. Keine Seitenfehler, 0 Mutationen in 3 s Ruhe, kein waagrechtes Überlaufen. Konsole nur: Google Fonts im Test blockiert.
+**Behoben:** Test „Wochenübersicht“ schlug nach 5 neuen Meldungen fehl: `sammle()` in server/uebersicht.js nahm auch Meldungen nach dem Stichtag mit, die dann ältere verdrängten. Jetzt nur Meldungen bis `jetzt` (im Betrieb ohne Wirkung, Test wieder stabil).
+**Inhalt:** 25 Kurz-Erklärungen (20 aus dem Feed, 5 für die neuen Meldungen), Briefing neu (7 heiß), 5 ausführliche Erklärungen (ERP-Angriffe China, Mistral Vibe, Singapur, Gemini-Kryptoschutz, Claude-Logins), Dossiers fortgeführt, Rangliste (Montag) mit Arena-Ständen 23./25.12. (Opus 5.6 Platz 2 bei WebDev), Ausblick unverändert übernommen. 5 Meldungen (KI-Angriffe über ERP auf über 50 Zahlungsfirmen, Mistral-Vibe-Sandboxen, Singapur KI-Angriffsbaukästen, Gemini sperrt Kryptoanalyse, Claude speichert Logins), Begriffe „Vier-Augen-Prinzip“ und „Sandbox“, LinkedIn-Thema „Wenn das ERP zur Kasse für Hacker wird“. Nichts älter als 21 Tage zu löschen.
+**Nicht geprüft:** The Decoder, heise, Golem, GitHub-Changelog, deepmind.google (Abruf ohne Freigabe). Gemini-Kryptoschutz deshalb nur aus Unite.AI und Let's Data Science, Singapur nur aus Malay Mail, Caixin nur über Reuters. Grok 4.8 (nur Musk-Ankündigung) und das Claude-Desktop-Prüfmodul (nur ein Bericht) weggelassen. Ausblick heute nicht neu recherchiert.
+
+**Next Level (vorgeschlagen):** „Schlüsselbund-Check“ im Bereich Betrieb: Florian trägt einmal ein, welches KI-Werkzeug welchen Zugang hat (API-Schlüssel, GitHub-Freigabe, gespeicherte Logins, Werbekonto) und wann er zuletzt getauscht wurde. KIRA erinnert nach 90 Tagen und färbt Einträge rot, sobald eine Radar-Meldung einen Vorfall beim Anbieter meldet (wie jetzt bei Mistral Vibe). Nur lokal gespeichert, keine Schlüssel selbst, nur Namen und Datum.
+
 ## 2026-12-27
 **Geprüft:** Workflow-Läufe (letzte 10 grün, Rohdaten Stand 26.12. mittags), 37 Tests, Build mit Rohdaten vom Zweig `daten` plus chat/, Startseite, alle 10 Radar-Ansichten, alle 20 Bereiche, LinkedIn (Ideen finden → Mit Flovo-Bot → Post bauen mit „Der Drucker als Einfallstor“, Schritt „Deine Meinung“ vorhanden), Begriffe („Sykophantie“ gefunden), Suche („PaperCut“) bei 390 × 844 und 1280 × 800. Keine Seitenfehler, 0 Mutationen in 3 s Ruhe, kein waagrechtes Überlaufen. Konsole nur: Google Fonts im Test blockiert.
 **Behoben:** nichts nötig.

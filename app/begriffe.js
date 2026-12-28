@@ -605,7 +605,17 @@ const begriffe = [
    erklaerung:'Eine Sicherheitslücke, die Angreifer schon ausnutzen, bevor der Hersteller ein Update liefern kann. Der Hersteller hatte also „null Tage“ Zeit. KI-Agenten bauen solche Angriffe inzwischen sehr schnell, etwa gegen die Druckverwaltung PaperCut im Dezember 2026.',
    beispiel:'Der Hersteller der Druckverwaltung in der Filiale warnt: Update erst in fünf Tagen, bis dahin den Server vom Internet trennen. Der IT-Dienstleister nimmt ihn sofort vom Netz und spielt das Update am ersten möglichen Tag ein.',
    prompt:'Ich arbeite bei einem Fahrrad- und E-Bike-Händler mit Onlineshop und Filialen. Erstelle mir einen kurzen Notfallplan (höchstens 10 Schritte) für den Fall, dass ein Hersteller vor einer Zero-Day-Lücke in einem unserer Systeme warnt (Shop, Plugin, Warenwirtschaft, Druckserver, Kassensystem): wen ich informiere, was sofort zu tun ist, wie ich mit dem Dienstleister spreche und was ich danach prüfe.',
-   verwandt:['Penetrationstest','Staging-Umgebung','Bot-Schutz']}
+   verwandt:['Penetrationstest','Staging-Umgebung','Bot-Schutz']},
+  {name:'Vier-Augen-Prinzip', alias:'Doppelte Freigabe', bereich:'E-Commerce & Shop',
+   erklaerung:'Eine wichtige Aktion, etwa eine Überweisung oder geänderte Bankdaten, gilt erst, wenn zwei verschiedene Personen sie freigegeben haben. Seit KI-Angreifer im Dezember 2026 über ERP-Systeme Zahlungen von über 50 Firmen in China umgeleitet haben, verlangen Banken dort wieder mehr Freigaben.',
+   beispiel:'Ein Lieferant meldet per Mail eine neue Kontonummer. Die Buchhaltung trägt sie im ERP ein, aktiv wird sie aber erst, wenn eine zweite Person nach einem Rückruf beim Lieferanten zustimmt.',
+   prompt:'Ich arbeite bei einem Fahrrad- und E-Bike-Händler mit Onlineshop, Filialen und ERP mit Bankanbindung. Erstelle mir eine Checkliste mit höchstens 10 Punkten, wo wir ein Vier-Augen-Prinzip brauchen (Zahlungsläufe, Bankdaten von Lieferanten, Rabatte, Gutscheine, Rückerstattungen, Admin-Rechte) und wie ich das mit dem ERP-Partner bespreche.',
+   verwandt:['ERP','Zero-Day-Lücke','Penetrationstest']},
+  {name:'Sandbox', alias:'Abgeschottete Testumgebung', bereich:'KI & Automatisierung',
+   erklaerung:'Ein abgeschotteter Bereich, in dem eine KI oder ein Programm Code ausführen darf, ohne an echte Systeme zu kommen. Was in der Sandbox liegt, kann bei einem Einbruch trotzdem abfließen, wie Ende 2026 bei Mistrals Coding-Werkzeug Vibe.',
+   beispiel:'Ein KI-Agent soll ein neues Plugin für den Shop testen. Er bekommt eine Sandbox mit Testshop und Testdaten, aber keine echten Kundendaten und keine Zugangsdaten zum Live-Shop.',
+   prompt:'Ich will KI-Coding-Werkzeuge für unseren Onlineshop (Fahrrad- und E-Bike-Händler) nutzen. Erkläre mir einfach, wie ich eine sichere Sandbox aufsetze: welche Testdaten, welche Zugänge, was nie hineingehört (Passwörter, API-Schlüssel, Kundendaten) und wie ich prüfe, was der Agent gemacht hat.',
+   verwandt:['Staging-Umgebung','KI-Agent','Penetrationstest']}
 ];
 
 // Mehr Möglichkeiten und zusätzliche Prompts für Begriffe, die im Betrieb besonders oft vorkommen.

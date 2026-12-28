@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-27T06:55:00.000Z",
+ "erstellt": "2026-12-28T06:55:00.000Z",
  "news": {
   "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09": {
    "titel": "Claude Managed Agents: Berechtigungsregeln für eigene Tools",
@@ -2549,6 +2549,159 @@
     }
    ],
    "erstellt": "2026-12-27T06:55:00.000Z"
+  },
+  "https://www.brecorder.com/news/40455486/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports": {
+   "titel": "KI-Angriffe über ERP-Systeme auf über 50 Zahlungsfirmen",
+   "kurz": "Angreifer mit KI-Werkzeugen sind laut Caixin in Verrechnungskonten von mehr als 50 Zahlungsdienstleistern in China eingedrungen und haben Überweisungen ausgelöst.",
+   "worum": "Laut Caixin, zitiert von Reuters am 27.12., nutzten die Angreifer Schwachstellen in internen Verwaltungssystemen, änderten Code und schickten Überweisungsaufträge an Banken. Die letzte Welle lief in der Nacht zum 25.12. Eine Firma verlor mehrere Millionen Yuan. Die meisten Bankanbindungen laufen über Business-Software von Kingdee und Yonyou.",
+   "hintergrund": "Laut Caixin ist es der erste solche Fall in Festland-China seit einer weltweiten Welle KI-gestützter Angriffe auf Finanzsysteme seit Ende September. Laut Bloomberg rieten Kingdee und Yonyou ihren Kunden, direkte Bankzahlungen vorübergehend auszusetzen. Die Finanzaufsicht warnte die Institute, Banken verlangen zusätzliche Freigaben für Online-Überweisungen.",
+   "wichtig": "Das Muster ist übertragbar: Wo ein ERP direkt Zahlungen an die Bank schickt, reicht eine Lücke im System, um Geld umzuleiten. KI macht solche Angriffe schneller und billiger.",
+   "fuerDich": [
+    "Mit dem ERP-Partner klären, wer Zahlungsläufe anlegen und freigeben darf, und ein Vier-Augen-Prinzip festlegen.",
+    "Änderungen an Bankdaten von Lieferanten nur nach Rückruf und zweiter Freigabe übernehmen.",
+    "Updates für Warenwirtschaft und Bank-Schnittstelle zeitnah einspielen lassen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Vier-Augen-Prinzip",
+     "erklaerung": "Eine wichtige Aktion gilt erst, wenn zwei verschiedene Personen sie freigegeben haben."
+    },
+    {
+     "begriff": "ERP",
+     "erklaerung": "Warenwirtschaft und Buchhaltung in einem System, oft mit direkter Bankanbindung."
+    }
+   ],
+   "offen": "Wer hinter den Angriffen steckt und welche KI-Werkzeuge genau genutzt wurden, ist nicht bekannt. Kingdee und Yonyou waren für Reuters nicht erreichbar. Den Caixin-Bericht selbst habe ich nicht gelesen.",
+   "quellen": [
+    {
+     "titel": "Business Recorder (Reuters)",
+     "url": "https://www.brecorder.com/news/40455486/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports"
+    },
+    {
+     "titel": "Business Standard (Bloomberg)",
+     "url": "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html"
+    }
+   ],
+   "erstellt": "2026-12-28T06:55:00.000Z"
+  },
+  "https://www.trendingtopics.eu/mistral-cyberattack-vibe-sandbox-users/": {
+   "titel": "Mistral: Unbekannte in Vibe-Sandboxen",
+   "kurz": "Unbekannte kamen Anfang November an Sandboxen von Mistrals Coding-Werkzeug Vibe, betroffene Kunden wurden erst am 24.12. informiert.",
+   "worum": "Mistral bestätigte AFP am 27.12. einen Sicherheitsvorfall: Eine begrenzte Zahl von Vibe-Sandboxen, erstellt am 3. und 4. November, war betroffen. Möglicherweise einsehbar waren Code aus verbundenen GitHub-Projekten, hochgeladene Dateien, Sitzungsverläufe sowie Passwörter und API-Schlüssel. Der Zugriff sei in wenigen Stunden gestoppt, gestohlene Zugangsdaten seien gesperrt worden.",
+   "hintergrund": "Mistral kann laut Trending Topics nicht sagen, was kopiert wurde, wie viele Nutzer betroffen sind oder wie die Angreifer hineinkamen. Schon im Mai 2026 hatte es einen Angriff über manipulierte Pakete gegeben, ein Zusammenhang ist nicht bekannt.",
+   "wichtig": "KI-Coding-Werkzeuge bekommen oft Zugriff auf Code und Schlüssel. Wird der Anbieter angegriffen, liegen diese Daten offen, auch in Europa.",
+   "fuerDich": [
+    "Schlüssel und Passwörter tauschen, die je in einer KI-Coding-Sitzung standen.",
+    "Für Agenten nur Testzugänge und Testdaten nutzen.",
+    "GitHub-Freigaben von KI-Apps regelmäßig prüfen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Sandbox",
+     "erklaerung": "Abgeschotteter Bereich, in dem eine KI Code ausführen darf, ohne an echte Systeme zu kommen."
+    },
+    {
+     "begriff": "API-Schlüssel",
+     "erklaerung": "Geheimer Zugangscode, mit dem Programme einen Dienst nutzen dürfen."
+    }
+   ],
+   "offen": "Eine offizielle Mitteilung auf mistral.ai habe ich nicht gefunden. Umfang und Täter sind unbekannt.",
+   "quellen": [
+    {
+     "titel": "Trending Topics",
+     "url": "https://www.trendingtopics.eu/mistral-cyberattack-vibe-sandbox-users/"
+    },
+    {
+     "titel": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/mistral-ai-vibe-sandboxes-intruder-access/"
+    }
+   ],
+   "erstellt": "2026-12-28T06:55:00.000Z"
+  },
+  "https://www.malaymail.com/news/singapore/2026/12/27/ai-tools-used-in-recent-singapore-data-breaches-police-identify-linked-suspects/248657": {
+   "titel": "Singapur: KI-Angriffsbaukästen hinter Datenlecks",
+   "kurz": "Polizei und Cyberbehörde CSA in Singapur melden, dass Angreifer aus dem Ausland KI-Angriffsbaukästen wie ARTEX, CyberStrikeAI und Cairn eingesetzt haben.",
+   "worum": "Laut gemeinsamer Erklärung vom 27.12. verbinden solche Baukästen KI-Modelle mit Sicherheitswerkzeugen. ARTEX wurde genutzt, um Schwachstellen auszunutzen. Beim Klinikverbund NHG Health waren Daten von rund 1,1 Millionen Menschen betroffen, genannt werden auch MoneyMax, Koufu und Aspial Lifestyle. Einige Verdächtige sind identifiziert, ausländische Behörden sollen helfen.",
+   "hintergrund": "Die Behörden empfehlen Zwei-Faktor-Anmeldung, Systeme ohne Internetbedarf vom Netz zu nehmen, Backups offline zu halten und schnell zu patchen. Bürger sollen Anrufern nicht trauen, nur weil sie persönliche Daten kennen.",
+   "wichtig": "Auch Händler mittlerer Größe sind Ziel. Gestohlene Kundendaten werden laut Behörden noch lange für Betrug genutzt.",
+   "fuerDich": [
+    "Zwei-Faktor-Anmeldung für Shop, ERP und Werbekonten erzwingen.",
+    "Backups offline halten und Wiederherstellung testen.",
+    "Kunden warnen, dass ihr nie per Anruf nach Zahlungsdaten fragt."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Angriffs-Framework",
+     "erklaerung": "Baukasten, der KI-Modelle mit Hacker-Werkzeugen verbindet und Angriffe weitgehend selbst ausführt."
+    }
+   ],
+   "offen": "Die Originalerklärung von Polizei und CSA habe ich nicht gelesen, nur den Bericht von Malay Mail.",
+   "quellen": [
+    {
+     "titel": "Malay Mail",
+     "url": "https://www.malaymail.com/news/singapore/2026/12/27/ai-tools-used-in-recent-singapore-data-breaches-police-identify-linked-suspects/248657"
+    }
+   ],
+   "erstellt": "2026-12-28T06:55:00.000Z"
+  },
+  "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/": {
+   "titel": "Gemini hilft nicht mehr beim Knacken von Verschlüsselung",
+   "kurz": "Google DeepMind rollt für Gemini Carbon und Neon Schutzregeln gegen Hilfe beim Brechen weit verbreiteter Verschlüsselung aus.",
+   "worum": "Gesperrt werden laut Bericht vom 27.12. Anfragen, die verbreitete Verfahren brechen oder ihre mathematischen Grundlagen schwächen sollen. Erlaubt bleiben Umstieg auf Post-Quanten-Verschlüsselung, Software mit Krypto-Bibliotheken absichern, Sicherheitsprüfungen, Lehrbuchwissen und Mathe-Beweise. Die Nutzungsrichtlinie soll angepasst werden, ein Datum fehlt.",
+   "hintergrund": "Anlass ist eine gemeinsame Erklärung von CISA, NSA und dem Büro des nationalen Cyber-Direktors vom 2.12. Google und sieben weitere KI-Labore unterstützten danach den Umstieg auf NIST-Standards für Post-Quanten-Verschlüsselung. Geprüfte Verteidiger bekommen über das Fairwind-Programm kontrollierten Zugang.",
+   "wichtig": "Spitzenmodelle sind in der Mathematik so stark geworden, dass Anbieter Missbrauch gegen Verschlüsselung fürchten. Google rechnet selbst mit Fehlablehnungen.",
+   "fuerDich": [
+    "Für HTTPS, Logins und Zahlungsanbindungen ändert sich nichts.",
+    "Lehnt Gemini eine harmlose Sicherheitsfrage ab: genauer formulieren oder ein anderes Modell nutzen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Post-Quanten-Kryptografie",
+     "erklaerung": "Verschlüsselung, die auch künftigen Quantencomputern standhalten soll."
+    }
+   ],
+   "offen": "Den DeepMind-Beitrag selbst habe ich nicht gelesen, nur Berichte darüber. Welche Verfahren genau als weit verbreitet gelten, ist offen.",
+   "quellen": [
+    {
+     "titel": "Unite.AI",
+     "url": "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/"
+    },
+    {
+     "titel": "Let's Data Science",
+     "url": "https://letsdatascience.com/news/google-deepmind-adds-cryptanalysis-safeguards-to-latest-gemi-a7b18cb0"
+    }
+   ],
+   "erstellt": "2026-12-28T06:55:00.000Z"
+  },
+  "https://claude.com/changelog/saved-logins-for-browser-tasks": {
+   "titel": "Claude speichert Logins für Browser-Aufgaben",
+   "kurz": "Claude kann sich im Cloud-Browser mit gespeicherten Zugangsdaten selbst auf Websites anmelden. Beta für Pro, Max und Ultra in den USA.",
+   "worum": "Laut Anthropic-Changelog vom 18.12. speichert man ein Login einmal mit „Für nächstes Mal speichern“. Der Browser trägt das Passwort ein, Passwortfelder bleiben für Claude verborgen. Standardmäßig ist jedes gespeicherte Passwort per Passkey gesperrt und jede Anmeldung muss freigegeben werden. Seit 22.12. laut 9to5Mac auch auf iPhone und Mac.",
+   "hintergrund": "Mit „Immer erlauben“ meldet sich Claude meist ohne Rückfrage an, dann hält Anthropic aber den Schlüssel und kann das Passwort öffnen. Viele Banken und Single-Sign-on-Anbieter lassen sich nicht speichern. Die Funktion läuft im Cloud-Browser auf Web, Mac und iOS, nicht auf Android und Windows.",
+   "wichtig": "Agenten kommen damit hinter Logins, etwa in Lieferantenportale oder Backends. Das ist praktisch, verschiebt aber Vertrauen zum KI-Anbieter.",
+   "fuerDich": [
+    "Noch nicht in Deutschland, aber jetzt festlegen, welche Konten ein Agent nie bekommt.",
+    "Für Agenten eigene Konten mit wenig Rechten anlegen.",
+    "„Immer erlauben“ für Shop, ERP und Werbekonten nicht nutzen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Passkey",
+     "erklaerung": "Anmeldung ohne Passwort über Fingerabdruck, Gesicht oder Geräte-PIN."
+    }
+   ],
+   "offen": "Wann die Funktion nach Deutschland kommt, ist nicht bekannt.",
+   "quellen": [
+    {
+     "titel": "Claude Changelog",
+     "url": "https://claude.com/changelog/saved-logins-for-browser-tasks"
+    },
+    {
+     "titel": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac/"
+    }
+   ],
+   "erstellt": "2026-12-28T06:55:00.000Z"
   }
  },
  "modelle": {
