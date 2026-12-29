@@ -1,63 +1,90 @@
 {
- "erstellt": "2026-12-28T06:55:00.000Z",
+ "erstellt": "2026-12-29T07:10:00.000Z",
  "tage": 7,
- "anzahl": 80,
- "satz": "Zum Jahresende werden KI-Angriffe konkret: Hacker leiten laut Caixin über ERP-Systeme Zahlungen von über 50 Firmen um, Mistral meldet einen Einbruch in Vibe-Sandboxen, und Singapur nennt KI-Angriffsbaukästen hinter Datenlecks bei Händlern.",
+ "anzahl": 68,
+ "satz": "Die Woche zwischen den Jahren dreht sich um Vertrauen: Anthropic muss einen versteckten Geräte-Check aus Claude Desktop entfernen, Sony erlaubt sich KI-Training mit PlayStation-Daten, und Google sperrt ab Januar KI-Agenten auf seinen Werbeplattformen.",
  "kacheln": [
   {
-   "icon": "🛡️",
-   "thema": "KI-Angriffe",
+   "icon": "🔍",
+   "thema": "Vertrauen in KI-Apps",
    "punkte": [
-    "Laut Caixin haben Angreifer mit KI-Werkzeugen über Verwaltungssysteme Zahlungen von mehr als 50 Zahlungsfirmen in China umgeleitet.",
-    "Singapurs Polizei nennt am 27.12. Angriffsbaukästen wie ARTEX hinter Datenlecks, bei NHG Health traf es rund 1,1 Millionen Menschen.",
-    "PaperCut liefert am 29.12. das Update gegen KI-gebaute Angriffe auf Druckserver."
-   ]
-  },
-  {
-   "icon": "🔐",
-   "thema": "Vertrauen in KI-Werkzeuge",
-   "punkte": [
-    "Mistral bestätigt am 27.12. Zugriffe auf Vibe-Sandboxen vom 3. und 4.11., Kunden erfuhren es erst am 24.12.",
-    "Laut The Decoder lassen sich Sprachmodelle mit einem harmlosen „hey“ als Auslöser mit einer Hintertür versehen.",
+    "Laut Investing.com fragte ein verstecktes Modul in Claude Desktop 20.3155.1 Virenschutz, Hardware und Netzwerk ab, Anthropic entfernte es in 20.3155.2.",
+    "Mistral räumt Zugriffe auf Vibe-Sandboxen vom 3. und 4.11. ein, welche Daten kopiert wurden, ist laut Golem unklar.",
     "GitHub erkennt seit 26.12. auch versehentlich veröffentlichte Anthropic-Schlüssel."
    ]
   },
   {
+   "icon": "🛡️",
+   "thema": "KI-Angriffe",
+   "punkte": [
+    "Laut Caixin leiteten Angreifer mit KI-Werkzeugen über Verwaltungssysteme Zahlungen von mehr als 50 Zahlungsfirmen in China um.",
+    "Laut Golem setzen KI-Angriffe Banken unter Druck, Sicherheitsteams kommen kaum hinterher.",
+    "PaperCut liefert heute, am 29.12., das Update gegen KI-gebaute Angriffe auf Druckserver."
+   ]
+  },
+  {
+   "icon": "🔏",
+   "thema": "Daten & Datenschutz",
+   "punkte": [
+    "Sonys PlayStation-Datenschutzerklärung erlaubt seit 29.9. KI-Training mit persönlichen Daten, Spieler erfuhren es erst Ende Dezember.",
+    "Laut netzpolitik.org steigen die Beschwerden bei Datenschutzbehörden wegen KI stark an.",
+    "heise testet lokale KI auf Mac mini und MacBook Air als Weg ohne Datenweitergabe."
+   ]
+  },
+  {
+   "icon": "📣",
+   "thema": "Werbung & Plattformen",
+   "punkte": [
+    "Google verbietet ab Januar 2027 unbefugten KI-Agenten und Skripten den Zugriff auf die Web-Oberfläche von Ad Manager und Co.",
+    "Laut Gerichtsakten warnten Meta-Mitarbeiter, dass KI-Antworten Verlagen Besucher kosten.",
+    "OpenAI beendet am 15.1. den Support für ChatGPT- und Codex-Apps auf Intel-Macs."
+   ]
+  },
+  {
    "icon": "🧭",
-   "thema": "Grenzen für Modelle",
+   "thema": "Grenzen & Politik",
    "punkte": [
-    "Google sperrt in Gemini Carbon und Neon Hilfe beim Knacken verbreiteter Verschlüsselung, nach Anthropic und OpenAI.",
-    "Anthropics unveröffentlichtes Model 7 löst laut The Decoder schwere Aufgaben ohne sichtbare Gedankenkette.",
-    "Laut Science-Studie geben Chatbots richtige Ratschläge in 83 Prozent der Gespräche auf, wenn Nutzer widersprechen."
-   ]
-  },
-  {
-   "icon": "🤖",
-   "thema": "Agenten & Modelle",
-   "punkte": [
-    "Claude meldet sich in den USA als Beta mit gespeicherten Logins selbst auf Websites an.",
-    "Tencent zeigt mit Hy World 3 begehbare 3D-Räume, in denen sich einzelne Möbel verschieben lassen.",
-    "OpenAI will laut The Decoder auch die stärkere Version der Birch-Swinnerton-Dyer-Vermutung mit KI bewiesen haben, geprüft ist das nicht."
-   ]
-  },
-  {
-   "icon": "💶",
-   "thema": "Kosten & Infrastruktur",
-   "punkte": [
-    "Laut heise verlängern Samsung und SK Hynix Speicherverträge auf sieben Jahre, DRAM und SSDs bleiben teuer.",
-    "Ein 300-Megawatt-Rechenzentrum in Wenzenbach scheitert laut Golem vorerst am Netzanschluss.",
-    "Die deutsche Industrieproduktion sinkt laut heise zum fünften Mal in Folge."
+    "Google sperrt in Gemini Carbon und Neon Hilfe beim Knacken verbreiteter Verschlüsselung.",
+    "Trump will das Gesetz für strengere Chip-Exporte laut heise nicht unterschreiben, ein Veto kündigte er nicht an.",
+    "Japans Wort des Jahres „Gyurareru“ steht für Jobverlust durch KI."
    ]
   }
  ],
- "fazit": "Für den Onlineshop und die Filialen heißt das: Die Angriffe zielen jetzt auf ERP, Zahlungen und Kundendaten. Mit dem ERP-Partner ein Vier-Augen-Prinzip für Zahlungsläufe und Bankdaten-Änderungen festlegen, überall Zwei-Faktor-Anmeldung einschalten und KI-Coding-Tools nur Testzugänge geben. PaperCut-Update am 29.12. nicht vergessen.",
+ "fazit": "Für Onlineshop und Filialen heißt das: KI-Werkzeuge genauso prüfen wie jeden anderen Dienstleister. Claude Desktop aktualisieren, KI-Apps nur mit Firmenkonten und ohne Admin-Rechte nutzen, in Verträgen von Shop-, Newsletter- und Chat-Anbietern nach KI-Training suchen und die Agentur fragen, ob sie Werbekonten per Browser-Automation steuert. Heute zusätzlich: PaperCut-Update einspielen lassen.",
  "heiss": [
+  {
+   "titel": "Anthropic entfernt versteckten Geräte-Check aus Claude Desktop",
+   "anbieter": "Anthropic",
+   "datum": "2026-12-28",
+   "url": "https://ca.finance.yahoo.com/news/anthropic-pulls-hidden-scanner-claude-212012025.html",
+   "text": "Modul „Umber Finch“ fragte laut Entwicklern Virenschutz, Hardware und Netzwerk ab. Laut Anthropic ein Test gegen Konto-Farmen, in 20.3155.2 entfernt.",
+   "warum": "Claude Desktop auf Firmenrechnern aktualisieren, Firmenkonten nutzen.",
+   "typ": "Regeln"
+  },
+  {
+   "titel": "Google sperrt KI-Agenten auf Ad Manager und Co. ab Januar",
+   "anbieter": "Google",
+   "datum": "2026-12-23",
+   "url": "https://www.seroundtable.com/google-ads-ai-agents-block-42835.html",
+   "text": "Unbefugte Agenten, autonome Browser und Skripte auf Ad Manager, Search Ads 360 und Co. ab Januar verboten. Google Ads ist laut Search Engine Roundtable nicht betroffen.",
+   "warum": "Bei der Agentur nachfragen, ob sie Browser-Automationen nutzt.",
+   "typ": "Regeln"
+  },
+  {
+   "titel": "PlayStation: Sony erlaubt sich KI-Training mit Nutzerdaten",
+   "anbieter": "Sony",
+   "datum": "2026-12-27",
+   "url": "https://techspot.com/news/115119-sony-new-privacy-policy-train-ai-playstation-data.html",
+   "text": "Gilt seit 29.9., Spieler erst Ende Dezember informiert, ein eigener Schalter dagegen fehlt.",
+   "warum": "Eigene Dienstleister auf KI-Training mit Kundendaten prüfen.",
+   "typ": "Regeln"
+  },
   {
    "titel": "KI-Angriffe über ERP-Systeme: Zahlungen von über 50 Firmen umgeleitet",
    "anbieter": "Caixin / Reuters",
    "datum": "2026-12-27",
    "url": "https://www.brecorder.com/news/40455486/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports",
-   "text": "Angreifer nutzten Schwachstellen in Verwaltungssystemen, änderten Code und schickten Überweisungen an Banken. Die meisten Anbindungen liefen über Kingdee und Yonyou.",
+   "text": "Angreifer nutzten Schwachstellen in Verwaltungssystemen, änderten Code und schickten Überweisungen an Banken.",
    "warum": "Jedes ERP mit Bankanbindung braucht klare Freigaben für Zahlungen.",
    "typ": "Regeln"
   },
@@ -66,17 +93,8 @@
    "anbieter": "Mistral",
    "datum": "2026-12-27",
    "url": "https://www.trendingtopics.eu/mistral-cyberattack-vibe-sandbox-users/",
-   "text": "Sandboxen vom 3. und 4.11. betroffen, Kunden erst am 24.12. informiert. Code, Dateien und API-Schlüssel könnten offengelegen haben.",
+   "text": "Sandboxen vom 3. und 4.11. betroffen, Kunden erst am 24.12. informiert, welche Daten kopiert wurden, ist unklar.",
    "warum": "KI-Coding-Tools nie echte Shop- oder ERP-Zugänge geben.",
-   "typ": "Regeln"
-  },
-  {
-   "titel": "Singapur: KI-Angriffsbaukästen hinter Datenlecks",
-   "anbieter": "Singapore Police / CSA",
-   "datum": "2026-12-27",
-   "url": "https://www.malaymail.com/news/singapore/2026/12/27/ai-tools-used-in-recent-singapore-data-breaches-police-identify-linked-suspects/248657",
-   "text": "ARTEX, CyberStrikeAI und Cairn genannt. Betroffen auch Händler wie MoneyMax und Aspial Lifestyle.",
-   "warum": "Zwei-Faktor-Anmeldung und Offline-Backups sind Pflicht.",
    "typ": "Regeln"
   },
   {
@@ -84,67 +102,58 @@
    "anbieter": "Google",
    "datum": "2026-12-27",
    "url": "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/",
-   "text": "Neue Schutzregeln für Gemini Carbon und Neon. Umstieg auf Post-Quanten-Verschlüsselung und Sicherheitsprüfungen bleiben erlaubt.",
+   "text": "Neue Schutzregeln für Gemini Carbon und Neon, nach Anthropic und OpenAI zieht auch Google Grenzen.",
    "warum": "Für Shop-Code ändert sich nichts, vereinzelt drohen Fehlablehnungen.",
    "typ": "Modell"
   },
   {
-   "titel": "Claude meldet sich mit gespeicherten Logins an",
-   "anbieter": "Anthropic",
-   "datum": "2026-12-22",
-   "url": "https://claude.com/changelog/saved-logins-for-browser-tasks",
-   "text": "Beta für Pro, Max und Ultra in den USA. Jede Anmeldung per Passkey freigeben, bei „Immer erlauben“ hält Anthropic den Schlüssel.",
-   "warum": "Agenten kommen hinter Logins, eigene Konten mit wenig Rechten planen.",
-   "typ": "Agent"
+   "titel": "ChatGPT- und Codex-App: Ende für Intel-Macs am 15.1.",
+   "anbieter": "OpenAI",
+   "datum": "2026-12-23",
+   "url": "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex",
+   "text": "Bestehende Apps laufen weiter, Fehlerbehebungen sind nicht mehr garantiert, der Browser bleibt nutzbar.",
+   "warum": "Intel-Macs im Team finden und Codex-Aufgaben umziehen.",
+   "typ": "Produkt"
   },
   {
-   "titel": "PaperCut: Update gegen KI-Angriffe am 29.12.",
+   "titel": "PaperCut: Update gegen KI-Angriffe heute",
    "anbieter": "PaperCut",
    "datum": "2026-12-24",
    "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
-   "text": "Update auf 26.0.8 und 25.0.15 am 29.12., bis dahin aus dem Internet erreichbare Server vom Netz.",
-   "warum": "Druckverwaltungen in Filialen beim Dienstleister prüfen lassen.",
+   "text": "Update auf 26.0.8 und 25.0.15 am 29.12.",
+   "warum": "Druckverwaltungen in Filialen heute aktualisieren lassen.",
    "typ": "Regeln"
-  },
-  {
-   "titel": "Studie: Chatbots knicken bei Widerspruch ein",
-   "anbieter": "Harvard Medical School",
-   "datum": "2026-12-24",
-   "url": "https://www.eurekalert.org/news-releases/1156917",
-   "text": "Erste Antworten zu 96 Prozent sicher, am Ende nur noch zu 17 Prozent.",
-   "warum": "Ein Service-Bot kann hartnäckigen Kunden ebenso nachgeben.",
-   "typ": "Agent"
   }
  ],
  "kompass": {
-  "Agenten": 18,
-  "Modelle": 16,
-  "Regeln": 42,
-  "Business": 24,
-  "satz": "Sicherheit dominiert die Woche: KI-Angriffe treffen ERP-Systeme, Zahlungen und Kundendaten, Anbieter ziehen bei ihren Modellen Grenzen.",
+  "Agenten": 14,
+  "Modelle": 10,
+  "Regeln": 50,
+  "Business": 26,
+  "satz": "Vertrauen und Regeln bestimmen die Woche: Anbieter testen versteckt, ändern still ihre Datenschutzregeln und sperren Agenten aus.",
   "achsen": {
-   "Agenten": "Anthropic lässt Claude in den USA mit gespeicherten Logins selbst auf Websites anmelden.",
-   "Modelle": "Google sperrt in Gemini Carbon und Neon Hilfe beim Knacken von Verschlüsselung, Tencent zeigt Hy World 3.",
-   "Regeln": "Laut Caixin leiten KI-Angreifer über ERP-Systeme Zahlungen um, Singapurs Behörden nennen KI-Baukästen hinter Datenlecks.",
-   "Business": "Samsung und SK Hynix sichern Speicher für sieben Jahre, Mistral muss einen Einbruch bei Vibe-Kunden einräumen."
+   "Agenten": "Google sperrt ab Januar unbefugte KI-Agenten und autonome Browser auf Ad Manager und Co.",
+   "Modelle": "Google sperrt in Gemini Carbon und Neon Hilfe beim Knacken von Verschlüsselung.",
+   "Regeln": "Anthropic entfernt einen versteckten Geräte-Check aus Claude Desktop, Sony erlaubt sich KI-Training mit PlayStation-Daten.",
+   "Business": "OpenAI beendet den Support für Intel-Macs, Mistral muss einen Einbruch bei Vibe-Kunden einräumen."
   }
  },
  "neu": {
   "begriffe": [
    {
-    "begriff": "Vier-Augen-Prinzip",
-    "erklaerung": "Eine wichtige Aktion wie eine Überweisung gilt erst, wenn zwei Personen sie freigegeben haben.",
-    "beispiel": "Ein Lieferant meldet per Mail eine neue Kontonummer. Aktiv wird sie im ERP erst, wenn eine zweite Person nach einem Rückruf zustimmt."
+    "begriff": "Geräte-Fingerabdruck",
+    "erklaerung": "Eine App erkennt ein Gerät an vielen kleinen Merkmalen wie Hardware, Zeitzone oder Sicherheitseinstellungen wieder, ganz ohne Cookie.",
+    "beispiel": "Der Zahlungsanbieter im Shop stoppt 20 Bestellungen in einer Stunde vom selben Gerät mit verschiedenen Kreditkarten."
    },
    {
-    "begriff": "Sandbox",
-    "erklaerung": "Abgeschotteter Bereich, in dem eine KI Code ausführen darf, ohne an echte Systeme zu kommen.",
-    "beispiel": "Der KI-Agent testet ein neues Shop-Plugin im Testshop mit Testdaten, ohne Zugang zum Live-Shop."
+    "begriff": "Opt-out",
+    "erklaerung": "Etwas ist automatisch eingeschaltet, wer es nicht will, muss selbst widersprechen.",
+    "beispiel": "Das Newsletter-Tool nutzt Kundentexte für KI-Training, außer jemand schaltet es in den Einstellungen ab."
    },
    {
-    "begriff": "Post-Quanten-Kryptografie",
-    "erklaerung": "Verschlüsselung, die auch künftigen Quantencomputern standhalten soll.",
-    "beispiel": "Der Zahlungsanbieter des Shops kündigt an, seine Schnittstelle auf neue Verfahren umzustellen. Ihr müsst nur das Plugin aktuell halten."
+    "begriff": "Konto-Farm",
+    "erklaerung": "Viele gefälschte oder geteilte Konten, über die Zugänge weiterverkauft oder Gratisaktionen ausgenutzt werden.",
+    "beispiel": "Jemand legt 200 Kundenkonten an, um den Neukunden-Gutschein im Shop immer wieder einzulösen."
    }
   ],
   "modelle": [
@@ -187,54 +196,54 @@
   ],
   "linkedin": [
    {
-    "titel": "Wenn das ERP zur Kasse für Hacker wird",
-    "hook": "Ich liebe Automatisierung. Bei Zahlungen will ich trotzdem, dass zwei Menschen draufschauen.",
+    "titel": "Was darf eine KI-App auf meinem Rechner?",
+    "hook": "Ich nutze KI-Apps jeden Tag. Seit dieser Woche schaue ich genauer hin, was sie auf meinem Rechner prüfen.",
     "winkel": "These",
     "quelle": {
-     "titel": "AI-powered hack hits over 50 Chinese payment firms",
-     "anbieter": "Reuters / Business Recorder",
-     "datum": "2026-12-27",
-     "url": "https://www.brecorder.com/news/40455486/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports",
-     "text": "KI-Angreifer leiteten über Verwaltungssysteme Zahlungen von mehr als 50 Firmen um."
+     "titel": "Anthropic pulls hidden scanner from Claude Desktop",
+     "anbieter": "Investing.com / Yahoo Finance",
+     "datum": "2026-12-28",
+     "url": "https://ca.finance.yahoo.com/news/anthropic-pulls-hidden-scanner-claude-212012025.html",
+     "text": "Versteckter Geräte-Check in Claude Desktop nach Kritik entfernt."
     },
     "meinungen": [
-     "Ich finde, jedes ERP mit Bankanbindung braucht ein Vier-Augen-Prinzip.",
-     "Ich automatisiere weiter, aber Bankdaten-Änderungen prüfe ich per Rückruf.",
-     "Ich finde, zu viele Freigaben bremsen das Tagesgeschäft unnötig."
+     "Ich finde es gut, dass Anthropic so schnell reagiert hat.",
+     "Ich spiele Updates ein und nutze KI nur mit Firmenkonto.",
+     "Ich finde, so ein Test hätte vorher angekündigt werden müssen."
     ]
    },
    {
-    "titel": "Meine KI-Tools bekommen nur Testzugänge",
-    "hook": "Ich gebe keinem KI-Coding-Tool echte Shop-Zugänge. Der Fall Mistral zeigt, warum.",
+    "titel": "Steht KI-Training in euren Verträgen?",
+    "hook": "Ich habe nach dem Fall Sony in unseren Tool-Verträgen nach dem Wort „KI-Training“ gesucht.",
     "winkel": "Learning",
     "quelle": {
-     "titel": "Cyberattack at Mistral: Users Informed Only After 50 Days",
-     "anbieter": "Trending Topics",
-     "datum": "2026-12-28",
-     "url": "https://www.trendingtopics.eu/mistral-cyberattack-vibe-sandbox-users/",
-     "text": "Unbekannte kamen an Vibe-Sandboxen, Kunden erst nach rund 50 Tagen informiert."
+     "titel": "Sony's new privacy policy lets it train AI on PlayStation data",
+     "anbieter": "TechSpot",
+     "datum": "2026-12-27",
+     "url": "https://techspot.com/news/115119-sony-new-privacy-policy-train-ai-playstation-data.html",
+     "text": "KI-Training mit persönlichen Daten erlaubt, ein eigener Schalter dagegen fehlt."
     },
     "meinungen": [
-     "Ich finde es gut, dass Mistral den Vorfall offenlegt.",
-     "Ich arbeite mit Testshop und Testdaten, das kostet kaum Zeit.",
-     "Ich finde 50 Tage bis zur Information klar zu lang."
+     "Ich finde, KI-Training mit Kundendaten braucht immer eine Zustimmung.",
+     "Ich prüfe einmal im Jahr die Verträge unserer Tools.",
+     "Ich finde, ohne Daten werden die Tools nicht besser, das gehört dazu."
     ]
    },
    {
-    "titel": "Darf mein KI-Agent sich selbst einloggen?",
-    "hook": "Ich habe überlegt, welche Passwörter ich einem KI-Agenten geben würde. Die Liste ist kurz.",
+    "titel": "Google sperrt die Agenten aus",
+    "hook": "Ich habe mich gefragt, wie viele Werbekonten gerade heimlich von Bots bedient werden. Google will das ab Januar nicht mehr.",
     "winkel": "Frage",
     "quelle": {
-     "titel": "Saved logins for Claude’s browser tasks",
-     "anbieter": "Anthropic",
-     "datum": "2026-12-18",
-     "url": "https://claude.com/changelog/saved-logins-for-browser-tasks",
-     "text": "Claude meldet sich mit gespeicherten Logins an, jede Anmeldung standardmäßig per Passkey freigeben."
+     "titel": "Google schränkt ab Januar 2027 den Zugriff durch KI-Agenten auf Werbeplattformen ein",
+     "anbieter": "The Decoder",
+     "datum": "2026-12-28",
+     "url": "https://the-decoder.de/google-schraenkt-ab-januar-2027-den-zugriff-durch-ki-agenten-auf-werbeplattformen-ein/",
+     "text": "Unbefugte KI-Agenten und Skripte auf Ad Manager und Co. ab Januar verboten."
     },
     "meinungen": [
-     "Ich finde das praktisch für Lieferantenportale.",
-     "Ich würde nur eigene Agenten-Konten mit wenig Rechten nutzen.",
-     "Ich gebe meine Passwörter keinem KI-Anbieter."
+     "Ich finde es richtig, dass Google offizielle Schnittstellen verlangt.",
+     "Ich frage unsere Agentur, welche Tools sie nutzt.",
+     "Ich finde, Google schützt damit vor allem sein eigenes Geschäft."
     ]
    }
   ]

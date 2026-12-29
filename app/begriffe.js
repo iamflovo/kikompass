@@ -615,7 +615,17 @@ const begriffe = [
    erklaerung:'Ein abgeschotteter Bereich, in dem eine KI oder ein Programm Code ausführen darf, ohne an echte Systeme zu kommen. Was in der Sandbox liegt, kann bei einem Einbruch trotzdem abfließen, wie Ende 2026 bei Mistrals Coding-Werkzeug Vibe.',
    beispiel:'Ein KI-Agent soll ein neues Plugin für den Shop testen. Er bekommt eine Sandbox mit Testshop und Testdaten, aber keine echten Kundendaten und keine Zugangsdaten zum Live-Shop.',
    prompt:'Ich will KI-Coding-Werkzeuge für unseren Onlineshop (Fahrrad- und E-Bike-Händler) nutzen. Erkläre mir einfach, wie ich eine sichere Sandbox aufsetze: welche Testdaten, welche Zugänge, was nie hineingehört (Passwörter, API-Schlüssel, Kundendaten) und wie ich prüfe, was der Agent gemacht hat.',
-   verwandt:['Staging-Umgebung','KI-Agent','Penetrationstest']}
+   verwandt:['Staging-Umgebung','KI-Agent','Penetrationstest']},
+  {name:'Geräte-Fingerabdruck', alias:'Device Fingerprinting', bereich:'KI & Automatisierung',
+   erklaerung:'Eine App oder Website sammelt viele kleine Merkmale eines Geräts, etwa Betriebssystem, Hardware, Zeitzone, Sprache oder Sicherheitseinstellungen, und erkennt das Gerät daran wieder, ganz ohne Cookie. Wird gegen Betrug eingesetzt, ist aber datenschutzrechtlich heikel, wie Ende 2026 der versteckte Geräte-Check in Claude Desktop gezeigt hat.',
+   beispiel:'Der Zahlungsanbieter im Shop erkennt, dass von einem Gerät aus in einer Stunde 20 Bestellungen mit verschiedenen Kreditkarten kommen, und stoppt sie. Gleichzeitig muss in der Datenschutzerklärung stehen, dass solche Gerätedaten geprüft werden.',
+   prompt:'Ich arbeite bei einem Fahrrad- und E-Bike-Händler mit Onlineshop. Erkläre mir einfach, welche Werkzeuge in einem typischen Shop Geräte-Fingerabdrücke nutzen (Zahlung, Betrugsschutz, Tracking, Bot-Schutz), was davon nach DSGVO und TTDSG eine Einwilligung braucht und welche Fragen ich unserem Shop-Dienstleister stellen sollte. Antworte als kurze Liste.',
+   verwandt:['Bot-Schutz','Unterauftragsverarbeiter','DSGVO']},
+  {name:'Opt-out', alias:'Widerspruchslösung', bereich:'Kunde & Marketing',
+   erklaerung:'Etwas ist automatisch eingeschaltet, und wer es nicht will, muss selbst widersprechen. Das Gegenteil ist Opt-in: erst nach aktiver Zustimmung. Bei KI-Training mit Nutzerdaten setzen Anbieter oft auf Opt-out, Ende 2026 etwa Sony bei der PlayStation.',
+   beispiel:'Ein Newsletter-Tool kündigt an, Kundentexte künftig für KI-Training zu nutzen, außer man schaltet es in den Einstellungen ab. Wer das übersieht, gibt Daten der eigenen Shop-Kunden weiter.',
+   prompt:'Ich arbeite bei einem Fahrrad- und E-Bike-Händler mit Onlineshop. Erstelle mir eine Checkliste, wie ich bei unseren Software-Dienstleistern (Shop-System, Newsletter, Chat, Warenwirtschaft, Social-Media-Tools) prüfe, ob sie Daten per Opt-out für KI-Training nutzen, wo ich das abschalte und was ich im Auftragsverarbeitungsvertrag nachlesen sollte.',
+   verwandt:['Unterauftragsverarbeiter','DSGVO','Geräte-Fingerabdruck']}
 ];
 
 // Mehr Möglichkeiten und zusätzliche Prompts für Begriffe, die im Betrieb besonders oft vorkommen.

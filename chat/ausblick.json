@@ -1,13 +1,6 @@
 {
- "erstellt": "2026-12-28T06:55:00.000Z",
+ "erstellt": "2026-12-29T07:10:00.000Z",
  "termine": [
-  {
-   "datum": "2026-12-29",
-   "titel": "PaperCut: Sicherheitsupdate gegen KI-Angriffe",
-   "text": "PaperCut NG und MF 26.0.8 und 25.0.15 erscheinen am 29.12. (in Deutschland Dienstag kurz nach Mitternacht). Bis dahin aus dem Internet erreichbare Server vom Netz nehmen.",
-   "art": "Frist",
-   "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
-  },
   {
    "datum": "2027-01",
    "titel": "Google: KI-Agenten brauchen Erlaubnis für Ad Manager und Co.",
@@ -49,6 +42,13 @@
    "text": "Für bestehende Seiten automatisch an, pro Domain abschaltbar. Bewusst entscheiden, ob ihr mehr KI-Sichtbarkeit wollt.",
    "art": "Frist",
    "url": "https://ppc.land/cloudflare-opts-every-site-into-ai-page-sharing-from-january-15/"
+  },
+  {
+   "datum": "2027-01-15",
+   "titel": "ChatGPT- und Codex-App: Ende für Intel-Macs",
+   "text": "OpenAI garantiert ab 15.1. keine Fehlerbehebungen mehr für die ChatGPT-Desktop-App und Codex auf Macs mit Intel-Prozessor. Im Browser läuft ChatGPT weiter.",
+   "art": "Frist",
+   "url": "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex"
   },
   {
    "datum": "2027-01-18",

@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-28T06:55:00.000Z",
+ "erstellt": "2026-12-29T07:10:00.000Z",
  "news": {
   "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09": {
    "titel": "Claude Managed Agents: Berechtigungsregeln für eigene Tools",
@@ -2702,6 +2702,104 @@
     }
    ],
    "erstellt": "2026-12-28T06:55:00.000Z"
+  },
+  "https://ca.finance.yahoo.com/news/anthropic-pulls-hidden-scanner-claude-212012025.html": {
+   "titel": "Anthropic entfernt versteckten Geräte-Check aus Claude Desktop",
+   "kurz": "In Claude Desktop steckte zwei Wochen lang ein verschlüsseltes Prüfmodul, das Daten zum Rechner abfragte. Nach Kritik hat Anthropic es abgeschaltet und entfernt.",
+   "worum": "Entwickler des unabhängigen GitHub-Projekts LiteLoaderCC bemerkten am 25.12. Netzwerkverkehr kurz nach dem Anmelden und entschlüsselten ein Modul namens „Umber Finch“ in Claude Desktop 20.3155.1. Es fragte laut ihrer Analyse etwa Virenschutz, Festplattenverschlüsselung, Administratorrechte, Hardware, offene Ports, Proxy-Einstellungen und Benutzernamen ab. Ein mitgeschnittener Live-Austausch enthielt 26 Prüfungen. Version 20.3155.2 vom 28.12. enthält das Modul laut den Entwicklern nicht mehr.",
+   "hintergrund": "Anthropic-Mitarbeiter Addy Osmani schrieb am 27.12. auf X, es sei ein Test gewesen, um Konto-Farmen und Wiederverkäufer von Claude-Zugängen zu erkennen, Chats seien nicht gelesen worden. Laut Berichten über eine Anthropic-Hilfeseite lief der Test vom 15. bis 27.12. bei weniger als 10 Prozent der Free-, Pro-, Max- und Ultra-Konten, der Code sei breiter gewesen als nötig, die Daten würden gelöscht. Auch die Handy-Apps sollen ähnlichen, inzwischen abgeschalteten Code enthalten.",
+   "wichtig": "Der Fall zeigt, dass auch seriöse KI-Apps tief in den Rechner schauen können, ohne es offen zu sagen. Für Firmen geht es um Vertrauen und um Datenschutz auf Arbeitsrechnern.",
+   "fuerDich": [
+    "Claude Desktop auf Firmenrechnern auf 20.3155.2 oder neuer aktualisieren.",
+    "Für die Arbeit Team- oder Firmenkonten nutzen, die laut Berichten nicht betroffen waren.",
+    "KI-Desktop-Apps nur ohne Administratorrechte laufen lassen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Geräte-Fingerabdruck",
+     "erklaerung": "Viele kleine Merkmale eines Geräts, an denen eine App es wiedererkennt."
+    },
+    {
+     "begriff": "Konto-Farm",
+     "erklaerung": "Viele gefälschte oder geteilte Konten, über die Zugänge weiterverkauft werden."
+    }
+   ],
+   "offen": "Die Anthropic-Hilfeseite wurde nicht selbst gelesen. Offen ist, ob Konten wegen des Tests gesperrt wurden und wie lange Daten aufbewahrt werden.",
+   "quellen": [
+    {
+     "titel": "Investing.com via Yahoo Finance",
+     "url": "https://ca.finance.yahoo.com/news/anthropic-pulls-hidden-scanner-claude-212012025.html"
+    },
+    {
+     "titel": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/anthropic-pulls-claude-desktop-pc-scanning-test/"
+    },
+    {
+     "titel": "Sulat",
+     "url": "https://news.sulat.com/2026/12/29/anthropic-device-check-explained/"
+    }
+   ],
+   "erstellt": "2026-12-29T07:10:00.000Z"
+  },
+  "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex": {
+   "titel": "ChatGPT und Codex: Ende für Intel-Macs am 15. Januar",
+   "kurz": "OpenAI unterstützt die ChatGPT-Desktop-App und Codex ab 15. Januar 2027 nicht mehr auf Macs mit Intel-Prozessor.",
+   "worum": "Betroffen sind laut OpenAI-Hilfeseite die ChatGPT-Desktop-App, die Codex-Kommandozeile und die Codex-Erweiterung für Code-Editoren. Bestehende Installationen werden nicht abgeschaltet, Kompatibilität und Fehlerbehebungen sind aber nicht mehr garantiert. ChatGPT im Browser bleibt für normale Chats nutzbar.",
+   "hintergrund": "Apple setzt mit macOS 27 erstmals Apple-Silicon-Prozessoren voraus, OpenAI konzentriert Entwicklung und Tests darauf. Angekündigt wurde der Schritt in den ChatGPT-Release-Notes vom 18.12., 9to5Mac berichtete am 23.12. Lokal auf dem Mac gelaufene Codex-Aufgaben lassen sich nur dort wieder öffnen, Dateien muss man selbst umziehen.",
+   "wichtig": "Kleine Änderung, aber typisch: KI-Apps setzen neuere Hardware voraus. Wer alte Rechner im Team hat, merkt es zuerst bei den Updates.",
+   "fuerDich": [
+    "Prüfen, wer im Team noch einen Intel-Mac mit ChatGPT- oder Codex-App nutzt.",
+    "Für normale Chats auf den Browser wechseln.",
+    "Codex-Skripte für den Shop bis Mitte Januar auf einen neueren Mac oder Linux umziehen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Apple Silicon",
+     "erklaerung": "Apples eigene Prozessoren (M1 und neuer), die Intel-Chips in Macs abgelöst haben."
+    }
+   ],
+   "offen": "Wie lange die alte App praktisch weiter funktioniert, sagt OpenAI nicht.",
+   "quellen": [
+    {
+     "titel": "OpenAI Hilfe",
+     "url": "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex"
+    },
+    {
+     "titel": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/"
+    }
+   ],
+   "erstellt": "2026-12-29T07:10:00.000Z"
+  },
+  "https://techspot.com/news/115119-sony-new-privacy-policy-train-ai-playstation-data.html": {
+   "titel": "PlayStation: Sony erlaubt sich KI-Training mit Nutzerdaten",
+   "kurz": "Sonys neue globale PlayStation-Datenschutzerklärung erlaubt, persönliche Daten für die Entwicklung und das Training von KI-Modellen zu nutzen.",
+   "worum": "Laut TechSpot und Notebookcheck steht die Klausel im Abschnitt zur Verbesserung der Dienste. Die Erklärung gilt seit 29.9.2026, Spieler wurden erst Ende Dezember per E-Mail informiert, mit dem Hinweis, es sei nichts zu tun. Welche Daten genau ins Training gehen, legt Sony nicht fest.",
+   "hintergrund": "Zu den persönlichen Daten zählen laut Notebookcheck auch Sprach- und Textnachrichten, Support-Gespräche, Spielaufnahmen und Screenshots. Einen eigenen Schalter gegen KI-Training gibt es nicht. In Großbritannien und weiten Teilen Europas können Spieler laut TechSpot über ein Formular widersprechen.",
+   "wichtig": "Immer mehr Anbieter erweitern ihre Bedingungen still um KI-Training. Das betrifft auch Software, die Händler täglich nutzen.",
+   "fuerDich": [
+    "In Verträgen von Shop-, Newsletter- und Chat-Dienstleistern nach KI-Training suchen.",
+    "Wo möglich widersprechen oder abschalten.",
+    "Im eigenen Shop KI-Nutzung von Kundendaten offen erklären."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Opt-out",
+     "erklaerung": "Etwas ist automatisch an, wer es nicht will, muss selbst widersprechen."
+    }
+   ],
+   "offen": "Die Sony-Originalseite wurde nicht selbst gelesen, ob Sony schon Daten für Training nutzt, ist unbestätigt.",
+   "quellen": [
+    {
+     "titel": "TechSpot",
+     "url": "https://techspot.com/news/115119-sony-new-privacy-policy-train-ai-playstation-data.html"
+    },
+    {
+     "titel": "Notebookcheck",
+     "url": "https://notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+    }
+   ],
+   "erstellt": "2026-12-29T07:10:00.000Z"
   }
  },
  "modelle": {
