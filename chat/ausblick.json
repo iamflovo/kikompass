@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-29T07:10:00.000Z",
+ "erstellt": "2026-12-30T06:55:00.000Z",
  "termine": [
   {
    "datum": "2027-01",
@@ -32,9 +32,9 @@
   {
    "datum": "2027-01-14",
    "titel": "OpenAI schaltet GPT-4o und GPT-4.1 in der API ab",
-   "text": "Auch die Mini-Versionen. Shop-Plugins, Feed-Tools und Automationen in Make oder n8n vorher auf alte Modellnamen prüfen.",
+   "text": "Auch die Mini-Versionen und alle datierten Fassungen, Ersatz laut OpenAI gpt-6-luna. Schon am 6.1. fallen tts-1 und tts-1-hd weg. Shop-Plugins, Feed-Tools und Automationen in Make oder n8n vorher prüfen.",
    "art": "Frist",
-   "url": "https://mixed-news.com/en/openai-gpt-4o-gpt-4-1-shutdown-january-14-2027-92-days-notice"
+   "url": "https://developers.openai.com/api/docs/deprecations"
   },
   {
    "datum": "2027-01-15",
@@ -51,18 +51,18 @@
    "url": "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex"
   },
   {
-   "datum": "2027-01-18",
-   "titel": "Meta-Kamerabrillen: Zwangsgeld in den Niederlanden",
-   "text": "Ab 18.1. drohen Meta laut Notebookcheck 100.000 Euro pro Tag, wenn es die Brillen dort weiter anbietet. Meta will Berufung einlegen, in Deutschland bleibt der Verkauf erlaubt.",
-   "art": "Frist",
-   "url": "https://notebookcheck.com/Ray-Ban-Meta-Niederlande-stoppen-Verkauf-was-in-Deutschland-gilt.1488338.0.html"
-  },
-  {
    "datum": "2027-01-31",
    "titel": "Merchant Center: Bilder mindestens 500 × 500 Pixel",
    "text": "Kleinere Produktbilder lehnt Google ab, empfohlen sind 1.500 × 1.500. Mit dem Bilder-Check in KIRA jetzt prüfen.",
    "art": "Frist",
    "url": "https://ppc.land/google-blocks-product-images-under-500-x-500-pixels-from-31-january-2027/"
+  },
+  {
+   "datum": "2027-01-31",
+   "titel": "Perplexity: Gratis-Phase für DeepSeek V4.1 Flash und Ergo endet",
+   "text": "Bis dahin keine Token-Kosten in Perplexitys Desktop-Apps und CLI für Pro, Max und Enterprise. Danach gelten wieder normale Preise.",
+   "art": "Frist",
+   "url": "https://gadgetbond.com/perplexity-free-deepseek-amazon-ergo-january-2027/"
   },
   {
    "datum": "2027-02-01",

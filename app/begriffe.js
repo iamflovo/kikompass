@@ -625,7 +625,17 @@ const begriffe = [
    erklaerung:'Etwas ist automatisch eingeschaltet, und wer es nicht will, muss selbst widersprechen. Das Gegenteil ist Opt-in: erst nach aktiver Zustimmung. Bei KI-Training mit Nutzerdaten setzen Anbieter oft auf Opt-out, Ende 2026 etwa Sony bei der PlayStation.',
    beispiel:'Ein Newsletter-Tool kündigt an, Kundentexte künftig für KI-Training zu nutzen, außer man schaltet es in den Einstellungen ab. Wer das übersieht, gibt Daten der eigenen Shop-Kunden weiter.',
    prompt:'Ich arbeite bei einem Fahrrad- und E-Bike-Händler mit Onlineshop. Erstelle mir eine Checkliste, wie ich bei unseren Software-Dienstleistern (Shop-System, Newsletter, Chat, Warenwirtschaft, Social-Media-Tools) prüfe, ob sie Daten per Opt-out für KI-Training nutzen, wo ich das abschalte und was ich im Auftragsverarbeitungsvertrag nachlesen sollte.',
-   verwandt:['Unterauftragsverarbeiter','DSGVO','Geräte-Fingerabdruck']}
+   verwandt:['Unterauftragsverarbeiter','DSGVO','Geräte-Fingerabdruck']},
+  {name:'Modell-Abschaltung', alias:'Deprecation', bereich:'KI & Automatisierung',
+   erklaerung:'Ein KI-Anbieter kündigt an, dass ein älteres Modell ab einem festen Datum nicht mehr über die Schnittstelle erreichbar ist. Bis dahin muss jede Automation auf ein neues Modell umgestellt sein, sonst bricht sie ab. OpenAI schaltet etwa GPT-4o und GPT-4.1 am 14. Januar 2027 in der API ab.',
+   beispiel:'Die n8n-Automation schreibt seit einem Jahr Produkttexte mit „gpt-4o“. Am Stichtag kommt nur noch eine Fehlermeldung, und 40 neue E-Bikes gehen ohne Beschreibung online. Besser: Modellnamen an einer Stelle pflegen und Abschalttermine im Kalender eintragen.',
+   prompt:'Ich arbeite bei einem Fahrrad- und E-Bike-Händler und nutze KI in Automationen (n8n, Make, Shop-Plugins). Erstelle mir eine Checkliste, wie ich alle genutzten KI-Modelle finde, Abschalttermine der Anbieter im Blick behalte und einen Modellwechsel mit fünf Testaufgaben sicher durchführe.',
+   verwandt:['API','KI-Agent','Staging-Umgebung']},
+  {name:'Abmahnung', alias:'Unterlassungsaufforderung', bereich:'E-Commerce & Shop',
+   erklaerung:'Ein förmliches Schreiben, mit dem jemand einen Rechtsverstoß rügt und verlangt, ihn abzustellen, meist mit einer Unterlassungserklärung. Abmahnen dürfen etwa Mitbewerber oder Verbraucherzentralen. Ende 2026 mahnte die Verbraucherzentrale Niedersachsen Meta wegen der Bedingungen des KI-Agenten Muse ab.',
+   beispiel:'Im Shop fehlt im neuen KI-Beratungschat der Hinweis, wer dahintersteht, und die Datenschutzerklärung erwähnt den Chat-Anbieter nicht. Ein Mitbewerber mahnt ab. Besser: Impressum, Datenschutzhinweis und KI-Kennzeichnung vor dem Livegang prüfen.',
+   prompt:'Ich arbeite bei einem Fahrrad- und E-Bike-Händler mit Onlineshop. Erstelle mir eine Checkliste mit höchstens 12 Punkten, welche Angaben ein KI-Chat oder KI-Berater im Shop braucht, damit wir keine Abmahnung riskieren (Impressum, Datenschutz, KI-Hinweis, Preisangaben, Garantieaussagen). Markiere, was ich mit einer Anwältin klären sollte.',
+   verwandt:['DSGVO','Chatbot','Unterauftragsverarbeiter']}
 ];
 
 // Mehr Möglichkeiten und zusätzliche Prompts für Begriffe, die im Betrieb besonders oft vorkommen.

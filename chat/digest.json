@@ -1,64 +1,91 @@
 {
- "erstellt": "2026-12-29T07:10:00.000Z",
+ "erstellt": "2026-12-30T06:55:00.000Z",
  "tage": 7,
- "anzahl": 68,
- "satz": "Die Woche zwischen den Jahren dreht sich um Vertrauen: Anthropic muss einen versteckten Geräte-Check aus Claude Desktop entfernen, Sony erlaubt sich KI-Training mit PlayStation-Daten, und Google sperrt ab Januar KI-Agenten auf seinen Werbeplattformen.",
+ "anzahl": 59,
+ "satz": "Zum Jahresende wird es konkret: OpenAI schaltet am 14. Januar GPT-4o und GPT-4.1 in der API ab, die Verbraucherzentrale Niedersachsen mahnt Meta wegen des KI-Agenten Muse ab, und der Geräte-Check in Claude Desktop lief laut t3n auf rund zehn Prozent der privaten Konten.",
  "kacheln": [
+  {
+   "icon": "⏰",
+   "thema": "Fristen im Januar",
+   "punkte": [
+    "OpenAI schaltet am 14.1. gpt-4o, gpt-4o-mini, gpt-4.1 und gpt-4.1-mini in der API ab, Ersatz ist laut OpenAI gpt-6-luna.",
+    "Am 6.1. fallen laut OpenAI auch tts-1 und tts-1-hd weg, am 20.1. ältere Echtzeit- und Audio-Modelle.",
+    "Google verbietet ab Januar unbefugten KI-Agenten den Zugriff auf Ad Manager und Co., am 15.1. endet der ChatGPT-Support für Intel-Macs."
+   ]
+  },
+  {
+   "icon": "⚖️",
+   "thema": "KI-Agenten und Recht",
+   "punkte": [
+    "Die Verbraucherzentrale Niedersachsen mahnt Meta am 28.12. wegen Muse ab, unter anderem wegen möglicher rückwirkender Gebühren und fehlenden Impressums.",
+    "Forscher aus Harvard, Stanford und vom MIT warnen laut The Decoder, dass Nutzer für Agenten haften könnten, die Anbieter per System-Prompt steuern.",
+    "Laut Golem verweist KI heikle Fragen an den Giftnotruf Erfurt, der 450 zusätzliche Anrufe zählt."
+   ]
+  },
   {
    "icon": "🔍",
    "thema": "Vertrauen in KI-Apps",
    "punkte": [
-    "Laut Investing.com fragte ein verstecktes Modul in Claude Desktop 20.3155.1 Virenschutz, Hardware und Netzwerk ab, Anthropic entfernte es in 20.3155.2.",
-    "Mistral räumt Zugriffe auf Vibe-Sandboxen vom 3. und 4.11. ein, welche Daten kopiert wurden, ist laut Golem unklar.",
-    "GitHub erkennt seit 26.12. auch versehentlich veröffentlichte Anthropic-Schlüssel."
+    "Der Geräte-Check in Claude Desktop lief laut t3n auf rund zehn Prozent der Free-, Pro-, Max- und Ultra-Konten, ein Tool zeigt jetzt, ob man betroffen war.",
+    "Laut The Decoder führte das Modul Umber Finch in Tests 153 Systemabfragen aus.",
+    "t3n zeigt, wie man abfragt, was ChatGPT, Claude und Gemini über einen gespeichert haben."
+   ]
+  },
+  {
+   "icon": "🛠️",
+   "thema": "Werkzeuge & Modelle",
+   "punkte": [
+    "Codex Cloud zeigt seit 28.12. iPhone- und iPad-Apps als Live-Vorschau im Browser, für ChatGPT Plus, Pro und Business.",
+    "Perplexity verlangt bis 31.1. keine Token-Gebühren für DeepSeek V4.1 Flash und Amazon Ergo 1.0 in Desktop-Apps und CLI.",
+    "Im Benchmark Senior SWE-bench schafft selbst Claude Fable 5 mit knappen Aufgaben nur 34,6 Prozent, genauere Vorgaben bringen im Schnitt 24,6 Punkte mehr."
    ]
   },
   {
    "icon": "🛡️",
-   "thema": "KI-Angriffe",
+   "thema": "Sicherheit",
    "punkte": [
-    "Laut Caixin leiteten Angreifer mit KI-Werkzeugen über Verwaltungssysteme Zahlungen von mehr als 50 Zahlungsfirmen in China um.",
-    "Laut Golem setzen KI-Angriffe Banken unter Druck, Sicherheitsteams kommen kaum hinterher.",
-    "PaperCut liefert heute, am 29.12., das Update gegen KI-gebaute Angriffe auf Druckserver."
+    "Laut t3n hatten Angreifer Zugriff auf Sandboxes von Mistrals Coding-Werkzeug Vibe, Nutzer sollen Zugangsdaten tauschen.",
+    "Kurz vor Weihnachten fielen laut t3n bei mehreren Banken Karten und Apps aus, bei Coinbase wurden über 80 Millionen Dollar gestohlen.",
+    "Ars Technica bilanziert 2026 als das Jahr, in dem KI die IT-Sicherheit verändert hat."
    ]
   },
   {
-   "icon": "🔏",
-   "thema": "Daten & Datenschutz",
+   "icon": "💶",
+   "thema": "Geld & Markt",
    "punkte": [
-    "Sonys PlayStation-Datenschutzerklärung erlaubt seit 29.9. KI-Training mit persönlichen Daten, Spieler erfuhren es erst Ende Dezember.",
-    "Laut netzpolitik.org steigen die Beschwerden bei Datenschutzbehörden wegen KI stark an.",
-    "heise testet lokale KI auf Mac mini und MacBook Air als Weg ohne Datenweitergabe."
-   ]
-  },
-  {
-   "icon": "📣",
-   "thema": "Werbung & Plattformen",
-   "punkte": [
-    "Google verbietet ab Januar 2027 unbefugten KI-Agenten und Skripten den Zugriff auf die Web-Oberfläche von Ad Manager und Co.",
-    "Laut Gerichtsakten warnten Meta-Mitarbeiter, dass KI-Antworten Verlagen Besucher kosten.",
-    "OpenAI beendet am 15.1. den Support für ChatGPT- und Codex-Apps auf Intel-Macs."
-   ]
-  },
-  {
-   "icon": "🧭",
-   "thema": "Grenzen & Politik",
-   "punkte": [
-    "Google sperrt in Gemini Carbon und Neon Hilfe beim Knacken verbreiteter Verschlüsselung.",
-    "Trump will das Gesetz für strengere Chip-Exporte laut heise nicht unterschreiben, ein Veto kündigte er nicht an.",
-    "Japans Wort des Jahres „Gyurareru“ steht für Jobverlust durch KI."
+    "OpenAI will laut Financial Times im ersten Halbjahr 2027 an die Börse und stellt Umsatz vor Nutzerwachstum.",
+    "Die angestrebte Bewertung liegt laut The Decoder bei 1,25 Billionen Dollar, viele Investoren zögern.",
+    "Laut t3n sind nur noch drei deutsche Firmen unter den 100 wertvollsten Unternehmen der Welt."
    ]
   }
  ],
- "fazit": "Für Onlineshop und Filialen heißt das: KI-Werkzeuge genauso prüfen wie jeden anderen Dienstleister. Claude Desktop aktualisieren, KI-Apps nur mit Firmenkonten und ohne Admin-Rechte nutzen, in Verträgen von Shop-, Newsletter- und Chat-Anbietern nach KI-Training suchen und die Agentur fragen, ob sie Werbekonten per Browser-Automation steuert. Heute zusätzlich: PaperCut-Update einspielen lassen.",
+ "fazit": "Für Onlineshop und Fahrradhandel heißt das: Vor dem 14. Januar alle Automationen (n8n, Make, Shop-Plugins für Produkttexte, Chatbots) nach gpt-4o und gpt-4.1 durchsuchen und umstellen. Metas Muse nicht mit Firmen-Mails oder Kundenchats verbinden, solange die Bedingungen strittig sind. Und beim eigenen KI-Chat im Shop genau das richtig machen, was Meta vorgeworfen wird: Impressum, klare Kosten, offener Umgang mit Kundendaten.",
  "heiss": [
+  {
+   "titel": "GPT-4o und GPT-4.1 verschwinden am 14. Januar aus der API",
+   "anbieter": "OpenAI",
+   "datum": "2026-12-29",
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "text": "Auch die Mini-Versionen und alle datierten Fassungen, angekündigt am 14.10. Ersatz laut OpenAI: gpt-6-luna.",
+   "warum": "Automationen mit diesen Modellen brechen am Stichtag ab.",
+   "typ": "Modell"
+  },
+  {
+   "titel": "Verbraucherzentrale mahnt Meta wegen KI-Agent Muse ab",
+   "anbieter": "Meta",
+   "datum": "2026-12-28",
+   "url": "https://www.verbraucherzentrale-niedersachsen.de/node/128272",
+   "text": "Kritik an Klauseln zu rückwirkenden Gebühren, Rechten an Inhalten und Überwachung von Agenten, dazu fehlt ein Impressum.",
+   "warum": "Muse nicht mit Firmen-Mails oder Kundenchats verbinden.",
+   "typ": "Regeln"
+  },
   {
    "titel": "Anthropic entfernt versteckten Geräte-Check aus Claude Desktop",
    "anbieter": "Anthropic",
    "datum": "2026-12-28",
    "url": "https://ca.finance.yahoo.com/news/anthropic-pulls-hidden-scanner-claude-212012025.html",
-   "text": "Modul „Umber Finch“ fragte laut Entwicklern Virenschutz, Hardware und Netzwerk ab. Laut Anthropic ein Test gegen Konto-Farmen, in 20.3155.2 entfernt.",
-   "warum": "Claude Desktop auf Firmenrechnern aktualisieren, Firmenkonten nutzen.",
+   "text": "Laut t3n lief der Test auf rund zehn Prozent der privaten Konten, ein Tool zeigt jetzt, ob man betroffen war.",
+   "warum": "Claude Desktop aktualisieren, Firmenkonten nutzen.",
    "typ": "Regeln"
   },
   {
@@ -66,27 +93,27 @@
    "anbieter": "Google",
    "datum": "2026-12-23",
    "url": "https://www.seroundtable.com/google-ads-ai-agents-block-42835.html",
-   "text": "Unbefugte Agenten, autonome Browser und Skripte auf Ad Manager, Search Ads 360 und Co. ab Januar verboten. Google Ads ist laut Search Engine Roundtable nicht betroffen.",
+   "text": "Unbefugte Agenten, autonome Browser und Skripte ab Januar verboten, offizielle APIs bleiben erlaubt.",
    "warum": "Bei der Agentur nachfragen, ob sie Browser-Automationen nutzt.",
    "typ": "Regeln"
   },
   {
-   "titel": "PlayStation: Sony erlaubt sich KI-Training mit Nutzerdaten",
-   "anbieter": "Sony",
-   "datum": "2026-12-27",
-   "url": "https://techspot.com/news/115119-sony-new-privacy-policy-train-ai-playstation-data.html",
-   "text": "Gilt seit 29.9., Spieler erst Ende Dezember informiert, ein eigener Schalter dagegen fehlt.",
-   "warum": "Eigene Dienstleister auf KI-Training mit Kundendaten prüfen.",
-   "typ": "Regeln"
+   "titel": "Codex Cloud zeigt iPhone- und iPad-Apps als Live-Vorschau",
+   "anbieter": "OpenAI",
+   "datum": "2026-12-28",
+   "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+   "text": "Vorschau im Browser für ChatGPT Plus, Pro und Business, installieren geht weiter nur mit Mac und Xcode.",
+   "warum": "Schnelle Klick-Prototypen für App-Ideen ohne Entwickler.",
+   "typ": "Produkt"
   },
   {
-   "titel": "KI-Angriffe über ERP-Systeme: Zahlungen von über 50 Firmen umgeleitet",
-   "anbieter": "Caixin / Reuters",
-   "datum": "2026-12-27",
-   "url": "https://www.brecorder.com/news/40455486/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports",
-   "text": "Angreifer nutzten Schwachstellen in Verwaltungssystemen, änderten Code und schickten Überweisungen an Banken.",
-   "warum": "Jedes ERP mit Bankanbindung braucht klare Freigaben für Zahlungen.",
-   "typ": "Regeln"
+   "titel": "Perplexity: DeepSeek V4.1 Flash und Amazon Ergo bis 31.1. ohne Token-Kosten",
+   "anbieter": "Perplexity",
+   "datum": "2026-12-28",
+   "url": "https://gadgetbond.com/perplexity-free-deepseek-amazon-ergo-january-2027/",
+   "text": "Für Pro, Max und Enterprise in Desktop-Apps und CLI, nur wenn eines der Modelle die Aufgabe steuert.",
+   "warum": "Günstig Coding-Agenten testen, aber nur mit Testdaten.",
+   "typ": "Produkt"
   },
   {
    "titel": "Mistral: Unbekannte in Vibe-Sandboxen von Kunden",
@@ -96,154 +123,115 @@
    "text": "Sandboxen vom 3. und 4.11. betroffen, Kunden erst am 24.12. informiert, welche Daten kopiert wurden, ist unklar.",
    "warum": "KI-Coding-Tools nie echte Shop- oder ERP-Zugänge geben.",
    "typ": "Regeln"
-  },
-  {
-   "titel": "Gemini hilft nicht mehr beim Knacken von Verschlüsselung",
-   "anbieter": "Google",
-   "datum": "2026-12-27",
-   "url": "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/",
-   "text": "Neue Schutzregeln für Gemini Carbon und Neon, nach Anthropic und OpenAI zieht auch Google Grenzen.",
-   "warum": "Für Shop-Code ändert sich nichts, vereinzelt drohen Fehlablehnungen.",
-   "typ": "Modell"
-  },
-  {
-   "titel": "ChatGPT- und Codex-App: Ende für Intel-Macs am 15.1.",
-   "anbieter": "OpenAI",
-   "datum": "2026-12-23",
-   "url": "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex",
-   "text": "Bestehende Apps laufen weiter, Fehlerbehebungen sind nicht mehr garantiert, der Browser bleibt nutzbar.",
-   "warum": "Intel-Macs im Team finden und Codex-Aufgaben umziehen.",
-   "typ": "Produkt"
-  },
-  {
-   "titel": "PaperCut: Update gegen KI-Angriffe heute",
-   "anbieter": "PaperCut",
-   "datum": "2026-12-24",
-   "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
-   "text": "Update auf 26.0.8 und 25.0.15 am 29.12.",
-   "warum": "Druckverwaltungen in Filialen heute aktualisieren lassen.",
-   "typ": "Regeln"
   }
  ],
  "kompass": {
-  "Agenten": 14,
-  "Modelle": 10,
-  "Regeln": 50,
-  "Business": 26,
-  "satz": "Vertrauen und Regeln bestimmen die Woche: Anbieter testen versteckt, ändern still ihre Datenschutzregeln und sperren Agenten aus.",
+  "Agenten": 22,
+  "Modelle": 20,
+  "Regeln": 40,
+  "Business": 18,
+  "satz": "Regeln bleiben vorn, aber Modelle rücken nach: Abschalttermine und Abmahnungen bestimmen den Jahreswechsel.",
   "achsen": {
-   "Agenten": "Google sperrt ab Januar unbefugte KI-Agenten und autonome Browser auf Ad Manager und Co.",
-   "Modelle": "Google sperrt in Gemini Carbon und Neon Hilfe beim Knacken von Verschlüsselung.",
-   "Regeln": "Anthropic entfernt einen versteckten Geräte-Check aus Claude Desktop, Sony erlaubt sich KI-Training mit PlayStation-Daten.",
-   "Business": "OpenAI beendet den Support für Intel-Macs, Mistral muss einen Einbruch bei Vibe-Kunden einräumen."
+   "Agenten": "Die Verbraucherzentrale mahnt Meta wegen des KI-Agenten Muse ab, Google sperrt ab Januar unbefugte Agenten auf Werbeplattformen.",
+   "Modelle": "OpenAI schaltet am 14.1. GPT-4o und GPT-4.1 in der API ab, Perplexity macht DeepSeek V4.1 Flash und Amazon Ergo bis 31.1. gratis.",
+   "Regeln": "Anthropics Geräte-Check lief laut t3n auf rund zehn Prozent der privaten Konten, Forscher warnen vor einer Haftungsfalle bei Agenten.",
+   "Business": "OpenAI stellt laut Financial Times vor dem Börsengang Umsatz vor Nutzerwachstum."
   }
  },
  "neu": {
   "begriffe": [
    {
-    "begriff": "Geräte-Fingerabdruck",
-    "erklaerung": "Eine App erkennt ein Gerät an vielen kleinen Merkmalen wie Hardware, Zeitzone oder Sicherheitseinstellungen wieder, ganz ohne Cookie.",
-    "beispiel": "Der Zahlungsanbieter im Shop stoppt 20 Bestellungen in einer Stunde vom selben Gerät mit verschiedenen Kreditkarten."
+    "begriff": "Modell-Abschaltung",
+    "erklaerung": "Ein Anbieter nimmt ein älteres KI-Modell ab einem festen Datum aus der Schnittstelle, wer es noch nutzt, bekommt nur noch Fehler.",
+    "beispiel": "Die n8n-Automation schreibt Produkttexte mit gpt-4o, am 14.1. gehen plötzlich neue E-Bikes ohne Beschreibung online."
    },
    {
-    "begriff": "Opt-out",
-    "erklaerung": "Etwas ist automatisch eingeschaltet, wer es nicht will, muss selbst widersprechen.",
-    "beispiel": "Das Newsletter-Tool nutzt Kundentexte für KI-Training, außer jemand schaltet es in den Einstellungen ab."
+    "begriff": "Abmahnung",
+    "erklaerung": "Ein förmliches Schreiben, das einen Rechtsverstoß rügt und verlangt, ihn abzustellen, etwa von Mitbewerbern oder Verbraucherzentralen.",
+    "beispiel": "Im neuen KI-Beratungschat des Shops fehlen Impressum und Datenschutzhinweis, ein Mitbewerber mahnt ab."
    },
    {
-    "begriff": "Konto-Farm",
-    "erklaerung": "Viele gefälschte oder geteilte Konten, über die Zugänge weiterverkauft oder Gratisaktionen ausgenutzt werden.",
-    "beispiel": "Jemand legt 200 Kundenkonten an, um den Neukunden-Gutschein im Shop immer wieder einzulösen."
+    "begriff": "Orchestrator-Modell",
+    "erklaerung": "Das Modell, das eine Aufgabe steuert und Teilaufgaben an andere Modelle weiterreicht.",
+    "beispiel": "Ein günstiges Modell plant die Pflege von 200 Produkttexten und gibt nur die schwierigen an ein stärkeres Modell weiter."
    }
   ],
   "modelle": [
    {
-    "name": "Claude Opus 5.6",
-    "anbieter": "Anthropic",
-    "wofuer": "Programmieren und anspruchsvolle Texte, laut WebDev-Arena seit 23.12. auf Platz 2 hinter GPT-6.3 Astra.",
+    "name": "DeepSeek V4.1 Flash",
+    "anbieter": "DeepSeek",
+    "wofuer": "Günstiges, schnelles Modell, bei Perplexity bis 31.1. ohne Token-Kosten als Coding-Agent nutzbar.",
     "quelle": {
-     "titel": "WebDev leaderboard: Claude Opus 5.6 enters at rank 2",
-     "anbieter": "AI Radar",
-     "datum": "2026-12-25",
-     "url": "https://www.airadar.tv/ai-radar/boards/zz-boards-2026-12-25-1",
-     "text": "Claude Opus 5.6 (High) mit 1.853 Punkten auf Platz 2 der WebDev-Arena."
+     "titel": "Perplexity makes DeepSeek V4.1 Flash and Amazon Ergo 1.0 free for paid subscribers",
+     "anbieter": "GadgetBond",
+     "datum": "2026-12-28",
+     "url": "https://gadgetbond.com/perplexity-free-deepseek-amazon-ergo-january-2027/",
+     "text": "Bis 31.1.2027 ohne Token-Gebühren in Perplexitys Desktop-Apps und CLI."
     }
    },
    {
-    "name": "Kimi K3.2 Flash",
-    "anbieter": "Moonshot AI",
-    "wofuer": "Günstiges Modell mit 1 Million Tokens Kontext, Platz 5 der WebDev-Arena. Eher für Entwickler.",
+    "name": "gpt-6-luna",
+    "anbieter": "OpenAI",
+    "wofuer": "Von OpenAI empfohlener Ersatz für GPT-4o und GPT-4.1 in der API, die am 14.1. abgeschaltet werden.",
     "quelle": {
-     "titel": "WebDev leaderboard 23.12.2026",
-     "anbieter": "AI Radar",
-     "datum": "2026-12-25",
-     "url": "https://www.airadar.tv/ai-radar/boards/zz-boards-2026-12-25-1",
-     "text": "Kimi K3.2 Flash (Max) mit 1.780 Punkten auf Platz 5."
-    }
-   },
-   {
-    "name": "Tencent Hy4.1 Flash",
-    "anbieter": "Tencent",
-    "wofuer": "Offenes Modell für Agenten, die Büroprogramme bedienen, mit 1 Million Tokens Kontext.",
-    "quelle": {
-     "titel": "Tencent Hunyuan Hy4.1 Flash: open weights",
-     "anbieter": "Pandaily",
-     "datum": "2026-12-25",
-     "url": "https://pandaily.com/tencent-hunyuan-hy4-1-flash-open-weight-220b-parameters-1m-context",
-     "text": "220 Milliarden Parameter, rund 12 Milliarden aktiv, 74,9 Prozent in OSWorld 2.1."
+     "titel": "Deprecations",
+     "anbieter": "OpenAI",
+     "datum": "2026-12-29",
+     "url": "https://developers.openai.com/api/docs/deprecations",
+     "text": "gpt-4o und gpt-4.1 samt Mini-Versionen werden am 14.1.2027 abgeschaltet, empfohlener Ersatz gpt-6-luna."
     }
    }
   ],
   "linkedin": [
    {
-    "titel": "Was darf eine KI-App auf meinem Rechner?",
-    "hook": "Ich nutze KI-Apps jeden Tag. Seit dieser Woche schaue ich genauer hin, was sie auf meinem Rechner prüfen.",
-    "winkel": "These",
-    "quelle": {
-     "titel": "Anthropic pulls hidden scanner from Claude Desktop",
-     "anbieter": "Investing.com / Yahoo Finance",
-     "datum": "2026-12-28",
-     "url": "https://ca.finance.yahoo.com/news/anthropic-pulls-hidden-scanner-claude-212012025.html",
-     "text": "Versteckter Geräte-Check in Claude Desktop nach Kritik entfernt."
-    },
-    "meinungen": [
-     "Ich finde es gut, dass Anthropic so schnell reagiert hat.",
-     "Ich spiele Updates ein und nutze KI nur mit Firmenkonto.",
-     "Ich finde, so ein Test hätte vorher angekündigt werden müssen."
-    ]
-   },
-   {
-    "titel": "Steht KI-Training in euren Verträgen?",
-    "hook": "Ich habe nach dem Fall Sony in unseren Tool-Verträgen nach dem Wort „KI-Training“ gesucht.",
+    "titel": "Wenn das KI-Modell in meiner Automation abgeschaltet wird",
+    "hook": "Meine Automation lief ein Jahr lang fehlerfrei. Dann hat der Anbieter das Modell abgekündigt.",
     "winkel": "Learning",
     "quelle": {
-     "titel": "Sony's new privacy policy lets it train AI on PlayStation data",
-     "anbieter": "TechSpot",
-     "datum": "2026-12-27",
-     "url": "https://techspot.com/news/115119-sony-new-privacy-policy-train-ai-playstation-data.html",
-     "text": "KI-Training mit persönlichen Daten erlaubt, ein eigener Schalter dagegen fehlt."
+     "titel": "Deprecations",
+     "anbieter": "OpenAI",
+     "datum": "2026-12-29",
+     "url": "https://developers.openai.com/api/docs/deprecations",
+     "text": "GPT-4o und GPT-4.1 werden am 14.1.2027 in der API abgeschaltet."
     },
     "meinungen": [
-     "Ich finde, KI-Training mit Kundendaten braucht immer eine Zustimmung.",
-     "Ich prüfe einmal im Jahr die Verträge unserer Tools.",
-     "Ich finde, ohne Daten werden die Tools nicht besser, das gehört dazu."
+     "Ich finde drei Monate Vorlauf fair, man muss nur hinschauen.",
+     "Ich pflege Modellnamen an einer Stelle und teste vor jedem Wechsel.",
+     "Ich finde, Modelle verschwinden viel zu schnell für Firmen."
     ]
    },
    {
-    "titel": "Google sperrt die Agenten aus",
-    "hook": "Ich habe mich gefragt, wie viele Werbekonten gerade heimlich von Bots bedient werden. Google will das ab Januar nicht mehr.",
-    "winkel": "Frage",
+    "titel": "Was Meta bei Muse falsch macht, mache ich im Shop richtig",
+    "hook": "Ich habe die Abmahnung gegen Metas KI-Agenten gelesen und daraus eine Checkliste für unseren Shop-Chat gemacht.",
+    "winkel": "Liste",
     "quelle": {
-     "titel": "Google schränkt ab Januar 2027 den Zugriff durch KI-Agenten auf Werbeplattformen ein",
-     "anbieter": "The Decoder",
+     "titel": "Verbraucherzentrale Niedersachsen mahnt Meta wegen KI-Agent Muse ab",
+     "anbieter": "Verbraucherzentrale Niedersachsen",
      "datum": "2026-12-28",
-     "url": "https://the-decoder.de/google-schraenkt-ab-januar-2027-den-zugriff-durch-ki-agenten-auf-werbeplattformen-ein/",
-     "text": "Unbefugte KI-Agenten und Skripte auf Ad Manager und Co. ab Januar verboten."
+     "url": "https://www.verbraucherzentrale-niedersachsen.de/node/128272",
+     "text": "Kritik an rückwirkenden Gebühren, Rechten an Inhalten und fehlendem Impressum."
     },
     "meinungen": [
-     "Ich finde es richtig, dass Google offizielle Schnittstellen verlangt.",
-     "Ich frage unsere Agentur, welche Tools sie nutzt.",
-     "Ich finde, Google schützt damit vor allem sein eigenes Geschäft."
+     "Ich finde es gut, dass Verbraucherschützer früh eingreifen.",
+     "Ich prüfe unseren Shop-Chat auf dieselben Punkte.",
+     "Ich glaube, Meta zahlt so etwas aus der Portokasse."
+    ]
+   },
+   {
+    "titel": "Genaue Prompts schlagen das stärkste Modell",
+    "hook": "Ich dachte, das beste KI-Modell löst das Problem. Ein neuer Benchmark sagt: Es liegt an meiner Aufgabe.",
+    "winkel": "These",
+    "quelle": {
+     "titel": "Neuer Benchmark zeigt, dass genaue Prompts fürs KI-Coding weiter wichtig sind",
+     "anbieter": "The Decoder",
+     "datum": "2026-12-28",
+     "url": "https://the-decoder.de/neuer-benchmark-zeigt-dass-genaue-prompts-fuers-ki-coding-weiter-wichtig-sind/",
+     "text": "Claude Fable 5 schafft mit knappen Aufgaben nur 34,6 Prozent, genauere Vorgaben bringen im Schnitt 24,6 Punkte mehr."
+    },
+    "meinungen": [
+     "Ich finde, Kontext ist wichtiger als das Modell.",
+     "Ich nutze feste Vorlagen für wiederkehrende Aufgaben.",
+     "Ich finde, ein Spitzenmodell sollte auch knappe Aufgaben verstehen."
     ]
    }
   ]

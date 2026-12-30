@@ -542,6 +542,11 @@ const THEMEN = [
     'Ich nutze nicht mehr das stärkste KI-Modell für alles. Und die Ergebnisse sind trotzdem besser.',
     ['Meine Aufteilung: {aufteilung}', 'Mein Kriterium: {kriterium}', 'Für mich zählt am Ende, was eine Aufgabe wirklich braucht, nicht, welches Modell gerade den Benchmark anführt.'],
     'Ein Modell für alles oder das passende für jede Aufgabe?', ['KI', 'KITools', 'Effizienz']),
+  T('to-modell-abschaltung', 'tools', 'Wenn das KI-Modell in meiner Automation abgeschaltet wird', 'Deine Erfahrung damit, dass KI-Anbieter Modelle abkündigen, und wie du Automationen davor schützt, etwa vor der Abschaltung von GPT-4o und GPT-4.1 in der API am 14.1.2027.', 'learning', ['howto', 'liste'],
+    [['automation', 'Welche Automation hängt bei dir an einem bestimmten Modell?', 'z. B. Produkttexte per n8n, Mail-Vorsortierung, Shop-Chatbot'], ['regel', 'Wie sorgst du vor?', 'z. B. Modellname an einer Stelle, Abschalttermine im Kalender, fünf Testaufgaben vor jedem Wechsel']],
+    'Meine Automation lief ein Jahr lang fehlerfrei. Dann hat der Anbieter das Modell abgekündigt.',
+    ['Was bei mir betroffen ist: {automation}', 'So sorge ich vor: {regel}', 'OpenAI schaltet am 14. Januar GPT-4o und GPT-4.1 in der API ab. Für mich heißt das: KI-Modelle sind kein fester Baustein, sondern ein Teil, den man regelmäßig tauschen muss.'],
+    'Wie haltet ihr eure KI-Automationen aktuell?', ['KI', 'Automatisierung', 'NoCode']),
 ];
 
 // Anlässe im Jahr (Monat 1–12). Fragen sind für alle Anlässe gleich.

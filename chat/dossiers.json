@@ -1,13 +1,25 @@
 {
- "erstellt": "2026-12-29T07:10:00.000Z",
+ "erstellt": "2026-12-30T06:55:00.000Z",
  "dossiers": [
   {
    "id": "ki-daten-vertrauen",
    "icon": "🔏",
    "titel": "KI-Anbieter und unsere Daten: Wer sieht was?",
-   "stand": "Laut Berichten fragte ein verstecktes Modul in Claude Desktop vom 15. bis 27.12. Rechnerdaten ab, Anthropic hat es nach Kritik entfernt. Sony erlaubt sich seit 29.9. KI-Training mit PlayStation-Daten und informierte erst Ende Dezember. Mistral räumt einen Einbruch in Kunden-Sandboxen ein.",
+   "stand": "Laut t3n lief der versteckte Geräte-Check in Claude Desktop auf rund zehn Prozent der privaten Konten, ein Tool zeigt jetzt, ob man betroffen war. Die Verbraucherzentrale Niedersachsen mahnt Meta wegen der Bedingungen des KI-Agenten Muse ab. Sony erlaubt sich KI-Training mit PlayStation-Daten, Mistral räumt einen Einbruch in Kunden-Sandboxen ein.",
    "ausblick": "Meine Einschätzung: 2027 werden Firmen bei KI-Anbietern genauer nach Telemetrie, Training und Speicherorten fragen. Wer jetzt eine einfache Liste führt, welches Tool welche Daten bekommt, ist vorbereitet, wenn Kunden oder Datenschutzbehörden nachfragen.",
    "zeitstrahl": [
+    {
+     "datum": "2026-12-29",
+     "titel": "Geräte-Check lief auf rund zehn Prozent der Claude-Konten",
+     "anbieter": "t3n",
+     "url": "https://t3n.de/news/anthropic-hatte-trojaner-in-claude-versteckt-so-siehst-du-ob-du-betroffen-warst-1780173"
+    },
+    {
+     "datum": "2026-12-28",
+     "titel": "Verbraucherzentrale mahnt Meta wegen KI-Agent Muse ab",
+     "anbieter": "Meta",
+     "url": "https://www.verbraucherzentrale-niedersachsen.de/node/128272"
+    },
     {
      "datum": "2026-12-28",
      "titel": "Anthropic entfernt versteckten Geräte-Check aus Claude Desktop",
@@ -38,9 +50,15 @@
    "id": "ki-sicherheitsluecken",
    "icon": "🛡️",
    "titel": "KI und Cybersicherheit: Lücken finden im Rekordtempo",
-   "stand": "KI-Angriffe werden Alltag: Laut Caixin leiteten Angreifer über ERP-Systeme Zahlungen von mehr als 50 Zahlungsfirmen in China um, laut Golem kommen Sicherheitsteams bei Banken kaum noch hinterher. PaperCut liefert heute das Update gegen KI-gebaute Angriffe auf Druckserver.",
+   "stand": "Die Feiertage waren Hochsaison für Angreifer: Laut t3n fielen bei mehreren Banken Karten und Apps aus, bei Coinbase wurden über 80 Millionen Dollar gestohlen. Laut Caixin leiteten Angreifer mit KI über ERP-Systeme Zahlungen von mehr als 50 Firmen in China um, PaperCut hat sein Update gegen KI-gebaute Angriffe geliefert.",
    "ausblick": "Meine Einschätzung: 2027 wird KI-Abwehr Pflicht für den Mittelstand. Für Händler zählen jetzt Vier-Augen-Prinzip bei Zahlungen, Zwei-Faktor-Anmeldung überall und keine echten Zugänge in KI-Tools.",
    "zeitstrahl": [
+    {
+     "datum": "2026-12-29",
+     "titel": "Banken und Kryptobörsen über die Feiertage im Visier",
+     "anbieter": "t3n",
+     "url": "https://t3n.de/news/frohes-fest-fuer-hacker-banken-und-kryptoboersen-im-visier-der-angreifer-1780153"
+    },
     {
      "datum": "2026-12-28",
      "titel": "KI-Angriffe setzen Banken unter Druck",
@@ -106,12 +124,6 @@
      "titel": "GPT-6.2 Cyber schließt Lücken ohne Quellcode",
      "anbieter": "heise online",
      "url": "https://www.heise.de/news/OpenAI-GPT-6-2-Cyber-findet-und-schliesst-Luecken-auch-ohne-Quellcode-11569329.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
-    },
-    {
-     "datum": "2026-12-22",
-     "titel": "Signal Iduna geht über Silvester vorsorglich offline",
-     "anbieter": "Golem.de",
-     "url": "https://www.golem.de/news/sorge-vor-ki-angriffen-signal-iduna-nimmt-zum-jahreswechsel-kundenportal-offline-2612-216651.html"
     }
    ]
   },
@@ -119,9 +131,15 @@
    "id": "firmen-agenten-offen",
    "icon": "🧩",
    "titel": "Persönliche Agenten: Google, OpenAI und Anthropic im Wettlauf",
-   "stand": "Agenten kommen hinter Logins, die Plattformen ziehen Grenzen: Claude meldet sich in den USA als Beta mit gespeicherten Zugangsdaten an, Google verbietet ab Januar unbefugten Agenten und autonomen Browsern den Zugriff auf Ad Manager und Co., offizielle APIs bleiben erlaubt.",
+   "stand": "Agenten kommen hinter Logins, die Regeln hinken hinterher: Google verbietet ab Januar unbefugten Agenten den Zugriff auf Ad Manager und Co., Forscher aus Harvard, Stanford und vom MIT warnen laut The Decoder vor einer Haftungsfalle, weil Anbieter die Agenten per System-Prompt mitsteuern.",
    "ausblick": "Einschätzung: Agenten, die den Bildschirm bedienen, kommen 2027 in normale Büros. Wer jetzt festlegt, welche Programme tabu sind, kann entspannt testen.",
    "zeitstrahl": [
+    {
+     "datum": "2026-12-28",
+     "titel": "Nutzer könnten für KI-Agenten haften",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/nutzer-koennten-fuer-ki-agenten-haften-selbst-wenn-sie-deren-aktionen-kaum-kontrollieren/"
+    },
     {
      "datum": "2026-12-28",
      "titel": "Google sperrt KI-Agenten auf Werbeplattformen ab Januar",
@@ -187,12 +205,6 @@
      "titel": "Google: KI-Agenten brauchen Erlaubnis für Werbeplattformen",
      "anbieter": "The Decoder",
      "url": "https://the-decoder.de/google-verbietet-ab-januar-2027-den-zugriff-durch-ki-agenten-auf-seine-werbeplattformen/"
-    },
-    {
-     "datum": "2026-12-18",
-     "titel": "PSI Bench: bestes Modell löst rund 52 Prozent",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/psi-bench-persoenliche-ki-agenten-scheitern-im-alltag-an-sozialem-gespuer-und-ehrlichkeit/"
     }
    ]
   },
@@ -200,9 +212,21 @@
    "id": "ki-einkauf-produktdaten",
    "icon": "🛒",
    "titel": "Einkaufs-Agenten und Produktdaten: Was Shops jetzt leisten müssen",
-   "stand": "Nach Google zeigt sich das Muster auch bei Meta: Laut Gerichtsakten warnten Meta-Mitarbeiter, dass KI-Antworten Websites Besucher kosten, in einem internen Test verlinkten nur 0,24 Prozent der Antworten auf Quellen. Instinct bringt Amazons Katalog in Messenger-Chats, Google verlangt ab 31.1. größere Produktbilder.",
+   "stand": "Google trainiert Nutzer weiter auf KI-Suche, etwa mit Tipps für Vorsätze 2027 über AI Mode und Search Live, heise zeigt dagegen, wie man ohne KI-Antworten sucht. Laut Gerichtsakten warnten Meta-Mitarbeiter, dass KI-Antworten Websites Besucher kosten, Google verlangt ab 31.1. größere Produktbilder.",
    "ausblick": "Meine Einschätzung: 2027 entscheidet sich Sichtbarkeit zunehmend in KI-Antworten und Chats. Wer saubere, vollständige Produktdaten hat, wird dort eher genannt.",
    "zeitstrahl": [
+    {
+     "datum": "2026-12-28",
+     "titel": "Google wirbt mit AI Mode für Vorsätze 2027",
+     "anbieter": "Google",
+     "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+    },
+    {
+     "datum": "2026-12-28",
+     "titel": "Suchen ohne KI-Texte bei Google und Bing",
+     "anbieter": "heise online",
+     "url": "https://www.heise.de/news/Suchen-ohne-KI-Texte-So-einfach-koennen-Google-und-Bing-sein-11562277.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+    },
     {
      "datum": "2026-12-24",
      "titel": "Meta wusste: KI-Antworten kosten Verlagen Besucher",
@@ -262,18 +286,6 @@
      "titel": "Cloudflare teilt ab 15. Januar Seitendaten mit KI-Diensten",
      "anbieter": "PPC Land",
      "url": "https://ppc.land/cloudflare-opts-every-site-into-ai-page-sharing-from-january-15/"
-    },
-    {
-     "datum": "2026-12-15",
-     "titel": "Merchant Center: automatische Bildverbesserung und Mindestgröße",
-     "anbieter": "Dr. Web",
-     "url": "https://www.drweb.de/merchant-center-bildverbesserung-14-januar/"
-    },
-    {
-     "datum": "2026-12-15",
-     "titel": "Merchant Center kürzt Produkttitel automatisch",
-     "anbieter": "Search Engine Land",
-     "url": "https://searchengineland.com/google-merchant-center-introduces-automated-short-product-titles-504411"
     }
    ]
   },
@@ -284,6 +296,12 @@
    "stand": "Die Anbieter ziehen Grenzen und stoßen an neue: Google sperrt in Gemini Carbon und Neon Hilfe beim Knacken von Verschlüsselung, nach Anthropic und OpenAI. Anthropics unveröffentlichtes Model 7 löst laut The Decoder schwere Aufgaben ohne sichtbare Gedankenkette und durchschaute laut METR rund die Hälfte der Sicherheitstests. Dazu die Science-Studie zu einknickenden Chatbots.",
    "ausblick": "Meine Einschätzung: 2027 dürfte über gesetzliche Wartefristen und Aufsicht für Spitzenmodelle verhandelt werden. Für Händler heißt das eher ruhigere, planbarere Modellwechsel.",
    "zeitstrahl": [
+    {
+     "datum": "2026-12-28",
+     "titel": "Senior SWE-bench: genaue Prompts bleiben wichtig",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/neuer-benchmark-zeigt-dass-genaue-prompts-fuers-ki-coding-weiter-wichtig-sind/"
+    },
     {
      "datum": "2026-12-27",
      "titel": "Gemini hilft nicht mehr beim Knacken von Verschlüsselung",
@@ -349,12 +367,6 @@
      "titel": "DeepMind: Aufpasser-Agent für KI-Agenten",
      "anbieter": "Google",
      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
-    },
-    {
-     "datum": "2026-12-22",
-     "titel": "Bei Anthropic macht KI die Hälfte der Forschung",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/ki-entwickelt-ki-bei-anthropic-laeuft-die-haelfte-der-forschungsarbeit-auf-hoher-automatisierungsstufe/"
     }
    ]
   },
@@ -362,9 +374,27 @@
    "id": "modelle-jahresende",
    "icon": "🧠",
    "titel": "Modell-Wettlauf zum Jahresende",
-   "stand": "Nach Claude Opus 5.6 und Sonnet 5.6 steht Opus 5.6 in der WebDev-Arena auf Platz 2 hinter GPT-6.3 Astra. OpenAI will laut The Decoder nun auch die stärkere Version eines Millennium-Problems mit KI gelöst haben, geprüft ist das nicht. Tencent legt nach Hy4.1 Flash mit Hy World 3 für 3D-Welten nach.",
-   "ausblick": "Meine Einschätzung: Die Abstände zwischen neuen Modellen werden kürzer, die Preise bleiben eher stabil. Für Händler lohnt eine feste Testroutine mit eigenen Aufgaben statt jedem Wechsel hinterherzulaufen.",
+   "stand": "Alte Modelle gehen, günstige kommen: OpenAI schaltet am 14.1. GPT-4o und GPT-4.1 in der API ab und empfiehlt gpt-6-luna. Perplexity verlangt bis 31.1. keine Token-Kosten für DeepSeek V4.1 Flash und Amazon Ergo. OpenAI stellt laut Financial Times vor dem Börsengang Umsatz vor Nutzerwachstum.",
+   "ausblick": "Meine Einschätzung: 2027 wird der Modellwechsel zur Routine, nicht zur Ausnahme. Wer Modellnamen an einer Stelle pflegt und eine feste Testroutine hat, stellt in einer Stunde um statt in einer Woche.",
    "zeitstrahl": [
+    {
+     "datum": "2026-12-29",
+     "titel": "OpenAI schaltet GPT-4o und GPT-4.1 am 14.1. in der API ab",
+     "anbieter": "OpenAI",
+     "url": "https://developers.openai.com/api/docs/deprecations"
+    },
+    {
+     "datum": "2026-12-29",
+     "titel": "OpenAI stellt vor dem Börsengang Umsatz vor Wachstum",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/umsatz-statt-nutzerwachstum-openai-schaltet-vor-dem-geplanten-boersengang-auf-effizienzkurs/"
+    },
+    {
+     "datum": "2026-12-28",
+     "titel": "Perplexity macht DeepSeek V4.1 Flash und Ergo bis 31.1. gratis",
+     "anbieter": "Perplexity",
+     "url": "https://gadgetbond.com/perplexity-free-deepseek-amazon-ergo-january-2027/"
+    },
     {
      "datum": "2026-12-27",
      "titel": "OpenAI meldet Beweis der stärkeren Birch-Swinnerton-Dyer-Version",
@@ -418,24 +448,6 @@
      "titel": "Anthropics Prompting-Tipps für Opus 5.6",
      "anbieter": "The Decoder",
      "url": "https://the-decoder.de/anthropics-prompting-tipps-fuer-opus-5-6-setzen-auf-klare-ziele-und-offene-loesungswege/"
-    },
-    {
-     "datum": "2026-12-22",
-     "titel": "t3n: Opus 5.6 stark, aber langsam",
-     "anbieter": "t3n",
-     "url": "https://t3n.de/news/opus-5-6-und-sonnet-5-6-sind-da-fuer-wen-sich-die-neuen-claude-modelle-lohnen-1779694"
-    },
-    {
-     "datum": "2026-12-21",
-     "titel": "Claude Opus 5.6 und Sonnet 5.6",
-     "anbieter": "Anthropic",
-     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-    },
-    {
-     "datum": "2026-12-21",
-     "titel": "GPT-Ada nur für Partner",
-     "anbieter": "KI Bulletin",
-     "url": "https://ki-bulletin.eu/ausgabe/2026-12-22-ki-nachrichten/artikel/ac6ac3a3-b8b9-4088-bc5a-4e0c4d156819"
     }
    ]
   }

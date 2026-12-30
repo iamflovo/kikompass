@@ -2,6 +2,14 @@
 
 Neueste Einträge oben. Einträge, die älter als 30 Tage sind, werden zusammengefasst.
 
+## 2026-12-30
+**Geprüft:** Workflow-Läufe (letzte 10 grün, Rohdaten Stand 29.12. mittags), 37 Tests, Build mit Rohdaten vom Zweig `daten` plus chat/, Startseite, alle 10 Radar-Ansichten, alle 20 Bereiche, LinkedIn (Post bauen → neues Thema „Wenn das KI-Modell in meiner Automation abgeschaltet wird“ → Deine Meinung → Mit Flovo-Bot), Begriffe („Abmahnung“ gefunden), Suche („GPT-4o“) bei 390 × 844 und 1280 × 800. Keine Seitenfehler, 0 Mutationen in 3 s Ruhe, kein waagrechtes Überlaufen. Konsole nur: Google Fonts im Test blockiert.
+**Behoben:** nichts nötig.
+**Inhalt:** 43 Kurz-Erklärungen (39 aus dem Feed, 4 für die neuen Meldungen), Briefing neu (7 heiß, Kompass Regeln 40 / Agenten 22 / Modelle 20 / Business 18), 4 ausführliche Erklärungen (GPT-4o/4.1-Abschaltung, Muse-Abmahnung, Codex-Cloud-Vorschau, Perplexity gratis), 2 Steckbriefe (DeepSeek V4.1 Flash, gpt-6-luna), Dossiers fortgeführt, Ausblick mit offizieller OpenAI-Quelle und Perplexity-Frist 31.1. (Meta-Brillen raus). 4 Meldungen (Erinnerung GPT-4o/4.1-Abschaltung 14.1., Verbraucherzentrale mahnt Meta wegen Muse ab, Codex Cloud iPhone-Vorschau, Perplexity mit DeepSeek V4.1 Flash und Ergo gratis bis 31.1.), Begriffe „Modell-Abschaltung“ und „Abmahnung“, LinkedIn-Thema „Wenn das KI-Modell in meiner Automation abgeschaltet wird“. Kurz-Erklärungen und Erklärungen älter als 21 Tage gelöscht.
+**Artifact:** Dieselben 4 Meldungen, 2 Begriffe und das LinkedIn-Thema eingetragen, bei 400 px ohne neue Fehler.
+**Nicht geprüft:** heise, Golem, t3n und The Decoder (Abruf ohne Freigabe), Muse-Angaben deshalb aus der Pressemitteilung der Verbraucherzentrale. Haftungsstudie (Harvard/Stanford/MIT) nicht selbst gelesen, deshalb ohne ausführliche Erklärung. Perplexity-Angebot nur laut GadgetBond.
+**Next Level (vorgeschlagen):** „Fürs Team“-Knopf an jeder Meldung: macht aus Kurz-Erklärung und „Für dich“-Tipp eine fertige Nachricht für Teams oder WhatsApp (Was ist passiert, was tun wir, bis wann, Link), zum Kopieren oder Teilen über das Handy-Teilen-Menü. So landen Fristen wie die GPT-4o-Abschaltung mit einem Tipp beim Kollegen, der die Automation betreut.
+
 ## 2026-12-29
 **Geprüft:** Workflow-Läufe (letzte 10 grün, Rohdaten Stand 28.12. mittags), 37 Tests, Build mit Rohdaten vom Zweig `daten` plus chat/, Startseite, alle 10 Radar-Ansichten, alle 20 Bereiche, LinkedIn (Post bauen → neues Thema „Was darf eine KI-App auf meinem Rechner?“ → Deine Meinung → Mit Flovo-Bot), Begriffe („Geräte-Fingerabdruck“ gefunden), Suche („Umber“) bei 390 × 844 und 1280 × 800. Keine Seitenfehler, 0 Mutationen in 3 s Ruhe, kein waagrechtes Überlaufen. Konsole nur: Google Fonts im Test blockiert.
 **Behoben:** nichts nötig.
