@@ -2234,3 +2234,19 @@ html.st-offen{overflow:hidden}
 
 .stimm-tempo{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0}
 .stimm-tempo b{font-size:.88rem;margin-right:2px}
+
+/* KI-Datenkarte im Datenschutz-Bereich */
+.lab-dk-head { display:flex; align-items:center; gap:10px; flex-wrap:wrap; } .lab-dk-head h3 { margin:0; }
+.lab-dk-list { display:grid; gap:12px; margin:0 0 14px; }
+.lab-dk-row { border:1px solid var(--ck-line,#ffffff26); border-radius:16px; padding:14px; background:#00000026; display:grid; gap:12px; min-width:0; }
+.lab-dk-row.gelb { border-color:#ffc24a; background:#ffc24a14; box-shadow:0 0 0 1px #ffc24a55; }
+.lab-dk-top { display:flex; align-items:center; gap:8px; flex-wrap:wrap; } .lab-dk-top b { flex:1 1 160px; overflow-wrap:anywhere; }
+.lab-dk-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr)); gap:10px; }
+.lab-dk-field { display:grid; gap:4px; font-size:.78rem; color:var(--ck-muted); min-width:0; }
+.lab-dk-field input, .lab-dk-field select { width:100%; box-sizing:border-box; padding:9px 11px; border-radius:10px; border:1px solid var(--ck-line,#ffffff26); background:#00000040; color:var(--ck-text,#fff); font:500 .9rem inherit; font-family:inherit; min-height:40px; }
+.lab-dk-field select option { color:#111; }
+.lab-dk-news { margin:0; padding-left:18px; font-size:.86rem; } .lab-dk-news a { color:#ffd47a; overflow-wrap:anywhere; }
+.lab-dk-acts { display:flex; gap:8px; flex-wrap:wrap; }
+.lab-dk > .lab-btn { justify-self:start; margin-bottom:14px; }
+.lab-dk-kurz { margin:0; font-size:.86rem; color:var(--ck-muted); overflow-wrap:anywhere; }
+.lab-dk-edit summary { font-weight:700; font-size:.85rem; margin-bottom:0; } .lab-dk-edit[open] summary { margin-bottom:10px; }

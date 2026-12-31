@@ -371,6 +371,7 @@ Füge eine Tabelle an, in die ich die Antworten eintragen und als „erfüllt / 
   const askBox = el('div', null, 'box'); askBox.append(ask.box);
   root.append(toggle, legend, cards, rules, askBox,
     el('p', 'Stand: 29.11.2026, geprüft auf den offiziellen Seiten der Anbieter (Quellen je Karte); Speicherort bei Claude am 20.12.2026 aus Berichten ergänzt. „Nicht angegeben“ heißt: auf den geprüften Seiten nicht gefunden, nicht automatisch „nein“. Tarife und Bedingungen ändern sich – vor einer Entscheidung die aktuellen Vertragsunterlagen lesen. Keine Rechtsberatung.', 'notice'));
+  buildDatenkarte(root);
   const modes = [['business','Business & API'],['privat','Privat & kostenlos']];
   function render() {
     toggle.replaceChildren(...modes.map(([k, l]) => { const b = el('button', l, 'chip' + (k === mode ? ' on' : '')); b.type = 'button'; b.setAttribute('aria-pressed', String(k === mode)); b.addEventListener('click', () => { mode = k; store.set('kompass-ds-mode', k); render(); }); return b; }));
@@ -395,6 +396,116 @@ Füge eine Tabelle an, in die ich die Antworten eintragen und als „erfüllt / 
     }));
   }
   render();
+}
+
+
+// ---------------------------------------------------------------------
+// KI-Datenkarte: je Werkzeug und Modell Speicherdauer, Training, Vertrag, Prüfdatum.
+// Nennt eine Radar-Meldung ein eingetragenes Modell (oder Werkzeug), wird die Zeile gelb.
+// Nur lokal gespeichert unter 'kompass-ki-datenkarte'.
+// ---------------------------------------------------------------------
+const DK_KEY = 'kompass-ki-datenkarte';
+const dkTraining = ['unklar', 'nein', 'ja', 'abschaltbar'];
+const dkVertrag = ['unklar', 'keiner', 'AV-Vertrag', 'AV-Vertrag + ZDR'];
+const dkStart = () => [
+  {id:'dk1', tool:'Claude API', modell:'Claude Opus 5.6', speicher:'Standardmäßig Aufbewahrung, auch bei ZDR (laut Notebookcheck 30 Tage)', training:'unklar', vertrag:'unklar', geprueft:'', notiz:'Quelle: Anthropic-Changelog 21.12.2026. [Wofür nutzen wir es?]'},
+  {id:'dk2', tool:'Claude API', modell:'Claude Sonnet 5.6', speicher:'[eintragen] – laut Notebookcheck ZDR weiter möglich', training:'unklar', vertrag:'unklar', geprueft:'', notiz:'[Wofür nutzen wir es?]'},
+  {id:'dk3', tool:'ChatGPT Business', modell:'', speicher:'[eintragen]', training:'unklar', vertrag:'unklar', geprueft:'', notiz:'[Wofür nutzen wir es?]'},
+  {id:'dk4', tool:'Gemini', modell:'', speicher:'[eintragen]', training:'unklar', vertrag:'unklar', geprueft:'', notiz:'[Wofür nutzen wir es?]'},
+];
+const dkNorm = t => String(t || '').toLowerCase().replace(/[‐-–—]/g, '-').replace(/\s+/g, ' ').trim();
+const dkHeute = () => new Date().toISOString().slice(0, 10);
+const dkFaellig = r => !r.geprueft || (Date.now() - new Date(r.geprueft + 'T00:00:00').getTime()) > 365 * 864e5;
+
+function dkTreffer(row, news) {
+  const begriffe = [row.modell, row.modell ? '' : row.tool].map(dkNorm).filter(b => b.length >= 3);
+  if (!begriffe.length) return [];
+  const ab = row.geprueft || new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10);
+  const gesehen = new Set();
+  return news.filter(n => {
+    if (!n.date || n.date < ab || gesehen.has(n.url)) return false;
+    const text = dkNorm([n.title, n.summary, n.provider].join(' '));
+    const ok = begriffe.some(b => new RegExp('(^|[^a-z0-9äöüß])' + b.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '($|[^a-z0-9äöüß])').test(text));
+    if (ok) gesehen.add(n.url);
+    return ok;
+  }).sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, 3);
+}
+
+function dkExport(rows) {
+  const zeile = r => `| ${r.tool || '–'} | ${r.modell || '–'} | ${r.speicher || '–'} | ${r.training} | ${r.vertrag} | ${r.geprueft || 'nie'} | ${r.notiz || ''} |`;
+  return `KI-Datenkarte (Stand ${new Date().toLocaleDateString('de-DE')})\n\n| Werkzeug | Modell | Speicherdauer | Training mit unseren Daten | Vertrag | Zuletzt geprüft | Notiz |\n|---|---|---|---|---|---|---|\n${rows.map(zeile).join('\n')}\n\nAngaben aus eigener Prüfung der Anbieter-Unterlagen, keine Rechtsberatung.`;
+}
+
+function buildDatenkarte(root) {
+  let rows = store.get(DK_KEY, null);
+  if (!Array.isArray(rows)) { rows = dkStart(); store.set(DK_KEY, rows); }
+  let news = [];
+  const box = el('div', null, 'box lab-dk');
+  const head = el('div', null, 'lab-dk-head');
+  head.append(el('span', 'NEU', 'badge'), el('h3', 'KI-Datenkarte: Welches Tool speichert was wie lange?'));
+  const hint = el('p', 'Eine Zeile je Werkzeug und Modell. Nennt eine neue Radar-Meldung ein eingetragenes Modell, wird die Zeile gelb. Ist die letzte Prüfung älter als ein Jahr, steht „Prüfung fällig“ dran. Alles bleibt auf diesem Gerät.', 'lab-hint');
+  const list = el('div', null, 'lab-dk-list');
+  const add = el('button', '+ Zeile hinzufügen', 'lab-btn'); add.type = 'button';
+  const exp = copyBlock('Export für den Datenschutzbeauftragten', '');
+  box.append(head, hint, list, add, exp.box);
+  root.append(box);
+
+  const save = () => { store.set(DK_KEY, rows); exp.pre.textContent = dkExport(rows); };
+  add.addEventListener('click', () => { rows.push({id:'dk' + Date.now().toString(36), tool:'', modell:'', speicher:'', training:'unklar', vertrag:'unklar', geprueft:'', notiz:''}); save(); render(); list.lastElementChild?.querySelector('input')?.focus(); });
+
+  function feld(label, row, key, ph) {
+    const w = el('label', null, 'lab-dk-field'); w.append(el('span', label));
+    const i = el('input'); i.type = key === 'geprueft' ? 'date' : 'text'; i.value = row[key] || ''; if (ph) i.placeholder = ph;
+    i.addEventListener('change', () => { row[key] = i.value.trim(); save(); if (key !== 'notiz' && key !== 'speicher') render(); });
+    w.append(i); return w;
+  }
+  function wahl(label, row, key, opts) {
+    const w = el('label', null, 'lab-dk-field'); w.append(el('span', label));
+    const sel = el('select'); for (const o of opts) { const op = el('option', o); op.value = o; op.selected = row[key] === o; sel.append(op); }
+    sel.addEventListener('change', () => { row[key] = sel.value; save(); render(); });
+    w.append(sel); return w;
+  }
+  function render() {
+    const offen = new Set([...list.querySelectorAll('.lab-dk-row')].map((c, i) => c.querySelector('details')?.open ? c.dataset.id : null).filter(Boolean));
+    list.replaceChildren(...rows.map(row => {
+      const treffer = dkTreffer(row, news);
+      const card = el('article', null, 'lab-dk-row' + (treffer.length ? ' gelb' : ''));
+      card.dataset.id = row.id;
+      const top = el('div', null, 'lab-dk-top');
+      top.append(el('b', [row.tool, row.modell].filter(Boolean).join(' · ') || 'Neue Zeile'));
+      if (treffer.length) top.append(el('i', 'Neue Meldung', 'ds-tone w'));
+      if (dkFaellig(row)) top.append(el('i', 'Prüfung fällig', 'ds-tone b'));
+      else top.append(el('i', 'geprüft', 'ds-tone g'));
+      const grid = el('div', null, 'lab-dk-grid');
+      grid.append(feld('Werkzeug', row, 'tool', 'z. B. Claude API'), feld('Modell', row, 'modell', 'z. B. Claude Opus 5.6'),
+        feld('Speicherdauer', row, 'speicher', 'z. B. 30 Tage'), wahl('Training mit unseren Daten', row, 'training', dkTraining),
+        wahl('Vertrag', row, 'vertrag', dkVertrag), feld('Zuletzt geprüft', row, 'geprueft'), feld('Notiz', row, 'notiz', 'Wofür, wer ist zuständig?'));
+      const kurz = el('p', `Speicher: ${row.speicher || '–'} · Training: ${row.training} · Vertrag: ${row.vertrag} · geprüft: ${row.geprueft ? row.geprueft.split('-').reverse().join('.') : 'nie'}`, 'lab-dk-kurz');
+      const det = el('details', null, 'lab-dk-edit'); det.open = offen.has(row.id) || (!row.tool && !row.modell);
+      det.append(el('summary', 'Bearbeiten'), grid);
+      card.append(top, kurz, det);
+      if (treffer.length) {
+        const ul = el('ul', null, 'lab-dk-news');
+        for (const n of treffer) { const li = el('li'); const a = el('a', `${n.date?.split('-').reverse().join('.')} · ${n.title} ↗`); a.href = n.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; li.append(a); ul.append(li); }
+        card.append(ul);
+      }
+      const acts = el('div', null, 'lab-dk-acts');
+      const ok = el('button', 'Heute geprüft', 'lab-btn'); ok.type = 'button';
+      ok.addEventListener('click', () => { row.geprueft = dkHeute(); save(); render(); });
+      const del = el('button', 'Löschen', 'lab-btn ghost'); del.type = 'button';
+      del.addEventListener('click', () => { if (confirm('Zeile „' + ([row.tool, row.modell].filter(Boolean).join(' · ') || 'Neue Zeile') + '“ löschen?')) { rows = rows.filter(r => r !== row); save(); render(); } });
+      acts.append(ok, del); card.append(acts);
+      return card;
+    }));
+    exp.pre.textContent = dkExport(rows);
+  }
+  render();
+  (async () => {
+    const sammeln = [];
+    try { const m = await import('./radar-data.js'); for (const r of m.releases || []) sammeln.push({date:r.date, title:r.title, summary:r.summary, provider:r.provider, url:r.url}); } catch {}
+    try { const res = await fetch('radar-live.json', {cache:'no-cache'}); if (res.ok) { const d = await res.json(); for (const i of d.items || []) sammeln.push({date:i.date, title:i.title, summary:i.summary || '', provider:i.provider, url:i.url}); } } catch {}
+    if (sammeln.length) { news = sammeln; render(); }
+  })();
 }
 
 window.kompassLabs = {state, gauge:() => gauge(state.pcScore), ampel, shield};
