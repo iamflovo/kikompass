@@ -2,6 +2,15 @@
 
 Neueste Einträge oben. Einträge, die älter als 30 Tage sind, werden zusammengefasst.
 
+## 2026-12-31
+**Geprüft:** Workflow-Läufe (letzte 10 grün, Rohdaten Stand 30.12. mittags), 37 Tests, Build mit Rohdaten vom Zweig `daten` plus chat/, Startseite, alle 10 Radar-Ansichten, alle Bereiche, LinkedIn („Frisch aus den News“ → Post bauen → Deine Meinung mit passenden Haltungen → Mit Flovo-Bot), Begriffe („Datenaufbewahrung“ gefunden), Suche bei 390 × 844 und 1280 × 800. Keine Seitenfehler, 0 Mutationen in 3 s Ruhe, kein waagrechtes Überlaufen. Konsole nur: Google Fonts im Test blockiert und radar-briefing.json lokal nicht vorhanden (kommt aus dem Stimm-Workflow).
+**Behoben:** nichts nötig.
+**Inhalt:** 35 Kurz-Erklärungen (32 aus dem Feed, 3 für die neuen Meldungen), Briefing neu (7 heiß, Kompass Regeln 46 / Modelle 20 / Agenten 18 / Business 16), 3 ausführliche Erklärungen (Gemini-Code-Diebstahl, Opus-5.6-Datenaufbewahrung, Sift/Glistening Summit), Dossiers fortgeführt, Ausblick übernommen (keine neuen belegten Termine). 3 Meldungen (Einbruch bei Google mit Gemini-4-Code, Claude Opus 5.6 speichert auch bei ZDR, zwei weitere Geräte-Checks in Claude Desktop), Begriffe „Datenaufbewahrung“ und „Zwei-Faktor-Anmeldung“, LinkedIn-Thema „Wo landen eigentlich unsere Daten, wenn wir KI nutzen?“. Nichts älter als 21 Tage zu löschen.
+**Artifact:** Fassung vom 30.12. war live. Dieselben 3 Meldungen, 2 Begriffe und das LinkedIn-Thema eingetragen, Skripte syntaktisch geprüft, bei 400 px ohne neue Fehler und ohne Überlaufen.
+**Nicht geprüft:** heise, Golem und der OpenAI-Hilfeartikel zu Dots (Abruf ohne Freigabe), US News (robots.txt). Sift/Glistening Summit deshalb aus Sulat und OfficeChai, die 30 Tage bei Opus 5.6 nur laut Notebookcheck (Changelog nennt keine Dauer), FBI-Ermittlung nur laut The Decoder (Google nennt nur „Ermittlungsbehörden“). Dots-Abrechnung in ChatGPT Enterprise ab 14.1. und die Kongress-Anhörung am 9.2. nur aus Newslettern, deshalb weggelassen.
+
+**Next Level (vorgeschlagen):** „KI-Datenkarte“ im Bereich Datenschutz: Je KI-Werkzeug und Modell (z. B. Claude Opus 5.6 per API, ChatGPT Business, Gemini im Merchant Center) eine Zeile mit Speicherdauer, Training ja/nein, Vertragsart (ZDR, AV-Vertrag) und Prüfdatum. Erscheint im Radar eine Meldung, die einen eingetragenen Anbieter oder ein Modell nennt, markiert KIRA die Zeile gelb mit Link zur Meldung. Nur lokal gespeichert, Export als Liste für den Datenschutzbeauftragten.
+
 ## 2026-12-30
 **Geprüft:** Workflow-Läufe (letzte 10 grün, Rohdaten Stand 29.12. mittags), 37 Tests, Build mit Rohdaten vom Zweig `daten` plus chat/, Startseite, alle 10 Radar-Ansichten, alle 20 Bereiche, LinkedIn (Post bauen → neues Thema „Wenn das KI-Modell in meiner Automation abgeschaltet wird“ → Deine Meinung → Mit Flovo-Bot), Begriffe („Abmahnung“ gefunden), Suche („GPT-4o“) bei 390 × 844 und 1280 × 800. Keine Seitenfehler, 0 Mutationen in 3 s Ruhe, kein waagrechtes Überlaufen. Konsole nur: Google Fonts im Test blockiert.
 **Behoben:** nichts nötig.

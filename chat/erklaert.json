@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-30T06:55:00.000Z",
+ "erstellt": "2026-12-31T06:55:00.000Z",
  "news": {
   "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms": {
    "titel": "Search Console zeigt Klicks aus KI-Übersichten und KI-Modus",
@@ -2696,6 +2696,108 @@
     }
    ],
    "erstellt": "2026-12-30T06:55:00.000Z"
+  },
+  "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/": {
+   "titel": "Einbruch bei Google: Code von Gemini 4 Hydrogen und Carbon kopiert",
+   "kurz": "Ein Angreifer ist über Weihnachten in eine Google-Testumgebung eingedrungen und hat Code von zwei Gemini-Modellen kopiert.",
+   "worum": "Google schreibt am 29.12., dass am 24. und 25. Dezember ein Angreifer in eine eigenständige Cloud-Testumgebung mit Gemini-Modellen eingedrungen ist. Er nutzte laut Google eine Schwachstelle mit einem Mitarbeiter-Zugang und kopierte Code der Modelle Gemini 4 Hydrogen und Gemini 4 Carbon. Googles Sicherheitsteams haben den Zugang gesperrt.",
+   "hintergrund": "Laut Google gibt es keine Hinweise auf Manipulation der Modelle, Beteiligung von Mitarbeitern oder Zugriff auf Kunden-, Nutzer- oder Trainingsdaten, auch nicht auf unveröffentlichte Modelle. Google arbeitet mit Ermittlungsbehörden zusammen und berichtet von vielen Versuchen, Code von KI-Modellen bei Google und anderen Firmen abzugreifen. Laut The Next Web hat Alphabet den Vorfall auch der US-Börsenaufsicht gemeldet. Ob die Modellgewichte, also das eigentliche Wissen des Modells, kopiert wurden, sagt Google nicht.",
+   "wichtig": "Der Vorfall zeigt: Nicht das Live-System, sondern eine Testumgebung und ein einzelner Mitarbeiter-Zugang waren das Einfallstor.",
+   "fuerDich": [
+    "Gemini im Shop oder Marketing kann laut Google normal weiterlaufen, Kundendaten sind nicht betroffen.",
+    "Staging-Shop, Test-ERP und Agentur-Zugänge genauso absichern wie das Live-System.",
+    "Überall Zwei-Faktor-Anmeldung einschalten, besonders bei externen Dienstleistern."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Modellgewichte",
+     "erklaerung": "Die gelernten Zahlenwerte eines KI-Modells, quasi sein Wissen. Wer sie hat, kann das Modell selbst betreiben."
+    },
+    {
+     "begriff": "Testumgebung",
+     "erklaerung": "Eine Kopie eines Systems zum Ausprobieren, oft schlechter geschützt als das Live-System."
+    }
+   ],
+   "offen": "Ob Modellgewichte betroffen sind, wer hinter dem Angriff steckt und welche Versionen kopiert wurden, ist offen. Die SEC-Meldung wurde nicht selbst gelesen.",
+   "quellen": [
+    {
+     "titel": "Google: Unauthorized exfiltration from a testing environment",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
+     "titel": "The Next Web: Google says a hacker stole Gemini 4 Carbon and Hydrogen code",
+     "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach"
+    }
+   ],
+   "erstellt": "2026-12-31T06:55:00.000Z"
+  },
+  "https://the-decoder.de/claude-opus-5-6-anthropic-schraenkt-zero-data-retention-fuer-firmenkunden-ein/": {
+   "titel": "Claude Opus 5.6: Daten werden standardmäßig gespeichert, auch bei ZDR",
+   "kurz": "Anthropic verlangt für Opus 5.6 eine Datenaufbewahrung, auch von Firmen, die eigentlich keine Speicherung vereinbart haben.",
+   "worum": "Laut Anthropics Changelog vom 21.12. erfordert Claude Opus 5.6 standardmäßig eine Datenaufbewahrung, egal ob man das Modell direkt bei Anthropic oder über einen Cloud-Anbieter nutzt. Kunden mit Zero Data Retention bekommen bei Opus 5.6 Fehlermeldungen, bis sie die Aufbewahrung in den Einstellungen aktivieren.",
+   "hintergrund": "Laut Notebookcheck werden Anfragen 30 Tage für automatische Sicherheitsprüfungen gespeichert, weil Opus 5.6 eine höhere Risikostufe erreicht und Angriffe sich über viele harmlose Anfragen verteilen können. Opus 5.5 und älter behalten laut Bericht den ZDR-Schutz, Sonnet 5.6 wird als Alternative genannt. Die Regel gilt laut Bericht auch für Amazon Bedrock, Google Cloud, Microsoft Foundry und GitHub Copilot Business/Enterprise. Private Tarife (Free, Pro, Max, Ultra) sind laut Bericht nicht betroffen. The Decoder nennt als Gründe Schutz vor Jailbreaks, staatlicher Spionage und Datenerpressung.",
+   "wichtig": "Ein Vertrag ohne Datenspeicherung gilt nicht automatisch für jedes neue Modell desselben Anbieters.",
+   "fuerDich": [
+    "Prüfen, ob eine Automation oder ein Shop-Plugin Opus 5.6 per API mit Kundendaten nutzt.",
+    "Für Kundenmails, Bestellungen und Reklamationen vorerst Sonnet 5.6 oder ein älteres Modell nehmen.",
+    "Die 30 Tage im Verzeichnis der Verarbeitungstätigkeiten und beim Datenschutzbeauftragten ansprechen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Zero Data Retention (ZDR)",
+     "erklaerung": "Vereinbarung, dass ein Anbieter Anfragen nach der Antwort nicht speichert."
+    },
+    {
+     "begriff": "Datenaufbewahrung",
+     "erklaerung": "Wie lange ein Anbieter die geschickten Daten speichert, hier 30 Tage für Sicherheitsprüfungen."
+    }
+   ],
+   "offen": "Die 30 Tage und die Ausnahmen stehen nicht im Changelog selbst, sondern im Bericht von Notebookcheck, der sich auf Anthropic-Unterlagen beruft. Ob die Regel später gelockert wird, ist offen.",
+   "quellen": [
+    {
+     "titel": "Anthropic Changelog: Claude Opus 5.6 erfordert standardmäßig eine Datenaufbewahrung",
+     "url": "https://claude.com/de/changelog/claude-opus-5-6-data-retention"
+    },
+    {
+     "titel": "Notebookcheck: Anthropic mandates 30-day data retention on Claude Opus 5.6",
+     "url": "https://www.notebookcheck.net/Anthropic-mandates-30-day-data-retention-on-Claude-Opus-5-6-even-for-ZDR-customers.1486906.0.html"
+    },
+    {
+     "titel": "The Decoder",
+     "url": "https://the-decoder.de/claude-opus-5-6-anthropic-schraenkt-zero-data-retention-fuer-firmenkunden-ein/"
+    }
+   ],
+   "erstellt": "2026-12-31T06:55:00.000Z"
+  },
+  "https://www.golem.de/news/sift-und-glistening-summit-weitere-malware-in-claude-desktop-entdeckt-2612-216836.html": {
+   "titel": "Sift und Glistening Summit: zwei weitere Geräte-Checks in Claude Desktop",
+   "kurz": "Nach Umber Finch haben Entwickler in Claude Desktop zwei weitere Bausteine zur Betrugserkennung gefunden.",
+   "worum": "Laut Sulat und OfficeChai steckt in Claude Desktop ein Skript der US-Betrugserkennungsfirma Sift. In einem Test sendete es 77 Merkmale, etwa Bildschirmgröße, Zeitzone und aus Grafik und Audio abgeleitete Codes, und prüfte auf privates Surfen und Werbeblocker. Der zweite Baustein, Glistening Summit, ist Anthropic-eigener Code gegen Betrug beim Login, der laut Sulat in Version 20.3155.2 nie ausgeführt wird.",
+   "hintergrund": "Code zum Lesen von Kamera, Mikrofon, Tastatur oder Maus wurde laut den Berichten nicht gefunden. Sift steht auf Anthropics öffentlicher Liste der Unterauftragsverarbeiter unter Betrugserkennung. Laut einem Nachtrag von Sulat ist Glistening Summit in Version 20.10192.1 entfernt. Anthropic hat sich zu beiden laut den Berichten nicht öffentlich geäußert, die Entschuldigung betraf nur Umber Finch.",
+   "wichtig": "Golem spricht von Malware, die Analysen beschreiben eher übliche Betrugserkennung, die aber kaum erklärt wird.",
+   "fuerDich": [
+    "Claude Desktop aktuell halten und mit Firmenkonto nutzen.",
+    "Im eigenen Shop prüfen, ob Betrugs-Skripte von Zahlungsanbietern in Datenschutzerklärung und Cookie-Hinweis stehen.",
+    "Bei KI-Tools in der Liste der Unterauftragsverarbeiter nachsehen, wer mitliest."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Geräte-Fingerabdruck",
+     "erklaerung": "Viele kleine Gerätemerkmale zusammen ergeben ein fast eindeutiges Erkennungszeichen, auch ohne Cookie."
+    }
+   ],
+   "offen": "Golem selbst konnte nicht gelesen werden, Angaben aus Sulat und OfficeChai. Ob Glistening Summit früher aktiv war, ist unklar.",
+   "quellen": [
+    {
+     "titel": "Sulat: Claude Desktop's other two device checks",
+     "url": "https://news.sulat.com/2026/12/30/claude-desktop-sift/"
+    },
+    {
+     "titel": "OfficeChai",
+     "url": "https://officechai.com/ai/after-umber-finch-users-find-two-more-data-collection-tools-sift-and-glistening-summit-in-claude-desktop/"
+    }
+   ],
+   "erstellt": "2026-12-31T06:55:00.000Z"
   }
  },
  "modelle": {

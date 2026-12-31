@@ -13048,5 +13048,530 @@
   ],
   "am": "2026-12-30T06:55:00Z",
   "von": "chat"
+ },
+ "https://netzpolitik.org/2026/betriebsraete-wie-angestellte-ki-bullshit-am-arbeitsplatz-stoppen-koennen/": {
+  "was": "Auf dem 40C3 zeigt eine Betriebsratsvorsitzende, wie Betriebsräte KI-Tools stoppen oder mitgestalten können, die Angestellte überwachen oder ersetzen sollen.",
+  "warum": "Bei KI-Tools, die Leistung oder Verhalten messen, hat der Betriebsrat Mitspracherechte.",
+  "fuerDich": "Neue KI-Tools fürs Team früh mit Betriebsrat oder Geschäftsführung abstimmen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde gut, dass Mitbestimmung bei KI ernst genommen wird.",
+   "Ich binde Kollegen früh ein, das spart später Ärger.",
+   "Ich fürchte, das bremst sinnvolle Tools unnötig aus."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/claude-opus-5-6-anthropic-schraenkt-zero-data-retention-fuer-firmenkunden-ein/": {
+  "was": "Anthropic speichert Anfragen an Claude Opus 5.6 standardmäßig 30 Tage, auch bei Firmen mit Verträgen ohne Datenspeicherung (ZDR). Grund laut Anthropic: Schutz vor Jailbreaks, Spionage und Erpressung.",
+  "warum": "Wer Opus 5.6 per API mit Kundendaten nutzt, muss das in Datenschutzunterlagen berücksichtigen.",
+  "fuerDich": "Für sensible Daten vorerst ein anderes Modell wie Sonnet 5.6 nutzen und den AV-Vertrag prüfen.",
+  "quelle": "presse",
+  "relevanz": 4,
+  "bereich": "ERP",
+  "meinungen": [
+   "Ich verstehe den Sicherheitsgrund.",
+   "Ich nehme für Kundendaten einfach Sonnet.",
+   "Ich finde es schlecht, Verträge so nachträglich auszuhebeln."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/google-ki-hack-angreifer-stiehlt-gemini-code-das-fbi-ermittelt/": {
+  "was": "Ein Angreifer hat Code von Gemini 4 Hydrogen und Gemini 4 Carbon aus einer Google-Testumgebung kopiert, am 24. und 25. Dezember. Laut The Decoder ermittelt das FBI.",
+  "warum": "Selbst Google wurde über einen einzelnen Zugang angegriffen.",
+  "fuerDich": "Testsysteme und externe Zugänge genauso absichern wie das Live-System.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde es gut, dass Google den Vorfall offenlegt.",
+   "Ich prüfe jetzt unsere Test-Zugänge.",
+   "Ich finde, Google sollte sagen, ob die Gewichte weg sind."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/angebliches-gedankenspiel-metas-ki-chef-nennt-menschen-zurueckgebliebene-die-von-ki-ersetzt-werden/": {
+  "was": "Metas KI-Chef Alexandr Wang soll laut New York Times bei einem privaten Treffen gesagt haben, KI werde Arbeitskräfte ersetzen und Menschen seien im Vergleich dumm. Er spricht von einer bewusst negativen Debatte.",
+  "warum": "Zeigt, wie manche KI-Chefs intern über Arbeit denken.",
+  "fuerDich": "Für die eigene KI-Kommunikation im Team: klar sagen, wofür KI eingesetzt wird und wofür nicht.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde gut, dass so etwas öffentlich wird.",
+   "Ich nehme das als Anlass, im Team offen über KI zu reden.",
+   "Ich finde solche Aussagen schädlich für das Vertrauen in KI."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/Brainstorming-beim-CCC-Wie-koennen-wir-die-KI-Zukunft-mitgestalten-11573377.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Ein Workshop auf dem CCC-Kongress sammelt Ideen, wie die Gesellschaft KI mitgestalten kann, von öffentlicher KI bis zu Kampagnen.",
+  "warum": "Eher Stimmungsbild als konkrete Neuerung.",
+  "fuerDich": "Nichts zu tun, gut als Denkanstoß.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde solche Debatten wichtig.",
+   "Ich lese mal quer, was hängen bleibt.",
+   "Ich vermisse konkrete Ergebnisse."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/Huawei-warnt-vor-anhaltenden-Engpaessen-bei-der-Chipfertigung-11573417.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Huawei rechnet mit Rekordumsatz und setzt auf eigene Ascend-Chips gegen Nvidia, sieht aber langfristig Probleme bei der Chipfertigung.",
+  "warum": "Betrifft den globalen KI-Chipmarkt, nicht direkt den Handel.",
+  "fuerDich": "Nichts zu tun.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde mehr Wettbewerb bei Chips gut.",
+   "Ich beobachte das nur am Rand.",
+   "Ich glaube, Nvidia bleibt noch lange vorn."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/Angriff-auf-Google-Code-zweier-KI-Modelle-entwendet-11573337.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Über Weihnachten erbeutete ein Angreifer Code zweier Modelle der neuesten Gemini-Generation. Ob auch Modellgewichte gestohlen wurden, lässt Google offen.",
+  "warum": "Auch große KI-Anbieter sind angreifbar.",
+  "fuerDich": "Bei KI-Dienstleistern nachfragen, wie Zugänge geschützt sind.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde die schnelle Meldung gut.",
+   "Ich schaue mir unsere Zugänge an.",
+   "Ich finde die offene Frage zu den Gewichten beunruhigend."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/jobsuche-bewerbungen-gratis-app-1780216": {
+  "was": "t3n stellt die kostenlose App Two Weeks vor, mit der Jobsuchende Bewerbungen, Termine und Absagen verwalten.",
+  "warum": "Kein KI-Thema mit Bezug zum Handel.",
+  "fuerDich": "Nichts zu tun.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde solche Helfer praktisch.",
+   "Ich gebe den Tipp bei Bedarf weiter.",
+   "Ich brauche das gerade nicht."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/menschen-vollidioten-meta-ki-sagt-1780203": {
+  "was": "Laut t3n bezeichnete Metas KI-Chef Alexandr Wang Menschen hinter verschlossenen Türen als „Vollidioten“, während Meta offiziell von Empowerment spricht.",
+  "warum": "Zeigt eine Lücke zwischen Außendarstellung und interner Haltung.",
+  "fuerDich": "Bei der eigenen KI-Kommunikation ehrlich bleiben.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Ich finde Transparenz hier wichtig.",
+   "Ich trenne die Person vom Werkzeug.",
+   "Ich traue Meta-KI jetzt weniger."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/claude-office-1773849": {
+  "was": "t3n testet die neuen Office-Funktionen von Claude, die klassische Büroaufgaben wie Dokumente und Präsentationen übernehmen.",
+  "warum": "Claude wird zur Alternative für Teile von Office-Arbeit.",
+  "fuerDich": "Für Angebote oder Präsentationen einmal ausprobieren und mit Word/PowerPoint vergleichen.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde das praktisch für schnelle Entwürfe.",
+   "Ich teste es an einer echten Präsentation.",
+   "Ich bleibe für Endfassungen bei Office."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic": {
+  "was": "The Verge blickt auf 2026 als Jahr der KI-Sicherheitspannen zurück und auf die Menschen, die sie stoppen wollten.",
+  "warum": "Gute Übersicht, warum Sicherheit bei KI-Tools Chefsache wird.",
+  "fuerDich": "Als Lesestoff für die Jahresplanung nutzen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde den Rückblick hilfreich.",
+   "Ich nehme mir zwei Lehren daraus mit.",
+   "Ich finde, Anbieter tun zu wenig."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature": {
+  "was": "Google streicht laut The Verge die Pixel-Funktion Camera Coach, die beim Fotografieren helfen sollte.",
+  "warum": "Zeigt, dass gehypte KI-Funktionen auch wieder verschwinden.",
+  "fuerDich": "Nichts zu tun.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde es ehrlich, Unnützes zu streichen.",
+   "Ich verlasse mich nicht auf einzelne KI-Funktionen.",
+   "Ich finde den Hype beim Start übertrieben."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/sift-und-glistening-summit-weitere-malware-in-claude-desktop-entdeckt-2612-216836.html": {
+  "was": "Laut Golem hat die Community in Claude Desktop zwei weitere Bausteine gefunden, Sift und Glistening Summit, die Gerätedaten sammeln.",
+  "warum": "Nach Umber Finch wächst die Skepsis gegenüber Desktop-KI-Apps.",
+  "fuerDich": "Claude Desktop aktuell halten und auf Firmenrechnern ohne Admin-Rechte nutzen.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde gut, dass die Community genau hinschaut.",
+   "Ich halte die App aktuell und nutze Firmenkonten.",
+   "Ich finde, Anthropic muss das offen erklären."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/openai-wie-eigenstaendig-habe-ki-agenten-ihre-hochzeit-wirklich-geplant-2612-216830.html": {
+  "was": "OpenAI hat einen Bericht zu seinen KI-Agenten mit Hochzeitsplänen veröffentlicht, laut Golem sieht ein Journalist Menschen als Treiber.",
+  "warum": "Agenten wirken oft eigenständiger, als sie sind.",
+  "fuerDich": "Bei Agenten-Demos nachfragen, wie viel Mensch dahintersteckt.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde die Aufklärung gut.",
+   "Ich schaue bei Demos genauer hin.",
+   "Ich finde die PR-Geschichte peinlich für OpenAI."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/film-ki-engineer-matthias-weiner-nichts-ist-schlimmer-als-gar-nicht-erst-anzufangen-2612-216800.html": {
+  "was": "Golem spricht mit Film-KI-Engineer Matthias Weiner, was Firmen aus dem frühen KI-Schock der Filmbranche lernen können.",
+  "warum": "Praktische Lehren für den Einstieg in KI.",
+  "fuerDich": "Klein anfangen, statt auf den perfekten Plan zu warten.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Ich finde den Ansatz motivierend.",
+   "Ich starte mit einem kleinen Projekt.",
+   "Ich finde Film und Handel schwer vergleichbar."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/google-gemini-google-app-enthaelt-hinweise-auf-offline-chats-mit-gemma-4-2612-216827.html": {
+  "was": "In der Google-App gibt es laut Golem Hinweise auf Offline-Chats mit Gemma 4, ein Wechsel mitten im Chat soll möglich sein.",
+  "warum": "Laut Berichten, noch nicht offiziell.",
+  "fuerDich": "Nichts zu tun, nur beobachten.",
+  "quelle": "bericht",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde Offline-KI für unterwegs praktisch.",
+   "Ich warte auf den offiziellen Start.",
+   "Ich glaube nicht, dass das gut genug läuft."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/gemini-code-gestohlen-google-laesst-nach-hack-die-wichtigste-frage-offen-2612-216822.html": {
+  "was": "Golem kritisiert, dass Google nach dem Gemini-Code-Diebstahl offen lässt, ob auch die Modellgewichte kopiert wurden.",
+  "warum": "Die Gewichte sind der wertvollste Teil eines Modells.",
+  "fuerDich": "Nichts zu tun, Kundendaten sind laut Google nicht betroffen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde die Nachfrage berechtigt.",
+   "Ich warte auf Googles Klärung.",
+   "Ich finde, Google sollte das sofort sagen."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/anzeige-wiederkehrende-bueroaufgaben-mit-claude-automatisieren-2612-216805.html": {
+  "was": "Anzeige: Ein Online-Workshop zeigt, wie Claude wiederkehrende Büroaufgaben mit klaren Anweisungen und Prüfschritten übernimmt.",
+  "warum": "Werbung, aber das Thema ist relevant.",
+  "fuerDich": "Für eine eigene Routineaufgabe Anleitung und Prüfschritte aufschreiben.",
+  "quelle": "bericht",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde das Thema wichtig.",
+   "Ich probiere es selbst mit einer Aufgabe.",
+   "Ich brauche dafür keinen bezahlten Kurs."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/": {
+  "was": "Google fasst 60 seiner größten KI-Ankündigungen 2026 in einer Zeitleiste zusammen, darunter Gemini 4, Gemini Omni und Pixel 11.",
+  "warum": "Guter Jahresüberblick für Planung.",
+  "fuerDich": "Für den eigenen KI-Plan 2027 die Shop- und Ads-Funktionen herausziehen.",
+  "quelle": "offiziell",
+  "relevanz": 2,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Ich finde den Überblick praktisch.",
+   "Ich markiere mir die Ads-Neuheiten.",
+   "Ich finde, vieles davon ist Marketing."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/": {
+  "was": "Google fasst seine KI-Neuigkeiten aus dem Dezember 2026 zusammen.",
+  "warum": "Monatsüberblick ohne einzelne Neuheit.",
+  "fuerDich": "Kurz überfliegen, ob etwas für Merchant Center oder Ads dabei ist.",
+  "quelle": "offiziell",
+  "relevanz": 2,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Ich finde Monatsübersichten hilfreich.",
+   "Ich überfliege es in fünf Minuten.",
+   "Ich finde es zu werblich."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://netzpolitik.org/2026/aiaiai-kollektiv-fordert-ki-freie-raeume-an-hochschulen/": {
+  "was": "Das Aiaiai-Kollektiv fordert auf dem 40C3 KI-freie Räume an Hochschulen, weil KI Raum für kritisches Denken nehme.",
+  "warum": "Betrifft Bildung, nicht direkt den Handel.",
+  "fuerDich": "Nichts zu tun.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde die Debatte berechtigt.",
+   "Ich nehme den Gedanken für Azubis mit.",
+   "Ich halte KI-freie Zonen für unrealistisch."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/langlands-programm-anonyme-person-veroeffentlicht-moeglichen-ki-beweis-fuer-die-grosse-vereinheitlichte-theorie-der-mathematik/": {
+  "was": "Laut The Decoder hat eine anonyme Person auf GitHub einen möglichen KI-Teilbeweis für das Langlands-Programm veröffentlicht, ein MIT-Mathematiker fand bisher keine Fehler.",
+  "warum": "Zeigt, was KI in der Forschung leisten kann.",
+  "fuerDich": "Nichts zu tun.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde das faszinierend.",
+   "Ich warte, bis Fachleute es bestätigen.",
+   "Ich bin bei anonymen Beweisen skeptisch."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/verdeckte-datensammlung-in-claude-anthropic-entschuldigt-sich-und-loescht-nutzerdaten/": {
+  "was": "Anthropic entschuldigt sich für das verdeckte Prüfmodul Umber Finch und löscht die Daten, betroffen waren laut Anthropic unter zehn Prozent der privaten Desktop-Konten.",
+  "warum": "Anthropic verspricht strengere interne Prüfungen.",
+  "fuerDich": "Claude Desktop aktualisieren, Firmenkonten nutzen.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde die Entschuldigung richtig.",
+   "Ich halte die App einfach aktuell.",
+   "Ich finde, das Vertrauen ist erst mal angeknackst."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/iOS-iPadOS-Android-Claude-baut-Home-Screen-Widgets-11568942.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Die Claude-App für iOS, iPadOS und Android baut per Prompt eigene Home-Screen-Widgets, die sofort nutzbar sind.",
+  "warum": "Kleine Helfer ohne Programmieren.",
+  "fuerDich": "Ein Widget mit Tagesumsatz-Link oder Werkstatt-Terminen ausprobieren, ohne Kundendaten.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde das eine witzige Spielerei mit Nutzen.",
+   "Ich baue mir ein Widget für meine To-dos.",
+   "Ich brauche das nicht auf dem Handy."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Anthropic räumt Fehler beim Überwachungsmodul in Claude Desktop ein und entfernt es per Update.",
+  "warum": "Wichtig für alle, die Claude Desktop im Büro nutzen.",
+  "fuerDich": "Update einspielen.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde die schnelle Reaktion gut.",
+   "Ich spiele das Update ein.",
+   "Ich finde, so etwas darf nicht heimlich passieren."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/Apple-Intelligence-nun-in-China-mit-iOS-27-3-und-Co-11568946.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Apple hat nach über zwei Jahren erste KI-Dienste in China gestartet, laut heise mit vergleichsweise alter Technik.",
+  "warum": "Kein direkter Bezug zum deutschen Handel.",
+  "fuerDich": "Nichts zu tun.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde es spannend, wie Apple das löst.",
+   "Ich beobachte es nur am Rand.",
+   "Ich finde Apple bei KI zu langsam."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/openai-dots-ki-assistent-social-media-test-1778934": {
+  "was": "t3n testet OpenAIs Assistenten Dots für Social Media und fragt, ob er im Business-Alltag etwas bringt.",
+  "warum": "Agenten für Social Media werden konkreter.",
+  "fuerDich": "Dots nur mit Testkonto ausprobieren, nicht mit dem Firmenkanal.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Ich finde den Test hilfreich.",
+   "Ich probiere es mit einem Testkonto.",
+   "Ich gebe unsere Kanäle keiner KI allein."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/apple-2027-iphone-mac-ipad-1780176": {
+  "was": "Laut Gerüchten bringt Apple 2027 über 20 neue Geräte, darunter mehrere KI-Produkte.",
+  "warum": "Nur Gerüchte.",
+  "fuerDich": "Nichts zu tun.",
+  "quelle": "bericht",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich bin gespannt.",
+   "Ich warte ab, was wirklich kommt.",
+   "Ich halte nichts von Gerüchten."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording": {
+  "was": "Laut New York Times sagte Metas KI-Chef Alexandr Wang, KI werde Menschen bei der Arbeit überfordern, und sagte eine Gesellschaft ohne Arbeit voraus.",
+  "warum": "Gesprächsstoff im Team und auf LinkedIn.",
+  "fuerDich": "Im Team offen sagen, wofür KI genutzt wird.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde gut, dass so etwas öffentlich wird.",
+   "Ich rede im Team offen über KI.",
+   "Ich halte solche Prognosen für Panikmache."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training": {
+  "was": "Laut The Verge hat Sony möglicherweise schon vor der Information der Nutzer PlayStation-Daten für KI-Training genutzt.",
+  "warum": "Zeigt, wie wichtig klare Hinweise zum KI-Training sind.",
+  "fuerDich": "In der eigenen Datenschutzerklärung prüfen, ob KI-Nutzung erwähnt ist.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde die Kritik berechtigt.",
+   "Ich prüfe unsere eigenen Hinweise.",
+   "Ich finde, so etwas gehört verboten."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/anzeige-ein-lokales-ki-labor-fuer-it-und-cybersecurity-einrichten-2612-216803.html": {
+  "was": "Anzeige: Ein Online-Workshop zeigt, wie man mit Ollama und Open WebUI ein lokales KI-Labor einrichtet.",
+  "warum": "Werbung, aber lokale KI ist ein Thema für sensible Daten.",
+  "fuerDich": "Bei Interesse lokal mit einem kleinen offenen Modell testen.",
+  "quelle": "bericht",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde lokale KI spannend.",
+   "Ich teste es einmal am eigenen Rechner.",
+   "Ich habe dafür keine Zeit."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/security-wie-ki-das-kraefteverhaeltnis-zwischen-banken-und-hackern-veraendert-2612-216810.html": {
+  "was": "Golem empfiehlt einen Financial-Times-Text darüber, wie KI das Kräfteverhältnis zwischen Banken und Hackern verändert.",
+  "warum": "Auch Zahlungsdienste sind stärker im Visier.",
+  "fuerDich": "Zahlungsabläufe im Shop auf Auffälligkeiten beobachten.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Shop",
+  "meinungen": [
+   "Ich finde das Thema wichtig.",
+   "Ich frage beim Zahlungsdienstleister nach.",
+   "Ich fühle mich da machtlos."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/": {
+  "was": "Google meldet, dass ein Angreifer am 24. und 25.12. über einen Mitarbeiter-Zugang Code von Gemini 4 Hydrogen und Carbon aus einer Testumgebung kopiert hat. Kunden- und Nutzerdaten seien nicht betroffen.",
+  "warum": "Auch bei den Großen reicht ein einzelner Zugang.",
+  "fuerDich": "Testsysteme absichern und überall Zwei-Faktor-Anmeldung nutzen.",
+  "quelle": "offiziell",
+  "relevanz": 3,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde die offene Meldung gut.",
+   "Ich prüfe unsere Test-Zugänge.",
+   "Ich finde, Google sagt zu wenig zu den Gewichten."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://claude.com/de/changelog/claude-opus-5-6-data-retention": {
+  "was": "Laut Anthropic verlangt Claude Opus 5.6 standardmäßig Datenaufbewahrung, auch bei Kunden mit Zero Data Retention. Ohne Freischaltung gibt es Fehler.",
+  "warum": "Betrifft API- und Cloud-Nutzung mit sensiblen Daten.",
+  "fuerDich": "Automationen mit Kundendaten prüfen, notfalls Sonnet 5.6 nehmen.",
+  "quelle": "offiziell",
+  "relevanz": 4,
+  "bereich": "ERP",
+  "meinungen": [
+   "Ich verstehe den Sicherheitsgrund.",
+   "Ich nehme für Kundendaten Sonnet.",
+   "Ich finde, Verträge sollten gelten."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
+ },
+ "https://news.sulat.com/2026/12/30/claude-desktop-sift/": {
+  "was": "Laut Sulat stecken in Claude Desktop das Betrugs-Skript Sift mit 77 Gerätemerkmalen und der inaktive Anthropic-Baustein Glistening Summit.",
+  "warum": "Geräte-Fingerabdrücke gegen Betrug sind verbreitet, aber oft nicht erklärt.",
+  "fuerDich": "App aktuell halten, eigene Betrugs-Skripte im Shop in der Datenschutzerklärung prüfen.",
+  "quelle": "bericht",
+  "relevanz": 3,
+  "bereich": "Shop",
+  "meinungen": [
+   "Ich finde die Analyse hilfreich.",
+   "Ich prüfe unsere eigenen Skripte.",
+   "Ich finde, Anthropic muss das erklären."
+  ],
+  "am": "2026-12-31T06:55:00Z",
+  "von": "chat"
  }
 }

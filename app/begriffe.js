@@ -635,7 +635,17 @@ const begriffe = [
    erklaerung:'Ein förmliches Schreiben, mit dem jemand einen Rechtsverstoß rügt und verlangt, ihn abzustellen, meist mit einer Unterlassungserklärung. Abmahnen dürfen etwa Mitbewerber oder Verbraucherzentralen. Ende 2026 mahnte die Verbraucherzentrale Niedersachsen Meta wegen der Bedingungen des KI-Agenten Muse ab.',
    beispiel:'Im Shop fehlt im neuen KI-Beratungschat der Hinweis, wer dahintersteht, und die Datenschutzerklärung erwähnt den Chat-Anbieter nicht. Ein Mitbewerber mahnt ab. Besser: Impressum, Datenschutzhinweis und KI-Kennzeichnung vor dem Livegang prüfen.',
    prompt:'Ich arbeite bei einem Fahrrad- und E-Bike-Händler mit Onlineshop. Erstelle mir eine Checkliste mit höchstens 12 Punkten, welche Angaben ein KI-Chat oder KI-Berater im Shop braucht, damit wir keine Abmahnung riskieren (Impressum, Datenschutz, KI-Hinweis, Preisangaben, Garantieaussagen). Markiere, was ich mit einer Anwältin klären sollte.',
-   verwandt:['DSGVO','Chatbot','Unterauftragsverarbeiter']}
+   verwandt:['DSGVO','Chatbot','Unterauftragsverarbeiter']},
+  {name:'Datenaufbewahrung', alias:'Data Retention, Speicherfrist', bereich:'KI & Automatisierung',
+   erklaerung:'Wie lange ein Anbieter die Daten speichert, die man ihm schickt, etwa Prompts, Dateien und Antworten. Oft sind es 30 Tage für Sicherheitsprüfungen, bei Verstößen auch länger. Ende 2026 machte Anthropic 30 Tage Aufbewahrung bei Claude Opus 5.6 zur Pflicht, auch für Firmen mit Verträgen ohne Speicherung.',
+   beispiel:'Die n8n-Automation schickt Reklamations-Mails mit Kundennamen an ein KI-Modell. Speichert der Anbieter 30 Tage, liegen die Mails dort einen Monat. Das muss in Auftragsverarbeitungsvertrag und Datenschutzerklärung passen, sonst Namen vorher entfernen.',
+   prompt:'Ich arbeite bei einem Fahrrad- und E-Bike-Händler. Erstelle mir eine Tabelle mit allen Stellen, an denen wir Daten an KI-Dienste schicken könnten: [z. B. Shop-Chat, Produkttexte, Mail-Sortierung, ERP-Assistent]. Spalten: welche Daten, welcher Anbieter, wie lange gespeichert, Training ja/nein, was ich beim Anbieter nachfragen muss. Markiere Felder, die ich selbst prüfen muss.',
+   verwandt:['Zero Data Retention','DSGVO','Unterauftragsverarbeiter']},
+  {name:'Zwei-Faktor-Anmeldung', alias:'2FA, Mehr-Faktor-Authentifizierung', bereich:'KI & Automatisierung',
+   erklaerung:'Beim Anmelden reicht das Passwort nicht, dazu kommt ein zweiter Nachweis, etwa ein Code aus einer App, ein Hardware-Schlüssel oder ein Passkey. Wer nur das Passwort klaut, kommt nicht rein. Der Einbruch bei Google Ende 2026 lief laut Google über einen Mitarbeiter-Zugang.',
+   beispiel:'Die Agentur hat Zugriff auf das Shop-Backend und das Werbekonto. Ein Mitarbeiter dort fällt auf eine Phishing-Mail rein. Mit Zwei-Faktor-Anmeldung fehlt dem Angreifer der zweite Code, ohne sie kann er Preise ändern oder Kampagnen umleiten.',
+   prompt:'Ich arbeite bei einem Fahrrad- und E-Bike-Händler mit Onlineshop. Erstelle mir eine Checkliste aller Zugänge, bei denen wir Zwei-Faktor-Anmeldung einschalten sollten: [z. B. Shop-Backend, ERP, Google Ads, Meta Business, Mail, KI-Tools, Hoster]. Gib pro Zugang an, welche 2FA-Art sinnvoll ist (App, Passkey, Hardware-Schlüssel) und wer externe Zugänge (Agentur, Dienstleister) prüfen sollte.',
+   verwandt:['Staging-Umgebung','Sandbox','Zero-Day-Lücke']}
 ];
 
 // Mehr Möglichkeiten und zusätzliche Prompts für Begriffe, die im Betrieb besonders oft vorkommen.

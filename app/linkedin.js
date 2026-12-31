@@ -547,6 +547,11 @@ const THEMEN = [
     'Meine Automation lief ein Jahr lang fehlerfrei. Dann hat der Anbieter das Modell abgekündigt.',
     ['Was bei mir betroffen ist: {automation}', 'So sorge ich vor: {regel}', 'OpenAI schaltet am 14. Januar GPT-4o und GPT-4.1 in der API ab. Für mich heißt das: KI-Modelle sind kein fester Baustein, sondern ein Teil, den man regelmäßig tauschen muss.'],
     'Wie haltet ihr eure KI-Automationen aktuell?', ['KI', 'Automatisierung', 'NoCode']),
+  T('to-ki-datenliste', 'tools', 'Wo landen eigentlich unsere Daten, wenn wir KI nutzen?', 'Deine Sicht darauf, wie lange KI-Anbieter Firmendaten speichern und wie du den Überblick behältst, etwa nachdem Anthropic für Claude Opus 5.6 30 Tage Aufbewahrung zur Pflicht gemacht hat.', 'learning', ['liste', 'these'],
+    [['einsatz', 'Wo schickst du Firmendaten an KI-Dienste?', 'z. B. Produkttexte, Kundenmails sortieren, Shop-Chat'], ['regel', 'Welche Regel hast du dafür?', 'z. B. keine Kundennamen in Prompts, Liste mit Anbieter und Speicherdauer']],
+    'Ich dachte, unser KI-Vertrag regelt das mit den Daten. Dann hat der Anbieter die Regeln für ein neues Modell geändert.',
+    ['Wo wir KI mit Firmendaten nutzen: {einsatz}', 'Meine Regel dafür: {regel}', 'Anthropic speichert bei Claude Opus 5.6 Anfragen jetzt standardmäßig, auch bei Verträgen ohne Datenspeicherung. Für mich heißt das: Datenschutz bei KI ist keine einmalige Prüfung, sondern eine Liste, die man pflegen muss.'],
+    'Wisst ihr, welcher KI-Dienst eure Daten wie lange speichert?', ['KI', 'Datenschutz', 'DSGVO']),
 ];
 
 // Anlässe im Jahr (Monat 1–12). Fragen sind für alle Anlässe gleich.

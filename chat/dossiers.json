@@ -1,13 +1,31 @@
 {
- "erstellt": "2026-12-30T06:55:00.000Z",
+ "erstellt": "2026-12-31T06:55:00.000Z",
  "dossiers": [
   {
    "id": "ki-daten-vertrauen",
    "icon": "🔏",
    "titel": "KI-Anbieter und unsere Daten: Wer sieht was?",
-   "stand": "Laut t3n lief der versteckte Geräte-Check in Claude Desktop auf rund zehn Prozent der privaten Konten, ein Tool zeigt jetzt, ob man betroffen war. Die Verbraucherzentrale Niedersachsen mahnt Meta wegen der Bedingungen des KI-Agenten Muse ab. Sony erlaubt sich KI-Training mit PlayStation-Daten, Mistral räumt einen Einbruch in Kunden-Sandboxen ein.",
-   "ausblick": "Meine Einschätzung: 2027 werden Firmen bei KI-Anbietern genauer nach Telemetrie, Training und Speicherorten fragen. Wer jetzt eine einfache Liste führt, welches Tool welche Daten bekommt, ist vorbereitet, wenn Kunden oder Datenschutzbehörden nachfragen.",
+   "stand": "Anthropic verlangt für Claude Opus 5.6 Datenaufbewahrung, laut Notebookcheck 30 Tage, auch bei Firmen mit Verträgen ohne Speicherung. In Claude Desktop fanden Entwickler nach Umber Finch zwei weitere Geräte-Checks, das Betrugs-Skript Sift und den inaktiven Baustein Glistening Summit. Für Umber Finch hat sich Anthropic entschuldigt und löscht die Daten, die Verbraucherzentrale Niedersachsen mahnt Meta wegen Muse ab.",
+   "ausblick": "Meine Einschätzung: 2027 reicht ein einmal unterschriebener KI-Vertrag nicht mehr, weil Anbieter die Regeln je Modell ändern. Wer eine Liste führt, welches Tool welche Daten wie lange speichert, und sie bei jedem Modellwechsel prüft, ist vorbereitet.",
    "zeitstrahl": [
+    {
+     "datum": "2026-12-30",
+     "titel": "Opus 5.6 speichert Anfragen auch bei ZDR-Verträgen",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/claude-opus-5-6-anthropic-schraenkt-zero-data-retention-fuer-firmenkunden-ein/"
+    },
+    {
+     "datum": "2026-12-30",
+     "titel": "Sift und Glistening Summit: weitere Geräte-Checks in Claude Desktop",
+     "anbieter": "Golem.de",
+     "url": "https://www.golem.de/news/sift-und-glistening-summit-weitere-malware-in-claude-desktop-entdeckt-2612-216836.html"
+    },
+    {
+     "datum": "2026-12-29",
+     "titel": "Anthropic entschuldigt sich und löscht Umber-Finch-Daten",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/verdeckte-datensammlung-in-claude-anthropic-entschuldigt-sich-und-loescht-nutzerdaten/"
+    },
     {
      "datum": "2026-12-29",
      "titel": "Geräte-Check lief auf rund zehn Prozent der Claude-Konten",
@@ -50,9 +68,21 @@
    "id": "ki-sicherheitsluecken",
    "icon": "🛡️",
    "titel": "KI und Cybersicherheit: Lücken finden im Rekordtempo",
-   "stand": "Die Feiertage waren Hochsaison für Angreifer: Laut t3n fielen bei mehreren Banken Karten und Apps aus, bei Coinbase wurden über 80 Millionen Dollar gestohlen. Laut Caixin leiteten Angreifer mit KI über ERP-Systeme Zahlungen von mehr als 50 Firmen in China um, PaperCut hat sein Update gegen KI-gebaute Angriffe geliefert.",
-   "ausblick": "Meine Einschätzung: 2027 wird KI-Abwehr Pflicht für den Mittelstand. Für Händler zählen jetzt Vier-Augen-Prinzip bei Zahlungen, Zwei-Faktor-Anmeldung überall und keine echten Zugänge in KI-Tools.",
+   "stand": "Jetzt trifft es die KI-Anbieter selbst: Ein Angreifer kopierte am 24. und 25.12. über einen Mitarbeiter-Zugang Code von Gemini 4 Hydrogen und Carbon aus einer Google-Testumgebung, Kundendaten sind laut Google nicht betroffen. Über die Feiertage fielen laut t3n bei mehreren Banken Karten und Apps aus, laut Caixin leiteten Angreifer mit KI über ERP-Systeme Zahlungen von mehr als 50 Firmen in China um.",
+   "ausblick": "Meine Einschätzung: 2027 werden Testumgebungen und Zugänge von Dienstleistern zum häufigsten Einfallstor. Für Händler zählen Zwei-Faktor-Anmeldung überall, Vier-Augen-Prinzip bei Zahlungen und keine echten Zugänge in KI-Tools.",
    "zeitstrahl": [
+    {
+     "datum": "2026-12-30",
+     "titel": "Das Jahr, in dem die KI alles gehackt hat",
+     "anbieter": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
+    },
+    {
+     "datum": "2026-12-29",
+     "titel": "Einbruch bei Google: Code von Gemini 4 Hydrogen und Carbon kopiert",
+     "anbieter": "Google",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
     {
      "datum": "2026-12-29",
      "titel": "Banken und Kryptobörsen über die Feiertage im Visier",
@@ -112,18 +142,6 @@
      "titel": "All-inkl.com warnt vor möglichen Ausfällen",
      "anbieter": "Golem.de",
      "url": "https://www.golem.de/news/arbeit-an-cyberabwehr-hoster-all-inkl-com-warnt-vor-moeglichen-ausfaellen-2612-216689.html"
-    },
-    {
-     "datum": "2026-12-23",
-     "titel": "Palo Alto kauft Terra Security für KI-Angriffstests",
-     "anbieter": "CyberScoop",
-     "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/"
-    },
-    {
-     "datum": "2026-12-22",
-     "titel": "GPT-6.2 Cyber schließt Lücken ohne Quellcode",
-     "anbieter": "heise online",
-     "url": "https://www.heise.de/news/OpenAI-GPT-6-2-Cyber-findet-und-schliesst-Luecken-auch-ohne-Quellcode-11569329.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
     }
    ]
   },
@@ -297,6 +315,18 @@
    "ausblick": "Meine Einschätzung: 2027 dürfte über gesetzliche Wartefristen und Aufsicht für Spitzenmodelle verhandelt werden. Für Händler heißt das eher ruhigere, planbarere Modellwechsel.",
    "zeitstrahl": [
     {
+     "datum": "2026-12-29",
+     "titel": "Metas KI-Chef Wang nennt Menschen im Vergleich zu KI dumm",
+     "anbieter": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+    },
+    {
+     "datum": "2026-12-29",
+     "titel": "OpenAI gab Hochzeits-Agenten offenbar massive Nachhilfe",
+     "anbieter": "heise online",
+     "url": "https://www.heise.de/news/OpenAI-Mitarbeiter-ermutigte-eigenwillige-KI-Agenten-11572947.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+    },
+    {
      "datum": "2026-12-28",
      "titel": "Senior SWE-bench: genaue Prompts bleiben wichtig",
      "anbieter": "The Decoder",
@@ -355,18 +385,6 @@
      "titel": "OpenAI verlangt Sicherheitsnachweise für Forschungsläufe",
      "anbieter": "OpenAI",
      "url": "https://openai.com/index/openai-safety-cases-update"
-    },
-    {
-     "datum": "2026-12-22",
-     "titel": "Anthropic filtert Kritik an sich aus Trainingsdaten",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/claude-firma-anthropic-entfernt-kritische-inhalte-ueber-sich-selbst-aus-den-ki-trainingsdaten/"
-    },
-    {
-     "datum": "2026-12-22",
-     "titel": "DeepMind: Aufpasser-Agent für KI-Agenten",
-     "anbieter": "Google",
-     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
     }
    ]
   },
@@ -377,6 +395,12 @@
    "stand": "Alte Modelle gehen, günstige kommen: OpenAI schaltet am 14.1. GPT-4o und GPT-4.1 in der API ab und empfiehlt gpt-6-luna. Perplexity verlangt bis 31.1. keine Token-Kosten für DeepSeek V4.1 Flash und Amazon Ergo. OpenAI stellt laut Financial Times vor dem Börsengang Umsatz vor Nutzerwachstum.",
    "ausblick": "Meine Einschätzung: 2027 wird der Modellwechsel zur Routine, nicht zur Ausnahme. Wer Modellnamen an einer Stelle pflegt und eine feste Testroutine hat, stellt in einer Stunde um statt in einer Woche.",
    "zeitstrahl": [
+    {
+     "datum": "2026-12-30",
+     "titel": "Google-App mit Hinweisen auf Offline-Chats mit Gemma 4",
+     "anbieter": "Golem.de",
+     "url": "https://www.golem.de/news/google-gemini-google-app-enthaelt-hinweise-auf-offline-chats-mit-gemma-4-2612-216827.html"
+    },
     {
      "datum": "2026-12-29",
      "titel": "OpenAI schaltet GPT-4o und GPT-4.1 am 14.1. in der API ab",
@@ -442,12 +466,6 @@
      "titel": "Kimi K3.2 Flash: günstig, aber tokenhungrig",
      "anbieter": "The Decoder",
      "url": "https://the-decoder.de/moonshots-kimi-k3-2-flash-erreicht-in-benchmarks-pro-niveau-verbraucht-aber-viel-mehr-token/"
-    },
-    {
-     "datum": "2026-12-22",
-     "titel": "Anthropics Prompting-Tipps für Opus 5.6",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/anthropics-prompting-tipps-fuer-opus-5-6-setzen-auf-klare-ziele-und-offene-loesungswege/"
     }
    ]
   }

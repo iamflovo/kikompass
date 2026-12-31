@@ -1,52 +1,52 @@
 {
- "erstellt": "2026-12-30T06:55:00.000Z",
+ "erstellt": "2026-12-31T06:55:00.000Z",
  "tage": 7,
- "anzahl": 59,
- "satz": "Zum Jahresende wird es konkret: OpenAI schaltet am 14. Januar GPT-4o und GPT-4.1 in der API ab, die Verbraucherzentrale Niedersachsen mahnt Meta wegen des KI-Agenten Muse ab, und der Geräte-Check in Claude Desktop lief laut t3n auf rund zehn Prozent der privaten Konten.",
+ "anzahl": 61,
+ "satz": "Das Jahr endet mit Vertrauensfragen: Bei Google wurde über Weihnachten Code von zwei Gemini-Modellen kopiert, Anthropic speichert Opus-5.6-Anfragen jetzt auch bei ZDR-Verträgen 30 Tage, und in Claude Desktop tauchen weitere Geräte-Checks auf.",
  "kacheln": [
+  {
+   "icon": "🔓",
+   "thema": "Angriffe auf KI-Anbieter",
+   "punkte": [
+    "Google meldet am 29.12., dass ein Angreifer am 24. und 25.12. über einen Mitarbeiter-Zugang Code von Gemini 4 Hydrogen und Carbon kopiert hat.",
+    "Kunden- und Nutzerdaten sind laut Google nicht betroffen, ob die Modellgewichte weg sind, lässt Google offen.",
+    "The Verge und Ars Technica bilanzieren 2026 als das Jahr, in dem KI die IT-Sicherheit verändert hat."
+   ]
+  },
+  {
+   "icon": "🔏",
+   "thema": "Daten und Vertrauen",
+   "punkte": [
+    "Anthropic verlangt für Claude Opus 5.6 laut Changelog vom 21.12. Datenaufbewahrung, laut Notebookcheck 30 Tage, auch bei ZDR-Verträgen.",
+    "Laut Sulat stecken in Claude Desktop zusätzlich das Betrugs-Skript Sift mit 77 Gerätemerkmalen und der inaktive Baustein Glistening Summit.",
+    "Anthropic entschuldigt sich laut The Decoder für Umber Finch und löscht die Daten von unter zehn Prozent der privaten Desktop-Konten."
+   ]
+  },
   {
    "icon": "⏰",
    "thema": "Fristen im Januar",
    "punkte": [
-    "OpenAI schaltet am 14.1. gpt-4o, gpt-4o-mini, gpt-4.1 und gpt-4.1-mini in der API ab, Ersatz ist laut OpenAI gpt-6-luna.",
-    "Am 6.1. fallen laut OpenAI auch tts-1 und tts-1-hd weg, am 20.1. ältere Echtzeit- und Audio-Modelle.",
-    "Google verbietet ab Januar unbefugten KI-Agenten den Zugriff auf Ad Manager und Co., am 15.1. endet der ChatGPT-Support für Intel-Macs."
+    "OpenAI schaltet am 14.1. gpt-4o, gpt-4o-mini, gpt-4.1 und gpt-4.1-mini in der API ab, Ersatz laut OpenAI gpt-6-luna.",
+    "Am 15.1. endet der Support der ChatGPT- und Codex-App für Intel-Macs.",
+    "Google sperrt ab Januar unbefugte KI-Agenten auf Ad Manager und Co., Google Ads ist laut Search Engine Roundtable nicht betroffen."
    ]
   },
   {
-   "icon": "⚖️",
-   "thema": "KI-Agenten und Recht",
+   "icon": "🗣️",
+   "thema": "Meta und die KI-Haltung",
    "punkte": [
-    "Die Verbraucherzentrale Niedersachsen mahnt Meta am 28.12. wegen Muse ab, unter anderem wegen möglicher rückwirkender Gebühren und fehlenden Impressums.",
-    "Forscher aus Harvard, Stanford und vom MIT warnen laut The Decoder, dass Nutzer für Agenten haften könnten, die Anbieter per System-Prompt steuern.",
-    "Laut Golem verweist KI heikle Fragen an den Giftnotruf Erfurt, der 450 zusätzliche Anrufe zählt."
-   ]
-  },
-  {
-   "icon": "🔍",
-   "thema": "Vertrauen in KI-Apps",
-   "punkte": [
-    "Der Geräte-Check in Claude Desktop lief laut t3n auf rund zehn Prozent der Free-, Pro-, Max- und Ultra-Konten, ein Tool zeigt jetzt, ob man betroffen war.",
-    "Laut The Decoder führte das Modul Umber Finch in Tests 153 Systemabfragen aus.",
-    "t3n zeigt, wie man abfragt, was ChatGPT, Claude und Gemini über einen gespeichert haben."
+    "Metas KI-Chef Alexandr Wang nannte Menschen laut New York Times bei einem privaten Treffen im Vergleich zu KI dumm, er spricht von einem Gedankenspiel.",
+    "Die Verbraucherzentrale Niedersachsen mahnt Meta am 28.12. wegen der Bedingungen des KI-Agenten Muse ab.",
+    "Auf dem 40C3 zeigt eine Betriebsrätin, wie Angestellte überwachende KI-Tools stoppen können."
    ]
   },
   {
    "icon": "🛠️",
-   "thema": "Werkzeuge & Modelle",
+   "thema": "Werkzeuge",
    "punkte": [
-    "Codex Cloud zeigt seit 28.12. iPhone- und iPad-Apps als Live-Vorschau im Browser, für ChatGPT Plus, Pro und Business.",
-    "Perplexity verlangt bis 31.1. keine Token-Gebühren für DeepSeek V4.1 Flash und Amazon Ergo 1.0 in Desktop-Apps und CLI.",
-    "Im Benchmark Senior SWE-bench schafft selbst Claude Fable 5 mit knappen Aufgaben nur 34,6 Prozent, genauere Vorgaben bringen im Schnitt 24,6 Punkte mehr."
-   ]
-  },
-  {
-   "icon": "🛡️",
-   "thema": "Sicherheit",
-   "punkte": [
-    "Laut t3n hatten Angreifer Zugriff auf Sandboxes von Mistrals Coding-Werkzeug Vibe, Nutzer sollen Zugangsdaten tauschen.",
-    "Kurz vor Weihnachten fielen laut t3n bei mehreren Banken Karten und Apps aus, bei Coinbase wurden über 80 Millionen Dollar gestohlen.",
-    "Ars Technica bilanziert 2026 als das Jahr, in dem KI die IT-Sicherheit verändert hat."
+    "Die Claude-App baut auf iOS und Android per Prompt eigene Home-Screen-Widgets.",
+    "t3n testet Claudes neue Office-Funktionen und OpenAIs Social-Media-Assistenten Dots.",
+    "In der Google-App gibt es laut Golem Hinweise auf Offline-Chats mit Gemma 4, offiziell ist das noch nicht."
    ]
   },
   {
@@ -54,19 +54,46 @@
    "thema": "Geld & Markt",
    "punkte": [
     "OpenAI will laut Financial Times im ersten Halbjahr 2027 an die Börse und stellt Umsatz vor Nutzerwachstum.",
-    "Die angestrebte Bewertung liegt laut The Decoder bei 1,25 Billionen Dollar, viele Investoren zögern.",
-    "Laut t3n sind nur noch drei deutsche Firmen unter den 100 wertvollsten Unternehmen der Welt."
+    "Huawei rechnet laut heise mit Rekordumsatz und setzt auf eigene Ascend-Chips gegen Nvidia.",
+    "Google fasst 2026 in 60 KI-Ankündigungen zusammen, darunter Gemini 4, Gemini Omni und Pixel 11."
    ]
   }
  ],
- "fazit": "Für Onlineshop und Fahrradhandel heißt das: Vor dem 14. Januar alle Automationen (n8n, Make, Shop-Plugins für Produkttexte, Chatbots) nach gpt-4o und gpt-4.1 durchsuchen und umstellen. Metas Muse nicht mit Firmen-Mails oder Kundenchats verbinden, solange die Bedingungen strittig sind. Und beim eigenen KI-Chat im Shop genau das richtig machen, was Meta vorgeworfen wird: Impressum, klare Kosten, offener Umgang mit Kundendaten.",
+ "fazit": "Für Onlineshop und Fahrradhandel heißt das: Zum Jahresstart eine einfache Liste anlegen, welches KI-Tool welche Daten bekommt und wie lange der Anbieter sie speichert, und Opus 5.6 nicht ungeprüft für Kundendaten nutzen. Test-Shop, Agentur- und Mitarbeiter-Zugänge mit Zwei-Faktor-Anmeldung sichern, denn auch bei Google war ein einzelner Zugang das Einfallstor. Und vor dem 14. Januar alle Automationen nach gpt-4o und gpt-4.1 durchsuchen.",
  "heiss": [
+  {
+   "titel": "Einbruch bei Google: Code von Gemini 4 Hydrogen und Carbon kopiert",
+   "anbieter": "Google",
+   "datum": "2026-12-29",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "text": "Angriff am 24. und 25.12. über einen Mitarbeiter-Zugang auf eine Testumgebung, Kundendaten laut Google nicht betroffen.",
+   "warum": "Testsysteme und externe Zugänge genauso absichern wie den Live-Shop.",
+   "typ": "Regeln"
+  },
+  {
+   "titel": "Opus 5.6 speichert Anfragen auch bei ZDR-Verträgen",
+   "anbieter": "Anthropic",
+   "datum": "2026-12-30",
+   "url": "https://the-decoder.de/claude-opus-5-6-anthropic-schraenkt-zero-data-retention-fuer-firmenkunden-ein/",
+   "text": "Laut Changelog Pflicht zur Datenaufbewahrung, laut Notebookcheck 30 Tage, Sonnet 5.6 und Opus 5.5 behalten ZDR.",
+   "warum": "Automationen mit Kundendaten auf Opus 5.6 prüfen.",
+   "typ": "Regeln"
+  },
+  {
+   "titel": "Sift und Glistening Summit: weitere Geräte-Checks in Claude Desktop",
+   "anbieter": "Golem.de",
+   "datum": "2026-12-30",
+   "url": "https://www.golem.de/news/sift-und-glistening-summit-weitere-malware-in-claude-desktop-entdeckt-2612-216836.html",
+   "text": "Laut Sulat sendet das Sift-Skript 77 Gerätemerkmale, Glistening Summit ist inaktiv und inzwischen entfernt.",
+   "warum": "App aktuell halten, eigene Betrugs-Skripte im Shop offenlegen.",
+   "typ": "Regeln"
+  },
   {
    "titel": "GPT-4o und GPT-4.1 verschwinden am 14. Januar aus der API",
    "anbieter": "OpenAI",
    "datum": "2026-12-29",
    "url": "https://developers.openai.com/api/docs/deprecations",
-   "text": "Auch die Mini-Versionen und alle datierten Fassungen, angekündigt am 14.10. Ersatz laut OpenAI: gpt-6-luna.",
+   "text": "Auch Mini-Versionen und datierte Fassungen, Ersatz laut OpenAI gpt-6-luna.",
    "warum": "Automationen mit diesen Modellen brechen am Stichtag ab.",
    "typ": "Modell"
   },
@@ -75,7 +102,7 @@
    "anbieter": "Meta",
    "datum": "2026-12-28",
    "url": "https://www.verbraucherzentrale-niedersachsen.de/node/128272",
-   "text": "Kritik an Klauseln zu rückwirkenden Gebühren, Rechten an Inhalten und Überwachung von Agenten, dazu fehlt ein Impressum.",
+   "text": "Kritik an rückwirkenden Gebühren, Rechten an Inhalten und fehlendem Impressum.",
    "warum": "Muse nicht mit Firmen-Mails oder Kundenchats verbinden.",
    "typ": "Regeln"
   },
@@ -84,17 +111,8 @@
    "anbieter": "Anthropic",
    "datum": "2026-12-28",
    "url": "https://ca.finance.yahoo.com/news/anthropic-pulls-hidden-scanner-claude-212012025.html",
-   "text": "Laut t3n lief der Test auf rund zehn Prozent der privaten Konten, ein Tool zeigt jetzt, ob man betroffen war.",
+   "text": "Test lief laut Anthropic bei unter zehn Prozent der privaten Konten, die Daten werden gelöscht.",
    "warum": "Claude Desktop aktualisieren, Firmenkonten nutzen.",
-   "typ": "Regeln"
-  },
-  {
-   "titel": "Google sperrt KI-Agenten auf Ad Manager und Co. ab Januar",
-   "anbieter": "Google",
-   "datum": "2026-12-23",
-   "url": "https://www.seroundtable.com/google-ads-ai-agents-block-42835.html",
-   "text": "Unbefugte Agenten, autonome Browser und Skripte ab Januar verboten, offizielle APIs bleiben erlaubt.",
-   "warum": "Bei der Agentur nachfragen, ob sie Browser-Automationen nutzt.",
    "typ": "Regeln"
   },
   {
@@ -102,136 +120,130 @@
    "anbieter": "OpenAI",
    "datum": "2026-12-28",
    "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
-   "text": "Vorschau im Browser für ChatGPT Plus, Pro und Business, installieren geht weiter nur mit Mac und Xcode.",
+   "text": "Vorschau im Browser für ChatGPT Plus, Pro und Business.",
    "warum": "Schnelle Klick-Prototypen für App-Ideen ohne Entwickler.",
    "typ": "Produkt"
-  },
-  {
-   "titel": "Perplexity: DeepSeek V4.1 Flash und Amazon Ergo bis 31.1. ohne Token-Kosten",
-   "anbieter": "Perplexity",
-   "datum": "2026-12-28",
-   "url": "https://gadgetbond.com/perplexity-free-deepseek-amazon-ergo-january-2027/",
-   "text": "Für Pro, Max und Enterprise in Desktop-Apps und CLI, nur wenn eines der Modelle die Aufgabe steuert.",
-   "warum": "Günstig Coding-Agenten testen, aber nur mit Testdaten.",
-   "typ": "Produkt"
-  },
-  {
-   "titel": "Mistral: Unbekannte in Vibe-Sandboxen von Kunden",
-   "anbieter": "Mistral",
-   "datum": "2026-12-27",
-   "url": "https://www.trendingtopics.eu/mistral-cyberattack-vibe-sandbox-users/",
-   "text": "Sandboxen vom 3. und 4.11. betroffen, Kunden erst am 24.12. informiert, welche Daten kopiert wurden, ist unklar.",
-   "warum": "KI-Coding-Tools nie echte Shop- oder ERP-Zugänge geben.",
-   "typ": "Regeln"
   }
  ],
  "kompass": {
-  "Agenten": 22,
+  "Agenten": 18,
   "Modelle": 20,
-  "Regeln": 40,
-  "Business": 18,
-  "satz": "Regeln bleiben vorn, aber Modelle rücken nach: Abschalttermine und Abmahnungen bestimmen den Jahreswechsel.",
+  "Regeln": 46,
+  "Business": 16,
+  "satz": "Regeln und Sicherheit dominieren den Jahreswechsel: Einbrüche, Speicherpflichten und versteckte Checks bestimmen die Schlagzeilen.",
   "achsen": {
-   "Agenten": "Die Verbraucherzentrale mahnt Meta wegen des KI-Agenten Muse ab, Google sperrt ab Januar unbefugte Agenten auf Werbeplattformen.",
-   "Modelle": "OpenAI schaltet am 14.1. GPT-4o und GPT-4.1 in der API ab, Perplexity macht DeepSeek V4.1 Flash und Amazon Ergo bis 31.1. gratis.",
-   "Regeln": "Anthropics Geräte-Check lief laut t3n auf rund zehn Prozent der privaten Konten, Forscher warnen vor einer Haftungsfalle bei Agenten.",
-   "Business": "OpenAI stellt laut Financial Times vor dem Börsengang Umsatz vor Nutzerwachstum."
+   "Agenten": "Metas KI-Chef Wang malt laut New York Times eine Zukunft, in der KI Arbeitskräfte ersetzt, OpenAI muss seine Hochzeits-Agenten-Geschichte relativieren.",
+   "Modelle": "Google verliert Code von Gemini 4 Hydrogen und Carbon, OpenAI schaltet am 14.1. GPT-4o und GPT-4.1 in der API ab.",
+   "Regeln": "Anthropic verlangt bei Opus 5.6 Datenaufbewahrung auch bei ZDR, in Claude Desktop tauchen mit Sift und Glistening Summit weitere Geräte-Checks auf.",
+   "Business": "OpenAI plant laut Financial Times den Börsengang im ersten Halbjahr 2027, Huawei setzt auf eigene Ascend-Chips."
   }
  },
  "neu": {
   "begriffe": [
    {
-    "begriff": "Modell-Abschaltung",
-    "erklaerung": "Ein Anbieter nimmt ein älteres KI-Modell ab einem festen Datum aus der Schnittstelle, wer es noch nutzt, bekommt nur noch Fehler.",
-    "beispiel": "Die n8n-Automation schreibt Produkttexte mit gpt-4o, am 14.1. gehen plötzlich neue E-Bikes ohne Beschreibung online."
+    "begriff": "Datenaufbewahrung",
+    "erklaerung": "Wie lange ein KI-Anbieter Prompts, Dateien und Antworten speichert, oft 30 Tage für Sicherheitsprüfungen.",
+    "beispiel": "Die Automation schickt Reklamations-Mails mit Kundennamen an Opus 5.6, die dann 30 Tage beim Anbieter liegen. Das muss in Datenschutzerklärung und AV-Vertrag passen."
    },
    {
-    "begriff": "Abmahnung",
-    "erklaerung": "Ein förmliches Schreiben, das einen Rechtsverstoß rügt und verlangt, ihn abzustellen, etwa von Mitbewerbern oder Verbraucherzentralen.",
-    "beispiel": "Im neuen KI-Beratungschat des Shops fehlen Impressum und Datenschutzhinweis, ein Mitbewerber mahnt ab."
+    "begriff": "Zwei-Faktor-Anmeldung",
+    "erklaerung": "Neben dem Passwort braucht es einen zweiten Nachweis, etwa einen App-Code oder Passkey.",
+    "beispiel": "Die Agentur hat Zugang zum Shop-Backend. Wird ihr Passwort gestohlen, fehlt dem Angreifer mit 2FA trotzdem der zweite Code."
    },
    {
-    "begriff": "Orchestrator-Modell",
-    "erklaerung": "Das Modell, das eine Aufgabe steuert und Teilaufgaben an andere Modelle weiterreicht.",
-    "beispiel": "Ein günstiges Modell plant die Pflege von 200 Produkttexten und gibt nur die schwierigen an ein stärkeres Modell weiter."
+    "begriff": "Modellgewichte",
+    "erklaerung": "Die gelernten Zahlenwerte eines KI-Modells, quasi sein Wissen. Wer sie hat, kann das Modell selbst betreiben.",
+    "beispiel": "Wie das komplette Wissen eines erfahrenen Werkstattmeisters auf einem USB-Stick: Wer den Stick hat, braucht den Meister nicht mehr."
    }
   ],
   "modelle": [
    {
-    "name": "DeepSeek V4.1 Flash",
-    "anbieter": "DeepSeek",
-    "wofuer": "Günstiges, schnelles Modell, bei Perplexity bis 31.1. ohne Token-Kosten als Coding-Agent nutzbar.",
+    "name": "Claude Opus 5.6",
+    "anbieter": "Anthropic",
+    "wofuer": "Stärkstes Claude-Modell, verlangt aber seit 21.12. Datenaufbewahrung auch bei ZDR-Verträgen.",
     "quelle": {
-     "titel": "Perplexity makes DeepSeek V4.1 Flash and Amazon Ergo 1.0 free for paid subscribers",
-     "anbieter": "GadgetBond",
-     "datum": "2026-12-28",
-     "url": "https://gadgetbond.com/perplexity-free-deepseek-amazon-ergo-january-2027/",
-     "text": "Bis 31.1.2027 ohne Token-Gebühren in Perplexitys Desktop-Apps und CLI."
+     "titel": "Claude Opus 5.6 erfordert standardmäßig eine Datenaufbewahrung",
+     "anbieter": "Anthropic",
+     "datum": "2026-12-21",
+     "url": "https://claude.com/de/changelog/claude-opus-5-6-data-retention",
+     "text": "Kunden mit ZDR bekommen bei Opus 5.6 Fehler, bis sie die Aufbewahrung aktivieren."
+    }
+   },
+   {
+    "name": "Claude Sonnet 5.6",
+    "anbieter": "Anthropic",
+    "wofuer": "Laut Notebookcheck die Alternative für ZDR-Kunden, die keine Speicherung wollen.",
+    "quelle": {
+     "titel": "Anthropic mandates 30-day data retention on Claude Opus 5.6",
+     "anbieter": "Notebookcheck",
+     "datum": "2026-12-24",
+     "url": "https://www.notebookcheck.net/Anthropic-mandates-30-day-data-retention-on-Claude-Opus-5-6-even-for-ZDR-customers.1486906.0.html",
+     "text": "Opus 5.5 und älter behalten ZDR, Sonnet 5.6 wird als Alternative genannt."
     }
    },
    {
     "name": "gpt-6-luna",
     "anbieter": "OpenAI",
-    "wofuer": "Von OpenAI empfohlener Ersatz für GPT-4o und GPT-4.1 in der API, die am 14.1. abgeschaltet werden.",
+    "wofuer": "Von OpenAI empfohlener Ersatz für GPT-4o und GPT-4.1, die am 14.1. aus der API verschwinden.",
     "quelle": {
      "titel": "Deprecations",
      "anbieter": "OpenAI",
      "datum": "2026-12-29",
      "url": "https://developers.openai.com/api/docs/deprecations",
-     "text": "gpt-4o und gpt-4.1 samt Mini-Versionen werden am 14.1.2027 abgeschaltet, empfohlener Ersatz gpt-6-luna."
+     "text": "gpt-4o und gpt-4.1 samt Mini-Versionen werden am 14.1.2027 abgeschaltet."
     }
    }
   ],
   "linkedin": [
    {
-    "titel": "Wenn das KI-Modell in meiner Automation abgeschaltet wird",
-    "hook": "Meine Automation lief ein Jahr lang fehlerfrei. Dann hat der Anbieter das Modell abgekündigt.",
+    "titel": "Wo landen eigentlich unsere Daten, wenn wir KI nutzen?",
+    "hook": "Ich dachte, unser KI-Vertrag regelt das mit den Daten. Dann hat der Anbieter die Regeln für ein neues Modell geändert.",
     "winkel": "Learning",
     "quelle": {
-     "titel": "Deprecations",
-     "anbieter": "OpenAI",
-     "datum": "2026-12-29",
-     "url": "https://developers.openai.com/api/docs/deprecations",
-     "text": "GPT-4o und GPT-4.1 werden am 14.1.2027 in der API abgeschaltet."
+     "titel": "Claude Opus 5.6 erfordert standardmäßig eine Datenaufbewahrung",
+     "anbieter": "Anthropic",
+     "datum": "2026-12-21",
+     "url": "https://claude.com/de/changelog/claude-opus-5-6-data-retention",
+     "text": "Datenaufbewahrung auch für Kunden mit Zero Data Retention."
     },
     "meinungen": [
-     "Ich finde drei Monate Vorlauf fair, man muss nur hinschauen.",
-     "Ich pflege Modellnamen an einer Stelle und teste vor jedem Wechsel.",
-     "Ich finde, Modelle verschwinden viel zu schnell für Firmen."
+     "Ich verstehe, dass starke Modelle mehr Sicherheitsprüfung brauchen.",
+     "Ich führe eine Liste, welches Tool welche Daten wie lange speichert.",
+     "Ich finde, ein Vertrag ohne Speicherung sollte für alle Modelle gelten."
     ]
    },
    {
-    "titel": "Was Meta bei Muse falsch macht, mache ich im Shop richtig",
-    "hook": "Ich habe die Abmahnung gegen Metas KI-Agenten gelesen und daraus eine Checkliste für unseren Shop-Chat gemacht.",
+    "titel": "Wenn selbst Google über einen einzigen Zugang gehackt wird",
+    "hook": "Ich habe Googles Meldung zum Gemini-Einbruch gelesen und danach unsere Test-Zugänge durchgezählt.",
     "winkel": "Liste",
     "quelle": {
-     "titel": "Verbraucherzentrale Niedersachsen mahnt Meta wegen KI-Agent Muse ab",
-     "anbieter": "Verbraucherzentrale Niedersachsen",
-     "datum": "2026-12-28",
-     "url": "https://www.verbraucherzentrale-niedersachsen.de/node/128272",
-     "text": "Kritik an rückwirkenden Gebühren, Rechten an Inhalten und fehlendem Impressum."
+     "titel": "Unauthorized exfiltration from a testing environment",
+     "anbieter": "Google",
+     "datum": "2026-12-29",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+     "text": "Angriff über einen Mitarbeiter-Zugang auf eine Testumgebung, Code von Gemini 4 Hydrogen und Carbon kopiert."
     },
     "meinungen": [
-     "Ich finde es gut, dass Verbraucherschützer früh eingreifen.",
-     "Ich prüfe unseren Shop-Chat auf dieselben Punkte.",
-     "Ich glaube, Meta zahlt so etwas aus der Portokasse."
+     "Ich finde gut, dass Google den Vorfall offen meldet.",
+     "Ich schalte jetzt überall Zwei-Faktor-Anmeldung ein, auch für die Agentur.",
+     "Ich finde, Google sollte klar sagen, ob die Gewichte weg sind."
     ]
    },
    {
-    "titel": "Genaue Prompts schlagen das stärkste Modell",
-    "hook": "Ich dachte, das beste KI-Modell löst das Problem. Ein neuer Benchmark sagt: Es liegt an meiner Aufgabe.",
+    "titel": "Was mein Jahresrückblick 2026 über KI sagt",
+    "hook": "Ich habe 2026 jede Woche KI-News gelesen. Am Ende bleibt eine Erkenntnis: Vertrauen ist das knappste Gut.",
     "winkel": "These",
     "quelle": {
-     "titel": "Neuer Benchmark zeigt, dass genaue Prompts fürs KI-Coding weiter wichtig sind",
-     "anbieter": "The Decoder",
-     "datum": "2026-12-28",
-     "url": "https://the-decoder.de/neuer-benchmark-zeigt-dass-genaue-prompts-fuers-ki-coding-weiter-wichtig-sind/",
-     "text": "Claude Fable 5 schafft mit knappen Aufgaben nur 34,6 Prozent, genauere Vorgaben bringen im Schnitt 24,6 Punkte mehr."
+     "titel": "Das Jahr, in dem die KI alles gehackt hat",
+     "anbieter": "The Verge",
+     "datum": "2026-12-30",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+     "text": "Rückblick auf die KI-Sicherheitspannen 2026."
     },
     "meinungen": [
-     "Ich finde, Kontext ist wichtiger als das Modell.",
-     "Ich nutze feste Vorlagen für wiederkehrende Aufgaben.",
-     "Ich finde, ein Spitzenmodell sollte auch knappe Aufgaben verstehen."
+     "Ich finde, 2026 hat KI im Alltag endgültig nützlich gemacht.",
+     "Ich gehe mit einer kurzen Regel-Liste für KI ins neue Jahr.",
+     "Ich finde, die Anbieter haben 2026 zu viel Vertrauen verspielt."
     ]
    }
   ]
