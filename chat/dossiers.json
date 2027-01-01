@@ -1,13 +1,25 @@
 {
- "erstellt": "2026-12-31T06:55:00.000Z",
+ "erstellt": "2027-01-01T06:55:00.000Z",
  "dossiers": [
   {
    "id": "ki-daten-vertrauen",
    "icon": "🔏",
    "titel": "KI-Anbieter und unsere Daten: Wer sieht was?",
-   "stand": "Anthropic verlangt für Claude Opus 5.6 Datenaufbewahrung, laut Notebookcheck 30 Tage, auch bei Firmen mit Verträgen ohne Speicherung. In Claude Desktop fanden Entwickler nach Umber Finch zwei weitere Geräte-Checks, das Betrugs-Skript Sift und den inaktiven Baustein Glistening Summit. Für Umber Finch hat sich Anthropic entschuldigt und löscht die Daten, die Verbraucherzentrale Niedersachsen mahnt Meta wegen Muse ab.",
+   "stand": "Anthropic verlangt für Claude Opus 5.6 Datenaufbewahrung, laut Notebookcheck 30 Tage, auch bei Firmen mit Verträgen ohne Speicherung. In Claude Desktop fanden Entwickler nach Umber Finch das Betrugs-Skript Sift und den inzwischen entfernten Baustein Glistening Summit. Umgekehrt setzt Anthropic seine Regeln durch: Laut New York Times sperrte es SpaceX-Ingenieure, die Grok mit Claude-Antworten trainiert haben sollen.",
    "ausblick": "Meine Einschätzung: 2027 reicht ein einmal unterschriebener KI-Vertrag nicht mehr, weil Anbieter die Regeln je Modell ändern. Wer eine Liste führt, welches Tool welche Daten wie lange speichert, und sie bei jedem Modellwechsel prüft, ist vorbereitet.",
    "zeitstrahl": [
+    {
+     "datum": "2026-12-30",
+     "titel": "Bericht: SpaceX trainierte Grok mit Claude-Antworten",
+     "anbieter": "xAI",
+     "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/"
+    },
+    {
+     "datum": "2026-12-30",
+     "titel": "40C3: Wie Datenhändler Bürger durchleuchten",
+     "anbieter": "heise online",
+     "url": "https://www.heise.de/news/40C3-Wie-Daten-Broker-unser-Ich-vermessen-11573441.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+    },
     {
      "datum": "2026-12-30",
      "titel": "Opus 5.6 speichert Anfragen auch bei ZDR-Verträgen",
@@ -68,9 +80,27 @@
    "id": "ki-sicherheitsluecken",
    "icon": "🛡️",
    "titel": "KI und Cybersicherheit: Lücken finden im Rekordtempo",
-   "stand": "Jetzt trifft es die KI-Anbieter selbst: Ein Angreifer kopierte am 24. und 25.12. über einen Mitarbeiter-Zugang Code von Gemini 4 Hydrogen und Carbon aus einer Google-Testumgebung, Kundendaten sind laut Google nicht betroffen. Über die Feiertage fielen laut t3n bei mehreren Banken Karten und Apps aus, laut Caixin leiteten Angreifer mit KI über ERP-Systeme Zahlungen von mehr als 50 Firmen in China um.",
-   "ausblick": "Meine Einschätzung: 2027 werden Testumgebungen und Zugänge von Dienstleistern zum häufigsten Einfallstor. Für Händler zählen Zwei-Faktor-Anmeldung überall, Vier-Augen-Prinzip bei Zahlungen und keine echten Zugänge in KI-Tools.",
+   "stand": "Jetzt trifft es die KI-Anbieter selbst: Ein Angreifer kopierte am 24. und 25.12. über einen Mitarbeiter-Zugang Code von Gemini 4 Hydrogen und Carbon aus einer Google-Testumgebung, laut The Verge ermittelt das FBI. In derselben Woche wurde auch Anthropic angegriffen, laut Dario Amodei erfolglos, er macht Sicherheit 2027 zur Top-Priorität. Golem zeigt, wie KI die Suche nach Schwachstellen beschleunigt.",
+   "ausblick": "Meine Einschätzung: 2027 werden Zugänge von Mitarbeitern und Dienstleistern zum häufigsten Einfallstor, bei Google genauso wie beim Händler. Zwei-Faktor-Anmeldung überall, regelmäßig getauschte API-Schlüssel und schnelle Updates werden zur Pflicht.",
    "zeitstrahl": [
+    {
+     "datum": "2026-12-31",
+     "titel": "Anthropic wehrt Angriffe ab, Sicherheit 2027 Top-Priorität",
+     "anbieter": "Anthropic",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach"
+    },
+    {
+     "datum": "2026-12-31",
+     "titel": "KI beschleunigt die Schwachstellensuche",
+     "anbieter": "Golem.de",
+     "url": "https://www.golem.de/news/security-ki-beschleunigt-die-schwachstellensuche-und-setzt-admins-unter-druck-2612-216828.html"
+    },
+    {
+     "datum": "2026-12-30",
+     "titel": "FBI ermittelt wegen Gemini-Code-Diebstahl",
+     "anbieter": "The Verge",
+     "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+    },
     {
      "datum": "2026-12-30",
      "titel": "Das Jahr, in dem die KI alles gehackt hat",
@@ -124,24 +154,6 @@
      "titel": "PaperCut warnt vor KI-gebauten Angriffen, Update am 29.12.",
      "anbieter": "PaperCut",
      "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
-    },
-    {
-     "datum": "2026-12-24",
-     "titel": "Gemini Helium for cyber für Fairwind-Konten",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/google-veroeffentlicht-gemini-helium-for-cyber-als-neues-ki-modell-fuer-die-cyberabwehr/"
-    },
-    {
-     "datum": "2026-12-23",
-     "titel": "Cloudflare: 3.000 Prozent mehr Notrufe wegen KI-Angriffen",
-     "anbieter": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
-    },
-    {
-     "datum": "2026-12-23",
-     "titel": "All-inkl.com warnt vor möglichen Ausfällen",
-     "anbieter": "Golem.de",
-     "url": "https://www.golem.de/news/arbeit-an-cyberabwehr-hoster-all-inkl-com-warnt-vor-moeglichen-ausfaellen-2612-216689.html"
     }
    ]
   },
@@ -149,7 +161,7 @@
    "id": "firmen-agenten-offen",
    "icon": "🧩",
    "titel": "Persönliche Agenten: Google, OpenAI und Anthropic im Wettlauf",
-   "stand": "Agenten kommen hinter Logins, die Regeln hinken hinterher: Google verbietet ab Januar unbefugten Agenten den Zugriff auf Ad Manager und Co., Forscher aus Harvard, Stanford und vom MIT warnen laut The Decoder vor einer Haftungsfalle, weil Anbieter die Agenten per System-Prompt mitsteuern.",
+   "stand": "Agenten bekommen Schreibrechte: Die Gemini-App darf laut Googles Hilfeseiten in persönlichen Konten Google-Ads-Kampagnen pausieren und Tagesbudgets ändern, immer nach Rückfrage. Gleichzeitig verbietet Google ab Januar unbefugten Agenten den Zugriff auf Ad Manager und Co., Forscher warnen laut The Decoder vor einer Haftungsfalle bei Agenten.",
    "ausblick": "Einschätzung: Agenten, die den Bildschirm bedienen, kommen 2027 in normale Büros. Wer jetzt festlegt, welche Programme tabu sind, kann entspannt testen.",
    "zeitstrahl": [
     {
@@ -163,6 +175,12 @@
      "titel": "Google sperrt KI-Agenten auf Werbeplattformen ab Januar",
      "anbieter": "The Decoder",
      "url": "https://the-decoder.de/google-schraenkt-ab-januar-2027-den-zugriff-durch-ki-agenten-auf-werbeplattformen-ein/"
+    },
+    {
+     "datum": "2026-12-26",
+     "titel": "Gemini-App darf Google-Ads-Kampagnen pausieren und Budgets ändern",
+     "anbieter": "Google",
+     "url": "https://www.drweb.de/gemini-google-ads-tagesbudget-aendern/"
     },
     {
      "datum": "2026-12-25",
@@ -217,12 +235,6 @@
      "titel": "Offene Alternative zu Skydive auf GitHub",
      "anbieter": "t3n",
      "url": "https://t3n.de/news/alternative-chatgpt-skydive-open-source-1779297"
-    },
-    {
-     "datum": "2026-12-18",
-     "titel": "Google: KI-Agenten brauchen Erlaubnis für Werbeplattformen",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/google-verbietet-ab-januar-2027-den-zugriff-durch-ki-agenten-auf-seine-werbeplattformen/"
     }
    ]
   },
@@ -315,6 +327,12 @@
    "ausblick": "Meine Einschätzung: 2027 dürfte über gesetzliche Wartefristen und Aufsicht für Spitzenmodelle verhandelt werden. Für Händler heißt das eher ruhigere, planbarere Modellwechsel.",
    "zeitstrahl": [
     {
+     "datum": "2026-12-31",
+     "titel": "Microsofts KI-Chef Suleyman warnt vor Kontrollverlust 2027",
+     "anbieter": "t3n",
+     "url": "https://t3n.de/news/duestere-prognose-fuer-2027-microsofts-ki-chef-mustafa-suleyman-warnt-vor-ki-kontrollverlust-1780276"
+    },
+    {
      "datum": "2026-12-29",
      "titel": "Metas KI-Chef Wang nennt Menschen im Vergleich zu KI dumm",
      "anbieter": "The Verge",
@@ -379,12 +397,6 @@
      "titel": "METR: Anthropics Agenten nicht ganz überwachbar",
      "anbieter": "Golem.de",
      "url": "https://www.golem.de/news/externe-pruefung-menschen-koennen-anthropics-ki-agenten-nicht-vollstaendig-ueberwachen-2612-216684.html"
-    },
-    {
-     "datum": "2026-12-22",
-     "titel": "OpenAI verlangt Sicherheitsnachweise für Forschungsläufe",
-     "anbieter": "OpenAI",
-     "url": "https://openai.com/index/openai-safety-cases-update"
     }
    ]
   },
@@ -392,9 +404,15 @@
    "id": "modelle-jahresende",
    "icon": "🧠",
    "titel": "Modell-Wettlauf zum Jahresende",
-   "stand": "Alte Modelle gehen, günstige kommen: OpenAI schaltet am 14.1. GPT-4o und GPT-4.1 in der API ab und empfiehlt gpt-6-luna. Perplexity verlangt bis 31.1. keine Token-Kosten für DeepSeek V4.1 Flash und Amazon Ergo. OpenAI stellt laut Financial Times vor dem Börsengang Umsatz vor Nutzerwachstum.",
+   "stand": "Alte Modelle gehen, günstige kommen: OpenAI schaltet am 14.1. GPT-4o und GPT-4.1 in der API ab und empfiehlt gpt-6-luna. Alibaba bringt mit Qwen-Audio-4 Sprach-KI ab 0,18 Yuan pro Minute, Perplexity verlangt bis 31.1. keine Token-Kosten für DeepSeek V4.1 Flash und Amazon Ergo.",
    "ausblick": "Meine Einschätzung: 2027 wird der Modellwechsel zur Routine, nicht zur Ausnahme. Wer Modellnamen an einer Stelle pflegt und eine feste Testroutine hat, stellt in einer Stunde um statt in einer Woche.",
    "zeitstrahl": [
+    {
+     "datum": "2026-12-30",
+     "titel": "Qwen-Audio-4: Alibabas Sprach-KI für 153 Sprachen",
+     "anbieter": "Alibaba",
+     "url": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/"
+    },
     {
      "datum": "2026-12-30",
      "titel": "Google-App mit Hinweisen auf Offline-Chats mit Gemma 4",
@@ -460,12 +478,6 @@
      "titel": "Mistral Discovery: offenes Forschungsteam",
      "anbieter": "Mistral",
      "url": "https://mistral.ai/news/mistral-discovery"
-    },
-    {
-     "datum": "2026-12-22",
-     "titel": "Kimi K3.2 Flash: günstig, aber tokenhungrig",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/moonshots-kimi-k3-2-flash-erreicht-in-benchmarks-pro-niveau-verbraucht-aber-viel-mehr-token/"
     }
    ]
   }

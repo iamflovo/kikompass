@@ -645,7 +645,17 @@ const begriffe = [
    erklaerung:'Beim Anmelden reicht das Passwort nicht, dazu kommt ein zweiter Nachweis, etwa ein Code aus einer App, ein Hardware-Schlüssel oder ein Passkey. Wer nur das Passwort klaut, kommt nicht rein. Der Einbruch bei Google Ende 2026 lief laut Google über einen Mitarbeiter-Zugang.',
    beispiel:'Die Agentur hat Zugriff auf das Shop-Backend und das Werbekonto. Ein Mitarbeiter dort fällt auf eine Phishing-Mail rein. Mit Zwei-Faktor-Anmeldung fehlt dem Angreifer der zweite Code, ohne sie kann er Preise ändern oder Kampagnen umleiten.',
    prompt:'Ich arbeite bei einem Fahrrad- und E-Bike-Händler mit Onlineshop. Erstelle mir eine Checkliste aller Zugänge, bei denen wir Zwei-Faktor-Anmeldung einschalten sollten: [z. B. Shop-Backend, ERP, Google Ads, Meta Business, Mail, KI-Tools, Hoster]. Gib pro Zugang an, welche 2FA-Art sinnvoll ist (App, Passkey, Hardware-Schlüssel) und wer externe Zugänge (Agentur, Dienstleister) prüfen sollte.',
-   verwandt:['Staging-Umgebung','Sandbox','Zero-Day-Lücke']}
+   verwandt:['Staging-Umgebung','Sandbox','Zero-Day-Lücke']},
+  {name:'Destillation', alias:'Distillation, Modell-Destillation', bereich:'KI & Automatisierung',
+   erklaerung:'Ein KI-Modell lernt von den Antworten eines anderen, meist stärkeren Modells: Man stellt dem großen Modell viele Fragen und trainiert das eigene mit den Antworten. So entstehen kleinere, günstigere Modelle. Mit fremden Modellen verbieten die meisten Anbieter das in ihren Nutzungsbedingungen. Ende 2026 berichtete die New York Times, SpaceX habe Grok so mit Claude-Antworten trainiert.',
+   beispiel:'Ein Dienstleister bietet euch einen günstigen „eigenen“ Werkstatt-Chatbot an, der mit Antworten eines großen Modells trainiert wurde. Vorher fragen, ob das mit den Bedingungen des großen Anbieters vereinbar ist, sonst droht, dass der Dienst plötzlich gesperrt wird.',
+   prompt:'Ich arbeite bei einem Fahrrad- und E-Bike-Händler und prüfe einen KI-Dienstleister. Erstelle mir 8 Fragen, mit denen ich klären kann, auf welchem Modell sein Produkt basiert, ob es mit Antworten anderer Modelle trainiert wurde (Destillation), ob die Nutzungsbedingungen das erlauben und was passiert, wenn der Modellanbieter den Zugang sperrt.',
+   verwandt:['Modellgewichte','Nutzungsbedingungen','Open Source']},
+  {name:'Änderungsverlauf', alias:'Change History, Änderungsprotokoll', bereich:'Kunde & Marketing',
+   erklaerung:'Eine Liste, die zeigt, wer wann was in einem Konto geändert hat, etwa in Google Ads, Meta Business oder im Shop-Backend. Wichtig, sobald neben Menschen auch KI-Assistenten Einstellungen ändern dürfen: So sieht man, ob ein Budget von der Kollegin, der Agentur oder von Gemini angepasst wurde.',
+   beispiel:'Am Montag ist das Budget der E-Bike-Kampagne halbiert. Im Änderungsverlauf von Google Ads steht, dass es am Samstag über die Gemini-App geändert wurde. Dank Verlauf lässt es sich in einer Minute zurücksetzen und im Team klären, wer solche Änderungen darf.',
+   prompt:'Ich betreue die Werbekonten eines Fahrrad- und E-Bike-Händlers (Google Ads, Meta). Erstelle mir eine kurze Routine für einen wöchentlichen Blick in den Änderungsverlauf: worauf ich achten soll (Budgets, Pausen, Gebote, neue Anzeigen), wie ich Änderungen von KI-Assistenten erkenne und welche Regeln wir im Team festlegen sollten, wer was ändern darf.',
+   verwandt:['Google Ads','Vier-Augen-Prinzip','KI-Agent']}
 ];
 
 // Mehr Möglichkeiten und zusätzliche Prompts für Begriffe, die im Betrieb besonders oft vorkommen.

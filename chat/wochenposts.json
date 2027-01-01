@@ -1,38 +1,38 @@
 {
- "erstellt": "2026-12-25T07:10:00.000Z",
- "woche": "2026-W52",
+ "erstellt": "2027-01-01T06:55:00.000Z",
+ "woche": "2026-W53",
  "posts": [
   {
-   "titel": "Der vergessene Testshop",
+   "titel": "Die KI am Werbebudget",
    "allgemein": false,
-   "meinung": "Ich finde, die größte Lücke im Shop ist oft nicht der Shop, sondern das, was daneben vergessen wurde.",
+   "meinung": "Ich finde, eine KI darf ans Werbebudget, aber nur mit klaren Grenzen und einem Blick in den Änderungsverlauf.",
    "format": "flovo",
-   "text": "Unser Live-Shop ist abgesichert. Aber was ist mit dem Testshop von vor zwei Jahren?\n\nCloudflare meldet seit dem 1. Dezember 3.000 Prozent mehr Notrufe wegen Angriffen. Angreifer nutzen KI-Werkzeuge und suchen gezielt die schwächste Stelle. Oft sind das vergessene Test- und Vorschauseiten.\n\nMeine Aufgabe für zwischen den Jahren:\n→ alle Subdomains auflisten\n→ alte Kampagnenseiten abschalten\n→ vor jede Testseite ein Login\n→ Zugänge alter Dienstleister sperren\n\nDauert einen Nachmittag. Ist billiger als jeder Ausfall.\n\n[Platzhalter: was du beim Aufräumen gefunden hast]\n\nWann habt ihr zuletzt alle eure Subdomains angeschaut?\n\n#ECommerce #ITSicherheit #Onlineshop #KI",
-   "flovo": "Flovo-Bot mit Taschenlampe in einem dunklen Keller voller alter Schilder „test.shop“, „gewinnspiel-2023“, er findet eine offene Tür und hält ein Vorhängeschloss hoch. Headline: „Aufräumen statt aufräumen lassen“"
+   "text": "Gemini darf jetzt Google-Ads-Kampagnen pausieren und Budgets ändern.\n\nLaut Googles Hilfeseiten geht das über die Gemini-App, immer mit Rückfrage. Bisher nur mit persönlichem Google-Konto und auf Englisch.\n\nKlingt praktisch. Samstagabend, Kampagne läuft schlecht, kurz Gemini fragen, fertig.\n\nMeine Regeln, bevor ich das nutze:\n→ Nur Pausieren, keine Budgeterhöhung\n→ Feste Obergrenze pro Tag\n→ Montags ein Blick in den Änderungsverlauf\n→ Keine Kundendaten im Chat\n\n[Platzhalter: wie ihr Änderungen in Werbekonten heute freigebt]\n\nWürdet ihr eine KI an euer Werbebudget lassen?\n\n#GoogleAds #KI #Marketing #ECommerce",
+   "flovo": "Flovo-Bot sitzt am Samstagabend auf dem Sofa mit dem Handy, daneben ein kleiner Roboter mit einem Regler „Budget“, Flovo hält die Hand auf den Regler und zeigt auf ein Schild „Erst fragen“. Headline: „Erst fragen, dann drehen“"
   },
   {
-   "titel": "Erst der Nachweis, dann die KI",
+   "titel": "Wenn sogar Google gehackt wird",
    "allgemein": false,
-   "meinung": "Ich finde, jede KI-Automation braucht eine Seite Regeln, bevor sie live geht.",
+   "meinung": "Ich finde, der Einbruch bei Google ist die beste Erinnerung, die eigenen Zugänge aufzuräumen.",
    "format": "text",
-   "text": "OpenAI startet keinen Forschungslauf mehr ohne schriftlichen Sicherheitsnachweis.\n\nVon September bis November gab es dort laut OpenAI 41 Pausen in großen Trainingsläufen. 33 davon wegen Fehlern bei Kontrolle und Überwachung. Nicht wegen des Modells.\n\nDas lässt sich eins zu eins auf unseren Alltag übertragen. Bevor bei uns eine KI-Automation live geht, will ich drei Fragen beantwortet haben:\n\n1. Was darf sie allein?\n2. Woran merken wir, dass etwas schiefläuft?\n3. Wer drückt auf Stopp?\n\nEine Seite. Kein Konzeptpapier.\n\n[Platzhalter: eine Automation, für die ihr das gemacht habt]\n\nWie regelt ihr, was eure KI-Tools allein dürfen?\n\n#KI #Automatisierung #Mittelstand #Agenten",
-   "flovo": "Flovo-Bot steht vor einem Roboter-Kollegen und hält ihm ein Klemmbrett mit drei Häkchen hin, der Roboter wartet brav an einer Schranke. Headline: „Erst die Regeln, dann der Start“"
+   "text": "Bei Google wurde über Weihnachten Code von Gemini-Modellen kopiert.\n\nDer Weg rein: laut Google ein Mitarbeiter-Zugang. In derselben Woche wurde auch Anthropic angegriffen, laut Firmenchef ohne Erfolg.\n\nWenn das den größten KI-Firmen passiert, frage ich mich: Wie sieht es bei uns aus?\n\nMeine To-do-Liste für Januar:\n1. Alle Zugänge zu Shop, Werbekonten und KI-Tools auflisten\n2. Überall Zwei-Faktor-Anmeldung\n3. Alte API-Schlüssel tauschen\n4. Zugänge ehemaliger Dienstleister löschen\n\nKein Hexenwerk. Nur liegen lassen darf man es nicht.\n\n[Platzhalter: was du beim Aufräumen gefunden hast]\n\nWann habt ihr zuletzt eure Zugänge geprüft?\n\n#ITSicherheit #KI #Onlineshop #Mittelstand",
+   "flovo": "Flovo-Bot steht vor einem großen Schlüsselbrett voller Schlüssel mit Etiketten „Shop“, „Google Ads“, „Agentur alt“, er nimmt einen verstaubten Schlüssel ab und wirft ihn in eine Kiste. Headline: „Zugänge aufräumen“"
   },
   {
-   "titel": "Claude in Excel – und die Daten?",
+   "titel": "Wem gehören die Antworten meiner KI?",
    "allgemein": false,
-   "meinung": "Ich finde, bei KI im Büro entscheidet nicht das beste Modell, sondern wo die Daten landen.",
+   "meinung": "Ich finde, wer KI im Job nutzt, sollte die Nutzungsbedingungen wenigstens einmal gelesen haben.",
    "format": "karussell",
-   "text": "Claude ist jetzt in Word, Excel und PowerPoint. Klingt gut. Meine erste Frage war trotzdem: Wo landen die Daten?\n\nMicrosoft verteilt seit 22.12. Claude Opus 5.6 und Sonnet 5.6 in Copilot. Für Sonnet gelten laut Berichten Microsofts Verträge. Für Opus müssen manche Firmen erst erlauben, dass Anthropic Daten speichert.\n\nMein Vorgehen:\n→ Alltag mit dem Modell, das unter unseren Verträgen läuft\n→ Neues erst ohne Kundendaten testen\n→ Extra-Freigaben nur mit Datenschutz\n\nKI im gewohnten Office ist super. Aber nur, wenn das Team weiß, was erlaubt ist.\n\n[Platzhalter: eure Regel für KI im Office]\n\nWer entscheidet bei euch, welches KI-Modell an Firmendaten darf?\n\n#KI #Datenschutz #Microsoft365 #Digitalisierung",
-   "flovo": "Flovo-Bot sitzt am Schreibtisch vor einer großen Excel-Tabelle, neben ihm zwei Türen mit den Schildern „Unsere Verträge“ und „Extra-Freigabe“, er zeigt nachdenklich auf die erste. Headline: „Wo landen meine Daten?“"
+   "text": "SpaceX soll Grok mit Antworten von Claude trainiert haben.\n\nSo berichtet es die New York Times. Anthropic hat den Zugang gesperrt, zeitweise sogar für Tesla.\n\nDas nennt sich Destillation: Ein Modell lernt aus den Antworten eines anderen. Bei fremden Modellen verbieten das fast alle Anbieter.\n\nBetrifft mich als Händler nicht? Doch, indirekt:\n→ Was dürfen wir mit KI-Texten machen?\n→ Worauf basiert das „eigene“ Modell unseres Dienstleisters?\n→ Was passiert, wenn der Anbieter sperrt?\n\nIch habe die Bedingungen unserer Tools bisher nur überflogen. [Platzhalter: was dir beim Lesen aufgefallen ist]\n\nKennt ihr die Nutzungsbedingungen eurer KI-Tools?\n\n#KI #Recht #Digitalisierung #ECommerce",
+   "flovo": "Flovo-Bot schaut mit Lupe auf einen meterlangen Papierstreifen „Nutzungsbedingungen“, der aus einem Laptop hängt, im Hintergrund zwei Roboter, einer schreibt heimlich beim anderen ab. Headline: „Kleingedrucktes lesen lohnt sich“"
   },
   {
-   "titel": "Was ich 2027 anders mache",
+   "titel": "Inventur statt Vorsätze",
    "allgemein": true,
-   "meinung": "Ich will 2027 weniger neue Tools testen und die guten dafür richtig nutzen.",
+   "meinung": "Ich starte 2027 nicht mit neuen Tools, sondern mit einer ehrlichen Inventur der alten.",
    "format": "flovo",
-   "text": "2026 habe ich zu viele KI-Tools ausprobiert. Und zu wenige richtig eingeführt.\n\nDas ist mein ehrlicher Rückblick.\n\nFür 2027 nehme ich mir drei Dinge vor:\n→ Weniger testen, mehr einführen\n→ Jede Automation bekommt einen Verantwortlichen\n→ Einmal im Monat prüfen, was wirklich Zeit spart\n\nNicht jedes neue Modell muss sofort in den Alltag. Die Frage ist nicht „Was ist neu?“, sondern „Was hilft uns im Shop, im Marketing und im Laden?“\n\n[Platzhalter: das eine Tool, das 2026 wirklich geblieben ist]\n\nWas machst du 2027 mit KI anders?\n\n#KI #Jahresrückblick #ECommerce #Fahrradhandel",
-   "flovo": "Flovo-Bot sitzt mit Wollmütze auf einem E-Bike vor einer Werkstatt im Schnee, auf dem Gepäckträger ein Karton „Tools 2026“, aus dem nur ein einziges Werkzeug herausschaut. Headline: „Weniger, aber richtig“"
+   "text": "Erster Arbeitstag 2027. Ich mache keine Vorsätze. Ich mache Inventur.\n\nWie im Laden nach der Saison: erst zählen, dann bestellen.\n\nMeine KI-Inventur:\n→ Welche Tools nutzen wir wirklich?\n→ Welche laufen nur noch, weil keiner kündigt?\n→ Welche Automation hat einen Verantwortlichen, welche nicht?\n→ Wo stecken Kundendaten drin?\n\nDanach entscheide ich, was 2027 dazukommt. Nicht vorher.\n\n[Platzhalter: das Tool, das bei dir als Erstes rausfliegt]\n\nMacht ihr auch eine KI-Inventur zum Jahresstart?\n\n#KI #ECommerce #Fahrradhandel #Produktivität",
+   "flovo": "Flovo-Bot mit Klemmbrett und Wollmütze im Lager einer Fahrradwerkstatt, auf den Regalen stehen statt Teilen Kartons mit Tool-Namen, einige mit grünem Haken, einer mit rotem X. Headline: „Erst zählen, dann bestellen“"
   }
  ]
 }

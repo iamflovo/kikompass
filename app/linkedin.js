@@ -552,6 +552,11 @@ const THEMEN = [
     'Ich dachte, unser KI-Vertrag regelt das mit den Daten. Dann hat der Anbieter die Regeln für ein neues Modell geändert.',
     ['Wo wir KI mit Firmendaten nutzen: {einsatz}', 'Meine Regel dafür: {regel}', 'Anthropic speichert bei Claude Opus 5.6 Anfragen jetzt standardmäßig, auch bei Verträgen ohne Datenspeicherung. Für mich heißt das: Datenschutz bei KI ist keine einmalige Prüfung, sondern eine Liste, die man pflegen muss.'],
     'Wisst ihr, welcher KI-Dienst eure Daten wie lange speichert?', ['KI', 'Datenschutz', 'DSGVO']),
+  T('to-ki-werbebudget', 'tools', 'Darf die KI unser Werbebudget anfassen?', 'Deine Haltung dazu, ob KI-Assistenten Kampagnen pausieren und Budgets ändern dürfen, etwa seit die Gemini-App das in Google Ads kann.', 'these', ['liste', 'howto'],
+    [['einsatz', 'Was dürfte die KI bei euch in den Werbekonten?', 'z. B. Vorschläge machen, Kampagnen pausieren, Budgets verschieben'], ['regel', 'Welche Grenze ziehst du?', 'z. B. nur mit Bestätigung, nur bis 50 € am Tag, wöchentlicher Blick in den Änderungsverlauf']],
+    'Ich würde einer KI mein Werbebudget anvertrauen. Aber nicht ohne Regeln.',
+    ['Was die KI bei uns dürfte: {einsatz}', 'Meine Grenze: {regel}', 'Die Gemini-App kann jetzt Google-Ads-Kampagnen pausieren und Tagesbudgets ändern, nach Rückfrage. Für mich heißt das: Nicht die Technik ist die Frage, sondern wer im Team was freigibt.'],
+    'Würdet ihr eine KI an euer Werbebudget lassen?', ['KI', 'GoogleAds', 'Marketing']),
 ];
 
 // Anlässe im Jahr (Monat 1–12). Fragen sind für alle Anlässe gleich.

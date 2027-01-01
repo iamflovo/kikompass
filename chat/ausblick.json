@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-31T06:55:00.000Z",
+ "erstellt": "2027-01-01T06:55:00.000Z",
  "termine": [
   {
    "datum": "2027-01",
@@ -9,18 +9,18 @@
    "url": "https://www.seroundtable.com/google-ads-ai-agents-block-42835.html"
   },
   {
-   "datum": "2027-01-03",
-   "titel": "Claude: doppelte Nutzungslimits enden",
-   "text": "Anthropic erhöht vom 21.12. bis 3.1. die Limits in berechtigten bezahlten Tarifen auf bis zu das Doppelte. Gut für größere Aufgaben vor dem Jahreswechsel.",
-   "art": "Frist",
-   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-  },
-  {
    "datum": "2027-01-06",
    "titel": "CES 2027 in Las Vegas (6.–9.1.)",
    "text": "Schwerpunkte sind laut Veranstalter-Berichten agentische KI, Physical AI und vernetzte Mobilität. Gute Quelle für E-Bike-Technik und KI-Geräte.",
    "art": "Event",
    "url": "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio"
+  },
+  {
+   "datum": "2027-01-11",
+   "titel": "Serverseitiger Tag Manager: volle IP-Adressen an Anzeigen-Tags",
+   "text": "Laut Dr. Web und PPC Land bekommen Google-Anzeigen-Tags im serverseitigen Tag Manager ab 11.1. die volle Besucher-IP. Wer das nicht will, kann die IP dort kürzen oder entfernen.",
+   "art": "Frist",
+   "url": "https://www.drweb.de/google-analytics-ip-adressen-google-ads/"
   },
   {
    "datum": "2027-01-14",
@@ -44,13 +44,6 @@
    "url": "https://ppc.land/cloudflare-opts-every-site-into-ai-page-sharing-from-january-15/"
   },
   {
-   "datum": "2027-01-15",
-   "titel": "ChatGPT- und Codex-App: Ende für Intel-Macs",
-   "text": "OpenAI garantiert ab 15.1. keine Fehlerbehebungen mehr für die ChatGPT-Desktop-App und Codex auf Macs mit Intel-Prozessor. Im Browser läuft ChatGPT weiter.",
-   "art": "Frist",
-   "url": "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex"
-  },
-  {
    "datum": "2027-01-31",
    "titel": "Merchant Center: Bilder mindestens 500 × 500 Pixel",
    "text": "Kleinere Produktbilder lehnt Google ab, empfohlen sind 1.500 × 1.500. Mit dem Bilder-Check in KIRA jetzt prüfen.",
@@ -58,11 +51,11 @@
    "url": "https://ppc.land/google-blocks-product-images-under-500-x-500-pixels-from-31-january-2027/"
   },
   {
-   "datum": "2027-01-31",
-   "titel": "Perplexity: Gratis-Phase für DeepSeek V4.1 Flash und Ergo endet",
-   "text": "Bis dahin keine Token-Kosten in Perplexitys Desktop-Apps und CLI für Pro, Max und Enterprise. Danach gelten wieder normale Preise.",
+   "datum": "2027-02",
+   "titel": "Dynamische Suchanzeigen werden automatisch zu AI Max",
+   "text": "Im Januar endet laut Berichten das Anlegen neuer dynamischer Suchanzeigen, im Februar stellt Google bestehende automatisch auf AI Max um. Besser vorher selbst umstellen und die Anzeigentexte prüfen.",
    "art": "Frist",
-   "url": "https://gadgetbond.com/perplexity-free-deepseek-amazon-ergo-january-2027/"
+   "url": "https://bir.ch/ad-api-changes/deadlines/google-ads-api-dynamic-search-ads-ai-max-migration/"
   },
   {
    "datum": "2027-02-01",
@@ -70,6 +63,13 @@
    "text": "KI-Werkzeuge dürfen nur noch über Googles MCP-Server oder die Kommandozeile auf Gmail und Drive. Vor Mails braucht es eine Freigabe. Automationen vorher prüfen.",
    "art": "Frist",
    "url": "https://thenextweb.com/news/google-workspace-ai-agents-mcp-servers-rules"
+  },
+  {
+   "datum": "2027-02-01",
+   "titel": "Google Ads nutzt IP-Adressen aus Analytics auch in Europa",
+   "text": "Bei verknüpften Analytics- und Ads-Konten darf Google Ads laut einer Google-Mail die IPs europäischer Besucher für Messung und Personalisierung nutzen. Einen Schalter nennt Google nicht, Cookie-Banner und Datenschutzerklärung vorher prüfen.",
+   "art": "Frist",
+   "url": "https://ppc.land/google-ads-gets-european-visitor-ip-addresses-from-analytics-in-2027/"
   },
   {
    "datum": "2027-02-17",
