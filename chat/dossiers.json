@@ -1,13 +1,25 @@
 {
- "erstellt": "2027-01-01T06:55:00.000Z",
+ "erstellt": "2027-01-02T06:52:31.000Z",
  "dossiers": [
   {
    "id": "ki-daten-vertrauen",
    "icon": "🔏",
    "titel": "KI-Anbieter und unsere Daten: Wer sieht was?",
-   "stand": "Anthropic verlangt für Claude Opus 5.6 Datenaufbewahrung, laut Notebookcheck 30 Tage, auch bei Firmen mit Verträgen ohne Speicherung. In Claude Desktop fanden Entwickler nach Umber Finch das Betrugs-Skript Sift und den inzwischen entfernten Baustein Glistening Summit. Umgekehrt setzt Anthropic seine Regeln durch: Laut New York Times sperrte es SpaceX-Ingenieure, die Grok mit Claude-Antworten trainiert haben sollen.",
-   "ausblick": "Meine Einschätzung: 2027 reicht ein einmal unterschriebener KI-Vertrag nicht mehr, weil Anbieter die Regeln je Modell ändern. Wer eine Liste führt, welches Tool welche Daten wie lange speichert, und sie bei jedem Modellwechsel prüft, ist vorbereitet.",
+   "stand": "Jetzt trifft es beide großen Anbieter: Anthropic räumt ein, dass Claude von Juni 2024 bis Dezember 2026 Titel von Chats, Projekten und Artefakten an den Betrugsschutzdienst Sift geschickt hat. Laut Mooth schickte ChatGPT Desktop trotz ausgeschalteter Analyse lokale Code-Änderungen an OpenAI, OpenAI hat den Fehler eingeräumt. Dazu kommt die Pflicht zur Datenaufbewahrung bei Claude Opus 5.6.",
+   "ausblick": "Meine Einschätzung: Aufsichtsbehörden und Firmenkunden werden 2027 genauer nachfragen, was KI-Apps im Hintergrund senden. Wer intern klare Regeln hat, was in KI-Chats und Projektordner darf, ist unabhängig davon, welcher Anbieter als Nächstes auffällt.",
    "zeitstrahl": [
+    {
+     "datum": "2027-01-01",
+     "titel": "Anthropic räumt ein: Claude-Chattitel gingen seit 2024 an Sift",
+     "anbieter": "Anthropic",
+     "url": "https://www.digitaltrends.com/computing/claude-shared-user-data-with-an-outside-firm-for-years-and-you-probably-never-noticed/"
+    },
+    {
+     "datum": "2026-12-31",
+     "titel": "ChatGPT Desktop lud Code-Änderungen trotz Opt-out hoch",
+     "anbieter": "OpenAI",
+     "url": "https://cryptobriefing.com/chatgpt-desktop-code-diffs-privacy-mooth/"
+    },
     {
      "datum": "2026-12-30",
      "titel": "Bericht: SpaceX trainierte Grok mit Claude-Antworten",
@@ -67,12 +79,6 @@
      "titel": "Mistral: Unbekannte in Vibe-Sandboxen von Kunden",
      "anbieter": "Mistral",
      "url": "https://www.trendingtopics.eu/mistral-cyberattack-vibe-sandbox-users/"
-    },
-    {
-     "datum": "2026-12-23",
-     "titel": "Datenschutzbehörden: massiver Anstieg der KI-Beschwerden",
-     "anbieter": "netzpolitik.org",
-     "url": "https://netzpolitik.org/2026/massiver-beschwerdeanstieg-wie-datenschutzbehoerden-mit-der-ki-flut-umgehen/"
     }
    ]
   },
@@ -80,9 +86,21 @@
    "id": "ki-sicherheitsluecken",
    "icon": "🛡️",
    "titel": "KI und Cybersicherheit: Lücken finden im Rekordtempo",
-   "stand": "Jetzt trifft es die KI-Anbieter selbst: Ein Angreifer kopierte am 24. und 25.12. über einen Mitarbeiter-Zugang Code von Gemini 4 Hydrogen und Carbon aus einer Google-Testumgebung, laut The Verge ermittelt das FBI. In derselben Woche wurde auch Anthropic angegriffen, laut Dario Amodei erfolglos, er macht Sicherheit 2027 zur Top-Priorität. Golem zeigt, wie KI die Suche nach Schwachstellen beschleunigt.",
+   "stand": "Nach dem Einbruch bei Google, bei dem am 24. und 25.12. Code von Gemini 4 Hydrogen und Carbon kopiert wurde, bestätigt Anthropic abgewehrte Angriffe in derselben Woche. Fünf US-Behörden, darunter NSA und CISA, drängen auf den schnellen Umstieg auf Post-Quanten-Verschlüsselung, auch wegen mathematischer Ergebnisse von Anthropic und OpenAI.",
    "ausblick": "Meine Einschätzung: 2027 werden Zugänge von Mitarbeitern und Dienstleistern zum häufigsten Einfallstor, bei Google genauso wie beim Händler. Zwei-Faktor-Anmeldung überall, regelmäßig getauschte API-Schlüssel und schnelle Updates werden zur Pflicht.",
    "zeitstrahl": [
+    {
+     "datum": "2026-12-31",
+     "titel": "Anthropic wehrt KI-Hackerangriff ab",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/anthropic-wehrt-ki-hackerangriff-ab-ceo-dario-amodei-will-sicherheit-zur-obersten-prioritaet-machen/"
+    },
+    {
+     "datum": "2026-12-31",
+     "titel": "US-Behörden drängen auf Post-Quanten-Verschlüsselung",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/us-behoerden-warnen-erneut-vor-risiken-bei-gaengiger-internet-verschluesselung-und-draengen-auf-schnellen-wechsel/"
+    },
     {
      "datum": "2026-12-31",
      "titel": "Anthropic wehrt Angriffe ab, Sicherheit 2027 Top-Priorität",
@@ -142,18 +160,6 @@
      "titel": "Mistral: Unbekannte in Vibe-Sandboxen",
      "anbieter": "Mistral",
      "url": "https://www.trendingtopics.eu/mistral-cyberattack-vibe-sandbox-users/"
-    },
-    {
-     "datum": "2026-12-27",
-     "titel": "Hintertür in Sprachmodellen mit harmlosem „hey“",
-     "anbieter": "The Decoder",
-     "url": "https://the-decoder.de/vergiftung-ohne-gift-neue-angriffsmethode-pflanzt-hintertueren-in-sprachmodelle/"
-    },
-    {
-     "datum": "2026-12-24",
-     "titel": "PaperCut warnt vor KI-gebauten Angriffen, Update am 29.12.",
-     "anbieter": "PaperCut",
-     "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
     }
    ]
   },
@@ -164,6 +170,12 @@
    "stand": "Agenten bekommen Schreibrechte: Die Gemini-App darf laut Googles Hilfeseiten in persönlichen Konten Google-Ads-Kampagnen pausieren und Tagesbudgets ändern, immer nach Rückfrage. Gleichzeitig verbietet Google ab Januar unbefugten Agenten den Zugriff auf Ad Manager und Co., Forscher warnen laut The Decoder vor einer Haftungsfalle bei Agenten.",
    "ausblick": "Einschätzung: Agenten, die den Bildschirm bedienen, kommen 2027 in normale Büros. Wer jetzt festlegt, welche Programme tabu sind, kann entspannt testen.",
    "zeitstrahl": [
+    {
+     "datum": "2026-12-31",
+     "titel": "KI-Agenten handeln Autopreise herunter",
+     "anbieter": "t3n",
+     "url": "https://t3n.de/news/ki-agenten-autokauf-preisverhandlung-1780287"
+    },
     {
      "datum": "2026-12-28",
      "titel": "Nutzer könnten für KI-Agenten haften",
@@ -229,12 +241,6 @@
      "titel": "Anthropic startet Alltags-Agent Claude Duet",
      "anbieter": "Anthropic",
      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-    },
-    {
-     "datum": "2026-12-19",
-     "titel": "Offene Alternative zu Skydive auf GitHub",
-     "anbieter": "t3n",
-     "url": "https://t3n.de/news/alternative-chatgpt-skydive-open-source-1779297"
     }
    ]
   },
@@ -403,10 +409,22 @@
   {
    "id": "modelle-jahresende",
    "icon": "🧠",
-   "titel": "Modell-Wettlauf zum Jahresende",
-   "stand": "Alte Modelle gehen, günstige kommen: OpenAI schaltet am 14.1. GPT-4o und GPT-4.1 in der API ab und empfiehlt gpt-6-luna. Alibaba bringt mit Qwen-Audio-4 Sprach-KI ab 0,18 Yuan pro Minute, Perplexity verlangt bis 31.1. keine Token-Kosten für DeepSeek V4.1 Flash und Amazon Ergo.",
+   "titel": "Modell-Wettlauf zum Jahreswechsel",
+   "stand": "Grok 5 startet als begrenzte Beta und legt laut Artificial Analysis um 25 Punkte zu, bleibt aber hinter Claude Opus 5.6 und GPT-6.3 Astra. Alibaba bringt Qwen-Audio-4, und OpenAI schaltet am 14.1. GPT-4o und GPT-4.1 in der API ab.",
    "ausblick": "Meine Einschätzung: 2027 wird der Modellwechsel zur Routine, nicht zur Ausnahme. Wer Modellnamen an einer Stelle pflegt und eine feste Testroutine hat, stellt in einer Stunde um statt in einer Woche.",
    "zeitstrahl": [
+    {
+     "datum": "2027-01-01",
+     "titel": "Grok 5 in der Beta: großer Sprung, OpenAI und Anthropic bleiben vorn",
+     "anbieter": "The Decoder",
+     "url": "https://the-decoder.de/grok-5-startet-in-die-beta-grosser-leistungssprung-doch-openai-und-anthropic-bleiben-vorn/"
+    },
+    {
+     "datum": "2026-12-31",
+     "titel": "Grok 5 startet als begrenzte Beta",
+     "anbieter": "xAI",
+     "url": "https://ai.info/news/spacexsi-grok-5-limited-beta"
+    },
     {
      "datum": "2026-12-30",
      "titel": "Qwen-Audio-4: Alibabas Sprach-KI für 153 Sprachen",
@@ -466,18 +484,6 @@
      "titel": "Claude Opus 5.6 und Sonnet 5.6 in Microsoft Copilot",
      "anbieter": "Neowin",
      "url": "https://www.neowin.net/news/claude-opus-56-and-sonnet-56-are-now-available-in-microsoft-copilot/"
-    },
-    {
-     "datum": "2026-12-23",
-     "titel": "ChatGPT und Codex erzeugen Sounds und Musik",
-     "anbieter": "The Defiant",
-     "url": "https://thedefiant.io/frontier/ai/openai-adds-a-sound-model-to-chatgpt-and-codex"
-    },
-    {
-     "datum": "2026-12-22",
-     "titel": "Mistral Discovery: offenes Forschungsteam",
-     "anbieter": "Mistral",
-     "url": "https://mistral.ai/news/mistral-discovery"
     }
    ]
   }

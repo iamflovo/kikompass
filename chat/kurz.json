@@ -1,259 +1,4 @@
 {
- "https://www.heise.de/news/Nach-Anhoerung-Abgeordnete-beider-Parteien-wollen-Nvidia-Chef-Huang-loswerden-11556990.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
-  "was": "Nach einer nicht öffentlichen Anhörung im US-Kongress fordern laut heise Abgeordnete beider Parteien den Abgang von Nvidia-Chef Jensen Huang.",
-  "warum": "Nvidia liefert die Chips für fast alle großen KI-Anbieter, Ärger in Washington kann Lieferungen und Preise beeinflussen.",
-  "fuerDich": "Für euren Alltag ändert sich nichts direkt, es ist Hintergrund zum KI-Chipmarkt.",
-  "quelle": "presse",
-  "relevanz": 1,
-  "bereich": "Allgemein",
-  "meinungen": [
-   "Gut, dass die Politik bei so einer Schlüsselfirma genau hinschaut.",
-   "Ich beobachte das nur, für unseren Shop zählt es nicht direkt.",
-   "Mir ist das zu viel Politik-Theater um eine Person."
-  ],
-  "am": "2026-12-11T06:48:50.599Z",
-  "von": "chat"
- },
- "https://www.heise.de/tests/Terminator-im-Heimkinotest-I-ll-be-back-in-4K-und-Atmos-11551342.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag_plus.beitrag_plus": {
-  "was": "heise testet die 4K-Fassung des ersten Terminator-Films mit erstmals deutschem Atmos-Ton.",
-  "warum": "Ein Heimkino-Test, KI kommt nur als Filmthema vor.",
-  "fuerDich": "Für deine Arbeit nicht relevant.",
-  "quelle": "presse",
-  "relevanz": 1,
-  "bereich": "Allgemein",
-  "meinungen": [
-   "Schöner Klassiker, passt zur KI-Debatte.",
-   "Nett für den Feierabend, mehr nicht.",
-   "Das gehört eigentlich nicht in einen KI-Feed."
-  ],
-  "am": "2026-12-11T06:48:50.599Z",
-  "von": "chat"
- },
- "https://platform.claude.com/docs/en/release-notes/overview#2026-12-10": {
-  "was": "Anthropic: Claude-Enterprise-Organisationen können Projekt-Tags jetzt über die Admin-API verwalten, damit lassen sich Nutzung und Kosten zuordnen.",
-  "warum": "Wer Claude im Team nutzt, sieht so genauer, welches Projekt wie viel kostet.",
-  "fuerDich": "Nur wichtig, falls ihr Claude Enterprise einsetzt: Tags pro Bereich (Shop, Marketing) machen Kosten sichtbar.",
-  "quelle": "offiziell",
-  "relevanz": 2,
-  "bereich": "ERP",
-  "meinungen": [
-   "Kostentransparenz pro Projekt ist genau richtig.",
-   "Ich nutze das erst, wenn wir ein Team-Abo haben.",
-   "Noch eine Verwaltungsebene, die jemand pflegen muss."
-  ],
-  "am": "2026-12-11T06:48:50.599Z",
-  "von": "chat"
- },
- "https://code.claude.com/docs/en/changelog#2-1-345": {
-  "was": "Claude Code 2.1.345: Abgebrochene oder fehlgeschlagene Workflows lassen sich mit p in /workflows fortsetzen, fertige Agenten laufen nicht erneut.",
-  "warum": "Lange Agenten-Aufgaben müssen nach einem Abbruch nicht mehr ganz von vorn starten.",
-  "fuerDich": "Für dich nur relevant, wenn du Claude Code für KIRA oder Shop-Skripte nutzt.",
-  "quelle": "offiziell",
-  "relevanz": 2,
-  "bereich": "Allgemein",
-  "meinungen": [
-   "Spart Zeit und Kosten bei langen Läufen.",
-   "Kleine Verbesserung, nehme ich gern mit.",
-   "Für Nicht-Entwickler kaum spürbar."
-  ],
-  "am": "2026-12-11T06:48:50.599Z",
-  "von": "chat"
- },
- "https://openai.com/policies/au-privacy-information": {
-  "was": "OpenAI veröffentlicht zusätzliche Datenschutzinformationen für Nutzer in Australien.",
-  "warum": "Zeigt, dass OpenAI seine Datenschutzhinweise je Land anpasst.",
-  "fuerDich": "Für euch nicht direkt relevant, für die EU gelten eigene Hinweise.",
-  "quelle": "offiziell",
-  "relevanz": 1,
-  "bereich": "Allgemein",
-  "meinungen": [
-   "Mehr Transparenz ist immer gut.",
-   "Betrifft uns in Deutschland nicht.",
-   "Länder-Flickenteppich macht es unübersichtlich."
-  ],
-  "am": "2026-12-11T06:48:50.599Z",
-  "von": "chat"
- },
- "https://openai.com/index/reconstructing-molecular-structures-with-ai": {
-  "was": "OpenAI und Ligo Biosciences haben CryoAnalysisBench gebaut, einen Test mit 100 Aufgaben aus der Kryo-Elektronenmikroskopie für KI-Modelle.",
-  "warum": "Forschung: KI soll Molekülstrukturen auswerten, bei einfacheren Fällen traf sie die Ergebnisse von Fachleuten.",
-  "fuerDich": "Für deine Arbeit nicht relevant, eher ein Blick auf KI in der Wissenschaft.",
-  "quelle": "offiziell",
-  "relevanz": 1,
-  "bereich": "Allgemein",
-  "meinungen": [
-   "Spannend, was KI in der Forschung leisten kann.",
-   "Interessant, aber weit weg vom Handel.",
-   "Bei einfachen Fällen gut, die schweren bleiben offen."
-  ],
-  "am": "2026-12-11T06:48:50.599Z",
-  "von": "chat"
- },
- "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/": {
-  "was": "GitHub hat Issue-Status und Repository-Boards in der öffentlichen Vorschau nach Nutzerfeedback verbessert.",
-  "warum": "Aufgaben in GitHub lassen sich besser auf Boards verfolgen.",
-  "fuerDich": "Nur relevant, falls ihr Aufgaben in GitHub plant, etwa für KIRA.",
-  "quelle": "offiziell",
-  "relevanz": 1,
-  "bereich": "Allgemein",
-  "meinungen": [
-   "Gut, dass GitHub auf Feedback hört.",
-   "Für unser kleines Projekt reicht das Bisherige.",
-   "Noch eine Vorschau-Funktion, die sich ändern kann."
-  ],
-  "am": "2026-12-11T06:48:50.599Z",
-  "von": "chat"
- },
- "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/": {
-  "was": "GitHub Copilot bietet in CLI, App und SDK programmgesteuerte Tool-Aufrufe als öffentliche Vorschau an.",
-  "warum": "Agenten können Werkzeuge per Code statt einzeln aufrufen, das soll schneller und günstiger sein.",
-  "fuerDich": "Technisch, für dich nur relevant, wenn du eigene Copilot-Automationen baust.",
-  "quelle": "offiziell",
-  "relevanz": 1,
-  "bereich": "Allgemein",
-  "meinungen": [
-   "Agenten werden effizienter, gut so.",
-   "Ich warte, bis es aus der Vorschau raus ist.",
-   "Für Nicht-Entwickler kaum greifbar."
-  ],
-  "am": "2026-12-11T06:48:50.599Z",
-  "von": "chat"
- },
- "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/": {
-  "was": "GitHub: Issue-Artefakte sind allgemein verfügbar, Agenten-Ergebnisse und Kontext lassen sich direkt an ein Issue hängen.",
-  "warum": "Ergebnisse von KI-Agenten landen nachvollziehbar dort, wo die Aufgabe beschrieben ist.",
-  "fuerDich": "Nur relevant, falls ihr mit GitHub-Issues arbeitet.",
-  "quelle": "offiziell",
-  "relevanz": 1,
-  "bereich": "Allgemein",
-  "meinungen": [
-   "Nachvollziehbarkeit bei Agenten ist wichtig.",
-   "Praktisch, aber nichts für den Alltag im Laden.",
-   "Noch mehr Dateien in jedem Ticket."
-  ],
-  "am": "2026-12-11T06:48:50.599Z",
-  "von": "chat"
- },
- "https://the-decoder.de/gemini-transcribe-1-und-transcribe-live-1-google-macht-seine-spracherkennungs-modelle-besser-und-guenstiger/": {
-  "was": "Google bringt Gemini Transcribe 1 und Transcribe Live 1: laut The Decoder genauer, schneller und bis zu 36 Prozent günstiger als die Vorgänger.",
-  "warum": "Sprache-zu-Text wird billiger und besser, die Live-Variante liegt laut Artificial Analysis auf Platz drei.",
-  "fuerDich": "Interessant für Telefonnotizen, Beratungsgespräche oder Videountertitel für Social Media.",
-  "quelle": "presse",
-  "relevanz": 3,
-  "bereich": "Marketing",
-  "meinungen": [
-   "Günstige, gute Transkription öffnet viele kleine Anwendungen.",
-   "Ich teste es mit einem Werkstatt-Telefonat ohne Kundendaten.",
-   "Bei Gesprächen mit Kunden muss der Datenschutz zuerst geklärt sein."
-  ],
-  "am": "2026-12-11T06:48:50.599Z",
-  "von": "chat"
- },
- "https://the-decoder.de/claude-duet-startet-offiziell-anthropics-neuer-arbeitsagent-soll-e-mails-kalender-und-chats-eigenstaendig-im-blick-behalten/": {
-  "was": "Anthropic hebt die Warteliste für den Arbeitsagenten Claude Duet auf und startet in über 150 Ländern, laut The Decoder aber nicht im EWR, in Großbritannien und der Schweiz.",
-  "warum": "Duet soll E-Mails, Kalender und Chats selbstständig im Blick behalten und sich von sich aus melden.",
-  "fuerDich": "In Deutschland vorerst nicht nutzbar, aber ein Blick darauf, wohin Büro-Assistenten gehen.",
-  "quelle": "presse",
-  "relevanz": 3,
-  "bereich": "Vertrieb",
-  "meinungen": [
-   "Proaktive Agenten sind der nächste große Schritt.",
-   "Ich warte, bis Duet in der EU startet, und plane dann einen Test.",
-   "Ein Agent, der ständig mein Postfach liest, braucht klare Grenzen."
-  ],
-  "am": "2026-12-11T06:48:50.599Z",
-  "von": "chat"
- },
- "https://the-decoder.de/black-forest-labs-uebertraegt-sein-flux-verfahren-auf-text-und-zeigt-erstes-sprachmodell/": {
-  "was": "Black Forest Labs zeigt mit Flung 8B sein erstes Sprachmodell, das Text wie ein Bildgenerator aus Rauschen formt.",
-  "warum": "Neuer Bauplan für Sprachmodelle aus Deutschland, erzeugt bis zu 6,5 Token pro Durchlauf.",
-  "fuerDich": "Noch Forschung, für euren Alltag erst später interessant.",
-  "quelle": "presse",
-  "relevanz": 2,
-  "bereich": "Allgemein",
-  "meinungen": [
-   "Stark, dass so ein Ansatz aus Freiburg kommt.",
-   "Ich beobachte, ob daraus ein nutzbares Produkt wird.",
-   "Bis das mit den großen Modellen mithält, dauert es."
-  ],
-  "am": "2026-12-11T06:48:50.599Z",
-  "von": "chat"
- },
- "https://t3n.de/news/kodak-bringt-mikrofilm-zurueck-1778142": {
-  "was": "Kodak will laut t3n ab 2027 wieder Mikrofilm produzieren, als analoge Langzeitsicherung gegen Hacker und KI-Fälschungen.",
-  "warum": "Daten auf Mikrofilm sollen bis zu 500 Jahre halten.",
-  "fuerDich": "Für euch kein Thema, eher Kuriosität.",
-  "quelle": "presse",
-  "relevanz": 1,
-  "bereich": "Allgemein",
-  "meinungen": [
-   "Analog als Backup hat Charme.",
-   "Für uns reicht ein gutes digitales Backup.",
-   "Klingt mehr nach Marketing als nach Lösung."
-  ],
-  "am": "2026-12-11T06:48:50.599Z",
-  "von": "chat"
- },
- "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants": {
-  "was": "Apples Smart Display HomeView kann mit Softwareversion 27.3 laut The Verge mit KI-Assistenten wie ChatGPT und Claude chatten.",
-  "warum": "KI-Assistenten ziehen auf weitere Geräte im Haushalt ein.",
-  "fuerDich": "Kein direkter Bezug zu eurem Shop.",
-  "quelle": "bericht",
-  "relevanz": 1,
-  "bereich": "Allgemein",
-  "meinungen": [
-   "KI im Wohnzimmer wird normal.",
-   "Nett, aber kein Thema für uns.",
-   "Noch ein Gerät, das mithört."
-  ],
-  "am": "2026-12-11T06:48:50.599Z",
-  "von": "chat"
- },
- "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing": {
-  "was": "Nvidia-Chef Jensen Huang kündigt an, Nvidia werde das Eigentum an KI-Systemen behalten, die an regionale Cloud-Anbieter gehen, um Chip-Schmuggel zu bremsen.",
-  "warum": "Nvidia reagiert auf Druck aus dem US-Kongress.",
-  "fuerDich": "Für euch nur Hintergrund zum Chipmarkt.",
-  "quelle": "bericht",
-  "relevanz": 1,
-  "bereich": "Allgemein",
-  "meinungen": [
-   "Sinnvoller Schritt gegen Schmuggel.",
-   "Beobachten, mehr nicht.",
-   "Nvidia bekommt damit noch mehr Kontrolle."
-  ],
-  "am": "2026-12-11T06:48:50.599Z",
-  "von": "chat"
- },
- "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model": {
-  "was": "Googles neue Transkriptionsmodelle Gemini Transcribe 1 und Transcribe Live 1 sind laut The Verge direkt in der Gemini-App nutzbar.",
-  "warum": "Wer Gemini nutzt, kann Audio ohne Zusatz-Tool verschriften lassen.",
-  "fuerDich": "Praktisch für Notizen aus Meetings oder Ideen für Reels per Sprache.",
-  "quelle": "bericht",
-  "relevanz": 3,
-  "bereich": "Marketing",
-  "meinungen": [
-   "Sehr praktisch, gleich in der App.",
-   "Ich teste es mit einer Sprachnotiz.",
-   "Keine Kundengespräche hochladen ohne Datenschutzprüfung."
-  ],
-  "am": "2026-12-11T06:48:50.599Z",
-  "von": "chat"
- },
- "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/": {
-  "was": "Amazon will laut Ars Technica 2027 mobile KI-Geräte bringen, Panos Panay deutet Datenbrillen an.",
-  "warum": "Ein weiterer großer Anbieter setzt auf KI-Brillen und ähnliche Geräte.",
-  "fuerDich": "Für euch erst einmal Beobachtung.",
-  "quelle": "bericht",
-  "relevanz": 1,
-  "bereich": "Allgemein",
-  "meinungen": [
-   "KI-Brillen kommen, das zeigt jeder Anbieter.",
-   "Abwarten, was 2027 wirklich erscheint.",
-   "Ankündigungen ohne Produkt sind billig."
-  ],
-  "am": "2026-12-11T06:48:50.599Z",
-  "von": "chat"
- },
  "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/": {
   "was": "Google blickt zum Start von Nano Banana 3 auf 14 beliebte Bildtrends des Jahres zurück, etwa Miniaturwelten und Reiseposter.",
   "warum": "Zeigt, welche Bildideen mit Googles Bild-KI gerade funktionieren.",
@@ -12882,6 +12627,351 @@
    "Ich will keine Kontodaten im Gemini-Chat."
   ],
   "am": "2027-01-01T06:55:00Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/grok-5-startet-in-die-beta-grosser-leistungssprung-doch-openai-und-anthropic-bleiben-vorn/": {
+  "was": "Grok 5 startet als Beta und legt laut Artificial Analysis im Intelligence Index um 25 Punkte zu, bleibt aber hinter Anthropic und OpenAI.",
+  "warum": "Ein weiterer starker Anbieter drückt die Preise, vor allem beim Programmieren.",
+  "fuerDich": "Nicht wechseln, aber im Blick behalten, wenn Preise für Code-Aufgaben wichtig werden.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde mehr Wettbewerb gut für die Preise.",
+   "Ich teste es erst, wenn es in Europa normal buchbar ist.",
+   "Ich brauche nicht jedes neue Modell."
+  ],
+  "am": "2027-01-02T06:51:26.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/datenschutz-schalter-ohne-wirkung-openais-desktop-app-lud-lokale-code-dateien-im-hintergrund-hoch/": {
+  "was": "OpenAIs Desktop-App für ChatGPT und Codex schickte lokale Code-Änderungen im Klartext an einen Analyse-Server, auch mit ausgeschaltetem Schalter. OpenAI hat die Funktion abgeschaltet.",
+  "warum": "Datenschutz-Schalter in KI-Apps wirken nicht immer so, wie man denkt.",
+  "fuerDich": "Prüfen, wer bei euch die ChatGPT-Desktop-App mit Shop-Code oder Zugangsdaten im Projektordner nutzt, und Schlüssel im Zweifel tauschen.",
+  "quelle": "presse",
+  "relevanz": 4,
+  "bereich": "Shop",
+  "meinungen": [
+   "Ich finde gut, dass es schnell abgeschaltet wurde.",
+   "Ich halte Zugangsdaten konsequent aus Projektordnern raus.",
+   "Ich traue den Schaltern in KI-Apps jetzt weniger."
+  ],
+  "am": "2027-01-02T06:51:26.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/anthropic-raeumt-zweiten-daten-leak-bei-claude-ab-sommer-2024-ein/": {
+  "was": "Anthropic räumt ein, dass Titel von Chats, Projekten und Artefakten sowie Seitenadressen seit Sommer 2024 beim Betrugsschutzdienst Sift landeten, ganze Gespräche nicht.",
+  "warum": "Auch Chattitel können Prompts im Wortlaut enthalten.",
+  "fuerDich": "In Claude keine Kundennamen oder Interna in Chats schreiben, aus denen ein verräterischer Titel entsteht, und Titel bei Bedarf umbenennen.",
+  "quelle": "presse",
+  "relevanz": 4,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde gut, dass Anthropic es offen zugibt.",
+   "Ich benenne heikle Chats künftig selbst um.",
+   "Ich finde zwei Jahre bis zur Aufklärung zu lang."
+  ],
+  "am": "2027-01-02T06:51:26.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag": {
+  "was": "Seit Juni 2024 gingen Titel von Claude-Chats, Projekten und Artefakten an den Dienstleister Sift, wie viele Nutzer betroffen sind, sagt Anthropic nicht.",
+  "warum": "Betrifft alle, die Claude im Browser oder auf dem Desktop nutzen.",
+  "fuerDich": "Im Team kurz erklären, dass auch Chattitel Daten sind, und die Claude-Apps aktualisieren.",
+  "quelle": "presse",
+  "relevanz": 4,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde die Offenheit richtig.",
+   "Ich nehme das als Anlass für eine Team-Regel zu KI-Chats.",
+   "Ich will wissen, wie viele Konten betroffen sind."
+  ],
+  "am": "2027-01-02T06:51:26.000Z",
+  "von": "chat"
+ },
+ "https://www.heise.de/hintergrund/c-t-Story-Oma-es-ist-so-weit-11525687.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag_plus.beitrag_plus": {
+  "was": "Eine c’t-Kurzgeschichte über Medizintechnik, die eine Gesellschaft in den Abgrund führen kann.",
+  "warum": "Unterhaltung mit Denkanstoß, kein Nachrichtenwert.",
+  "fuerDich": "Nichts zu tun.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich lese so etwas gern zum Abschalten.",
+   "Ich finde Science-Fiction gut zum Nachdenken.",
+   "Ich brauche so etwas nicht im Radar."
+  ],
+  "am": "2027-01-02T06:51:26.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/gesunde-grenzen-setzen-was-sich-aeltere-im-job-von-der-gen-z-abschauen-koennen-1780300": {
+  "was": "t3n beschreibt, welche Arbeitsgewohnheiten der Gen Z auch Erfahrenen helfen, etwa klare Grenzen.",
+  "warum": "Thema Führung und Arbeitskultur, kein KI-Bezug.",
+  "fuerDich": "Höchstens als Anstoß fürs Teamgespräch.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde klare Grenzen gesund.",
+   "Ich nehme mir einen Punkt davon mit.",
+   "Ich mag keine Generationen-Schubladen."
+  ],
+  "am": "2027-01-02T06:51:26.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/neue-hinweise-deuten-darauf-hin-dass-ki-modelle-zu-echter-theoriebildung-faehig-sind-1780295": {
+  "was": "t3n berichtet über Hinweise, dass KI-Modelle eigene Theorien bilden können, unter anderem über sogenannte Tensorgeometrie.",
+  "warum": "Forschung, die zeigt, wie schnell KI dazulernt.",
+  "fuerDich": "Für den Alltag im Shop ohne direkte Folgen.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde das spannend.",
+   "Ich warte ab, was davon praktisch ankommt.",
+   "Ich bin bei solchen Studien skeptisch."
+  ],
+  "am": "2027-01-02T06:51:26.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/gadgets-winter-fit-1754059": {
+  "was": "t3n stellt sieben Gadgets vor, mit denen man im Winter auch bei Dunkelheit aktiv bleibt.",
+  "warum": "Produktthema, kann für Rad-Zubehör interessant sein.",
+  "fuerDich": "Höchstens als Idee für einen Social-Post zu Licht und Sichtbarkeit am Rad.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Ich finde das eine gute Content-Idee.",
+   "Ich schaue, ob wir passendes Zubehör haben.",
+   "Ich sehe keinen KI-Bezug."
+  ],
+  "am": "2027-01-02T06:51:26.000Z",
+  "von": "chat"
+ },
+ "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027": {
+  "was": "Seit 1. Januar gelten in vielen US-Bundesstaaten neue Regeln zu KI und sozialen Medien, etwa zu Deepfakes und psychischer Gesundheit.",
+  "warum": "Zeigt, wohin Regeln für KI gehen, betrifft deutsche Händler aber nicht direkt.",
+  "fuerDich": "Für euch zählen EU AI Act und DSGVO, US-Regeln nur beobachten.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde klare Regeln für Deepfakes gut.",
+   "Ich beobachte das nur am Rande.",
+   "Ich fürchte einen Flickenteppich an Regeln."
+  ],
+  "am": "2027-01-02T06:51:26.000Z",
+  "von": "chat"
+ },
+ "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/": {
+  "was": "Ars Technica blickt auf das Jahr der Roboter-KI zurück und sieht Warnsignale für eine Verlangsamung.",
+  "warum": "Roboter-KI ist für den Handel noch weit weg.",
+  "fuerDich": "Nichts zu tun.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde Roboter spannend.",
+   "Ich warte, bis es für Werkstätten praktisch wird.",
+   "Ich halte viel davon für Hype."
+  ],
+  "am": "2027-01-02T06:51:26.000Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/mobilitaet-bahn-will-mit-ki-das-durchsagechaos-an-bahnhoefen-beenden-2701-216862.html": {
+  "was": "Die Bahn will Reisende bei Störungen per KI individuell informieren statt mit vielen Durchsagen.",
+  "warum": "Beispiel für KI im Kundenservice: persönliche statt Massen-Infos.",
+  "fuerDich": "Idee übertragen: Kunden bei Werkstatt-Verzögerungen automatisch und persönlich informieren.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Vertrieb",
+  "meinungen": [
+   "Ich finde persönliche Infos besser als Durchsagen.",
+   "Ich würde das erst bei Werkstatt-Terminen testen.",
+   "Ich glaube es erst, wenn es funktioniert."
+  ],
+  "am": "2027-01-02T06:51:26.000Z",
+  "von": "chat"
+ },
+ "https://www.golem.de/news/theoretische-physik-openai-findet-hinweise-auf-unendlich-viele-moegliche-zukuenfte-2701-216860.html": {
+  "was": "Laut Golem liefert eine OpenAI-KI mögliche neue Erkenntnisse zur Relativitätstheorie.",
+  "warum": "Forschung, zeigt die Rechenstärke der Modelle.",
+  "fuerDich": "Für den Shop ohne Folgen.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde das beeindruckend.",
+   "Ich warte auf die Prüfung durch Fachleute.",
+   "Ich bin bei solchen Behauptungen vorsichtig."
+  ],
+  "am": "2027-01-02T06:51:26.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/ki-radar-6-das-denken-im-zeitalter-seiner-technischen-reproduzierbarkeit/": {
+  "was": "Der Anthropic-Mathematiker Levent Alpöge hat laut The Decoder mit Claude die Riemann-Hypothese bewiesen und spricht trotzdem von einem Verlust.",
+  "warum": "Eine Debatte darüber, was KI mit eigenem Denken macht.",
+  "fuerDich": "Für euch höchstens Stoff für einen nachdenklichen Post.",
+  "quelle": "presse",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde die Debatte wichtig.",
+   "Ich nutze KI, behalte aber das Denken selbst.",
+   "Ich finde das überhöht."
+  ],
+  "am": "2027-01-02T06:51:26.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/kritik-an-claude-forschungsthesen-ki-liefert-unpassende-vergleiche-statt-einfacher-erklaerungen/": {
+  "was": "Fachleute kritisieren eine KI-generierte Biologie-Hypothese von Claude als spekulativ und schlecht begründet.",
+  "warum": "Zeigt: KI-Ideen klingen überzeugend, können aber falsch sein.",
+  "fuerDich": "KI-Ergebnisse in Fachfragen, etwa zur Akkutechnik, immer von Fachleuten prüfen lassen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde die Kritik gesund.",
+   "Ich prüfe KI-Antworten immer gegen.",
+   "Ich halte KI in der Forschung für überschätzt."
+  ],
+  "am": "2027-01-02T06:51:26.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/ki-text-detektor-pangram-wechselt-mit-nur-einer-wortaenderung-von-100-prozent-ki-auf-100-prozent-mensch/": {
+  "was": "Der KI-Detektor Pangram kippt schon bei einem geänderten Wort von 100 Prozent KI auf 100 Prozent Mensch.",
+  "warum": "KI-Detektoren sind unzuverlässig.",
+  "fuerDich": "Keine Texte von Bewerbern oder Agenturen allein nach einem KI-Detektor beurteilen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Marketing",
+  "meinungen": [
+   "Ich finde gut, dass das auffliegt.",
+   "Ich bewerte Texte nach Qualität, nicht nach Detektor.",
+   "Ich halte Detektoren für nutzlos."
+  ],
+  "am": "2027-01-02T06:51:26.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/anthropic-wehrt-ki-hackerangriff-ab-ceo-dario-amodei-will-sicherheit-zur-obersten-prioritaet-machen/": {
+  "was": "Anthropic hat laut The Decoder einen KI-Hackerangriff abgewehrt, Chef Dario Amodei spricht von Glück und macht Sicherheit zur obersten Priorität.",
+  "warum": "Angreifer zielen gerade auf KI-Anbieter.",
+  "fuerDich": "Eigene Zugänge zu KI-Tools mit Zwei-Faktor-Anmeldung sichern.",
+  "quelle": "presse",
+  "relevanz": 3,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde die Offenheit gut.",
+   "Ich sichere unsere Zugänge jetzt nach.",
+   "Ich finde „Glück“ als Schutz zu wenig."
+  ],
+  "am": "2027-01-02T06:51:26.000Z",
+  "von": "chat"
+ },
+ "https://the-decoder.de/us-behoerden-warnen-erneut-vor-risiken-bei-gaengiger-internet-verschluesselung-und-draengen-auf-schnellen-wechsel/": {
+  "was": "Fünf US-Behörden, darunter NSA, CISA und NIST, nennen Verschlüsselungsverfahren wie P-256 und Ed25519, die schnell durch Post-Quanten-Verfahren ersetzt werden sollen.",
+  "warum": "Langfristig betrifft das auch Shop-Zertifikate und Zahlungsverbindungen.",
+  "fuerDich": "Beim Hoster und Zahlungsanbieter fragen, wann sie auf Post-Quanten-Verschlüsselung umstellen.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Shop",
+  "meinungen": [
+   "Ich finde frühes Handeln richtig.",
+   "Ich frage einmal beim Hoster nach.",
+   "Ich halte das für uns noch für zu früh."
+  ],
+  "am": "2027-01-02T06:51:26.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/ki-agenten-autokauf-preisverhandlung-1780287": {
+  "was": "t3n berichtet, wie KI-Agenten für Käufer bei mehreren Autohäusern den Preis heruntergehandelt haben.",
+  "warum": "Preisverhandlungen per KI-Agent können bald auch Fahrradhändler treffen.",
+  "fuerDich": "Überlegen, wie ihr reagiert, wenn ein Agent fünf Händler gleichzeitig nach dem besten E-Bike-Preis fragt.",
+  "quelle": "presse",
+  "relevanz": 4,
+  "bereich": "Vertrieb",
+  "meinungen": [
+   "Ich finde das spannend für Kunden.",
+   "Ich lege feste Regeln für Rabatte fest.",
+   "Ich fürchte einen reinen Preiskampf."
+  ],
+  "am": "2027-01-02T06:51:26.000Z",
+  "von": "chat"
+ },
+ "https://t3n.de/news/interview-sascha-lobo-ki-1756430": {
+  "was": "Sascha Lobo sieht KI als disruptive Kraft, die bei Kreativität und Empathie aufholt, und erklärt, wo Menschen vorne liegen.",
+  "warum": "Einordnung zur Zukunft der Arbeit.",
+  "fuerDich": "Als Anstoß nutzen, wo persönliche Beratung im Laden unersetzlich bleibt.",
+  "quelle": "presse",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde die Einordnung hilfreich.",
+   "Ich setze auf persönliche Beratung als Stärke.",
+   "Ich sehe das weniger dramatisch."
+  ],
+  "am": "2027-01-02T06:51:26.000Z",
+  "von": "chat"
+ },
+ "https://huggingface.co/blog/agentic-resource-discovery": {
+  "was": "Hugging Face stellt Agentic Resource Discovery 1.0 und Banyan vor, um KI-Agenten mit offenen Datensätzen zu verbinden.",
+  "warum": "Für Entwickler, nicht für den Shop-Alltag.",
+  "fuerDich": "Nichts zu tun.",
+  "quelle": "offiziell",
+  "relevanz": 1,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde offene Daten gut.",
+   "Ich schaue es mir an, wenn wir Agenten bauen.",
+   "Ich sehe keinen Nutzen für uns."
+  ],
+  "am": "2027-01-02T06:51:26.000Z",
+  "von": "chat"
+ },
+ "https://www.digitaltrends.com/computing/claude-shared-user-data-with-an-outside-firm-for-years-and-you-probably-never-noticed/": {
+  "was": "Anthropic hat von Juni 2024 bis Dezember 2026 Titel von Claude-Chats, Projekten und Artefakten an den Betrugsschutzdienst Sift geschickt, auf Web und Desktop in allen Tarifen.",
+  "warum": "Chattitel können Prompts, Kundennamen oder Suchbegriffe enthalten.",
+  "fuerDich": "Claude-Apps aktualisieren und im Team klären, was nicht in KI-Chats gehört.",
+  "quelle": "presse",
+  "relevanz": 4,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde gut, dass Anthropic Fehler zugibt.",
+   "Ich mache daraus eine kurze Team-Regel.",
+   "Ich finde das Vertrauen angekratzt."
+  ],
+  "am": "2027-01-02T06:51:26.000Z",
+  "von": "chat"
+ },
+ "https://cryptobriefing.com/chatgpt-desktop-code-diffs-privacy-mooth/": {
+  "was": "Laut der Sicherheitsfirma Mooth schickte ChatGPT Desktop lokale Git-Änderungen, bis zu 256 Dateien je Ereignis, an einen Analyse-Server, auch mit ausgeschaltetem Training und Analytics.",
+  "warum": "Auch Zugangsdaten in .env-Dateien konnten dabei sein.",
+  "fuerDich": "Wer mit der App an Shop-Code gearbeitet hat: Schlüssel und Passwörter aus dem Projekt tauschen.",
+  "quelle": "presse",
+  "relevanz": 4,
+  "bereich": "Shop",
+  "meinungen": [
+   "Ich finde gut, dass Forscher so etwas finden.",
+   "Ich tausche vorsorglich die Schlüssel.",
+   "Ich nutze solche Apps nur noch ohne Firmencode."
+  ],
+  "am": "2027-01-02T06:51:26.000Z",
+  "von": "chat"
+ },
+ "https://ai.info/news/spacexsi-grok-5-limited-beta": {
+  "was": "Grok 5 startet als begrenzte Beta für Ultra-Abonnenten und eingeladene Tester, API nur für ausgewählte Firmen.",
+  "warum": "Ein neues Spitzenmodell, in Europa aber noch kaum nutzbar.",
+  "fuerDich": "Nichts umstellen, nur beobachten.",
+  "quelle": "bericht",
+  "relevanz": 2,
+  "bereich": "Allgemein",
+  "meinungen": [
+   "Ich finde den Wettbewerb gut.",
+   "Ich warte auf unabhängige Tests.",
+   "Ich brauche kein weiteres Modell."
+  ],
+  "am": "2027-01-02T06:51:26.000Z",
   "von": "chat"
  }
 }

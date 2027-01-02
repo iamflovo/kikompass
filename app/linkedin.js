@@ -557,6 +557,11 @@ const THEMEN = [
     'Ich würde einer KI mein Werbebudget anvertrauen. Aber nicht ohne Regeln.',
     ['Was die KI bei uns dürfte: {einsatz}', 'Meine Grenze: {regel}', 'Die Gemini-App kann jetzt Google-Ads-Kampagnen pausieren und Tagesbudgets ändern, nach Rückfrage. Für mich heißt das: Nicht die Technik ist die Frage, sondern wer im Team was freigibt.'],
     'Würdet ihr eine KI an euer Werbebudget lassen?', ['KI', 'GoogleAds', 'Marketing']),
+  T('to-ki-schalter', 'tools', 'Der Datenschutz-Schalter, der nichts schaltet', 'Deine Haltung dazu, wie viel man Datenschutz-Einstellungen in KI-Apps glauben kann, etwa nachdem ChatGPT Desktop trotz Opt-out Code-Änderungen hochlud und Claude Chattitel an einen Dienstleister schickte.', 'these', ['liste', 'learning'],
+    [['einsatz', 'Welche KI-Apps laufen bei euch am Arbeitsplatz?', 'z. B. ChatGPT Desktop, Claude, Copilot im Browser'], ['regel', 'Welche Regel gilt bei euch unabhängig vom Schalter?', 'z. B. keine Zugangsdaten im Projektordner, keine Kundennamen in Chats']],
+    'Ich habe in KI-Apps immer brav „Analyse aus“ geklickt. Jetzt weiß ich: Das ist ein Versprechen, kein Beweis.',
+    ['Diese KI-Apps nutzen wir: {einsatz}', 'Meine Regel, egal was der Schalter sagt: {regel}', 'ChatGPT Desktop hat laut Sicherheitsforschern trotz Opt-out Code-Änderungen an OpenAI geschickt, Claude jahrelang Chattitel an einen Betrugsschutzdienst. Für mich heißt das: Was nicht in die KI soll, kommt gar nicht erst in ihre Reichweite.'],
+    'Verlasst ihr euch auf die Datenschutz-Schalter in euren KI-Apps?', ['KI', 'Datenschutz', 'ChatGPT']),
 ];
 
 // Anlässe im Jahr (Monat 1–12). Fragen sind für alle Anlässe gleich.

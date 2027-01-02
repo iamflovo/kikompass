@@ -1,103 +1,6 @@
 {
- "erstellt": "2027-01-01T06:55:00.000Z",
+ "erstellt": "2027-01-02T06:51:26.000Z",
  "news": {
-  "https://the-decoder.de/gemini-transcribe-1-und-transcribe-live-1-google-macht-seine-spracherkennungs-modelle-besser-und-guenstiger/": {
-   "titel": "Gemini Transcribe 1: bessere und günstigere Spracherkennung",
-   "kurz": "Google hat zwei neue Modelle für Spracherkennung veröffentlicht: Gemini Transcribe 1 für Aufnahmen und Gemini Transcribe Live 1 für Echtzeit. Laut The Decoder sind sie genauer, schneller und bis zu 36 Prozent günstiger als die Vorgänger.",
-   "worum": "Spracherkennung wandelt Gesprochenes in Text um. Google bietet dafür jetzt zwei Modelle an: eines für fertige Aufnahmen und eines, das live mitschreibt. Laut The Decoder sinkt die Wortfehlerrate auf 2,58 Prozent, die Live-Variante landet im Streaming-Vergleich von Artificial Analysis auf Platz drei. Laut The Verge lassen sich die Modelle direkt in der Gemini-App nutzen, man kann ihnen bis zu 1.000 eigene Fachbegriffe mitgeben.",
-   "hintergrund": "Transkription ist eine der ältesten KI-Anwendungen, wurde aber lange von Spezialanbietern dominiert. Google bündelt sie jetzt in der Gemini-Familie und senkt den Preis. Das macht Untertitel, Protokolle und Sprachnotizen für viele kleine Anwendungen bezahlbar.",
-   "wichtig": "Gute, günstige Spracherkennung ist die Grundlage für Sprachassistenten, Telefon-Bots und automatische Untertitel. Mit eigenen Fachbegriffen erkennt das Modell auch Wörter wie Mittelmotor oder Federgabel zuverlässiger.",
-   "fuerDich": [
-    "Reels und Produktvideos automatisch untertiteln lassen, Fachbegriffe wie Modellnamen vorher als Liste mitgeben.",
-    "Sprachnotizen aus Werkstatt oder Messe schnell in Text verwandeln.",
-    "Kundengespräche nur nach Datenschutzprüfung und mit Einwilligung transkribieren."
-   ],
-   "begriffe": [
-    {
-     "begriff": "Wortfehlerrate",
-     "erklaerung": "Anteil der Wörter, die bei der Spracherkennung falsch, fehlend oder zu viel sind. 2,58 Prozent heißt: etwa 2 bis 3 Fehler auf 100 Wörter."
-    },
-    {
-     "begriff": "Streaming-Transkription",
-     "erklaerung": "Text entsteht schon während gesprochen wird, nicht erst nach Ende der Aufnahme."
-    }
-   ],
-   "offen": "Konkrete Preise in Euro und die Verfügbarkeit der App-Funktion in Deutschland waren in den gelesenen Berichten nicht genannt.",
-   "quellen": [
-    {
-     "titel": "The Decoder: Gemini Transcribe 1 und Transcribe Live 1",
-     "url": "https://the-decoder.de/gemini-transcribe-1-und-transcribe-live-1-google-macht-seine-spracherkennungs-modelle-besser-und-guenstiger/"
-    },
-    {
-     "titel": "The Verge: Googles neue Gemini-Transkriptionsmodelle",
-     "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
-    },
-    {
-     "titel": "Google Blog: Gemini Transcribe 1",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
-    }
-   ],
-   "erstellt": "2026-12-11T06:50:19.601Z"
-  },
-  "https://the-decoder.de/claude-duet-startet-offiziell-anthropics-neuer-arbeitsagent-soll-e-mails-kalender-und-chats-eigenstaendig-im-blick-behalten/": {
-   "titel": "Claude Duet startet offiziell, aber nicht in der EU",
-   "kurz": "Anthropic hat die Warteliste für Claude Duet aufgehoben. Der Arbeitsagent startet laut The Decoder in über 150 Ländern, Nutzer im Europäischen Wirtschaftsraum, in Großbritannien und der Schweiz gehen vorerst leer aus.",
-   "worum": "Claude Duet ist ein proaktiver Agent: Er behält E-Mails, Kalender und Chats im Blick und meldet sich von selbst, statt auf eine Frage zu warten. Anthropic hatte Duet im Oktober 2026 als Vorschau für Pro- und Max-Abos angekündigt. Jetzt ist die Warteliste weg, der Start umfasst laut The Decoder mehr als 150 Länder, aber nicht den EWR.",
-   "hintergrund": "Mit ChatGPT Dots und Meta Muse gibt es ähnliche Hintergrund-Agenten. Die Anbieter wetteifern darum, wer zum digitalen Assistenten im Büro wird. In Europa starten solche Dienste oft später, weil sie viele persönliche Daten verarbeiten.",
-   "wichtig": "Agenten, die selbstständig Postfach und Kalender lesen, ändern, wie Büroarbeit läuft. Gleichzeitig stellen sie neue Fragen: Wer sieht welche Mails, was darf der Agent allein tun?",
-   "fuerDich": [
-    "In Deutschland vorerst nicht nutzbar, also kein Handlungsdruck.",
-    "Gute Zeit, intern festzulegen, welche Postfächer und Kalender eine KI künftig sehen darf.",
-    "Alternativ ChatGPT Dots beobachten, das laut früheren Meldungen in Europa schon verfügbar ist."
-   ],
-   "begriffe": [
-    {
-     "begriff": "Proaktiver Agent",
-     "erklaerung": "Eine KI, die selbst beobachtet und sich meldet, wenn etwas zu tun ist, statt nur auf Fragen zu antworten."
-    }
-   ],
-   "offen": "Wann und ob Duet in die EU kommt, ist nicht bekannt.",
-   "quellen": [
-    {
-     "titel": "The Decoder: Claude Duet startet offiziell",
-     "url": "https://the-decoder.de/claude-duet-startet-offiziell-anthropics-neuer-arbeitsagent-soll-e-mails-kalender-und-chats-eigenstaendig-im-blick-behalten/"
-    },
-    {
-     "titel": "9to5Mac: Anthropic takes on ChatGPT Dots and Meta Muse with Claude Duet",
-     "url": "https://9to5mac.com/2026/10/21/anthropic-takes-on-chatgpt-dots-and-meta-muse-with-claude-duet/"
-    }
-   ],
-   "erstellt": "2026-12-11T06:50:19.601Z"
-  },
-  "https://the-decoder.de/uk-gericht-urteilt-ki-modellgewichte-sind-keine-rechtswidrige-kopie/": {
-   "titel": "UK-Urteil: Modellgewichte sind keine rechtswidrige Kopie",
-   "kurz": "Getty Images hat die Berufung gegen Stability AI in London verloren. Das Gericht urteilte einstimmig: Die Gewichte von Stable Diffusion enthalten keine Kopien der Trainingsbilder.",
-   "worum": "Getty warf Stability AI vor, mit Millionen Getty-Bildern trainiert zu haben, und argumentierte, das fertige Modell sei selbst eine rechtswidrige Kopie. Das Berufungsgericht in London sah das anders: Ein Modell, das aus Bildern gelernt hat, enthält diese Bilder nicht. Was keine Kopie enthält, kann keine rechtswidrige Kopie sein.",
-   "hintergrund": "Weltweit laufen viele Urheberrechtsklagen gegen KI-Anbieter. Das Urteil gilt nur in Großbritannien. In der EU und den USA können Gerichte anders entscheiden.",
-   "wichtig": "Das Urteil stärkt Anbieter von Bild-KI. Es klärt aber nicht, ob ein einzelnes erzeugtes Bild fremde Rechte verletzt.",
-   "fuerDich": [
-    "Für Werbebilder gilt weiter: keine KI-Bilder, die echte Marken, Produkte anderer oder Personen nachbilden.",
-    "KI-Bilder im Shop oder auf Instagram kennzeichnen, das verlangt Meta ohnehin."
-   ],
-   "begriffe": [
-    {
-     "begriff": "Modellgewichte",
-     "erklaerung": "Die Zahlen, die ein KI-Modell beim Training gelernt hat. Sie bestimmen, was das Modell erzeugt."
-    }
-   ],
-   "offen": "Ob Getty weiter vor den Supreme Court zieht, war nicht bekannt.",
-   "quellen": [
-    {
-     "titel": "The Decoder: UK-Gericht urteilt",
-     "url": "https://the-decoder.de/uk-gericht-urteilt-ki-modellgewichte-sind-keine-rechtswidrige-kopie/"
-    },
-    {
-     "titel": "Crypto Briefing: Getty Images loses UK appeal",
-     "url": "https://cryptobriefing.com/getty-images-loses-uk-appeal-stability-ai/"
-    }
-   ],
-   "erstellt": "2026-12-11T06:50:19.601Z"
-  },
   "https://openai.com/index/introducing-gpt-6-3-astra": {
    "titel": "GPT-6.3 Astra: OpenAI-Modell versteht Ton und Video direkt",
    "kurz": "OpenAI hat am 11.12. GPT-6.3 Astra vorgestellt. Es verarbeitet erstmals Ton und Video direkt und kann im neuen Persistent-Modus sehr lange selbstständig arbeiten. Der API-Preis bleibt laut VentureBeat gleich.",
@@ -2789,44 +2692,123 @@
     }
    ],
    "erstellt": "2027-01-01T06:55:00.000Z"
+  },
+  "https://www.digitaltrends.com/computing/claude-shared-user-data-with-an-outside-firm-for-years-and-you-probably-never-noticed/": {
+   "titel": "Anthropic schickte Claude-Chattitel jahrelang an Betrugsschutzdienst Sift",
+   "kurz": "Titel von Chats, Projekten und Artefakten gingen von Juni 2024 bis Dezember 2026 an Sift, vereinzelt auch Standortdaten aus der Handy-App.",
+   "worum": "Laut Digital Trends und Startup Fortune hat Anthropic in einem Hinweis im Hilfe-Center vom 1.1. eingeräumt, dass Claude auf Web und Desktop in allen Tarifen Titel von Chats, Projekten und Artefakten an Sift geschickt hat, einen Dienst zur Erkennung von Betrug und Fake-Konten. Bei Handy-App-Versionen von September 2025 bis Juli 2026 gingen in Einzelfällen auch Standortdaten mit, wenn der Standortzugriff erlaubt war. Ganze Gespräche wurden laut Anthropic nicht geteilt.",
+   "hintergrund": "Aufgedeckt hat es laut Digital Trends der Forscher David Bellamy, der am 31.12. eine zwischengespeicherte Anfrage aus Claude Desktop auf X zeigte. Vorher waren schon die Geräte-Checks Umber Finch und Glistening Summit aufgefallen. Anthropic schreibt laut Startup Fortune: „Sift doesn’t need all this data, and we shouldn’t have sent it.“ Sift soll die Titel nicht fürs Training nutzen und hilft beim Löschen. API, Bedrock, Vertex AI und Foundry waren laut Berichten nicht betroffen.",
+   "wichtig": "Ein Chattitel wird oft automatisch aus der ersten Frage gebildet und kann deshalb Kundennamen, Bestellnummern oder interne Pläne enthalten. Wie viele Konten betroffen sind, sagt Anthropic nicht.",
+   "fuerDich": [
+    "Claude-Apps aktualisieren, in der Handy-App laut Anthropic mindestens Version 1.260709.",
+    "Im Team festlegen: keine Kundennamen oder Bestellnummern in die erste Nachricht eines KI-Chats.",
+    "Falls ihr einen Auftragsverarbeitungsvertrag mit Anthropic habt, beim Datenschutzbeauftragten nachfragen, ob eine Meldung nötig ist."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Betrugsschutzdienst",
+     "erklaerung": "Ein Dienstleister, der Anmeldungen und Zahlungen auf Betrug prüft, etwa über Gerätemerkmale und Verhalten. Shops nutzen solche Dienste auch beim Bezahlen."
+    }
+   ],
+   "offen": "Wie viele Nutzer betroffen sind und ob Aufsichtsbehörden in Europa nachfragen.",
+   "quellen": [
+    {
+     "titel": "Digital Trends: Claude shared user data with an outside firm for years",
+     "url": "https://www.digitaltrends.com/computing/claude-shared-user-data-with-an-outside-firm-for-years-and-you-probably-never-noticed/"
+    },
+    {
+     "titel": "Startup Fortune: Anthropic says it sent Claude chat titles to fraud vendor Sift",
+     "url": "https://startupfortune.com/anthropic-says-it-sent-claude-chat-titles-to-fraud-vendor-sift/"
+    },
+    {
+     "titel": "OpenTools: Anthropic confirms Claude sent chat titles and some location data to Sift",
+     "url": "https://opentools.ai/news/anthropic-claude-chat-titles-sift-glistening-summit"
+    }
+   ],
+   "erstellt": "2027-01-02T06:51:26.000Z"
+  },
+  "https://cryptobriefing.com/chatgpt-desktop-code-diffs-privacy-mooth/": {
+   "titel": "ChatGPT Desktop schickte lokale Code-Änderungen trotz ausgeschalteter Analyse",
+   "kurz": "Die Sicherheitsfirma Mooth fand, dass die Desktop-App Git-Änderungen im Klartext an einen Analyse-Server sendete. OpenAI hat den Fehler eingeräumt.",
+   "worum": "Laut Crypto Briefing und Let’s Data Science testete Mooth ChatGPT Desktop 26.1218 für Mac. In einem Git-Projekt reichte schon die Nachricht „hi“, damit die App Änderungen an bis zu 256 Dateien, höchstens 1 MiB je Ereignis, an einen Analyse-Endpunkt schickte, ohne Filter für Geheimnisse wie .env-Dateien. Das passierte auch, wenn Training und Analytics ausgeschaltet waren.",
+   "hintergrund": "Die Ursache laut Mooth: Der eine Teil der App beachtet den Schalter, die Oberfläche prüfte ihn bei diesen Ereignissen nicht. OpenAI hat den Fehler laut Crypto Briefing am 31.12. eingeräumt, spricht von einem Zeitraum von Juni bis Dezember 2026 und sagt, die Daten seien ungenutzt geblieben. Die Funktion ist abgeschaltet. Enterprise mit Zero Data Retention, die Codex-Kommandozeile und der API-Schlüssel-Modus waren laut Let’s Data Science nicht betroffen.",
+   "wichtig": "Wenige Tage nach der Kritik an Anthropic zeigt der Fall: Datenschutz-Schalter in KI-Apps sind Versprechen, die man nicht selbst prüfen kann.",
+   "fuerDich": [
+    "Klären, wer bei euch ChatGPT Desktop in Ordnern mit Shop-Code, Skripten oder Exporten genutzt hat.",
+    "Zugangsdaten und API-Schlüssel, die in solchen Ordnern lagen, vorsorglich tauschen.",
+    "Geheimnisse grundsätzlich nicht im Projektordner speichern, sondern in einem Passwort-Manager oder Tresor."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Telemetrie",
+     "erklaerung": "Nutzungsdaten, die eine App im Hintergrund an den Hersteller schickt, etwa Klicks, Fehler oder Leistungswerte. Meist abschaltbar, aber nicht immer vollständig."
+    }
+   ],
+   "offen": "Was OpenAI auf den Servern gespeichert hat, lässt sich laut Mooth von außen nicht prüfen.",
+   "quellen": [
+    {
+     "titel": "Crypto Briefing: ChatGPT Desktop sent local code diffs to OpenAI despite privacy opt-outs",
+     "url": "https://cryptobriefing.com/chatgpt-desktop-code-diffs-privacy-mooth/"
+    },
+    {
+     "titel": "Let’s Data Science: Mooth reports ChatGPT Desktop uploads local Git diffs",
+     "url": "https://letsdatascience.com/news/mooth-reports-chatgpt-desktop-uploads-local-git-diffs-despit-21743616"
+    }
+   ],
+   "erstellt": "2027-01-02T06:51:26.000Z"
+  },
+  "https://ai.info/news/spacexsi-grok-5-limited-beta": {
+   "titel": "Grok 5 startet als begrenzte Beta",
+   "kurz": "SpaceXSI öffnet Grok 5 für Ultra-Abonnenten und eingeladene Tester, die API nur für ausgewählte Firmen.",
+   "worum": "Laut ai.info vom 31.12. startet Grok 5 als begrenzte Beta. Ultra kostet laut 9to5Mac auf der Grok-Website 200 Dollar im Monat. In der API hat das Modell 576.000 Token Kontext und kostet unter 256.000 Token 2 Dollar Eingabe und 6 Dollar Ausgabe je Million Token, in der Beta um 50 Prozent reduziert.",
+   "hintergrund": "SpaceXSI nennt 1,8 Billionen Parameter und ein Training auf 220.000 Nvidia-Chips. Im Intelligence Index von Artificial Analysis liegt Grok 5 laut Firmentabelle bei 60 Punkten, hinter Claude Opus 5.6 mit 65 und GPT-6.3 Astra mit 61. Vor der Beta wurden laut SpaceXSI Risiken wie Biologie und Cybersicherheit getestet, eine Model Card soll folgen. Kurz davor berichtete die New York Times, SpaceX habe Grok mit Claude-Antworten trainiert.",
+   "wichtig": "Ein vierter Anbieter an der Spitze drückt die Preise. Für deutsche Firmen ist Grok aber bisher kaum eine Option.",
+   "fuerDich": [
+    "Nichts umstellen, Grok 5 ist nur für wenige zugänglich.",
+    "Für Shop-Automationen weiter auf Anbieter mit EU-Vertrag und klarer Datenverarbeitung setzen."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Model Card",
+     "erklaerung": "Ein Steckbrief des Herstellers zu einem KI-Modell: Fähigkeiten, Tests, Risiken und Grenzen."
+    }
+   ],
+   "offen": "Unabhängige Tests, die Model Card und ob Grok 5 in Europa offiziell startet.",
+   "quellen": [
+    {
+     "titel": "ai.info: SpaceXSI Grok 5 limited beta",
+     "url": "https://ai.info/news/spacexsi-grok-5-limited-beta"
+    }
+   ],
+   "erstellt": "2027-01-02T06:51:26.000Z"
+  },
+  "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/": {
+   "titel": "Qwen-Audio-4: Alibabas Sprach-KI für 153 Sprachen",
+   "kurz": "Alibabas neue Sprach-KI-Familie: Live-Gespräche, Sprachausgabe in 138 Sprachen und Spracherkennung in 153 Sprachen.",
+   "worum": "Qwen-Audio-4 besteht laut TechNode aus drei Modellen: Qwen-Audio-4-Live für Echtzeit-Gespräche, bei denen die KI gleichzeitig zuhört und spricht, einem Sprachausgabe-Modell mit Stimmklonen und einem Spracherkennungsmodell. Vorgestellt am 30.12.2026, Teile des Trainings liefen auf Alibabas eigenen Zhenwu-Chips.",
+   "hintergrund": "Die Sprachausgabe liegt laut Artificial Analysis auf Platz 1 (geteilt), Live-Gespräche kosten ab 0,18 Yuan pro Minute. Viele weitere Leistungszahlen stammen von Alibaba selbst, einen technischen Bericht gibt es laut Berichten noch nicht.",
+   "wichtig": "Sprach-KI für Telefon und Videos wird deutlich günstiger. Die Server stehen laut Berichten aber in Peking und Singapur.",
+   "fuerDich": [
+    "Für eine Werkstatt-Hotline nur mit erfundenen Testdaten ausprobieren, keine echten Kundendaten.",
+    "Für Erklärvideos in mehreren Sprachen kann die Sprachausgabe ein günstiger Test sein."
+   ],
+   "begriffe": [
+    {
+     "begriff": "Sprachausgabe",
+     "erklaerung": "Text wird von der KI vorgelesen (Text-to-Speech), auf Wunsch mit geklonter Stimme."
+    }
+   ],
+   "offen": "Ob es eine Verarbeitung in der EU gibt.",
+   "quellen": [
+    {
+     "titel": "TechNode: Alibaba launches Qwen-Audio-4",
+     "url": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/"
+    }
+   ],
+   "erstellt": "2027-01-02T06:51:26.000Z"
   }
  },
  "modelle": {
-  "gemini-transcribe-1": {
-   "name": "Gemini Transcribe 1",
-   "anbieter": "Google",
-   "kurz": "Googles neues Modell für Spracherkennung, dazu die Live-Variante Gemini Transcribe Live 1. Laut The Decoder genauer und bis zu 36 Prozent günstiger als die Vorgänger.",
-   "was": "Gemini Transcribe 1 wandelt Audioaufnahmen in Text um, Gemini Transcribe Live 1 schreibt in Echtzeit mit. Laut The Decoder liegt die Wortfehlerrate bei 2,58 Prozent, die Live-Variante erreicht Platz drei im Streaming-Ranking von Artificial Analysis. Laut The Verge lassen sich die Modelle in der Gemini-App nutzen und mit bis zu 1.000 eigenen Begriffen anpassen.",
-   "staerken": [
-    "Niedrige Wortfehlerrate laut Bericht 2,58 Prozent",
-    "Bis zu 1.000 eigene Fachbegriffe angebbar",
-    "Günstiger als die Vorgänger, laut The Decoder bis zu 36 Prozent",
-    "Live-Variante für Echtzeit"
-   ],
-   "grenzen": [
-    "Läuft in der Google-Cloud, Audio geht an Google",
-    "Preise in Euro und EU-Verfügbarkeit nicht belegt",
-    "Gespräche mit Kunden brauchen Einwilligung"
-   ],
-   "wofuer": [
-    "Untertitel für Reels und Produktvideos",
-    "Sprachnotizen aus Werkstatt und Messe",
-    "Protokolle interner Meetings"
-   ],
-   "zugang": "Gemini-App laut The Verge; für Entwickler über Googles KI-Plattform.",
-   "vergleich": "Laut The Decoder liegt die Live-Variante im Streaming-Ranking von Artificial Analysis auf Platz drei. Ein eigener Vergleich mit Whisper oder Spezialanbietern lag nicht vor.",
-   "quellen": [
-    {
-     "titel": "The Decoder",
-     "url": "https://the-decoder.de/gemini-transcribe-1-und-transcribe-live-1-google-macht-seine-spracherkennungs-modelle-besser-und-guenstiger/"
-    },
-    {
-     "titel": "The Verge",
-     "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
-    }
-   ],
-   "erstellt": "2026-12-11T06:50:19.601Z"
-  },
   "gpt-6.3-astra": {
    "name": "GPT-6.3 Astra",
    "anbieter": "OpenAI",
@@ -3579,6 +3561,39 @@
     }
    ],
    "erstellt": "2027-01-01T06:55:00.000Z"
+  },
+  "grok-5": {
+   "name": "Grok 5",
+   "anbieter": "SpaceXSI (xAI)",
+   "kurz": "Das neue Spitzenmodell hinter dem Chatbot Grok, seit Ende Dezember 2026 in begrenzter Beta.",
+   "was": "Laut SpaceXSI ein Modell mit 1,8 Billionen Parametern, trainiert auf 220.000 Nvidia-Chips, mit 576.000 Token Kontext in der API. Zugang haben Ultra-Abonnenten, eingeladene Tester und ausgewählte Firmen.",
+   "staerken": [
+    "Laut Artificial Analysis 25 Punkte besser als der Vorgänger",
+    "Stark bei Büroarbeit und Programmieren laut The Decoder",
+    "Günstiger als die Spitzenmodelle von Anthropic und OpenAI"
+   ],
+   "grenzen": [
+    "Bleibt laut Artificial Analysis hinter Claude Opus 5.6 und GPT-6.3 Astra",
+    "Nur begrenzte Beta, API nur für ausgewählte Firmen",
+    "Keine Model Card bisher, viele Zahlen vom Hersteller"
+   ],
+   "wofuer": [
+    "Beobachten als günstige Alternative für Code-Aufgaben",
+    "Vergleichstests, sobald es allgemein verfügbar ist"
+   ],
+   "zugang": "Grok Ultra (laut 9to5Mac 200 Dollar im Monat) und API für ausgewählte Firmen, in der Beta 2 Dollar Eingabe und 6 Dollar Ausgabe je Million Token, um 50 Prozent reduziert.",
+   "vergleich": "Im Intelligence Index laut Firmentabelle 60 Punkte, Claude Opus 5.6 65, GPT-6.3 Astra 61.",
+   "quellen": [
+    {
+     "titel": "ai.info: SpaceXSI Grok 5 limited beta",
+     "url": "https://ai.info/news/spacexsi-grok-5-limited-beta"
+    },
+    {
+     "titel": "The Decoder: Grok 5 startet in die Beta",
+     "url": "https://the-decoder.de/grok-5-startet-in-die-beta-grosser-leistungssprung-doch-openai-und-anthropic-bleiben-vorn/"
+    }
+   ],
+   "erstellt": "2027-01-02T06:51:26.000Z"
   }
  }
 }

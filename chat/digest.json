@@ -1,118 +1,100 @@
 {
- "erstellt": "2027-01-01T06:55:00.000Z",
+ "erstellt": "2027-01-02T06:52:31.000Z",
  "tage": 7,
- "anzahl": 52,
- "satz": "Zum Jahreswechsel stehen die KI-Anbieter selbst unter Beschuss: Nach dem Einbruch bei Google meldet auch Anthropic abgewehrte Angriffe, SpaceX soll Grok mit Claude trainiert haben, und Gemini darf jetzt in Google Ads Budgets ändern.",
+ "anzahl": 63,
+ "satz": "Zum Jahresstart wackelt das Vertrauen in KI-Apps: Anthropic schickte jahrelang Chattitel an einen Betrugsschutzdienst, ChatGPT Desktop lud trotz Opt-out Code-Änderungen hoch, und Grok 5 startet als Beta.",
  "kacheln": [
   {
-   "icon": "🔓",
-   "thema": "Angriffe auf KI-Anbieter",
+   "icon": "🔏",
+   "thema": "Datenschutz in KI-Apps",
    "punkte": [
-    "Google meldet am 29.12., dass ein Angreifer am 24. und 25.12. über einen Mitarbeiter-Zugang Code von Gemini 4 Hydrogen und Carbon kopiert hat, laut The Verge ermittelt das FBI.",
-    "Anthropic-Chef Dario Amodei bestätigt laut BleepingComputer am 31.12. Angriffe in derselben Woche, die erfolglos blieben, und macht Sicherheit 2027 zur Top-Priorität.",
-    "Golem zeigt, wie KI in einem Labor mit 40 virtuellen Routern Schwachstellen schneller findet und Admins unter Druck setzt."
+    "Anthropic räumt am 1.1. ein, dass Claude von Juni 2024 bis Dezember 2026 Titel von Chats, Projekten und Artefakten an den Betrugsschutzdienst Sift geschickt hat, ganze Gespräche nicht.",
+    "Laut Sicherheitsfirma Mooth schickte ChatGPT Desktop Git-Änderungen an bis zu 256 Dateien an einen Analyse-Server, auch mit ausgeschaltetem Schalter, OpenAI hat den Fehler am 31.12. eingeräumt.",
+    "Sony darf laut neuer PlayStation-Datenschutzerklärung persönliche Daten fürs KI-Training nutzen."
    ]
   },
   {
-   "icon": "🧪",
-   "thema": "Regeln zwischen KI-Anbietern",
+   "icon": "🛡️",
+   "thema": "Angriffe und Sicherheit",
    "punkte": [
-    "Laut New York Times trainierten SpaceX-Ingenieure Grok mit Claude-Antworten, Anthropic sperrte den Zugang, kurzzeitig auch für Tesla.",
-    "Anthropic verlangt für Claude Opus 5.6 laut Changelog vom 21.12. Datenaufbewahrung, laut Notebookcheck 30 Tage, auch bei ZDR-Verträgen.",
-    "In Claude Desktop stecken laut Sulat das Betrugs-Skript Sift mit 77 Gerätemerkmalen und der inzwischen entfernte Baustein Glistening Summit."
+    "Google meldet, dass am 24. und 25.12. Code von Gemini 4 Hydrogen und Carbon aus einer Testumgebung kopiert wurde, laut The Verge ermittelt das FBI.",
+    "Anthropic wehrte laut Dario Amodei in derselben Woche Angriffe ab und macht Sicherheit 2027 zur obersten Priorität.",
+    "Fünf US-Behörden, darunter NSA, CISA und NIST, drängen auf den schnellen Umstieg auf Post-Quanten-Verschlüsselung, auch für P-256 und Ed25519."
    ]
   },
   {
-   "icon": "📣",
-   "thema": "KI im Marketing",
-   "punkte": [
-    "Die Gemini-App kann laut Googles Hilfeseiten in persönlichen Konten Google-Ads-Kampagnen pausieren und Tagesbudgets ändern, immer nach Rückfrage.",
-    "Die Verbraucherzentrale Niedersachsen mahnt Meta am 28.12. wegen der Bedingungen des KI-Agenten Muse ab.",
-    "Auf dem 40C3 zeigt Kim Albrecht, wie Datenhändler wie Oracle und Acxiom Menschen durchleuchten und ihre Daten fürs KI-Training nutzen könnten."
-   ]
-  },
-  {
-   "icon": "⏰",
-   "thema": "Fristen im Januar",
-   "punkte": [
-    "OpenAI schaltet am 14.1. gpt-4o, gpt-4o-mini, gpt-4.1 und gpt-4.1-mini in der API ab, Ersatz laut OpenAI gpt-6-luna.",
-    "Am 15.1. endet der Support der ChatGPT- und Codex-App für Intel-Macs.",
-    "Ab 31.1. lehnt Google im Merchant Center Produktbilder unter 500 × 500 Pixeln ab."
-   ]
-  },
-  {
-   "icon": "🗣️",
-   "thema": "Stimmen zur KI",
-   "punkte": [
-    "Metas KI-Chef Alexandr Wang nannte Menschen laut New York Times bei einem privaten Treffen „dumm“ und entschuldigt sich nun teilweise.",
-    "Microsofts KI-Chef Mustafa Suleyman warnt laut t3n vor einem Kontrollverlust über KI im Jahr 2027.",
-    "Bahn-Chefin Evelyn Palla will laut heise das Durchsage-Chaos bei Störungen mit KI ordnen."
-   ]
-  },
-  {
-   "icon": "🎙️",
+   "icon": "🧠",
    "thema": "Neue Modelle",
    "punkte": [
-    "Alibaba bringt am 30.12. Qwen-Audio-4 mit Live-Sprach-KI, Sprachausgabe in 138 und Spracherkennung in 153 Sprachen, Live ab 0,18 Yuan pro Minute.",
-    "Google fasst 2026 in 60 KI-Ankündigungen zusammen, darunter Gemini 4, Gemini Omni und Pixel 11.",
-    "Google streicht laut The Verge die Pixel-Funktion Camera Coach wieder."
+    "Grok 5 startet als begrenzte Beta und legt laut Artificial Analysis um 25 Punkte zu, bleibt aber hinter Claude Opus 5.6 und GPT-6.3 Astra.",
+    "Alibaba bringt mit Qwen-Audio-4 Sprach-KI für 153 Sprachen, Live-Gespräche ab 0,18 Yuan pro Minute.",
+    "OpenAI schaltet am 14.1. GPT-4o und GPT-4.1 samt Mini-Versionen in der API ab."
+   ]
+  },
+  {
+   "icon": "⚖️",
+   "thema": "Regeln zum Jahreswechsel",
+   "punkte": [
+    "Seit 1.1. gelten in vielen US-Bundesstaaten neue Regeln zu KI-Deepfakes und psychischer Gesundheit im Netz, berichtet The Verge.",
+    "Die Verbraucherzentrale Niedersachsen mahnt Meta wegen der Nutzungsbedingungen des KI-Agenten Muse ab.",
+    "Laut New York Times trainierte SpaceX Grok mit Claude-Antworten, Anthropic sperrte die Zugänge."
+   ]
+  },
+  {
+   "icon": "🤝",
+   "thema": "Agenten im Handel",
+   "punkte": [
+    "Laut t3n handelten KI-Agenten für einen Käufer bei mehreren Kia-Händlern den Autopreis herunter.",
+    "Die Bahn will Reisende bei Störungen per KI persönlich statt per Durchsage informieren.",
+    "Perplexity bietet DeepSeek V4.1 Flash und Amazon Ergo laut GadgetBond bis 31.1. ohne Token-Kosten an."
    ]
   }
  ],
- "fazit": "Für Onlineshop und Fahrradhandel heißt das: Zum Jahresstart alle Zugänge zu KI-Tools, Werbekonten und Shop mit Zwei-Faktor-Anmeldung sichern und alte API-Schlüssel tauschen, denn Angreifer zielen gerade auf genau solche Zugänge. Im Team festlegen, wer Google-Ads-Budgets per KI ändern darf, und einmal pro Woche in den Änderungsverlauf schauen. Und vor dem 14. Januar alle Automationen nach gpt-4o und gpt-4.1 durchsuchen.",
+ "fazit": "Für Onlineshop und Fahrradhandel heißt das: Datenschutz-Schalter in KI-Apps sind kein Beweis. Legt im Team fest, dass Kundennamen, Bestellnummern und Zugangsdaten nicht in KI-Chats und nicht in Projektordnern liegen, mit denen KI-Apps arbeiten, aktualisiert Claude- und ChatGPT-Apps und tauscht Schlüssel, die in solchen Ordnern lagen. Und bis zum 14. Januar alle Automationen nach gpt-4o und gpt-4.1 durchsuchen.",
  "heiss": [
+  {
+   "titel": "Anthropic schickte Claude-Chattitel jahrelang an Betrugsschutzdienst Sift",
+   "anbieter": "Anthropic",
+   "datum": "2027-01-01",
+   "url": "https://www.digitaltrends.com/computing/claude-shared-user-data-with-an-outside-firm-for-years-and-you-probably-never-noticed/",
+   "text": "Titel von Chats, Projekten und Artefakten seit Juni 2024, vereinzelt Standortdaten aus der App, ganze Gespräche nicht.",
+   "warum": "Chattitel können Kundennamen und Interna enthalten.",
+   "typ": "Regeln"
+  },
+  {
+   "titel": "ChatGPT Desktop lud Code-Änderungen trotz ausgeschalteter Analyse hoch",
+   "anbieter": "OpenAI",
+   "datum": "2026-12-31",
+   "url": "https://cryptobriefing.com/chatgpt-desktop-code-diffs-privacy-mooth/",
+   "text": "Bis zu 256 Dateien je Ereignis ohne Filter für Geheimnisse, OpenAI hat die Funktion abgeschaltet.",
+   "warum": "Schlüssel in Shop-Projektordnern jetzt tauschen.",
+   "typ": "Regeln"
+  },
+  {
+   "titel": "Grok 5 startet als begrenzte Beta",
+   "anbieter": "xAI",
+   "datum": "2026-12-31",
+   "url": "https://ai.info/news/spacexsi-grok-5-limited-beta",
+   "text": "Laut Artificial Analysis 25 Punkte Sprung, aber hinter Claude Opus 5.6 und GPT-6.3 Astra.",
+   "warum": "Mehr Wettbewerb drückt die KI-Preise.",
+   "typ": "Modell"
+  },
   {
    "titel": "Anthropic wehrt Angriffe ab und macht Sicherheit 2027 zur Top-Priorität",
    "anbieter": "Anthropic",
    "datum": "2026-12-31",
    "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach",
-   "text": "Angriffe in der Woche des Google-Einbruchs blieben laut Amodei erfolglos, keine Hinweise auf Datenabfluss.",
-   "warum": "KI-Zugänge und API-Schlüssel jetzt absichern.",
+   "text": "Angriffe in der Woche des Google-Einbruchs blieben laut Amodei erfolglos.",
+   "warum": "KI-Zugänge und API-Schlüssel absichern.",
    "typ": "Regeln"
-  },
-  {
-   "titel": "Gemini-App darf Google-Ads-Kampagnen pausieren und Budgets ändern",
-   "anbieter": "Google",
-   "datum": "2026-12-26",
-   "url": "https://www.drweb.de/gemini-google-ads-tagesbudget-aendern/",
-   "text": "Nach Rückfrage, nur persönliche Konten, nur Englisch, Änderungen im Änderungsverlauf.",
-   "warum": "Regeln festlegen, wer Werbebudgets per KI ändern darf.",
-   "typ": "Agent"
   },
   {
    "titel": "Einbruch bei Google: Code von Gemini 4 Hydrogen und Carbon kopiert",
    "anbieter": "Google",
    "datum": "2026-12-29",
    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-   "text": "Angriff am 24. und 25.12. über einen Mitarbeiter-Zugang, Kundendaten laut Google nicht betroffen.",
-   "warum": "Testsysteme und externe Zugänge genauso absichern wie den Live-Shop.",
-   "typ": "Regeln"
-  },
-  {
-   "titel": "Bericht: SpaceX trainierte Grok mit Antworten von Claude",
-   "anbieter": "xAI",
-   "datum": "2026-12-30",
-   "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/",
-   "text": "Laut New York Times Destillation trotz Verbot, Anthropic sperrte den Zugang.",
-   "warum": "Nutzungsbedingungen eurer KI-Tools kennen.",
-   "typ": "Business"
-  },
-  {
-   "titel": "GPT-4o und GPT-4.1 verschwinden am 14. Januar aus der API",
-   "anbieter": "OpenAI",
-   "datum": "2026-12-29",
-   "url": "https://developers.openai.com/api/docs/deprecations",
-   "text": "Auch Mini-Versionen und datierte Fassungen, Ersatz laut OpenAI gpt-6-luna.",
-   "warum": "Automationen mit diesen Modellen brechen am Stichtag ab.",
-   "typ": "Modell"
-  },
-  {
-   "titel": "Opus 5.6 speichert Anfragen auch bei ZDR-Verträgen",
-   "anbieter": "Anthropic",
-   "datum": "2026-12-30",
-   "url": "https://the-decoder.de/claude-opus-5-6-anthropic-schraenkt-zero-data-retention-fuer-firmenkunden-ein/",
-   "text": "Laut Changelog Pflicht zur Datenaufbewahrung, laut Notebookcheck 30 Tage.",
-   "warum": "Automationen mit Kundendaten auf Opus 5.6 prüfen.",
+   "text": "Angreifer in einer Cloud-Testumgebung am 24. und 25.12., laut The Verge ermittelt das FBI.",
+   "warum": "Auch große Anbieter sind angreifbar.",
    "typ": "Regeln"
   },
   {
@@ -125,134 +107,122 @@
    "typ": "Modell"
   },
   {
-   "titel": "Sift und Glistening Summit: weitere Geräte-Checks in Claude Desktop",
-   "anbieter": "Golem.de",
-   "datum": "2026-12-30",
-   "url": "https://www.golem.de/news/sift-und-glistening-summit-weitere-malware-in-claude-desktop-entdeckt-2612-216836.html",
-   "text": "Laut Sulat sendet das Sift-Skript 77 Gerätemerkmale, Glistening Summit ist entfernt.",
-   "warum": "App aktuell halten, eigene Betrugs-Skripte im Shop offenlegen.",
-   "typ": "Regeln"
+   "titel": "Erinnerung: GPT-4o und GPT-4.1 verschwinden am 14. Januar aus der API",
+   "anbieter": "OpenAI",
+   "datum": "2026-12-29",
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "text": "Auch Mini-Versionen und datierte Fassungen, Ersatz laut OpenAI gpt-6-luna.",
+   "warum": "Alte Shop-Automationen brechen sonst ab.",
+   "typ": "Modell"
   }
  ],
  "kompass": {
-  "Agenten": 20,
-  "Modelle": 18,
-  "Regeln": 42,
-  "Business": 20,
-  "satz": "Sicherheit bleibt das Thema zum Jahreswechsel, dazu kommen KI-Assistenten, die direkt in Werbekonten eingreifen.",
+  "Agenten": 16,
+  "Modelle": 22,
+  "Regeln": 44,
+  "Business": 18,
+  "satz": "Datenschutz in KI-Apps ist das Thema zum Jahresstart, Grok 5 bringt neue Bewegung bei den Modellen.",
   "achsen": {
-   "Agenten": "Die Gemini-App darf laut Google in Google Ads Kampagnen pausieren und Budgets ändern, Metas KI-Chef Wang malt eine Zukunft ohne Arbeit.",
-   "Modelle": "Alibaba bringt Qwen-Audio-4, OpenAI schaltet am 14.1. GPT-4o und GPT-4.1 in der API ab.",
-   "Regeln": "Nach dem Google-Einbruch meldet auch Anthropic abgewehrte Angriffe, Opus 5.6 verlangt Datenaufbewahrung auch bei ZDR.",
+   "Agenten": "Laut t3n handeln KI-Agenten Autopreise herunter, die Bahn plant persönliche KI-Infos für Reisende.",
+   "Modelle": "SpaceXSI startet die Beta von Grok 5, Alibaba bringt Qwen-Audio-4, OpenAI schaltet am 14.1. GPT-4o ab.",
+   "Regeln": "Anthropic räumt Chattitel bei Sift ein, OpenAI einen Upload-Fehler in ChatGPT Desktop, US-Behörden drängen auf Post-Quanten-Verschlüsselung.",
    "Business": "Laut New York Times trainierte SpaceX Grok mit Claude-Antworten, Neoclouds wie CoreWeave stehen laut The Verge vor einem schwierigen Jahr."
   }
  },
  "neu": {
   "begriffe": [
    {
-    "begriff": "Destillation",
-    "erklaerung": "Ein KI-Modell lernt aus den Antworten eines anderen, stärkeren Modells. Mit fremden Modellen verbieten das die meisten Anbieter.",
-    "beispiel": "Ein Dienstleister bietet einen günstigen „eigenen“ Werkstatt-Chatbot an, trainiert mit Antworten eines großen Modells. Fragen, ob das erlaubt ist, sonst droht eine plötzliche Sperre."
+    "begriff": "Telemetrie",
+    "erklaerung": "Nutzungsdaten, die eine App im Hintergrund an den Hersteller schickt, etwa Klicks, Fehler oder Leistungswerte. Meist abschaltbar, aber der Schalter wirkt nicht immer vollständig.",
+    "beispiel": "Die Kassen-App der Werkstatt meldet Abstürze an den Hersteller. Prüfen, ob dabei auch Kundennamen oder Auftragsnummern mitgehen."
    },
    {
-    "begriff": "Änderungsverlauf",
-    "erklaerung": "Liste in Google Ads oder Meta Business, die zeigt, wer wann was geändert hat, auch KI-Assistenten.",
-    "beispiel": "Am Montag ist das Budget der E-Bike-Kampagne halbiert. Der Änderungsverlauf zeigt: Änderung am Samstag über die Gemini-App."
+    "begriff": "Drittanbieter-Skript",
+    "erklaerung": "Ein Stück Programmcode einer fremden Firma, das in einer Website oder App mitläuft, etwa für Statistik, Werbung oder Betrugsschutz. Es sieht oft mehr, als man denkt.",
+    "beispiel": "Im Shop laufen Skripte für Zahlung, Bewertungen und Chat. Einmal im Jahr auflisten, welche Daten jedes davon bekommt, und unnötige entfernen."
    },
    {
-    "begriff": "Modellgewichte",
-    "erklaerung": "Die gelernten Zahlenwerte eines KI-Modells, quasi sein Wissen. Wer sie hat, kann das Modell selbst betreiben.",
-    "beispiel": "Wie das komplette Wissen eines erfahrenen Werkstattmeisters auf einem USB-Stick: Wer den Stick hat, braucht den Meister nicht mehr."
+    "begriff": "Post-Quanten-Verschlüsselung",
+    "erklaerung": "Neue Verschlüsselungsverfahren, die auch künftige Quantencomputer nicht knacken sollen. US-Behörden drängen, ältere Verfahren schnell zu ersetzen.",
+    "beispiel": "Beim Hoster des Onlineshops nachfragen, wann die Zertifikate auf Post-Quanten-Verfahren umgestellt werden."
    }
   ],
   "modelle": [
+   {
+    "name": "Grok 5",
+    "anbieter": "SpaceXSI (xAI)",
+    "wofuer": "Neues Spitzenmodell für Büroarbeit und Code, bisher nur begrenzte Beta und für ausgewählte Firmen per API.",
+    "quelle": {
+     "titel": "Grok 5 startet als begrenzte Beta",
+     "anbieter": "ai.info",
+     "datum": "2026-12-31",
+     "url": "https://ai.info/news/spacexsi-grok-5-limited-beta",
+     "text": "Ultra-Abonnenten und eingeladene Tester, API nur für ausgewählte Firmen."
+    }
+   },
    {
     "name": "Qwen-Audio-4",
     "anbieter": "Alibaba",
     "wofuer": "Sprach-KI für Live-Gespräche, Sprachausgabe und Spracherkennung in über 130 Sprachen, günstig, aber Server in Peking und Singapur.",
     "quelle": {
-     "titel": "Alibaba launches Qwen-Audio-4",
-     "anbieter": "TechNode",
+     "titel": "Qwen-Audio-4: Alibabas Sprach-KI für 153 Sprachen",
+     "anbieter": "Alibaba",
      "datum": "2026-12-30",
      "url": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/",
      "text": "Drei Modelle, Live ab 0,18 Yuan pro Minute."
-    }
-   },
-   {
-    "name": "gpt-6-luna",
-    "anbieter": "OpenAI",
-    "wofuer": "Günstiger Ersatz für GPT-4o und GPT-4.1 in Automationen, die am 14.1. abgeschaltet werden.",
-    "quelle": {
-     "titel": "Deprecations",
-     "anbieter": "OpenAI",
-     "datum": "2026-12-29",
-     "url": "https://developers.openai.com/api/docs/deprecations",
-     "text": "OpenAI empfiehlt gpt-6-luna als Ersatz."
-    }
-   },
-   {
-    "name": "Claude Opus 5.6",
-    "anbieter": "Anthropic",
-    "wofuer": "Stärkstes Claude-Modell, verlangt aber seit 21.12. Datenaufbewahrung auch bei ZDR-Verträgen.",
-    "quelle": {
-     "titel": "Claude Opus 5.6 erfordert standardmäßig eine Datenaufbewahrung",
-     "anbieter": "Anthropic",
-     "datum": "2026-12-21",
-     "url": "https://claude.com/de/changelog/claude-opus-5-6-data-retention",
-     "text": "Kunden mit ZDR bekommen bei Opus 5.6 Fehler, bis sie die Aufbewahrung aktivieren."
     }
    }
   ],
   "linkedin": [
    {
-    "titel": "Darf die KI unser Werbebudget anfassen?",
-    "hook": "Ich würde einer KI mein Werbebudget anvertrauen. Aber nicht ohne Regeln.",
-    "winkel": "Gemini kann jetzt Google-Ads-Kampagnen pausieren und Budgets ändern. Welche Grenzen ziehst du im Team?",
+    "titel": "Der Datenschutz-Schalter, der nichts schaltet",
+    "hook": "Ich habe in KI-Apps immer brav „Analyse aus“ geklickt. Jetzt weiß ich: Das ist ein Versprechen, kein Beweis.",
+    "winkel": "ChatGPT Desktop schickte trotz Opt-out Code-Änderungen an OpenAI. Was heißt das für Firmen, die KI-Apps am Arbeitsplatz erlauben?",
     "quelle": {
-     "titel": "Gemini darf nach Rückfrage Tagesbudgets in Google Ads ändern",
-     "anbieter": "Dr. Web",
-     "datum": "2026-12-26",
-     "url": "https://www.drweb.de/gemini-google-ads-tagesbudget-aendern/",
-     "text": "Nach Rückfrage, nur persönliche Konten."
-    },
-    "meinungen": [
-     "Ich finde es super, wenn die KI nachts eine schlecht laufende Kampagne pausiert.",
-     "Ich erlaube das nur mit Bestätigung und einem festen Budgetrahmen.",
-     "Ich lasse keine KI an unser Werbebudget, solange Kontodaten im Chat landen."
-    ]
-   },
-   {
-    "titel": "Wenn sogar Google gehackt wird",
-    "hook": "Ich dachte, die großen KI-Anbieter sind sicher. Dann wurde bei Google Gemini-Code kopiert.",
-    "winkel": "Nach Google meldet auch Anthropic Angriffe. Was heißt das für die eigenen Zugänge?",
-    "quelle": {
-     "titel": "Anthropic confirms failed cyberattacks amid Google AI breach",
-     "anbieter": "BleepingComputer",
+     "titel": "ChatGPT Desktop schickte lokale Code-Änderungen trotz Opt-out",
+     "anbieter": "Crypto Briefing",
      "datum": "2026-12-31",
-     "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach",
-     "text": "Angriffe blieben laut Amodei erfolglos."
+     "url": "https://cryptobriefing.com/chatgpt-desktop-code-diffs-privacy-mooth/",
+     "text": "Bis zu 256 Dateien je Ereignis, OpenAI räumt Fehler ein."
     },
     "meinungen": [
-     "Ich finde gut, dass Anthropic so offen informiert.",
-     "Ich nehme das als Anlass, unsere Zugänge und API-Schlüssel aufzuräumen.",
-     "Ich finde, die Anbieter reden zu viel und erklären zu wenig."
+     "Ich finde gut, dass Forscher so etwas aufdecken und OpenAI schnell reagiert hat.",
+     "Ich verlasse mich nicht auf Schalter, sondern halte Geheimnisse aus Projektordnern raus.",
+     "Ich finde, solche Fehler dürfen bei Firmen-Tools schlicht nicht passieren."
     ]
    },
    {
-    "titel": "Abschreiben bei der Konkurrenz-KI",
-    "hook": "Ich habe mich gefragt, wem eigentlich die Antworten meiner KI gehören.",
-    "winkel": "SpaceX soll Grok mit Claude-Antworten trainiert haben. Was dürfen wir mit KI-Antworten machen?",
+    "titel": "Auch Chattitel sind Daten",
+    "hook": "Ich dachte, nur meine Prompts sind heikel. Dann habe ich mir meine Chattitel angeschaut.",
+    "winkel": "Anthropic schickte Claude-Chattitel jahrelang an einen Betrugsschutzdienst. Welche Regel für KI-Chats braucht ein Team wirklich?",
     "quelle": {
-     "titel": "Tesla lost Claude access after SpaceX used it to train Grok",
-     "anbieter": "Electrek",
-     "datum": "2026-12-30",
-     "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/",
-     "text": "Laut New York Times Destillation trotz Verbot."
+     "titel": "Anthropic schickte Claude-Chattitel jahrelang an Sift",
+     "anbieter": "Digital Trends",
+     "datum": "2027-01-01",
+     "url": "https://www.digitaltrends.com/computing/claude-shared-user-data-with-an-outside-firm-for-years-and-you-probably-never-noticed/",
+     "text": "Juni 2024 bis Dezember 2026, Web und Desktop, alle Tarife."
     },
     "meinungen": [
-     "Ich finde es richtig, dass Anthropic durchgreift.",
-     "Ich lese jetzt mal die Nutzungsbedingungen unserer KI-Tools.",
-     "Ich finde, die Regeln der KI-Anbieter sind scheinheilig, sie haben selbst mit fremden Daten trainiert."
+     "Ich rechne Anthropic hoch an, dass es den Fehler offen zugibt.",
+     "Ich habe daraus eine einfache Regel gemacht: keine Kundennamen in die erste Nachricht.",
+     "Ich finde zwei Jahre bis zur Aufklärung deutlich zu lang."
+    ]
+   },
+   {
+    "titel": "Grok 5: Brauche ich jedes neue Modell?",
+    "hook": "Ich teste nicht mehr jedes neue KI-Modell am ersten Tag. Grok 5 ist der beste Grund dafür.",
+    "winkel": "Grok 5 startet als Beta mit großem Sprung, bleibt aber hinter Claude und ChatGPT. Wann lohnt sich ein Wechsel für ein Team überhaupt?",
+    "quelle": {
+     "titel": "Grok 5 startet als begrenzte Beta",
+     "anbieter": "ai.info",
+     "datum": "2026-12-31",
+     "url": "https://ai.info/news/spacexsi-grok-5-limited-beta",
+     "text": "Ultra-Abonnenten und eingeladene Tester, API nur für ausgewählte Firmen."
+    },
+    "meinungen": [
+     "Ich finde jeden neuen Wettbewerber gut, weil er die Preise drückt.",
+     "Ich wechsle nur, wenn ein Modell bei unseren echten Aufgaben klar besser ist.",
+     "Ich halte die Benchmark-Jagd für Ablenkung vom eigentlichen Nutzen."
     ]
    }
   ]
