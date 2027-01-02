@@ -1,0 +1,54 @@
+Hallo Flovo, hier ist dein KI-Briefing vom Samstag, 2. Januar.
+
+Der Kompass zeigt diese Woche auf Regeln, Recht und Sicherheit.
+Datenschutz in KI-Apps ist das Thema zum Jahresstart, Grok 5 bringt neue Bewegung bei den Modellen.
+
+Zum Jahresstart wackelt das Vertrauen in KI-Apps: Anthropic schickte jahrelang Chattitel an einen Betrugsschutzdienst, ChatGPT Desktop lud trotz Opt-out Code-Änderungen hoch, und Grok 5 startet als Beta.
+
+Los geht es mit dem Thema Datenschutz in KI-Apps.
+Anthropic räumt am 1.1. ein, dass Claude von Juni 2024 bis Dezember 2026 Titel von Chats, Projekten und Artefakten an den Betrugsschutzdienst Sift geschickt hat, ganze Gespräche nicht.
+Laut Sicherheitsfirma Mooth schickte ChatGPT Desktop Git-Änderungen an bis zu 256 Dateien an einen Analyse-Server, auch mit ausgeschaltetem Schalter, OpenAI hat den Fehler am 31.12. eingeräumt.
+Sony darf laut neuer PlayStation-Datenschutzerklärung persönliche Daten fürs KI-Training nutzen.
+
+Weiter geht es mit dem Thema Angriffe und Sicherheit.
+Google meldet, dass am 24. und 25.12. Code von Gemini 4 Hydrogen und Carbon aus einer Testumgebung kopiert wurde, laut The Verge ermittelt das FBI.
+Anthropic wehrte laut Dario Amodei in derselben Woche Angriffe ab und macht Sicherheit 2027 zur obersten Priorität.
+Fünf US-Behörden, darunter NSA, CISA und NIST, drängen auf den schnellen Umstieg auf Post-Quanten-Verschlüsselung, auch für P-256 und Ed25519.
+
+Das nächste Thema heißt Neue Modelle.
+Grok 5 startet als begrenzte Beta und legt laut Artificial Analysis um 25 Punkte zu, bleibt aber hinter Claude Opus 5.6 und GPT-6.3 Astra.
+Alibaba bringt mit Qwen-Audio-4 Sprach-KI für 153 Sprachen, Live-Gespräche ab 0,18 Yuan pro Minute.
+OpenAI schaltet am 14.1. GPT-4o und GPT-4.1 samt Mini-Versionen in der API ab.
+
+Dann zum Thema Regeln zum Jahreswechsel.
+Seit 1.1. gelten in vielen US-Bundesstaaten neue Regeln zu KI-Deepfakes und psychischer Gesundheit im Netz, berichtet The Verge.
+Die Verbraucherzentrale Niedersachsen mahnt Meta wegen der Nutzungsbedingungen des KI-Agenten Muse ab.
+Laut New York Times trainierte SpaceX Grok mit Claude-Antworten, Anthropic sperrte die Zugänge.
+
+Auch wichtig ist das Thema Agenten im Handel.
+Laut t3n handelten KI-Agenten für einen Käufer bei mehreren Kia-Händlern den Autopreis herunter.
+Die Bahn will Reisende bei Störungen per KI persönlich statt per Durchsage informieren.
+Perplexity bietet DeepSeek V4.1 Flash und Amazon Ergo laut GadgetBond bis 31.1. ohne Token-Kosten an.
+
+Und das ist gerade besonders heiß.
+
+Erstens: Anthropic schickte Claude-Chattitel jahrelang an Betrugsschutzdienst Sift.
+Chattitel können Kundennamen und Interna enthalten.
+
+Zweitens: ChatGPT Desktop lud Code-Änderungen trotz ausgeschalteter Analyse hoch.
+Schlüssel in Shop-Projektordnern jetzt tauschen.
+
+Drittens: Grok 5 startet als begrenzte Beta.
+Mehr Wettbewerb drückt die KI-Preise.
+
+Viertens: Anthropic wehrt Angriffe ab und macht Sicherheit 2027 zur Top-Priorität.
+KI-Zugänge und API-Schlüssel absichern.
+
+Und was kommt als Nächstes?
+Im Januar: Google, KI-Agenten brauchen Erlaubnis für Ad Manager und Co.
+Am 6. Januar: CES 2027 in Las Vegas (6.–9.1.).
+
+Was heißt das alles für dich?
+Für Onlineshop und Fahrradhandel heißt das: Datenschutz-Schalter in KI-Apps sind kein Beweis. Legt im Team fest, dass Kundennamen, Bestellnummern und Zugangsdaten nicht in KI-Chats und nicht in Projektordnern liegen, mit denen KI-Apps arbeiten, aktualisiert Claude- und ChatGPT-Apps und tauscht Schlüssel, die in solchen Ordnern lagen. Und bis zum 14. Januar alle Automationen nach gpt-4o und gpt-4.1 durchsuchen.
+
+Das war dein Briefing. Bis morgen!
